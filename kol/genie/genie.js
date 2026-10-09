@@ -232,34 +232,62 @@ function genieInputKeyUp()
 		for (var j = 0; j < __translation_text.length; j++)
 		{
 			var text = __translation_text[j];
-			var index = text.indexOf(night_text);
-			if (index < 0) continue;
-			index = text.indexOf("Quoth Dunyazad", index);
+			var base_index = text.indexOf(night_text);
+			if (base_index < 0) continue;
+			var index = text.indexOf("Quoth Dunyazad", base_index);
+			//console.log(String(i) + " base_index = " + String(base_index) + " index = " + String(index) + " (+" + String(index - base_index) + ")");
 			found = true;
 			//console.log("? " + text[index] + text[index + 1] + text[index + 2] + text[index + 3] + text[index + 4] + text[index + 5] + text[index + 6] + text[index + 7] + text[index + 8] + text[index + 9] + text[index + 10]);
 			//Look up letter:
 			var letter_index = index + moments; //+night_text.length
 			
-			if (false)
+			let next_paragraph_start = -1;
+			if (true)
 			{
-				output += "<br>";
-				output += "<br>" + nights + " nights, " + moments + " moments";
-				output += "<br>night_text(" + nights + ") = \"" + night_text + "\"";
-				output += "<br>index = " + index + ", letter_index = " + letter_index + ", delta = " + (letter_index - index);
-				output += "<br>Which is: ";
-				for (var k = 0; k < 20; k++)
-					output += text[letter_index + k];
-				output += "<br>Alternate: \"";
-				for (var k = 0; k < 250; k++)
+				next_paragraph_start = text.indexOf("When it was the ", base_index + 1);
+				
+			}
+			
+			if (true)
+			{
+				output += "<br><div style=\"font-size:1.5em;\"><b>Letter " + String(i + 1) + ":</b> " + String(nights) + " nights, " + String(moments) + " moments:</div>";
+				//output += "night_text(" + nights + ") = \"" + night_text + "\"";
+				//output += "Paragraph start index = " + index + ", letter_index = " + letter_index + " (+" + String(letter_index - index) + ")";
+				//output += "<br>Which is: " + text[letter_index];
+				if (true)
 				{
-					var c = text[index + k];
-					if (c == "\r")
-						c = "*<br>";
-					if (c == "\n")
-						c = "•<br>";
-					output += c;
+					output += "<div style=\"background-color:#EEEEEE;padding:0.5em;margin:0.5em;border-radius:1em;\">";
+					output += text.substr(index, letter_index - index);
+					output += "<span style=\"font-size:2.0em;font-weight:bold;color:red;\">";
+					output += text[letter_index];
+					output += "</span>";
+					output += text.substr(letter_index + 1, 20);
+					output += "</div>";
 				}
-				output += "\"";
+				if (false)
+				{
+					output += "<br>";
+					for (var k = 0; k < 20; k++)
+						output += text[letter_index + k];
+					output += "<br>Alternate: \"";
+					for (var k = 0; k < 250; k++)
+					{
+						var c = text[index + k];
+						if (c == "\r")
+							c = "*<br>";
+						if (c == "\n")
+							c = "•<br>";
+						output += c;
+					}
+					output += "\"";
+				}
+				if (false && next_paragraph_start > 0)
+				{
+					//Output entire paragraph:
+					output += "<br>";
+					output += "Paragraph is " + String(next_paragraph_start - base_index) + " characters long:<br>";
+					output += text.substr(base_index, next_paragraph_start - base_index).replace(/\r\n/g,"<br>");
+				}
 			}
 			var letter = text[letter_index];
 			var char_code = letter.charCodeAt(0);
@@ -279,7 +307,8 @@ function genieInputKeyUp()
 		word = word.toLowerCase();
 		var capitalised_word = word.slice(0);
 		capitalised_word = capitalised_word[0].toUpperCase() + capitalised_word.substr(1);
-		output += "<br>Wish for: \"trophy " + word + "\" or \"trophy " + capitalised_word + "\"";
+		output = "<div style=\"background-color: #C0C0C0;padding:0.5em;margin:0.25em;border-radius:1em;\"><div style=\"font-size:1.5em;font-weight:bold;\">Explanation:</div>" + output + "</div>";
+		output = "<br><div style=\"font-size:2.0em;font-weight:bold;\">Wish for: \"trophy " + word + "\" or \"trophy " + capitalised_word + "\"</div><br>" + output;
 	}
 	
 	document.getElementById("genie_output").innerHTML = output;
