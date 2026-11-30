@@ -1,0 +1,19 @@
+{
+    "Ezandora":
+    {
+        "url":"/index.html"
+    },
+    "GitHub":
+    {
+        "url":"https://github.com/Ezandora/"
+    },
+    "Pages":
+    {
+        "url":"/pages.html"
+    },
+    "Kingdom of Loathing Tools":
+    {
+        "url":"/kol/index.html",
+        "short name":"KOL Tools"
+    }
+}

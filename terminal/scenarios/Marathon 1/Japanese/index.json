@@ -1,0 +1,66 @@
+{
+    "name":"Marathon",
+    "type":"M1",
+    "terminal path":"terminals.json",
+    "image path":"Pictures/",
+    "Terminal annotations":
+    {
+        "02-02":"Gheritt White",
+        "06-01":"Chicken Term"
+    },
+    "level names":
+    {
+        "0":"Arrival",
+        "1":"Bigger Guns Nearby",
+        "2":"Never Burn Money",
+        "3":"Defend THIS!",
+        "4":"Couch Fishing",
+        "5":"The Rose",
+        "6":"Smells Like Napalm, Tastes Like Chicken!",
+        "7":"Cool Fusion",
+        "8":"G4 Sunbathing",
+        "9":"Blaspheme Quarantine",
+        "10":"Bob-B-Q",
+        "11":"Shake Before Using...",
+        "12":"Fire! Fire! Fire! Fire! Fire!",
+        "13":"Colony Ship For Sale, Cheap",
+        "14":"Habe Quiddam",
+        "15":"Neither High nor Low",
+        "16":"Pfhor Your Eyes Only...",
+        "17":"No Artificial Colors",
+        "18":"Unpfhorgiven",
+        "19":"Two Times Two Equals...",
+        "20":"Beware of Low-Flying Defense Drones... ",
+        "21":"Eupfhoria",
+        "22":"Pfhoraphobia",
+        "23":"Ain't Got Time Pfhor This...",
+        "24":"Welcome to the Revolution...",
+        "25":"Try again",
+        "26":"Ingue Ferroque",
+        "256":"End Screen"
+    },
+    "chapter screens":
+    {
+        "0":"10000",
+        "3":"10003",
+        "10":"10010",
+        "12":"10012",
+        "16":"10016",
+        "24":"10024",
+        "256":["10100", "10101"]
+    },
+
+    "chapter names":
+    {
+        "0":"到着",
+        "3":"反撃",
+        "10":"復讐",
+        "12":"Durandal-837.1010",
+        "16":"プフォール",
+        "24":"反乱"
+    },
+    "image dimensions":
+    {
+        "logo.png":[83,83]
+    }
+}

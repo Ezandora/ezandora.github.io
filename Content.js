@@ -360,7 +360,16 @@ function ContentSetup(content_json_path) {
         //for (let entry of content["entries"])
         for (let entry_id = 0; entry_id < content["entries"].length; entry_id += 1) {
             let entry = content["entries"][entry_id];
-            let subbubble = document.createElement("div");
+            let main_class_type = "div";
+            let main_is_clickable_link = false;
+            if ("url" in entry) {
+                main_class_type = "a";
+                main_is_clickable_link = true;
+            }
+            let subbubble = document.createElement(main_class_type);
+            if (main_is_clickable_link) {
+                subbubble.href = (new URL(entry["url"], window.location)).href;
+            }
             subbubble.classList.add("subbubble");
             {
                 let header = document.createElement("H2");
@@ -556,9 +565,11 @@ function ContentSetup(content_json_path) {
                 let subbubble_element = yield addImage(entry["images"], 0, "subbubble_image", subbubble, false);
                 subbubble_element.classList.add("subbubble_first_image");
                 subbubble_element.dataset.fullscreen_state = FullscreenTransitionState.INACTIVE;
-                subbubble_element.addEventListener("click", function () {
-                    enlargeImage(subbubble_element);
-                });
+                if (!main_is_clickable_link) {
+                    subbubble_element.addEventListener("click", function () {
+                        enlargeImage(subbubble_element);
+                    });
+                }
             }
             if (entry["images"].length > 1) {
                 let carousel = document.createElement("div");

@@ -6,13 +6,10 @@
 		<meta name="viewport" content="width=device-width">
 		<link rel="stylesheet" href="stylesheet.css">
 		<script async defer type="text/javascript" src="Content.js" onload="ContentSetup('index-content.json')"></script>
+		<script async defer type="text/javascript" src="/header.js" onload="ContentLoad()"></script>
 	</head>
 	<body onload="">
-		<div class="sticky_header">
-			<a class="sticky_header_entry" style="text-align:left;" href="index.html">Ezandora</a>
-			<a class="sticky_header_entry" href="https://github.com/Ezandora/">GitHub</img></a>
-			<a class="sticky_header_entry" href="/kol/index.html"><div class="text_abbreviation_long">Kingdom of Loathing Tools</div><div class="text_abbreviation_short">KOL Tools</div></a>
-		</div>
+		<div id="header"></div>
 		<div class="bubble" id="projects_bubble">
 			<h1 class="bubble_major_header">Projects</h1>
 		</div>

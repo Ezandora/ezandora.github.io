@@ -1,0 +1,162 @@
+{
+    "scenarios":
+    [
+        {
+            "name":"Pathways Into Darkness",
+            "versions":
+            {
+                "1.1":{"English":"Pathways Into Darkness/1.1/English/"},
+                "2.0":{"English":"Pathways Into Darkness/2.0/English/", "Japanese":"Pathways Into Darkness/2.0/Japanese/"}
+            },
+            "default version":"2.0",
+            "category":"Bungie",
+            "importance":"0"
+        },
+        {
+            "name":"Marathon",
+            "versions":
+                {
+                    "Demo v0.0":{"English":"Marathon 1/Demo/v0.0/English/"},
+                    "Demo v1.2":{"English":"Marathon 1/Demo/v1.2/English/"},
+                    "Retail":
+                        {
+                        "English":"Marathon 1/English/",
+                        "Japanese":"Marathon 1/Japanese/",
+                        "French":"Marathon 1/French/"
+                        }
+                },
+            "default version":"Retail",
+            "category":"Bungie",
+            "importance":"0"
+        },
+        {
+            "name":"Marathon 2",
+            "versions":
+                {
+                    "Preview":{"English":"Marathon 2/Preview/English/"},
+                    "Demo":{"English":"Marathon 2/Demo/English/"},
+                    "Retail":
+                        {
+                        "English":"Marathon 2/Retail/English/",
+                        "Japanese":"Marathon 2/Retail/Japanese/"
+                        },
+                    "Marathon: Durandal":
+                    {
+                        "path":"Marathon 2/Marathon Durandal/"
+                    }
+                },
+            "default version":"Retail",
+            "category":"Bungie",
+            "importance":"0"
+        },
+        {
+            "name":"Marathon Infinity",
+            "versions":
+            {
+                "Demo":
+                {
+                    "English":"Marathon Infinity/Demo/English/"
+                },
+                "Retail":
+                {
+                    "English":"Marathon Infinity/Retail/English/",
+                    "Japanese":"Marathon Infinity/Retail/Japanese/"
+                },
+                "Hats Off to Eight Nineteen":
+                {
+                    "English":"Marathon Infinity/Hats Off to Eight Nineteen/English/"
+                }
+            },
+            "default version":"Retail",
+            "category":"Bungie",
+            "importance":"0"
+        }
+
+    ],
+    "default":
+    {
+        "language native names":
+        {
+            "English":"English",
+            "French":"Français",
+            "German":"Deutsch",
+            "Italian":"Italiano",
+            "Japanese":"日本語",
+            "Korean":"한국어",
+            "Portuguese":"Português",
+            "Spanish":"Español",
+            "Traditional Chinese":"繁體中文"
+        },
+        "STR# 135":
+        [
+            "U.E.S.C. Marathon",
+            "Opening Connection to ß.4.5-23",
+            "CAS.qterm//CyberAcme Systems Inc.",
+            "<931.461.60231.14.vt920>",
+            "UESCTerm 802.11 (remote override)",
+            "PgUp/PgDown/Arrows To Scroll",
+            "Return/Enter To Acknowledge",
+            "Disconnecting...",
+            "Connection Terminated.",
+            "%H%M %m.%d.%Y"
+        ],
+        "clut 130":
+        [
+            [0, 65535,0],
+            [0,5140,0],
+            [0,0,0],
+            [0,65535,0],
+            [0,12596,0],
+            [0,5100,0],
+            [9216,24320,41728],
+            [65535,0,0],
+            [45056,0,24064],
+            [65535,65535,0],
+            [60000,60000,60000],
+            [62976,22528,0],
+            [3072,0,65535],
+            [0,65535,0],
+            [65535,65535,65535],
+            [0,5140,0],
+            [10000,0,0],
+            [65535,0,0],
+            [0,65535,0],
+            [65535,65535,65535],
+            [65535,0,0],
+            [0,40000,0],
+            [0,45232,51657],
+            [65535,59367,0],
+            [45000,0,0],
+            [3084,0,65535]
+        ],
+        "clut 130 Display P3":
+        [
+            [23514,63343,22351],
+            [917,6318,825],
+            [0,0,0],
+            [23514,63343,22351],
+            [4268,15829,3930],
+            [904,6260,814],
+            [15986,28953,44009],
+            [62050,17623,10377],
+            [46048,12983,28318],
+            [65219,65083,24656],
+            [61107,61107,61107],
+            [60614,31016,13297],
+            [8253,8694,62050],
+            [23514,63343,22351],
+            [65535,65535,65535],
+            [917,6318,825],
+            [12425,1688,619],
+            [62050,17623,10377],
+            [23514,63343,22351],
+            [65535,65535,65535],
+            [62050,17623,10377],
+            [15122,42626,14319],
+            [18015,47541,53214],
+            [64716,60483,23026],
+            [45920,12408,6942],
+            [8261,8694,62050]
+        ]
+    }
+}

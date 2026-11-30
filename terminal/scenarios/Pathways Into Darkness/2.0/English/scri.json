@@ -1,0 +1,7593 @@
+{
+  "128" : {
+    "corpse type" : "nazi",
+    "instructions" : [
+      {
+        "position" : 14,
+        "type" : "test variable",
+        "mask" : 1,
+        "value" : 0,
+        "target" : 200
+      },
+      {
+        "position" : 22,
+        "type" : "speak",
+        "comments" : [
+          "Who are you?  Am I dead?  I remember now ..."
+        ]
+      },
+      {
+        "position" : 26,
+        "type" : "listen",
+        "words" : [
+          "name",
+          "death",
+          "die",
+          "dead",
+          "mission",
+          "shot",
+          "rune",
+          "before",
+          "remember",
+          "muller",
+          "bastard",
+          "captain",
+          "friends",
+          "jungle",
+          "door",
+          "follow",
+          "camp",
+          "pipes",
+          "musical",
+          "instrument",
+          "cologne",
+          "home",
+          "country",
+          "germany"
+        ],
+        "words jump positions" : [
+          104,
+          164,
+          164,
+          164,
+          116,
+          164,
+          266,
+          230,
+          230,
+          218,
+          218,
+          218,
+          92,
+          128,
+          176,
+          176,
+          152,
+          188,
+          188,
+          188,
+          242,
+          242,
+          254,
+          254
+        ]
+      },
+      {
+        "position" : 80,
+        "type" : "speak",
+        "comments" : [
+          "I don’t understand, what do you mean?",
+          "Are you trying to confuse me?  What are you saying?"
+        ]
+      },
+      {
+        "position" : 84,
+        "type" : "test variable",
+        "mask" : 0,
+        "value" : 0,
+        "target" : 26
+      },
+      {
+        "position" : 92,
+        "type" : "speak",
+        "comments" : [
+          "All my friends are dead now.  Seven above, the rest below.  Muller killed them all..."
+        ]
+      },
+      {
+        "position" : 96,
+        "type" : "test variable",
+        "mask" : 0,
+        "value" : 0,
+        "target" : 26
+      },
+      {
+        "position" : 104,
+        "type" : "speak",
+        "comments" : [
+          "I ... I don’t remember my name.  I can see my face in a mirror— shaving in the jungle this morning, before we broke camp and came here— but I don’t remember my name."
+        ]
+      },
+      {
+        "position" : 108,
+        "type" : "test variable",
+        "mask" : 0,
+        "value" : 0,
+        "target" : 26
+      },
+      {
+        "position" : 116,
+        "type" : "speak",
+        "comments" : [
+          "Muller never told us what our mission here was— just that we would be in the jungle for a few months.  This jungle is a humid, sticky hell.  I remember Cologne..."
+        ]
+      },
+      {
+        "position" : 120,
+        "type" : "test variable",
+        "mask" : 0,
+        "value" : 0,
+        "target" : 26
+      },
+      {
+        "position" : 128,
+        "type" : "speak",
+        "comments" : [
+          "Let’s not talk about the jungle..."
+        ]
+      },
+      {
+        "position" : 132,
+        "type" : "test variable",
+        "mask" : 0,
+        "value" : 0,
+        "target" : 26
+      },
+      {
+        "position" : 140,
+        "type" : "speak",
+        "comments" : [
+          "Nothing, nothing.  I can’t remember anything."
+        ]
+      },
+      {
+        "position" : 144,
+        "type" : "test variable",
+        "mask" : 0,
+        "value" : 0,
+        "target" : 26
+      },
+      {
+        "position" : 152,
+        "type" : "speak",
+        "comments" : [
+          "We camped a few miles away.  That was my last night outside."
+        ]
+      },
+      {
+        "position" : 156,
+        "type" : "test variable",
+        "mask" : 0,
+        "value" : 0,
+        "target" : 26
+      },
+      {
+        "position" : 164,
+        "type" : "speak",
+        "comments" : [
+          "Muller shot me in the back because I wouldn’t follow him through this door— but he didn’t come back.  He got what he deserved..."
+        ]
+      },
+      {
+        "position" : 168,
+        "type" : "test variable",
+        "mask" : 0,
+        "value" : 0,
+        "target" : 26
+      },
+      {
+        "position" : 176,
+        "type" : "speak",
+        "comments" : [
+          "Muller had some strange musical instrument he brought from Germany.  When he played it on that rune in the middle of the floor, those two locked doors opened."
+        ]
+      },
+      {
+        "position" : 180,
+        "type" : "test variable",
+        "mask" : 0,
+        "value" : 0,
+        "target" : 26
+      },
+      {
+        "position" : 188,
+        "type" : "speak",
+        "comments" : [
+          "I didn’t see it for long, but it was bizarre brass device covered with a green cloth."
+        ]
+      },
+      {
+        "position" : 192,
+        "type" : "test variable",
+        "mask" : 0,
+        "value" : 0,
+        "target" : 26
+      },
+      {
+        "position" : 200,
+        "type" : "set variable",
+        "mask" : 1,
+        "value" : 1
+      },
+      {
+        "position" : 206,
+        "type" : "speak",
+        "comments" : [
+          "WHAT’S HAPPENING?  Who are you?— WHAT ARE YOU?  Am I dead?  Where am I?"
+        ]
+      },
+      {
+        "position" : 210,
+        "type" : "test variable",
+        "mask" : 0,
+        "value" : 0,
+        "target" : 26
+      },
+      {
+        "position" : 218,
+        "type" : "speak",
+        "comments" : [
+          "Muller was our captain.  An ugly, short little man.  Totally devoted to our country.  A real bastard.  He shot me twice in the back."
+        ]
+      },
+      {
+        "position" : 222,
+        "type" : "test variable",
+        "mask" : 0,
+        "value" : 0,
+        "target" : 26
+      },
+      {
+        "position" : 230,
+        "type" : "speak",
+        "comments" : [
+          "Yes, this has happened before.  This same weird, speechless, disembodied sort of conversation.  I don’t remember more, sorry..."
+        ]
+      },
+      {
+        "position" : 234,
+        "type" : "test variable",
+        "mask" : 0,
+        "value" : 0,
+        "target" : 26
+      },
+      {
+        "position" : 242,
+        "type" : "speak",
+        "comments" : [
+          "Cologne ... God, I’ll never see it again.  Are you sure I’m dead?  How can you KNOW?  How could I be talking to you, if I were dead?"
+        ]
+      },
+      {
+        "position" : 246,
+        "type" : "test variable",
+        "mask" : 0,
+        "value" : 0,
+        "target" : 26
+      },
+      {
+        "position" : 254,
+        "type" : "speak",
+        "comments" : [
+          "We were all from Germany."
+        ]
+      },
+      {
+        "position" : 258,
+        "type" : "test variable",
+        "mask" : 0,
+        "value" : 0,
+        "target" : 26
+      },
+      {
+        "position" : 266,
+        "type" : "speak",
+        "comments" : [
+          "That strange drawing on the floor, where the four corridors meet."
+        ]
+      },
+      {
+        "position" : 270,
+        "type" : "test variable",
+        "mask" : 0,
+        "value" : 0,
+        "target" : 26
+      }
+    ]
+  },
+  "129" : {
+    "corpse type" : "nazi",
+    "instructions" : [
+      {
+        "position" : 14,
+        "type" : "speak",
+        "comments" : [
+          "I’m cold, so cold ..."
+        ]
+      },
+      {
+        "position" : 18,
+        "type" : "listen",
+        "words" : [
+          "name",
+          "death",
+          "die",
+          "dead"
+        ],
+        "words jump positions" : [
+          40,
+          52,
+          52,
+          52
+        ]
+      },
+      {
+        "position" : 32,
+        "type" : "test variable",
+        "mask" : 0,
+        "value" : 0,
+        "target" : 14
+      },
+      {
+        "position" : 40,
+        "type" : "speak",
+        "comments" : [
+          "I don’t remember.  I’m so cold ..."
+        ]
+      },
+      {
+        "position" : 44,
+        "type" : "test variable",
+        "mask" : 0,
+        "value" : 0,
+        "target" : 18
+      },
+      {
+        "position" : 52,
+        "type" : "speak",
+        "comments" : [
+          "Death is so cold and lonely.  I can’t recall ... anything ..."
+        ]
+      },
+      {
+        "position" : 56,
+        "type" : "test variable",
+        "mask" : 0,
+        "value" : 0,
+        "target" : 18
+      }
+    ]
+  },
+  "130" : {
+    "corpse type" : "nazi",
+    "instructions" : [
+      {
+        "position" : 14,
+        "type" : "test variable",
+        "mask" : 1,
+        "value" : 0,
+        "target" : 34
+      },
+      {
+        "position" : 22,
+        "type" : "speak",
+        "comments" : [
+          "Hello again.  I hope your P4 is still working well.  If it’s not, take mine."
+        ]
+      },
+      {
+        "position" : 26,
+        "type" : "test variable",
+        "mask" : 0,
+        "value" : 0,
+        "target" : 44
+      },
+      {
+        "position" : 34,
+        "type" : "set variable",
+        "mask" : 1,
+        "value" : 0
+      },
+      {
+        "position" : 40,
+        "type" : "speak",
+        "comments" : [
+          "You handle that P4 well, for a foreigner."
+        ]
+      },
+      {
+        "position" : 44,
+        "type" : "listen",
+        "words" : [
+          "name",
+          "death",
+          "die",
+          "dead",
+          "walther",
+          "p4",
+          "pistol",
+          "muller",
+          "headless",
+          "tongue",
+          "monster",
+          "hans",
+          "behrens",
+          "joachim",
+          "gunther",
+          "alone",
+          "think",
+          "conscious",
+          "senses",
+          "ammunition",
+          "magazines",
+          "bullets",
+          "foreigner",
+          "germany",
+          "europe",
+          "talk",
+          "states",
+          "america",
+          "accent",
+          "yankee",
+          "zombies",
+          "dissolve"
+        ],
+        "words jump positions" : [
+          126,
+          150,
+          150,
+          150,
+          162,
+          162,
+          162,
+          198,
+          210,
+          210,
+          210,
+          162,
+          174,
+          186,
+          126,
+          138,
+          138,
+          138,
+          138,
+          162,
+          162,
+          162,
+          234,
+          234,
+          234,
+          246,
+          246,
+          246,
+          246,
+          246,
+          222,
+          222
+        ]
+      },
+      {
+        "position" : 114,
+        "type" : "speak",
+        "comments" : [
+          "I don’t understand, what do you mean?",
+          "I don’t follow you.",
+          "Say that again?"
+        ]
+      },
+      {
+        "position" : 118,
+        "type" : "test variable",
+        "mask" : 0,
+        "value" : 0,
+        "target" : 44
+      },
+      {
+        "position" : 126,
+        "type" : "speak",
+        "comments" : [
+          "My name is Gunther, I think.  It’s so hard to remember things, with so much time alone to think ..."
+        ]
+      },
+      {
+        "position" : 130,
+        "type" : "test variable",
+        "mask" : 0,
+        "value" : 0,
+        "target" : 44
+      },
+      {
+        "position" : 138,
+        "type" : "speak",
+        "comments" : [
+          "It’s horrible, being conscious but deprived of nearly all your senses like this.  I wonder how long it will last ..."
+        ]
+      },
+      {
+        "position" : 142,
+        "type" : "test variable",
+        "mask" : 0,
+        "value" : 0,
+        "target" : 44
+      },
+      {
+        "position" : 150,
+        "type" : "speak",
+        "comments" : [
+          "I was leading a group of four men and we stumbled on five of those long-tongued monsters.  Hans and Behrens ran, and I died trying to give Joachim time to escape— he was wounded."
+        ]
+      },
+      {
+        "position" : 154,
+        "type" : "test variable",
+        "mask" : 0,
+        "value" : 0,
+        "target" : 44
+      },
+      {
+        "position" : 162,
+        "type" : "speak",
+        "comments" : [
+          "Hans was in charge of carrying most of our ammunition, because he couldn’t shoot straight.  He wasn’t with the group when they came back, so if you can find him ask him what he did with all of it."
+        ]
+      },
+      {
+        "position" : 166,
+        "type" : "test variable",
+        "mask" : 0,
+        "value" : 0,
+        "target" : 44
+      },
+      {
+        "position" : 174,
+        "type" : "speak",
+        "comments" : [
+          "I don’t remember Behrens very well, he mostly kept to himself."
+        ]
+      },
+      {
+        "position" : 178,
+        "type" : "test variable",
+        "mask" : 0,
+        "value" : 0,
+        "target" : 44
+      },
+      {
+        "position" : 186,
+        "type" : "speak",
+        "comments" : [
+          "Joachim and I were good friends, I hope he made it out."
+        ]
+      },
+      {
+        "position" : 190,
+        "type" : "test variable",
+        "mask" : 0,
+        "value" : 0,
+        "target" : 44
+      },
+      {
+        "position" : 198,
+        "type" : "speak",
+        "comments" : [
+          "Nobody liked Muller.  I was no exception.  He didn’t even tell us why we were here.  I hardly even know where I am."
+        ]
+      },
+      {
+        "position" : 202,
+        "type" : "test variable",
+        "mask" : 0,
+        "value" : 0,
+        "target" : 44
+      },
+      {
+        "position" : 210,
+        "type" : "speak",
+        "comments" : [
+          "Those headless things disgust me.  There were so many of them after a while that we started killing them with our knives, to conserve ammunition.  The zombies were a different story ..."
+        ]
+      },
+      {
+        "position" : 214,
+        "type" : "test variable",
+        "mask" : 0,
+        "value" : 0,
+        "target" : 44
+      },
+      {
+        "position" : 222,
+        "type" : "speak",
+        "comments" : [
+          "The only way to stop those zombies is to shoot them until they dissolve."
+        ]
+      },
+      {
+        "position" : 226,
+        "type" : "test variable",
+        "mask" : 0,
+        "value" : 0,
+        "target" : 44
+      },
+      {
+        "position" : 234,
+        "type" : "speak",
+        "comments" : [
+          "It’s obvious from the way you talk that you’re not from Germany, or even Europe.  You must be from the States."
+        ]
+      },
+      {
+        "position" : 238,
+        "type" : "test variable",
+        "mask" : 0,
+        "value" : 0,
+        "target" : 44
+      },
+      {
+        "position" : 246,
+        "type" : "speak",
+        "comments" : [
+          "You have a Yankee accent."
+        ]
+      },
+      {
+        "position" : 250,
+        "type" : "test variable",
+        "mask" : 0,
+        "value" : 0,
+        "target" : 44
+      }
+    ]
+  },
+  "131" : {
+    "corpse type" : "nazi",
+    "instructions" : [
+      {
+        "position" : 14,
+        "type" : "test variable",
+        "mask" : 1,
+        "value" : 1,
+        "target" : 40
+      },
+      {
+        "position" : 22,
+        "type" : "speak",
+        "comments" : [
+          "What are you?  What’s happening?"
+        ]
+      },
+      {
+        "position" : 26,
+        "type" : "set variable",
+        "mask" : 1,
+        "value" : 1
+      },
+      {
+        "position" : 32,
+        "type" : "test variable",
+        "mask" : 0,
+        "value" : 0,
+        "target" : 44
+      },
+      {
+        "position" : 40,
+        "type" : "speak",
+        "comments" : [
+          "Why are you back?  Go away.  Don’t disturb me."
+        ]
+      },
+      {
+        "position" : 44,
+        "type" : "listen",
+        "words" : [
+          "name",
+          "death",
+          "die",
+          "dead",
+          "muller",
+          "headless",
+          "tongue",
+          "monster",
+          "hans",
+          "behrens",
+          "joachim",
+          "claude",
+          "room",
+          "dusty",
+          "those",
+          "who",
+          "people",
+          "zombies",
+          "group",
+          "he",
+          "spanish",
+          "speak",
+          "wall",
+          "family"
+        ],
+        "words jump positions" : [
+          122,
+          182,
+          182,
+          182,
+          110,
+          194,
+          194,
+          194,
+          218,
+          242,
+          242,
+          242,
+          146,
+          146,
+          146,
+          146,
+          146,
+          230,
+          170,
+          170,
+          170,
+          170,
+          158,
+          134
+        ]
+      },
+      {
+        "position" : 98,
+        "type" : "speak",
+        "comments" : [
+          "What are you saying?  I can’t understand you.",
+          "What?",
+          "You’re confusing me.  I don’t understand."
+        ]
+      },
+      {
+        "position" : 102,
+        "type" : "test variable",
+        "mask" : 0,
+        "value" : 0,
+        "target" : 44
+      },
+      {
+        "position" : 110,
+        "type" : "speak",
+        "comments" : [
+          "Muller was the leader of our expedition, how did you know him?  Never mind.  I don’t care."
+        ]
+      },
+      {
+        "position" : 114,
+        "type" : "test variable",
+        "mask" : 0,
+        "value" : 0,
+        "target" : 44
+      },
+      {
+        "position" : 122,
+        "type" : "speak",
+        "comments" : [
+          "I don’t remember my name.  I don’t remember my family.  All I remember is this dusty room and those people who have passed through it since I died."
+        ]
+      },
+      {
+        "position" : 126,
+        "type" : "test variable",
+        "mask" : 0,
+        "value" : 0,
+        "target" : 44
+      },
+      {
+        "position" : 134,
+        "type" : "speak",
+        "comments" : [
+          "I don’t remember them, I told you, I DON’T REMEMBER THEM."
+        ]
+      },
+      {
+        "position" : 138,
+        "type" : "test variable",
+        "mask" : 0,
+        "value" : 0,
+        "target" : 44
+      },
+      {
+        "position" : 146,
+        "type" : "speak",
+        "comments" : [
+          "A group of people passed through here years ago and one of their group walked through the opposite wall of this room.  I don’t know how he did it."
+        ]
+      },
+      {
+        "position" : 150,
+        "type" : "test variable",
+        "mask" : 0,
+        "value" : 0,
+        "target" : 44
+      },
+      {
+        "position" : 158,
+        "type" : "speak",
+        "comments" : [
+          "I’d point to it, if I could, but I’m sort of dead, sorry.  It’s opposite the entrance you came in, if you want to try."
+        ]
+      },
+      {
+        "position" : 162,
+        "type" : "test variable",
+        "mask" : 0,
+        "value" : 0,
+        "target" : 44
+      },
+      {
+        "position" : 170,
+        "type" : "speak",
+        "comments" : [
+          "They were speaking Spanish.  I couldn’t tell where they were from, specifically."
+        ]
+      },
+      {
+        "position" : 174,
+        "type" : "test variable",
+        "mask" : 0,
+        "value" : 0,
+        "target" : 44
+      },
+      {
+        "position" : 182,
+        "type" : "speak",
+        "comments" : [
+          "Isn’t it obvious?  Or didn’t you notice that both my legs are missing?  I can still see that headless thing chewing and clawing at me ..."
+        ]
+      },
+      {
+        "position" : 186,
+        "type" : "test variable",
+        "mask" : 0,
+        "value" : 0,
+        "target" : 44
+      },
+      {
+        "position" : 194,
+        "type" : "speak",
+        "comments" : [
+          "I hate them, I HATE THEM.  Don’t talk about them.  Go away, please go away."
+        ]
+      },
+      {
+        "position" : 198,
+        "type" : "test variable",
+        "mask" : 0,
+        "value" : 0,
+        "target" : 44
+      },
+      {
+        "position" : 206,
+        "type" : "speak",
+        "comments" : [
+          "I have no idea.  A lot of us thought we were coming to North America to train Mexican troops for an invasion of Texas and California, but they were wrong, obviously."
+        ]
+      },
+      {
+        "position" : 210,
+        "type" : "test variable",
+        "mask" : 0,
+        "value" : 0,
+        "target" : 44
+      },
+      {
+        "position" : 218,
+        "type" : "speak",
+        "comments" : [
+          "Hans ran through here, alone, a few hours after I died.  He ran right into two of those zombies and fled in the direction he came.  He looked badly hurt."
+        ]
+      },
+      {
+        "position" : 222,
+        "type" : "test variable",
+        "mask" : 0,
+        "value" : 0,
+        "target" : 44
+      },
+      {
+        "position" : 230,
+        "type" : "speak",
+        "comments" : [
+          "We all hated those zombies.  The only way to stop them from attacking was to shoot them until they dissolved."
+        ]
+      },
+      {
+        "position" : 234,
+        "type" : "test variable",
+        "mask" : 0,
+        "value" : 0,
+        "target" : 44
+      },
+      {
+        "position" : 242,
+        "type" : "speak",
+        "comments" : [
+          "I didn’t know him very well."
+        ]
+      },
+      {
+        "position" : 246,
+        "type" : "test variable",
+        "mask" : 0,
+        "value" : 0,
+        "target" : 44
+      }
+    ]
+  },
+  "132" : {
+    "corpse type" : "nazi",
+    "instructions" : [
+      {
+        "position" : 14,
+        "type" : "test variable",
+        "mask" : 1,
+        "value" : 0,
+        "target" : 34
+      },
+      {
+        "position" : 22,
+        "type" : "speak",
+        "comments" : [
+          "Why are you back?  Leave!  Get out before they come back …"
+        ]
+      },
+      {
+        "position" : 26,
+        "type" : "test variable",
+        "mask" : 0,
+        "value" : 0,
+        "target" : 44
+      },
+      {
+        "position" : 34,
+        "type" : "set variable",
+        "mask" : 1,
+        "value" : 1
+      },
+      {
+        "position" : 40,
+        "type" : "speak",
+        "comments" : [
+          "We just couldn’t kill them; our bullets went right through those phantasms!  Watch out, they’re everywhere."
+        ]
+      },
+      {
+        "position" : 44,
+        "type" : "listen",
+        "words" : [
+          "name",
+          "death",
+          "die",
+          "dead",
+          "nothing",
+          "walther",
+          "p4",
+          "pistol",
+          "magazine",
+          "bullets",
+          "clip",
+          "ammunition",
+          "ammo",
+          "bones",
+          "skull",
+          "phantasms",
+          "shadowy",
+          "things",
+          "specters",
+          "banshees",
+          "they",
+          "shades",
+          "scream",
+          "muller",
+          "hans",
+          "behrens",
+          "joachim",
+          "claude",
+          "grenades",
+          "knives",
+          "knife",
+          "blade",
+          "machete",
+          "headless",
+          "creature",
+          "recruit",
+          "mission",
+          "place",
+          "here",
+          "ladder",
+          "leave"
+        ],
+        "words jump positions" : [
+          156,
+          216,
+          216,
+          216,
+          216,
+          288,
+          288,
+          288,
+          288,
+          288,
+          288,
+          288,
+          288,
+          288,
+          288,
+          252,
+          252,
+          252,
+          252,
+          252,
+          252,
+          276,
+          264,
+          168,
+          156,
+          180,
+          180,
+          180,
+          240,
+          228,
+          228,
+          228,
+          228,
+          228,
+          228,
+          192,
+          204,
+          204,
+          204,
+          288,
+          144
+        ]
+      },
+      {
+        "position" : 132,
+        "type" : "speak",
+        "comments" : [
+          "I don’t understand.  Please leave, please.",
+          "You don’t make any sense.  Leave, please."
+        ]
+      },
+      {
+        "position" : 136,
+        "type" : "test variable",
+        "mask" : 0,
+        "value" : 0,
+        "target" : 44
+      },
+      {
+        "position" : 144,
+        "type" : "speak",
+        "comments" : [
+          "Yes, leave!"
+        ]
+      },
+      {
+        "position" : 148,
+        "type" : "test variable",
+        "mask" : 0,
+        "value" : 0,
+        "target" : 44
+      },
+      {
+        "position" : 156,
+        "type" : "speak",
+        "comments" : [
+          "My name is Hans ... I think I remember being called Hans."
+        ]
+      },
+      {
+        "position" : 160,
+        "type" : "test variable",
+        "mask" : 0,
+        "value" : 0,
+        "target" : 44
+      },
+      {
+        "position" : 168,
+        "type" : "speak",
+        "comments" : [
+          "Muller, damn him.  This is all his fault.  I’m sure he’s dead, somewhere ..."
+        ]
+      },
+      {
+        "position" : 172,
+        "type" : "test variable",
+        "mask" : 0,
+        "value" : 0,
+        "target" : 44
+      },
+      {
+        "position" : 180,
+        "type" : "speak",
+        "comments" : [
+          "I didn’t know him very well, sorry.  I was a new recruit."
+        ]
+      },
+      {
+        "position" : 184,
+        "type" : "test variable",
+        "mask" : 0,
+        "value" : 0,
+        "target" : 44
+      },
+      {
+        "position" : 192,
+        "type" : "speak",
+        "comments" : [
+          "Of all the first missions I could have been sent on, I had to come to this place."
+        ]
+      },
+      {
+        "position" : 196,
+        "type" : "test variable",
+        "mask" : 0,
+        "value" : 0,
+        "target" : 44
+      },
+      {
+        "position" : 204,
+        "type" : "speak",
+        "comments" : [
+          "Muller never told us why we were here.  I died for nothing, I’m sure."
+        ]
+      },
+      {
+        "position" : 208,
+        "type" : "test variable",
+        "mask" : 0,
+        "value" : 0,
+        "target" : 44
+      },
+      {
+        "position" : 216,
+        "type" : "speak",
+        "comments" : [
+          "One of those shadowy things enveloped and killed me.  Nothing seemed to hurt it— bullets, knives, grenades.  I ran as far as I could, wounded, but I finally died here."
+        ]
+      },
+      {
+        "position" : 220,
+        "type" : "test variable",
+        "mask" : 0,
+        "value" : 0,
+        "target" : 44
+      },
+      {
+        "position" : 228,
+        "type" : "speak",
+        "comments" : [
+          "Our machetes worked great on the headless creatures, and we saved bullets by killing them that way, but blades didn’t hurt the specters."
+        ]
+      },
+      {
+        "position" : 232,
+        "type" : "test variable",
+        "mask" : 0,
+        "value" : 0,
+        "target" : 44
+      },
+      {
+        "position" : 240,
+        "type" : "speak",
+        "comments" : [
+          "The grenades worked great on the headless creatures, but we only had about thirty of them and we used them too fast."
+        ]
+      },
+      {
+        "position" : 244,
+        "type" : "test variable",
+        "mask" : 0,
+        "value" : 0,
+        "target" : 44
+      },
+      {
+        "position" : 252,
+        "type" : "speak",
+        "comments" : [
+          "Muller called them shades.  There’s this horrible, chilling moment when they scream and your vision flickers and you wonder if you’re going to die.  We never found a way to kill them."
+        ]
+      },
+      {
+        "position" : 256,
+        "type" : "test variable",
+        "mask" : 0,
+        "value" : 0,
+        "target" : 44
+      },
+      {
+        "position" : 264,
+        "type" : "speak",
+        "comments" : [
+          "Their screams are awful, don’t make me think about it."
+        ]
+      },
+      {
+        "position" : 268,
+        "type" : "test variable",
+        "mask" : 0,
+        "value" : 0,
+        "target" : 44
+      },
+      {
+        "position" : 276,
+        "type" : "speak",
+        "comments" : [
+          "He called them shades because you can see through them, like they’re just shadows.  They have two, glowing red eyes.  Run as fast as you can, if you see one."
+        ]
+      },
+      {
+        "position" : 280,
+        "type" : "test variable",
+        "mask" : 0,
+        "value" : 0,
+        "target" : 44
+      },
+      {
+        "position" : 288,
+        "type" : "speak",
+        "comments" : [
+          "I jumped down the ladder from the level above and ran all the way here.  Somewhere on the way I hid most of my spare clips in a room full of bones, stuffed in a skull.  Search there if you need them."
+        ]
+      },
+      {
+        "position" : 292,
+        "type" : "test variable",
+        "mask" : 0,
+        "value" : 0,
+        "target" : 44
+      }
+    ]
+  },
+  "133" : {
+    "corpse type" : "nazi",
+    "instructions" : [
+      {
+        "position" : 14,
+        "type" : "speak",
+        "comments" : [
+          "Watch out for the specters, they’re everywhere."
+        ]
+      },
+      {
+        "position" : 18,
+        "type" : "listen",
+        "words" : [
+          "name",
+          "death",
+          "die",
+          "dead",
+          "specters",
+          "banshees",
+          "wraiths",
+          "monsters",
+          "phantasms",
+          "zombie",
+          "bones",
+          "dodge",
+          "trapped",
+          "spit",
+          "headless",
+          "anymore",
+          "now"
+        ],
+        "words jump positions" : [
+          66,
+          90,
+          90,
+          90,
+          102,
+          102,
+          102,
+          102,
+          102,
+          114,
+          138,
+          138,
+          138,
+          126,
+          126,
+          78,
+          78
+        ]
+      },
+      {
+        "position" : 58,
+        "type" : "test variable",
+        "mask" : 0,
+        "value" : 0,
+        "target" : 14
+      },
+      {
+        "position" : 66,
+        "type" : "speak",
+        "comments" : [
+          "I don’t have a name.  Not anymore."
+        ]
+      },
+      {
+        "position" : 70,
+        "type" : "test variable",
+        "mask" : 0,
+        "value" : 0,
+        "target" : 18
+      },
+      {
+        "position" : 78,
+        "type" : "speak",
+        "comments" : [
+          "Names don’t matter now."
+        ]
+      },
+      {
+        "position" : 82,
+        "type" : "test variable",
+        "mask" : 0,
+        "value" : 0,
+        "target" : 18
+      },
+      {
+        "position" : 90,
+        "type" : "speak",
+        "comments" : [
+          "I was running from a specter when I met three of those ghastly zombie creatures.  They surrounded me and clubbed me with their bones."
+        ]
+      },
+      {
+        "position" : 94,
+        "type" : "test variable",
+        "mask" : 0,
+        "value" : 0,
+        "target" : 18
+      },
+      {
+        "position" : 102,
+        "type" : "speak",
+        "comments" : [
+          "I hate those translucent things.  Run from them, it’s all you can do."
+        ]
+      },
+      {
+        "position" : 106,
+        "type" : "test variable",
+        "mask" : 0,
+        "value" : 0,
+        "target" : 18
+      },
+      {
+        "position" : 114,
+        "type" : "speak",
+        "comments" : [
+          "I much preferred the headless things, which stopped spitting at you when you shot them.  The only way to stop a zombie is to kill it."
+        ]
+      },
+      {
+        "position" : 118,
+        "type" : "test variable",
+        "mask" : 0,
+        "value" : 0,
+        "target" : 18
+      },
+      {
+        "position" : 126,
+        "type" : "speak",
+        "comments" : [
+          "We were all covered with their green goo by the time we got this far.  It smelled revolting."
+        ]
+      },
+      {
+        "position" : 130,
+        "type" : "test variable",
+        "mask" : 0,
+        "value" : 0,
+        "target" : 18
+      },
+      {
+        "position" : 138,
+        "type" : "speak",
+        "comments" : [
+          "It was really easy to dodge the zombie bones, if you had space to move around.  I was trapped."
+        ]
+      },
+      {
+        "position" : 142,
+        "type" : "test variable",
+        "mask" : 0,
+        "value" : 0,
+        "target" : 18
+      }
+    ]
+  },
+  "134" : {
+    "corpse type" : "nazi",
+    "instructions" : [
+      {
+        "position" : 14,
+        "type" : "speak",
+        "comments" : [
+          "Don’t take my gun, please.  Go away.  They’re following you.  Don’t you see them?"
+        ]
+      },
+      {
+        "position" : 18,
+        "type" : "listen",
+        "words" : [
+          "name",
+          "death",
+          "die",
+          "dead",
+          "they",
+          "banshee",
+          "specter",
+          "wraith",
+          "phantasm",
+          "monster",
+          "gun",
+          "pistol",
+          "claude",
+          "wounded",
+          "hurt",
+          "headless",
+          "creature",
+          "ambush",
+          "cold",
+          "dark",
+          "horrible",
+          "now",
+          "pyramid",
+          "here",
+          "place",
+          "outside",
+          "day",
+          "hans",
+          "joachim",
+          "behrens",
+          "gunther",
+          "muller",
+          "empty",
+          "abandoned"
+        ],
+        "words jump positions" : [
+          104,
+          188,
+          188,
+          188,
+          176,
+          176,
+          176,
+          176,
+          176,
+          176,
+          164,
+          164,
+          104,
+          212,
+          212,
+          212,
+          212,
+          212,
+          200,
+          200,
+          200,
+          200,
+          140,
+          140,
+          140,
+          140,
+          140,
+          116,
+          116,
+          116,
+          116,
+          128,
+          152,
+          152
+        ]
+      },
+      {
+        "position" : 92,
+        "type" : "speak",
+        "comments" : [
+          "I don’t understand.",
+          "What do you mean?"
+        ]
+      },
+      {
+        "position" : 96,
+        "type" : "test variable",
+        "mask" : 0,
+        "value" : 0,
+        "target" : 18
+      },
+      {
+        "position" : 104,
+        "type" : "speak",
+        "comments" : [
+          "Claude is dead now.  He wants you to leave."
+        ]
+      },
+      {
+        "position" : 108,
+        "type" : "test variable",
+        "mask" : 0,
+        "value" : 0,
+        "target" : 18
+      },
+      {
+        "position" : 116,
+        "type" : "speak",
+        "comments" : [
+          "I hardly remember him ..."
+        ]
+      },
+      {
+        "position" : 120,
+        "type" : "test variable",
+        "mask" : 0,
+        "value" : 0,
+        "target" : 18
+      },
+      {
+        "position" : 128,
+        "type" : "speak",
+        "comments" : [
+          "Muller!  I’ve been trying to recall his name for years.  He’s the one that brought us to this place.  I hope he died here.  None of us liked him."
+        ]
+      },
+      {
+        "position" : 132,
+        "type" : "test variable",
+        "mask" : 0,
+        "value" : 0,
+        "target" : 18
+      },
+      {
+        "position" : 140,
+        "type" : "speak",
+        "comments" : [
+          "I remember seeing the pyramid from outside, during the day, and thinking that it looked empty and abandoned."
+        ]
+      },
+      {
+        "position" : 144,
+        "type" : "test variable",
+        "mask" : 0,
+        "value" : 0,
+        "target" : 18
+      },
+      {
+        "position" : 152,
+        "type" : "speak",
+        "comments" : [
+          "I couldn’t have been more wrong."
+        ]
+      },
+      {
+        "position" : 156,
+        "type" : "test variable",
+        "mask" : 0,
+        "value" : 0,
+        "target" : 18
+      },
+      {
+        "position" : 164,
+        "type" : "speak",
+        "comments" : [
+          "Don’t take it, please!  I’ll need it if they come back.  They haven’t seen me yet."
+        ]
+      },
+      {
+        "position" : 168,
+        "type" : "test variable",
+        "mask" : 0,
+        "value" : 0,
+        "target" : 18
+      },
+      {
+        "position" : 176,
+        "type" : "speak",
+        "comments" : [
+          "The specters!  Please leave, before they find me."
+        ]
+      },
+      {
+        "position" : 180,
+        "type" : "test variable",
+        "mask" : 0,
+        "value" : 0,
+        "target" : 18
+      },
+      {
+        "position" : 188,
+        "type" : "speak",
+        "comments" : [
+          "A specter got so close to me I could hardly see.  It was cold and dark, just like now.  I was already wounded ..."
+        ]
+      },
+      {
+        "position" : 192,
+        "type" : "test variable",
+        "mask" : 0,
+        "value" : 0,
+        "target" : 18
+      },
+      {
+        "position" : 200,
+        "type" : "speak",
+        "comments" : [
+          "Don’t make me think about it.  It’s one of the few things I do remember, and it was horrible."
+        ]
+      },
+      {
+        "position" : 204,
+        "type" : "test variable",
+        "mask" : 0,
+        "value" : 0,
+        "target" : 18
+      },
+      {
+        "position" : 212,
+        "type" : "speak",
+        "comments" : [
+          "I got hurt badly a few minutes before the specter got me.  We were ambushed by headless creatures, and three of them surrounded me ..."
+        ]
+      },
+      {
+        "position" : 216,
+        "type" : "test variable",
+        "mask" : 0,
+        "value" : 0,
+        "target" : 18
+      }
+    ]
+  },
+  "135" : {
+    "corpse type" : "nazi",
+    "instructions" : [
+      {
+        "position" : 14,
+        "type" : "test variable",
+        "mask" : 1,
+        "value" : 0,
+        "target" : 34
+      },
+      {
+        "position" : 22,
+        "type" : "speak",
+        "comments" : [
+          "Why are you back?  Leave!  Get out before they come back …"
+        ]
+      },
+      {
+        "position" : 26,
+        "type" : "test variable",
+        "mask" : 0,
+        "value" : 0,
+        "target" : 44
+      },
+      {
+        "position" : 34,
+        "type" : "set variable",
+        "mask" : 1,
+        "value" : 1
+      },
+      {
+        "position" : 40,
+        "type" : "speak",
+        "comments" : [
+          "What a miserable place to spend eternity.  Death is far worse than you can imagine."
+        ]
+      },
+      {
+        "position" : 44,
+        "type" : "listen",
+        "words" : [
+          "name",
+          "death",
+          "die",
+          "dead",
+          "headless",
+          "muller",
+          "retreat",
+          "hans",
+          "behrens",
+          "claude",
+          "expedition",
+          "group",
+          "joachim",
+          "zombie",
+          "earthquake",
+          "blue",
+          "shake",
+          "arms",
+          "eternity",
+          "worse",
+          "germany",
+          "war",
+          "friedrich",
+          "second",
+          "phantasms",
+          "they",
+          "spectre",
+          "banshees",
+          "shades",
+          "wounded",
+          "hurt",
+          "grenades",
+          "seven",
+          "wrong",
+          "way"
+        ],
+        "words jump positions" : [
+          132,
+          144,
+          144,
+          144,
+          168,
+          192,
+          192,
+          252,
+          240,
+          252,
+          228,
+          228,
+          132,
+          156,
+          156,
+          156,
+          156,
+          156,
+          34,
+          34,
+          264,
+          264,
+          216,
+          216,
+          276,
+          276,
+          276,
+          276,
+          276,
+          180,
+          180,
+          288,
+          300,
+          204,
+          204
+        ]
+      },
+      {
+        "position" : 120,
+        "type" : "speak",
+        "comments" : [
+          "I don’t understand.",
+          "Say that again?"
+        ]
+      },
+      {
+        "position" : 124,
+        "type" : "test variable",
+        "mask" : 0,
+        "value" : 0,
+        "target" : 44
+      },
+      {
+        "position" : 132,
+        "type" : "speak",
+        "comments" : [
+          "My name is Joachim."
+        ]
+      },
+      {
+        "position" : 136,
+        "type" : "test variable",
+        "mask" : 0,
+        "value" : 0,
+        "target" : 44
+      },
+      {
+        "position" : 144,
+        "type" : "speak",
+        "comments" : [
+          "I crawled into this dead end after I was wounded.  While the others were fighting a group of zombies, a headless creature found me.  After that, Muller turned back and left."
+        ]
+      },
+      {
+        "position" : 148,
+        "type" : "test variable",
+        "mask" : 0,
+        "value" : 0,
+        "target" : 44
+      },
+      {
+        "position" : 156,
+        "type" : "speak",
+        "comments" : [
+          "We met one zombie wearing blue, instead of the usual red, and it raised it’s arms and made the ground shake like an earthquake.  Muller and Friedrich killed it quickly."
+        ]
+      },
+      {
+        "position" : 160,
+        "type" : "test variable",
+        "mask" : 0,
+        "value" : 0,
+        "target" : 44
+      },
+      {
+        "position" : 168,
+        "type" : "speak",
+        "comments" : [
+          "They’re blind, weak monsters, but I couldn’t fight it off because I was hurt."
+        ]
+      },
+      {
+        "position" : 172,
+        "type" : "test variable",
+        "mask" : 0,
+        "value" : 0,
+        "target" : 44
+      },
+      {
+        "position" : 180,
+        "type" : "speak",
+        "comments" : [
+          "I let one of those phantasms get too close to me.  That was nearly the end."
+        ]
+      },
+      {
+        "position" : 184,
+        "type" : "test variable",
+        "mask" : 0,
+        "value" : 0,
+        "target" : 44
+      },
+      {
+        "position" : 192,
+        "type" : "speak",
+        "comments" : [
+          "Muller only brought the expedition this far, and then turned back.  It took him almost a day, with seven deaths, to realize we were going the wrong way."
+        ]
+      },
+      {
+        "position" : 196,
+        "type" : "test variable",
+        "mask" : 0,
+        "value" : 0,
+        "target" : 44
+      },
+      {
+        "position" : 204,
+        "type" : "speak",
+        "comments" : [
+          "Muller was an idiot.  Even I could tell this was the wrong way."
+        ]
+      },
+      {
+        "position" : 208,
+        "type" : "test variable",
+        "mask" : 0,
+        "value" : 0,
+        "target" : 44
+      },
+      {
+        "position" : 216,
+        "type" : "speak",
+        "comments" : [
+          "Friedrich was Muller’s second.  He survived this far."
+        ]
+      },
+      {
+        "position" : 220,
+        "type" : "test variable",
+        "mask" : 0,
+        "value" : 0,
+        "target" : 44
+      },
+      {
+        "position" : 228,
+        "type" : "speak",
+        "comments" : [
+          "Muller was looking for something to help Germany in the war, I don’t know what it was— he never told us anything."
+        ]
+      },
+      {
+        "position" : 232,
+        "type" : "test variable",
+        "mask" : 0,
+        "value" : 0,
+        "target" : 44
+      },
+      {
+        "position" : 240,
+        "type" : "speak",
+        "comments" : [
+          "I think Behrens made it out when the group retreated, but I’m not sure."
+        ]
+      },
+      {
+        "position" : 244,
+        "type" : "test variable",
+        "mask" : 0,
+        "value" : 0,
+        "target" : 44
+      },
+      {
+        "position" : 252,
+        "type" : "speak",
+        "comments" : [
+          "He died on a lower level."
+        ]
+      },
+      {
+        "position" : 256,
+        "type" : "test variable",
+        "mask" : 0,
+        "value" : 0,
+        "target" : 44
+      },
+      {
+        "position" : 264,
+        "type" : "speak",
+        "comments" : [
+          "Sometimes I wonder if the war even started, or how it is going, or whether it’s over.  Most of the time I don’t care."
+        ]
+      },
+      {
+        "position" : 268,
+        "type" : "test variable",
+        "mask" : 0,
+        "value" : 0,
+        "target" : 44
+      },
+      {
+        "position" : 276,
+        "type" : "speak",
+        "comments" : [
+          "Those invincible phantasms are finally what convinced Muller we should turn back, I think.  There are at least three on this level, you should turn back, too."
+        ]
+      },
+      {
+        "position" : 280,
+        "type" : "test variable",
+        "mask" : 0,
+        "value" : 0,
+        "target" : 44
+      },
+      {
+        "position" : 288,
+        "type" : "speak",
+        "comments" : [
+          "If only we’d had some grenades left ..."
+        ]
+      },
+      {
+        "position" : 292,
+        "type" : "test variable",
+        "mask" : 0,
+        "value" : 0,
+        "target" : 44
+      },
+      {
+        "position" : 300,
+        "type" : "speak",
+        "comments" : [
+          "Three of them were Claude, Hans and Gunther ... I can’t remember the other four, or whether Behrens made it out or not."
+        ]
+      },
+      {
+        "position" : 304,
+        "type" : "test variable",
+        "mask" : 0,
+        "value" : 0,
+        "target" : 44
+      }
+    ]
+  },
+  "136" : {
+    "corpse type" : "nazi",
+    "instructions" : [
+      {
+        "position" : 14,
+        "type" : "speak",
+        "comments" : [
+          "You scared me, I thought you were one of those big rock-throwing monsters.  They still bother me, even now."
+        ]
+      },
+      {
+        "position" : 18,
+        "type" : "listen",
+        "words" : [
+          "name",
+          "death",
+          "die",
+          "dead",
+          "skull",
+          "time",
+          "ghoul",
+          "monster",
+          "creature",
+          "rock",
+          "rock-throwing",
+          "throwing",
+          "knife",
+          "muller",
+          "friedrich",
+          "machine",
+          "pistol",
+          "mp-41",
+          "hans",
+          "behrens",
+          "joachim",
+          "claude",
+          "scare",
+          "frighten",
+          "bother",
+          "group",
+          "expedition",
+          "mission",
+          "soldiers",
+          "forget",
+          "forgotten",
+          "self",
+          "grenades",
+          "headless",
+          "pathetic",
+          "alive"
+        ],
+        "words jump positions" : [
+          132,
+          156,
+          156,
+          156,
+          156,
+          144,
+          156,
+          156,
+          156,
+          156,
+          156,
+          156,
+          180,
+          180,
+          168,
+          192,
+          192,
+          192,
+          120,
+          132,
+          120,
+          120,
+          14,
+          14,
+          14,
+          204,
+          204,
+          204,
+          204,
+          144,
+          144,
+          144,
+          108,
+          108,
+          108,
+          108
+        ]
+      },
+      {
+        "position" : 96,
+        "type" : "speak",
+        "comments" : [
+          "I don’t understand you.",
+          "What?  You’re not making any sense."
+        ]
+      },
+      {
+        "position" : 100,
+        "type" : "test variable",
+        "mask" : 0,
+        "value" : 0,
+        "target" : 18
+      },
+      {
+        "position" : 108,
+        "type" : "speak",
+        "comments" : [
+          "If Muller hadn’t let us use all the grenades early, on those pathetic headless creatures, I might still be alive now."
+        ]
+      },
+      {
+        "position" : 112,
+        "type" : "test variable",
+        "mask" : 0,
+        "value" : 0,
+        "target" : 18
+      },
+      {
+        "position" : 120,
+        "type" : "speak",
+        "comments" : [
+          "He’s dead."
+        ]
+      },
+      {
+        "position" : 124,
+        "type" : "test variable",
+        "mask" : 0,
+        "value" : 0,
+        "target" : 18
+      },
+      {
+        "position" : 132,
+        "type" : "speak",
+        "comments" : [
+          "Behrens, I think my name is Behrens.  It’s hard not to forget, over all this time."
+        ]
+      },
+      {
+        "position" : 136,
+        "type" : "test variable",
+        "mask" : 0,
+        "value" : 0,
+        "target" : 18
+      },
+      {
+        "position" : 144,
+        "type" : "speak",
+        "comments" : [
+          "Death isn’t final and abrupt, like I expected.  You’re only truly dead when you’ve forgotten everything— when you remember nothing of your former self."
+        ]
+      },
+      {
+        "position" : 148,
+        "type" : "test variable",
+        "mask" : 0,
+        "value" : 0,
+        "target" : 18
+      },
+      {
+        "position" : 156,
+        "type" : "speak",
+        "comments" : [
+          "My skull was crushed by one of those huge ghouls.  They’re not very tough to kill, but they sure hit hard.  I saw Muller killed two with his knife."
+        ]
+      },
+      {
+        "position" : 160,
+        "type" : "test variable",
+        "mask" : 0,
+        "value" : 0,
+        "target" : 18
+      },
+      {
+        "position" : 168,
+        "type" : "speak",
+        "comments" : [
+          "I didn’t know Friedrich very well."
+        ]
+      },
+      {
+        "position" : 172,
+        "type" : "test variable",
+        "mask" : 0,
+        "value" : 0,
+        "target" : 18
+      },
+      {
+        "position" : 180,
+        "type" : "speak",
+        "comments" : [
+          "I saw Muller unload an entire clip from his machine pistol into a group of those monsters, and then kill the last two with his knife."
+        ]
+      },
+      {
+        "position" : 184,
+        "type" : "test variable",
+        "mask" : 0,
+        "value" : 0,
+        "target" : 18
+      },
+      {
+        "position" : 192,
+        "type" : "speak",
+        "comments" : [
+          "Yes, the MP-41.  We had several of them.  The group took mine when they left."
+        ]
+      },
+      {
+        "position" : 196,
+        "type" : "test variable",
+        "mask" : 0,
+        "value" : 0,
+        "target" : 18
+      },
+      {
+        "position" : 204,
+        "type" : "speak",
+        "comments" : [
+          "There were eighteen of us, I think, and I doubt anyone left alive.  I never saw anyone come back this way."
+        ]
+      },
+      {
+        "position" : 208,
+        "type" : "test variable",
+        "mask" : 0,
+        "value" : 0,
+        "target" : 18
+      }
+    ]
+  },
+  "137" : {
+    "corpse type" : "nazi",
+    "instructions" : [
+      {
+        "position" : 14,
+        "type" : "speak",
+        "comments" : [
+          "It was twelve days ago, it must have been."
+        ]
+      },
+      {
+        "position" : 18,
+        "type" : "listen",
+        "words" : [
+          "name",
+          "death",
+          "die",
+          "dead",
+          "days",
+          "twelve",
+          "him",
+          "rise",
+          "master",
+          "small",
+          "insignificant",
+          "yes",
+          "no",
+          "tides",
+          "grenades"
+        ],
+        "words jump positions" : [
+          90,
+          78,
+          78,
+          78,
+          66,
+          66,
+          102,
+          102,
+          102,
+          102,
+          102,
+          126,
+          126,
+          114,
+          138
+        ]
+      },
+      {
+        "position" : 54,
+        "type" : "speak",
+        "comments" : [
+          "You’re not making any sense, are you all right?",
+          "Leave me now, blasphemer!"
+        ]
+      },
+      {
+        "position" : 58,
+        "type" : "test variable",
+        "mask" : 0,
+        "value" : 0,
+        "target" : 18
+      },
+      {
+        "position" : 66,
+        "type" : "speak",
+        "comments" : [
+          "No, not twelve— hundreds.  Sixteen Sundays, even.  I’ve been counting.  I can tell you haven’t."
+        ]
+      },
+      {
+        "position" : 70,
+        "type" : "test variable",
+        "mask" : 0,
+        "value" : 0,
+        "target" : 18
+      },
+      {
+        "position" : 78,
+        "type" : "speak",
+        "comments" : [
+          "I’m not dead, I’ve only settled down to rest for a moment.  Go along, I’ll catch up with you soon."
+        ]
+      },
+      {
+        "position" : 82,
+        "type" : "test variable",
+        "mask" : 0,
+        "value" : 0,
+        "target" : 18
+      },
+      {
+        "position" : 90,
+        "type" : "speak",
+        "comments" : [
+          "Names are unimportant, but I know yours.  I’ll never tell him, don’t worry.  I know better."
+        ]
+      },
+      {
+        "position" : 94,
+        "type" : "test variable",
+        "mask" : 0,
+        "value" : 0,
+        "target" : 18
+      },
+      {
+        "position" : 102,
+        "type" : "speak",
+        "comments" : [
+          "You know.  I can’t say.  He who rises with the tides, master of all things small and insignificant."
+        ]
+      },
+      {
+        "position" : 106,
+        "type" : "test variable",
+        "mask" : 0,
+        "value" : 0,
+        "target" : 18
+      },
+      {
+        "position" : 114,
+        "type" : "speak",
+        "comments" : [
+          "Not the tides, fool!  Don’t you understand?"
+        ]
+      },
+      {
+        "position" : 118,
+        "type" : "test variable",
+        "mask" : 0,
+        "value" : 0,
+        "target" : 18
+      },
+      {
+        "position" : 126,
+        "type" : "speak",
+        "comments" : [
+          "It doesn’t matter."
+        ]
+      },
+      {
+        "position" : 130,
+        "type" : "test variable",
+        "mask" : 0,
+        "value" : 0,
+        "target" : 18
+      },
+      {
+        "position" : 138,
+        "type" : "speak",
+        "comments" : [
+          "Grenades ... Mmmm ... tasty."
+        ]
+      },
+      {
+        "position" : 142,
+        "type" : "test variable",
+        "mask" : 0,
+        "value" : 0,
+        "target" : 18
+      }
+    ]
+  },
+  "138" : {
+    "corpse type" : "nazi",
+    "instructions" : [
+      {
+        "position" : 14,
+        "type" : "test environment",
+        "condition" : "dark",
+        "target" : 72
+      },
+      {
+        "position" : 22,
+        "type" : "speak",
+        "comments" : [
+          "Get that light away from me!  Get it away!  No lights!  They’re coming!"
+        ]
+      },
+      {
+        "position" : 26,
+        "type" : "listen",
+        "words" : [
+          "light",
+          "flashlight",
+          "they",
+          "who"
+        ],
+        "words jump positions" : [
+          48,
+          48,
+          60,
+          60
+        ]
+      },
+      {
+        "position" : 40,
+        "type" : "test variable",
+        "mask" : 0,
+        "value" : 0,
+        "target" : 22
+      },
+      {
+        "position" : 48,
+        "type" : "speak",
+        "comments" : [
+          "They’re attracted to your light.  Fool!  Get away from me!"
+        ]
+      },
+      {
+        "position" : 52,
+        "type" : "test variable",
+        "mask" : 0,
+        "value" : 0,
+        "target" : 26
+      },
+      {
+        "position" : 60,
+        "type" : "speak",
+        "comments" : [
+          "Those things, those things!  They’re all around, they hide in the corners until they see light ..."
+        ]
+      },
+      {
+        "position" : 64,
+        "type" : "test variable",
+        "mask" : 0,
+        "value" : 0,
+        "target" : 26
+      },
+      {
+        "position" : 72,
+        "type" : "speak",
+        "comments" : [
+          "Are they following you?  You don’t have any lights, do you?  Stay away ..."
+        ]
+      },
+      {
+        "position" : 76,
+        "type" : "listen",
+        "words" : [
+          "name",
+          "death",
+          "die",
+          "dead",
+          "they",
+          "who",
+          "things",
+          "rats",
+          "rat",
+          "torch",
+          "shriek",
+          "ladder",
+          "light",
+          "flashlight",
+          "family",
+          "parents",
+          "party",
+          "nazi",
+          "expedition",
+          "jungle",
+          "mother",
+          "father",
+          "home",
+          "germany",
+          "sorry",
+          "invasion",
+          "united",
+          "states",
+          "mexico",
+          "friedrich",
+          "behrens",
+          "claude",
+          "joachim",
+          "gunther",
+          "muller"
+        ],
+        "words jump positions" : [
+          188,
+          284,
+          284,
+          284,
+          272,
+          272,
+          272,
+          272,
+          272,
+          308,
+          320,
+          296,
+          332,
+          332,
+          200,
+          200,
+          212,
+          212,
+          224,
+          236,
+          248,
+          248,
+          248,
+          248,
+          260,
+          344,
+          344,
+          344,
+          344,
+          164,
+          164,
+          164,
+          164,
+          164,
+          176
+        ]
+      },
+      {
+        "position" : 152,
+        "type" : "speak",
+        "comments" : [
+          "What?  WHAT?",
+          "I don’t understand you."
+        ]
+      },
+      {
+        "position" : 156,
+        "type" : "test variable",
+        "mask" : 0,
+        "value" : 0,
+        "target" : 76
+      },
+      {
+        "position" : 164,
+        "type" : "speak",
+        "comments" : [
+          "That name sounds familiar, but I don’t know why ..."
+        ]
+      },
+      {
+        "position" : 168,
+        "type" : "test variable",
+        "mask" : 0,
+        "value" : 0,
+        "target" : 76
+      },
+      {
+        "position" : 176,
+        "type" : "speak",
+        "comments" : [
+          "I remember that name ... for some reason I don’t think I liked Muller, whoever he was."
+        ]
+      },
+      {
+        "position" : 180,
+        "type" : "test variable",
+        "mask" : 0,
+        "value" : 0,
+        "target" : 76
+      },
+      {
+        "position" : 188,
+        "type" : "speak",
+        "comments" : [
+          "I don’t remember my name.  It’s been so long since I heard it.  I don’t even remember my family, or my home."
+        ]
+      },
+      {
+        "position" : 192,
+        "type" : "test variable",
+        "mask" : 0,
+        "value" : 0,
+        "target" : 76
+      },
+      {
+        "position" : 200,
+        "type" : "speak",
+        "comments" : [
+          "I think my mother was dead.  My father was in the party."
+        ]
+      },
+      {
+        "position" : 204,
+        "type" : "test variable",
+        "mask" : 0,
+        "value" : 0,
+        "target" : 76
+      },
+      {
+        "position" : 212,
+        "type" : "speak",
+        "comments" : [
+          "The Nazis.  My father was so proud I was selected to go on this expedition."
+        ]
+      },
+      {
+        "position" : 216,
+        "type" : "test variable",
+        "mask" : 0,
+        "value" : 0,
+        "target" : 76
+      },
+      {
+        "position" : 224,
+        "type" : "speak",
+        "comments" : [
+          "We never even knew why we were here.  I thought we were sent to plan an invasion of the southern United States from Mexico, but then we ended up in the jungle ..."
+        ]
+      },
+      {
+        "position" : 228,
+        "type" : "test variable",
+        "mask" : 0,
+        "value" : 0,
+        "target" : 76
+      },
+      {
+        "position" : 236,
+        "type" : "speak",
+        "comments" : [
+          "I hate the jungle.  It was never humid and sticky like this at home."
+        ]
+      },
+      {
+        "position" : 240,
+        "type" : "test variable",
+        "mask" : 0,
+        "value" : 0,
+        "target" : 76
+      },
+      {
+        "position" : 248,
+        "type" : "speak",
+        "comments" : [
+          "I don’t know, I can’t remember anything.  Nothing.  Why do you keep asking questions?  Why can’t you leave me alone?"
+        ]
+      },
+      {
+        "position" : 252,
+        "type" : "test variable",
+        "mask" : 0,
+        "value" : 0,
+        "target" : 76
+      },
+      {
+        "position" : 260,
+        "type" : "speak",
+        "comments" : [
+          "It’s ok.  It’s frustrating, being like this."
+        ]
+      },
+      {
+        "position" : 264,
+        "type" : "test variable",
+        "mask" : 0,
+        "value" : 0,
+        "target" : 76
+      },
+      {
+        "position" : 272,
+        "type" : "speak",
+        "comments" : [
+          "Those things, those rats with wings, haven’t you seen them?  They swarmed my torch before I could put it out ..."
+        ]
+      },
+      {
+        "position" : 276,
+        "type" : "test variable",
+        "mask" : 0,
+        "value" : 0,
+        "target" : 76
+      },
+      {
+        "position" : 284,
+        "type" : "speak",
+        "comments" : [
+          "I was the first man down the ladder, and suddenly I was surrounded by these shrieking things.  I ran, but they followed me ..."
+        ]
+      },
+      {
+        "position" : 288,
+        "type" : "test variable",
+        "mask" : 0,
+        "value" : 0,
+        "target" : 76
+      },
+      {
+        "position" : 296,
+        "type" : "speak",
+        "comments" : [
+          "The same ladder you must have come down to get here."
+        ]
+      },
+      {
+        "position" : 300,
+        "type" : "test variable",
+        "mask" : 0,
+        "value" : 0,
+        "target" : 76
+      },
+      {
+        "position" : 308,
+        "type" : "speak",
+        "comments" : [
+          "I didn’t think to put it out.  I was such a fool."
+        ]
+      },
+      {
+        "position" : 312,
+        "type" : "test variable",
+        "mask" : 0,
+        "value" : 0,
+        "target" : 76
+      },
+      {
+        "position" : 320,
+        "type" : "speak",
+        "comments" : [
+          "I hear them screaming now, don’t you?"
+        ]
+      },
+      {
+        "position" : 324,
+        "type" : "test variable",
+        "mask" : 0,
+        "value" : 0,
+        "target" : 76
+      },
+      {
+        "position" : 332,
+        "type" : "speak",
+        "comments" : [
+          "They swarm to lights, biting and scratching anything in sight."
+        ]
+      },
+      {
+        "position" : 336,
+        "type" : "test variable",
+        "mask" : 0,
+        "value" : 0,
+        "target" : 76
+      },
+      {
+        "position" : 344,
+        "type" : "speak",
+        "comments" : [
+          "There was a lot of speculation about what we would do in Mexico, but we were all wrong— and still don’t know the real answer."
+        ]
+      },
+      {
+        "position" : 348,
+        "type" : "test variable",
+        "mask" : 0,
+        "value" : 0,
+        "target" : 76
+      }
+    ]
+  },
+  "139" : {
+    "corpse type" : "nazi",
+    "instructions" : [
+      {
+        "position" : 14,
+        "type" : "speak",
+        "comments" : [
+          "Who are you?  You want my gold, don’t you?  Don’t take my gold!"
+        ]
+      },
+      {
+        "position" : 18,
+        "type" : "listen",
+        "words" : [
+          "name",
+          "death",
+          "die",
+          "dead",
+          "gold",
+          "ingot",
+          "plenty",
+          "more",
+          "where",
+          "key",
+          "down",
+          "ladder",
+          "invisible",
+          "demons",
+          "them",
+          "spanish",
+          "people",
+          "passed",
+          "muller",
+          "box",
+          "cedar",
+          "wooden",
+          "duplicate",
+          "copy",
+          "important",
+          "everything",
+          "slime",
+          "ooze",
+          "ghoul",
+          "mine",
+          "woke",
+          "awakened",
+          "asleep",
+          "ran",
+          "run",
+          "alone",
+          "weapon",
+          "leader",
+          "leaving",
+          "pyramid",
+          "here"
+        ],
+        "words jump positions" : [
+          118,
+          142,
+          142,
+          142,
+          154,
+          154,
+          166,
+          166,
+          166,
+          226,
+          250,
+          250,
+          286,
+          286,
+          286,
+          262,
+          262,
+          262,
+          178,
+          190,
+          190,
+          190,
+          202,
+          202,
+          214,
+          322,
+          310,
+          310,
+          310,
+          130,
+          298,
+          298,
+          298,
+          334,
+          334,
+          334,
+          274,
+          238,
+          346,
+          358,
+          358
+        ]
+      },
+      {
+        "position" : 106,
+        "type" : "speak",
+        "comments" : [
+          "I can’t understand you.",
+          "What are you trying to say?",
+          "You’re not making any sense."
+        ]
+      },
+      {
+        "position" : 110,
+        "type" : "test variable",
+        "mask" : 0,
+        "value" : 0,
+        "target" : 18
+      },
+      {
+        "position" : 118,
+        "type" : "speak",
+        "comments" : [
+          "Walter.  I remember Muller saying my name when he sent me to find the ingots.  I hate Muller."
+        ]
+      },
+      {
+        "position" : 122,
+        "type" : "test variable",
+        "mask" : 0,
+        "value" : 0,
+        "target" : 18
+      },
+      {
+        "position" : 130,
+        "type" : "speak",
+        "comments" : [
+          "No, it’s MINE!  Don’t take it!  Mine, mine, mine!"
+        ]
+      },
+      {
+        "position" : 134,
+        "type" : "test variable",
+        "mask" : 0,
+        "value" : 0,
+        "target" : 18
+      },
+      {
+        "position" : 142,
+        "type" : "speak",
+        "comments" : [
+          "Those slime things were everywhere, roaming the corridors in groups of three.  I ran as fast as I could, but they got me ..."
+        ]
+      },
+      {
+        "position" : 146,
+        "type" : "test variable",
+        "mask" : 0,
+        "value" : 0,
+        "target" : 18
+      },
+      {
+        "position" : 154,
+        "type" : "speak",
+        "comments" : [
+          "Don’t take it, it’s mine!  It’s all I have left, all I have to look at.  There’s plenty more ..."
+        ]
+      },
+      {
+        "position" : 158,
+        "type" : "test variable",
+        "mask" : 0,
+        "value" : 0,
+        "target" : 18
+      },
+      {
+        "position" : 166,
+        "type" : "speak",
+        "comments" : [
+          "Somewhere a few ladders down there’s a huge gold door Muller gave us the key for.  There are eleven more ingots down there, don’t take mine!  Get your own!"
+        ]
+      },
+      {
+        "position" : 170,
+        "type" : "test variable",
+        "mask" : 0,
+        "value" : 0,
+        "target" : 18
+      },
+      {
+        "position" : 178,
+        "type" : "speak",
+        "comments" : [
+          "Muller sent us to get one ingot and a wooden box, he said they were extremely important.  I was leaving though, there was no way I was going back down to try to find him."
+        ]
+      },
+      {
+        "position" : 182,
+        "type" : "test variable",
+        "mask" : 0,
+        "value" : 0,
+        "target" : 18
+      },
+      {
+        "position" : 190,
+        "type" : "speak",
+        "comments" : [
+          "Muller said we needed all twelve ingots, but that the box would duplicate things which were placed inside it so we should only get one.  We found the box ..."
+        ]
+      },
+      {
+        "position" : 194,
+        "type" : "test variable",
+        "mask" : 0,
+        "value" : 0,
+        "target" : 18
+      },
+      {
+        "position" : 202,
+        "type" : "speak",
+        "comments" : [
+          "The box worked like he said, but the ingots wouldn’t fit inside it.  I dropped it when I was attacked by the invisible demons, it was useless.  But I kept the ingot."
+        ]
+      },
+      {
+        "position" : 206,
+        "type" : "test variable",
+        "mask" : 0,
+        "value" : 0,
+        "target" : 18
+      },
+      {
+        "position" : 214,
+        "type" : "speak",
+        "comments" : [
+          "Muller was just greedy.  He was probably planning to kill us all and take the gold for himself.  I would have."
+        ]
+      },
+      {
+        "position" : 218,
+        "type" : "test variable",
+        "mask" : 0,
+        "value" : 0,
+        "target" : 18
+      },
+      {
+        "position" : 226,
+        "type" : "speak",
+        "comments" : [
+          "I had the key, but someone took it.  A group of people passed by, speaking Spanish, and their leader took it."
+        ]
+      },
+      {
+        "position" : 230,
+        "type" : "test variable",
+        "mask" : 0,
+        "value" : 0,
+        "target" : 18
+      },
+      {
+        "position" : 238,
+        "type" : "speak",
+        "comments" : [
+          "I couldn’t understand what he was saying, but it seemed like he was expecting to find the key."
+        ]
+      },
+      {
+        "position" : 242,
+        "type" : "test variable",
+        "mask" : 0,
+        "value" : 0,
+        "target" : 18
+      },
+      {
+        "position" : 250,
+        "type" : "speak",
+        "comments" : [
+          "You’ll find it easily enough, there’s only one way to go.  There are invisible demons on the level below this one, watch out.  I escaped them.  I ran."
+        ]
+      },
+      {
+        "position" : 254,
+        "type" : "test variable",
+        "mask" : 0,
+        "value" : 0,
+        "target" : 18
+      },
+      {
+        "position" : 262,
+        "type" : "speak",
+        "comments" : [
+          "They had weapons even better than our machine pistols.  I couldn’t understand what they were saying."
+        ]
+      },
+      {
+        "position" : 266,
+        "type" : "test variable",
+        "mask" : 0,
+        "value" : 0,
+        "target" : 18
+      },
+      {
+        "position" : 274,
+        "type" : "speak",
+        "comments" : [
+          "Their weapons fired faster and did more damage to those slime things.  I wish we’d had weapons like that."
+        ]
+      },
+      {
+        "position" : 278,
+        "type" : "test variable",
+        "mask" : 0,
+        "value" : 0,
+        "target" : 18
+      },
+      {
+        "position" : 286,
+        "type" : "speak",
+        "comments" : [
+          "We didn’t meet them on the way down, but they were everywhere when I came back.  It was like everything was asleep and we slowly woke it up."
+        ]
+      },
+      {
+        "position" : 290,
+        "type" : "test variable",
+        "mask" : 0,
+        "value" : 0,
+        "target" : 18
+      },
+      {
+        "position" : 298,
+        "type" : "speak",
+        "comments" : [
+          "The pyramid slowly awoke behind his, trapping us down here."
+        ]
+      },
+      {
+        "position" : 302,
+        "type" : "test variable",
+        "mask" : 0,
+        "value" : 0,
+        "target" : 18
+      },
+      {
+        "position" : 310,
+        "type" : "speak",
+        "comments" : [
+          "One of the oozes turned a corner in front of me while I was running from a ghoul.  I ran into him before I knew it ..."
+        ]
+      },
+      {
+        "position" : 314,
+        "type" : "test variable",
+        "mask" : 0,
+        "value" : 0,
+        "target" : 18
+      },
+      {
+        "position" : 322,
+        "type" : "speak",
+        "comments" : [
+          "Everything.  The slimes, those flying fish, the demons.  They woke up behind us and waited for me to return."
+        ]
+      },
+      {
+        "position" : 326,
+        "type" : "test variable",
+        "mask" : 0,
+        "value" : 0,
+        "target" : 18
+      },
+      {
+        "position" : 334,
+        "type" : "speak",
+        "comments" : [
+          "Running was my only defense down here, alone."
+        ]
+      },
+      {
+        "position" : 338,
+        "type" : "test variable",
+        "mask" : 0,
+        "value" : 0,
+        "target" : 18
+      },
+      {
+        "position" : 346,
+        "type" : "speak",
+        "comments" : [
+          "I was leaving as fast as I could.  I wasn’t about to stay down here if I could help it ..."
+        ]
+      },
+      {
+        "position" : 350,
+        "type" : "test variable",
+        "mask" : 0,
+        "value" : 0,
+        "target" : 18
+      },
+      {
+        "position" : 358,
+        "type" : "speak",
+        "comments" : [
+          "I hate this place."
+        ]
+      },
+      {
+        "position" : 362,
+        "type" : "test variable",
+        "mask" : 0,
+        "value" : 0,
+        "target" : 18
+      }
+    ]
+  },
+  "140" : {
+    "corpse type" : "nazi",
+    "instructions" : [
+      {
+        "position" : 14,
+        "type" : "speak",
+        "comments" : [
+          "All this gold surrounding me, and I’ve got no use for it.  Take it all, get it out of my sight."
+        ]
+      },
+      {
+        "position" : 18,
+        "type" : "listen",
+        "words" : [
+          "name",
+          "death",
+          "die",
+          "dead",
+          "shot",
+          "walter",
+          "gold",
+          "ingot",
+          "wealth",
+          "treasure",
+          "money",
+          "Muller",
+          "cedar",
+          "box",
+          "duplicate",
+          "copy",
+          "inside",
+          "item",
+          "germany",
+          "home",
+          "family",
+          "weight",
+          "creatures",
+          "monsters",
+          "them",
+          "gem",
+          "gemstone",
+          "locked",
+          "door"
+        ],
+        "words jump positions" : [
+          94,
+          130,
+          130,
+          130,
+          142,
+          142,
+          202,
+          202,
+          202,
+          202,
+          202,
+          226,
+          190,
+          190,
+          190,
+          190,
+          190,
+          190,
+          118,
+          118,
+          118,
+          214,
+          154,
+          154,
+          154,
+          166,
+          166,
+          178,
+          178
+        ]
+      },
+      {
+        "position" : 82,
+        "type" : "speak",
+        "comments" : [
+          "Sorry, I don’t understand what you mean.",
+          "I don’t remember anything about that.",
+          "I can’t understand you."
+        ]
+      },
+      {
+        "position" : 86,
+        "type" : "test variable",
+        "mask" : 0,
+        "value" : 0,
+        "target" : 18
+      },
+      {
+        "position" : 94,
+        "type" : "speak",
+        "comments" : [
+          "I can’t remember it anymore.  Everything is slipping away."
+        ]
+      },
+      {
+        "position" : 98,
+        "type" : "test variable",
+        "mask" : 0,
+        "value" : 0,
+        "target" : 18
+      },
+      {
+        "position" : 106,
+        "type" : "speak",
+        "comments" : [
+          "Every time I try, I can recall less and less of my life in Germany.  It’s frightening."
+        ]
+      },
+      {
+        "position" : 110,
+        "type" : "test variable",
+        "mask" : 0,
+        "value" : 0,
+        "target" : 18
+      },
+      {
+        "position" : 118,
+        "type" : "speak",
+        "comments" : [
+          "My family lived in Prague, Germany."
+        ]
+      },
+      {
+        "position" : 122,
+        "type" : "test variable",
+        "mask" : 0,
+        "value" : 0,
+        "target" : 18
+      },
+      {
+        "position" : 130,
+        "type" : "speak",
+        "comments" : [
+          "Walter shot me.  You should have seen his eyes when he saw the gold.  I knew he would try to leave without us, I just didn’t think he’d kill me."
+        ]
+      },
+      {
+        "position" : 134,
+        "type" : "test variable",
+        "mask" : 0,
+        "value" : 0,
+        "target" : 18
+      },
+      {
+        "position" : 142,
+        "type" : "speak",
+        "comments" : [
+          "We’d already found the cedar box, and he wanted it all for himself.  I hope the creatures got him on the way out.  He couldn’t leave without the gemstone, anyway."
+        ]
+      },
+      {
+        "position" : 146,
+        "type" : "test variable",
+        "mask" : 0,
+        "value" : 0,
+        "target" : 18
+      },
+      {
+        "position" : 154,
+        "type" : "speak",
+        "comments" : [
+          "Haven’t you seen them?  It takes them a while to wake up after a group passes through, but then they stay awake for years."
+        ]
+      },
+      {
+        "position" : 158,
+        "type" : "test variable",
+        "mask" : 0,
+        "value" : 0,
+        "target" : 18
+      },
+      {
+        "position" : 166,
+        "type" : "speak",
+        "comments" : [
+          "I overheard Muller speaking of a strange gemstone which would open the door that locked us inside the pyramid."
+        ]
+      },
+      {
+        "position" : 170,
+        "type" : "test variable",
+        "mask" : 0,
+        "value" : 0,
+        "target" : 18
+      },
+      {
+        "position" : 178,
+        "type" : "speak",
+        "comments" : [
+          "You know, the door on the ground floor."
+        ]
+      },
+      {
+        "position" : 182,
+        "type" : "test variable",
+        "mask" : 0,
+        "value" : 0,
+        "target" : 18
+      },
+      {
+        "position" : 190,
+        "type" : "speak",
+        "comments" : [
+          "The cedar box was supposed to be able to duplicate any item placed inside it."
+        ]
+      },
+      {
+        "position" : 194,
+        "type" : "test variable",
+        "mask" : 0,
+        "value" : 0,
+        "target" : 18
+      },
+      {
+        "position" : 202,
+        "type" : "speak",
+        "comments" : [
+          "I overheard Muller saying that he wouldn’t let us leave unless we were each carrying our weight in gold."
+        ]
+      },
+      {
+        "position" : 206,
+        "type" : "test variable",
+        "mask" : 0,
+        "value" : 0,
+        "target" : 18
+      },
+      {
+        "position" : 214,
+        "type" : "speak",
+        "comments" : [
+          "Muller was a greedy bastard."
+        ]
+      },
+      {
+        "position" : 218,
+        "type" : "test variable",
+        "mask" : 0,
+        "value" : 0,
+        "target" : 18
+      },
+      {
+        "position" : 226,
+        "type" : "speak",
+        "comments" : [
+          "This is all Muller’s fault.  I hate him."
+        ]
+      },
+      {
+        "position" : 230,
+        "type" : "test variable",
+        "mask" : 0,
+        "value" : 0,
+        "target" : 18
+      }
+    ]
+  },
+  "141" : {
+    "corpse type" : "nazi",
+    "instructions" : [
+      {
+        "position" : 14,
+        "type" : "speak",
+        "comments" : [
+          "They never came back.  Muller never brought any of them back.  They’re all dead, even Muller."
+        ]
+      },
+      {
+        "position" : 18,
+        "type" : "listen",
+        "words" : [
+          "death",
+          "die",
+          "dead",
+          "name",
+          "muller",
+          "they",
+          "all",
+          "monster",
+          "flying",
+          "gas-filled",
+          "gas",
+          "nightmare",
+          "concussion",
+          "mp-41",
+          "machine",
+          "pistol",
+          "man",
+          "bodies",
+          "rotting",
+          "deserve",
+          "pyramid",
+          "place"
+        ],
+        "words jump positions" : [
+          80,
+          80,
+          80,
+          104,
+          116,
+          140,
+          140,
+          92,
+          92,
+          92,
+          92,
+          92,
+          92,
+          152,
+          152,
+          152,
+          80,
+          164,
+          164,
+          164,
+          128,
+          128
+        ]
+      },
+      {
+        "position" : 68,
+        "type" : "speak",
+        "comments" : [
+          "You don’t make any sense.",
+          "I don’t understand."
+        ]
+      },
+      {
+        "position" : 72,
+        "type" : "test variable",
+        "mask" : 0,
+        "value" : 0,
+        "target" : 18
+      },
+      {
+        "position" : 80,
+        "type" : "speak",
+        "comments" : [
+          "The man covering my back bolted when we were attacked.  One of those flying gas-filled monsters hit me from behind."
+        ]
+      },
+      {
+        "position" : 84,
+        "type" : "test variable",
+        "mask" : 0,
+        "value" : 0,
+        "target" : 18
+      },
+      {
+        "position" : 92,
+        "type" : "speak",
+        "comments" : [
+          "I spun around and pushed my MP-41 into it’s squishy forehead and fired until it exploded.  The concussion killed me."
+        ]
+      },
+      {
+        "position" : 96,
+        "type" : "test variable",
+        "mask" : 0,
+        "value" : 0,
+        "target" : 18
+      },
+      {
+        "position" : 104,
+        "type" : "speak",
+        "comments" : [
+          "I never had a name."
+        ]
+      },
+      {
+        "position" : 108,
+        "type" : "test variable",
+        "mask" : 0,
+        "value" : 0,
+        "target" : 18
+      },
+      {
+        "position" : 116,
+        "type" : "speak",
+        "comments" : [
+          "Muller thought he knew everything about this place, but I guess he was wrong.  I guess he died for it, too."
+        ]
+      },
+      {
+        "position" : 120,
+        "type" : "test variable",
+        "mask" : 0,
+        "value" : 0,
+        "target" : 18
+      },
+      {
+        "position" : 128,
+        "type" : "speak",
+        "comments" : [
+          "I hate it, I hate it."
+        ]
+      },
+      {
+        "position" : 132,
+        "type" : "test variable",
+        "mask" : 0,
+        "value" : 0,
+        "target" : 18
+      },
+      {
+        "position" : 140,
+        "type" : "speak",
+        "comments" : [
+          "All the people I came down here with.  We all wanted to leave, a long time before we reached this spot, but Muller dragged us on."
+        ]
+      },
+      {
+        "position" : 144,
+        "type" : "test variable",
+        "mask" : 0,
+        "value" : 0,
+        "target" : 18
+      },
+      {
+        "position" : 152,
+        "type" : "speak",
+        "comments" : [
+          "Everybody who left after I died had an MP-41.  If you want one, just look for their bodies.  They never came back, so they’re rotting around here somewhere ..."
+        ]
+      },
+      {
+        "position" : 156,
+        "type" : "test variable",
+        "mask" : 0,
+        "value" : 0,
+        "target" : 18
+      },
+      {
+        "position" : 164,
+        "type" : "speak",
+        "comments" : [
+          "And they all deserve it, especially Muller."
+        ]
+      },
+      {
+        "position" : 168,
+        "type" : "test variable",
+        "mask" : 0,
+        "value" : 0,
+        "target" : 18
+      }
+    ]
+  },
+  "142" : {
+    "corpse type" : "nazi",
+    "instructions" : [
+      {
+        "position" : 14,
+        "type" : "speak",
+        "comments" : [
+          "No, no!— NO!   Keep them away from me.  Please!"
+        ]
+      },
+      {
+        "position" : 18,
+        "type" : "listen",
+        "words" : [
+          "death",
+          "die",
+          "dead",
+          "corner",
+          "they",
+          "monsters",
+          "creatures",
+          "door",
+          "muller"
+        ],
+        "words jump positions" : [
+          50,
+          50,
+          50,
+          50,
+          62,
+          62,
+          62,
+          74,
+          86
+        ]
+      },
+      {
+        "position" : 42,
+        "type" : "test variable",
+        "mask" : 0,
+        "value" : 0,
+        "target" : 14
+      },
+      {
+        "position" : 50,
+        "type" : "speak",
+        "comments" : [
+          "Don’t let them get me again, it was horrible.  Please!"
+        ]
+      },
+      {
+        "position" : 54,
+        "type" : "test variable",
+        "mask" : 0,
+        "value" : 0,
+        "target" : 18
+      },
+      {
+        "position" : 62,
+        "type" : "speak",
+        "comments" : [
+          "Don’t let them out, please, PLEASE!  Promise me you won’t let them out!  You’re going to let them out, I can tell ..."
+        ]
+      },
+      {
+        "position" : 66,
+        "type" : "test variable",
+        "mask" : 0,
+        "value" : 0,
+        "target" : 18
+      },
+      {
+        "position" : 74,
+        "type" : "speak",
+        "comments" : [
+          "Go ahead, open them!"
+        ]
+      },
+      {
+        "position" : 78,
+        "type" : "test variable",
+        "mask" : 0,
+        "value" : 0,
+        "target" : 18
+      },
+      {
+        "position" : 86,
+        "type" : "speak",
+        "comments" : [
+          "I was hiding in this corner when Muller died.  This was all his fault."
+        ]
+      },
+      {
+        "position" : 90,
+        "type" : "test variable",
+        "mask" : 0,
+        "value" : 0,
+        "target" : 18
+      }
+    ]
+  },
+  "143" : {
+    "corpse type" : "nazi",
+    "instructions" : [
+      {
+        "position" : 14,
+        "type" : "speak",
+        "comments" : [
+          "Be careful, don’t step on those arrows painted on the floor.  You don’t want to find out what’s behind those doors!"
+        ]
+      },
+      {
+        "position" : 18,
+        "type" : "listen",
+        "words" : [
+          "name",
+          "death",
+          "die",
+          "dead",
+          "door",
+          "painted",
+          "arrows",
+          "rune",
+          "monster",
+          "muller",
+          "expedition",
+          "plans",
+          "walter",
+          "wooden",
+          "box",
+          "cedar",
+          "gold",
+          "ingot",
+          "key",
+          "treasure",
+          "reason",
+          "immense",
+          "power",
+          "glass",
+          "vial",
+          "ornate",
+          "demon",
+          "imprisoned",
+          "war",
+          "destruction",
+          "glory",
+          "fatherland",
+          "pyramid",
+          "dungeons",
+          "catacombs",
+          "1938",
+          "mexico"
+        ],
+        "words jump positions" : [
+          110,
+          122,
+          122,
+          122,
+          134,
+          134,
+          134,
+          134,
+          146,
+          278,
+          170,
+          170,
+          218,
+          230,
+          230,
+          230,
+          242,
+          242,
+          242,
+          242,
+          242,
+          182,
+          182,
+          182,
+          182,
+          182,
+          194,
+          194,
+          206,
+          206,
+          206,
+          254,
+          158,
+          158,
+          158,
+          266,
+          266
+        ]
+      },
+      {
+        "position" : 98,
+        "type" : "speak",
+        "comments" : [
+          "Sorry, I didn’t understand you.",
+          "What?"
+        ]
+      },
+      {
+        "position" : 102,
+        "type" : "test variable",
+        "mask" : 0,
+        "value" : 0,
+        "target" : 18
+      },
+      {
+        "position" : 110,
+        "type" : "speak",
+        "comments" : [
+          "My name is Friedrich."
+        ]
+      },
+      {
+        "position" : 114,
+        "type" : "test variable",
+        "mask" : 0,
+        "value" : 0,
+        "target" : 18
+      },
+      {
+        "position" : 122,
+        "type" : "speak",
+        "comments" : [
+          "Muller, our commander, opened those doors by stepping on that painted rune.  At least twenty monsters came pouring out."
+        ]
+      },
+      {
+        "position" : 126,
+        "type" : "test variable",
+        "mask" : 0,
+        "value" : 0,
+        "target" : 18
+      },
+      {
+        "position" : 134,
+        "type" : "speak",
+        "comments" : [
+          "Somehow stepping on the rune caused the three doors on the far wall to open."
+        ]
+      },
+      {
+        "position" : 138,
+        "type" : "test variable",
+        "mask" : 0,
+        "value" : 0,
+        "target" : 18
+      },
+      {
+        "position" : 146,
+        "type" : "speak",
+        "comments" : [
+          "They killed us all.  The last four members of the expedition, unless Walter and whoever went with him survived."
+        ]
+      },
+      {
+        "position" : 150,
+        "type" : "test variable",
+        "mask" : 0,
+        "value" : 0,
+        "target" : 18
+      },
+      {
+        "position" : 158,
+        "type" : "speak",
+        "comments" : [
+          "Who would have thought there was someplace on Earth like this ..."
+        ]
+      },
+      {
+        "position" : 162,
+        "type" : "test variable",
+        "mask" : 0,
+        "value" : 0,
+        "target" : 18
+      },
+      {
+        "position" : 170,
+        "type" : "speak",
+        "comments" : [
+          "We were searching the pyramid and it’s dungeons for what Muller described to me as “a small glass vial of immense power.”"
+        ]
+      },
+      {
+        "position" : 174,
+        "type" : "test variable",
+        "mask" : 0,
+        "value" : 0,
+        "target" : 18
+      },
+      {
+        "position" : 182,
+        "type" : "speak",
+        "comments" : [
+          "He wouldn’t want me to tell you this, but he was convinced that it contained the essence of an imprisoned demon."
+        ]
+      },
+      {
+        "position" : 186,
+        "type" : "test variable",
+        "mask" : 0,
+        "value" : 0,
+        "target" : 18
+      },
+      {
+        "position" : 194,
+        "type" : "speak",
+        "comments" : [
+          "If it was ever released, it would cause destruction on a massive scale.  Muller wanted to use it for the war, of course.  It was all nonsense."
+        ]
+      },
+      {
+        "position" : 198,
+        "type" : "test variable",
+        "mask" : 0,
+        "value" : 0,
+        "target" : 18
+      },
+      {
+        "position" : 206,
+        "type" : "speak",
+        "comments" : [
+          "Muller was always thinking about the war, and about the glory he would win for the Fatherland."
+        ]
+      },
+      {
+        "position" : 210,
+        "type" : "test variable",
+        "mask" : 0,
+        "value" : 0,
+        "target" : 18
+      },
+      {
+        "position" : 218,
+        "type" : "speak",
+        "comments" : [
+          "Muller gave Walter a gold key and sent him to recover a large amount of gold and a strange wooden box."
+        ]
+      },
+      {
+        "position" : 222,
+        "type" : "test variable",
+        "mask" : 0,
+        "value" : 0,
+        "target" : 18
+      },
+      {
+        "position" : 230,
+        "type" : "speak",
+        "comments" : [
+          "The box was made of cedar.  Muller didn’t tell me what it was supposed to do, or what it had to do with the gold."
+        ]
+      },
+      {
+        "position" : 234,
+        "type" : "test variable",
+        "mask" : 0,
+        "value" : 0,
+        "target" : 18
+      },
+      {
+        "position" : 242,
+        "type" : "speak",
+        "comments" : [
+          "Muller maintained that there was some reason we needed the gold— other than his greed— but I never quite believed him."
+        ]
+      },
+      {
+        "position" : 246,
+        "type" : "test variable",
+        "mask" : 0,
+        "value" : 0,
+        "target" : 18
+      },
+      {
+        "position" : 254,
+        "type" : "speak",
+        "comments" : [
+          "Germany, of course.  Sometimes I wonder what happened after the war was started.  It was 1938 when we came to Mexico."
+        ]
+      },
+      {
+        "position" : 258,
+        "type" : "test variable",
+        "mask" : 0,
+        "value" : 0,
+        "target" : 18
+      },
+      {
+        "position" : 266,
+        "type" : "speak",
+        "comments" : [
+          "It was 1938 when we came to Mexico."
+        ]
+      },
+      {
+        "position" : 270,
+        "type" : "test variable",
+        "mask" : 0,
+        "value" : 0,
+        "target" : 18
+      },
+      {
+        "position" : 278,
+        "type" : "speak",
+        "comments" : [
+          "I was Muller’s first officer on this expedition.  He revealed few of his plans to me, however."
+        ]
+      },
+      {
+        "position" : 282,
+        "type" : "test variable",
+        "mask" : 0,
+        "value" : 0,
+        "target" : 18
+      }
+    ]
+  },
+  "144" : {
+    "corpse type" : "nazi",
+    "instructions" : [
+      {
+        "position" : 14,
+        "type" : "speak",
+        "comments" : [
+          "I knew that someone would eventually follow us.  It’s been over fifty years, hasn’t it?  Is the war still going on?"
+        ]
+      },
+      {
+        "position" : 18,
+        "type" : "listen",
+        "words" : [
+          "name",
+          "muller",
+          "dead",
+          "death",
+          "die",
+          "walter",
+          "friedrich",
+          "door",
+          "rune",
+          "alien",
+          "pipes",
+          "pyramid",
+          "base",
+          "gold",
+          "key",
+          "wooden",
+          "cedar",
+          "box",
+          "copy",
+          "duplicate",
+          "yes",
+          "no",
+          "creatures",
+          "monsters",
+          "ambush",
+          "munich",
+          "university",
+          "archaeological",
+          "archaeology",
+          "men",
+          "expedition",
+          "war",
+          "relics",
+          "treasure",
+          "artifacts",
+          "mayan",
+          "art",
+          "object",
+          "unprepared",
+          "blue",
+          "yellow",
+          "violet",
+          "crystal",
+          "hans",
+          "joachim",
+          "demon",
+          "imprisoned",
+          "vial",
+          "glass",
+          "kill",
+          "germany",
+          "grenades",
+          "something",
+          "nothing",
+          "interest"
+        ],
+        "words jump positions" : [
+          324,
+          324,
+          360,
+          360,
+          360,
+          194,
+          242,
+          230,
+          230,
+          218,
+          218,
+          218,
+          218,
+          182,
+          182,
+          146,
+          146,
+          146,
+          146,
+          146,
+          254,
+          280,
+          372,
+          372,
+          372,
+          420,
+          420,
+          420,
+          420,
+          336,
+          336,
+          396,
+          408,
+          408,
+          408,
+          408,
+          408,
+          408,
+          18,
+          432,
+          432,
+          432,
+          432,
+          444,
+          456,
+          158,
+          158,
+          158,
+          158,
+          170,
+          348,
+          468,
+          206,
+          206,
+          206
+        ]
+      },
+      {
+        "position" : 134,
+        "type" : "speak",
+        "comments" : [
+          "Sorry, I can’t help you with that.",
+          "I don’t understand what you mean.",
+          "Try to be more clear, I don’t understand."
+        ]
+      },
+      {
+        "position" : 138,
+        "type" : "test variable",
+        "mask" : 0,
+        "value" : 0,
+        "target" : 18
+      },
+      {
+        "position" : 146,
+        "type" : "speak",
+        "comments" : [
+          "People have told you about the cedar box?  It is an art object of great value, but is otherwise useless."
+        ]
+      },
+      {
+        "position" : 150,
+        "type" : "test variable",
+        "mask" : 0,
+        "value" : 0,
+        "target" : 18
+      },
+      {
+        "position" : 158,
+        "type" : "speak",
+        "comments" : [
+          "No one should have told you about the vial!  Who said that?  Friedrich?  I’ll kill him ..."
+        ]
+      },
+      {
+        "position" : 162,
+        "type" : "test variable",
+        "mask" : 0,
+        "value" : 0,
+        "target" : 18
+      },
+      {
+        "position" : 170,
+        "type" : "speak",
+        "comments" : [
+          "Or maybe not."
+        ]
+      },
+      {
+        "position" : 174,
+        "type" : "test variable",
+        "mask" : 0,
+        "value" : 0,
+        "target" : 18
+      },
+      {
+        "position" : 182,
+        "type" : "speak",
+        "comments" : [
+          "I gave Walter a gold key, and told him he was looking for a fortune in gold, but I was only appealing to his sense of greed.  There is no gold."
+        ]
+      },
+      {
+        "position" : 186,
+        "type" : "test variable",
+        "mask" : 0,
+        "value" : 0,
+        "target" : 18
+      },
+      {
+        "position" : 194,
+        "type" : "speak",
+        "comments" : [
+          "I sent Walter to retrieve something, but it is a worthless archaeological artifact.  You’d have no interest in it."
+        ]
+      },
+      {
+        "position" : 198,
+        "type" : "test variable",
+        "mask" : 0,
+        "value" : 0,
+        "target" : 18
+      },
+      {
+        "position" : 206,
+        "type" : "speak",
+        "comments" : [
+          "Nothing you’d be interested in."
+        ]
+      },
+      {
+        "position" : 210,
+        "type" : "test variable",
+        "mask" : 0,
+        "value" : 0,
+        "target" : 18
+      },
+      {
+        "position" : 218,
+        "type" : "speak",
+        "comments" : [
+          "You probably already know how to use the pipes.  The doors at the base of the pyramid are almost always sealed and there’s no other way to get down."
+        ]
+      },
+      {
+        "position" : 222,
+        "type" : "test variable",
+        "mask" : 0,
+        "value" : 0,
+        "target" : 18
+      },
+      {
+        "position" : 230,
+        "type" : "speak",
+        "comments" : [
+          "That rune painted on the floor will open the three doors in front of you and open the treasure room.  We killed all the monsters inside, there’s no danger."
+        ]
+      },
+      {
+        "position" : 234,
+        "type" : "test variable",
+        "mask" : 0,
+        "value" : 0,
+        "target" : 18
+      },
+      {
+        "position" : 242,
+        "type" : "speak",
+        "comments" : [
+          "Friedrich was my second in command.  He was the only one who stood by me and at the end.  All the others tried to run."
+        ]
+      },
+      {
+        "position" : 246,
+        "type" : "test variable",
+        "mask" : 0,
+        "value" : 0,
+        "target" : 18
+      },
+      {
+        "position" : 254,
+        "type" : "test variable",
+        "mask" : 3,
+        "value" : 2,
+        "target" : 306
+      },
+      {
+        "position" : 262,
+        "type" : "set variable",
+        "mask" : 3,
+        "value" : 1
+      },
+      {
+        "position" : 268,
+        "type" : "speak",
+        "comments" : [
+          "I thought the war might continue for a great length of time.  How are your people holding off the invasion of the States?"
+        ]
+      },
+      {
+        "position" : 272,
+        "type" : "test variable",
+        "mask" : 0,
+        "value" : 0,
+        "target" : 18
+      },
+      {
+        "position" : 280,
+        "type" : "test variable",
+        "mask" : 3,
+        "value" : 1,
+        "target" : 306
+      },
+      {
+        "position" : 288,
+        "type" : "set variable",
+        "mask" : 3,
+        "value" : 2
+      },
+      {
+        "position" : 294,
+        "type" : "speak",
+        "comments" : [
+          "How can I trust you that the war is over?  You must be losing, Yankee, or you would not lie like that."
+        ]
+      },
+      {
+        "position" : 298,
+        "type" : "test variable",
+        "mask" : 0,
+        "value" : 0,
+        "target" : 18
+      },
+      {
+        "position" : 306,
+        "type" : "speak",
+        "comments" : [
+          "Make up your mind.  Is the second great war still being fought?"
+        ]
+      },
+      {
+        "position" : 310,
+        "type" : "set variable",
+        "mask" : 3,
+        "value" : 0
+      },
+      {
+        "position" : 316,
+        "type" : "test variable",
+        "mask" : 0,
+        "value" : 0,
+        "target" : 18
+      },
+      {
+        "position" : 324,
+        "type" : "speak",
+        "comments" : [
+          "I am Muller, these are the last of my men."
+        ]
+      },
+      {
+        "position" : 328,
+        "type" : "test variable",
+        "mask" : 0,
+        "value" : 0,
+        "target" : 18
+      },
+      {
+        "position" : 336,
+        "type" : "speak",
+        "comments" : [
+          "We were sent by a university in Munich on an archaeological expedition."
+        ]
+      },
+      {
+        "position" : 340,
+        "type" : "test variable",
+        "mask" : 0,
+        "value" : 0,
+        "target" : 18
+      },
+      {
+        "position" : 348,
+        "type" : "speak",
+        "comments" : [
+          "Our expedition was from Germany."
+        ]
+      },
+      {
+        "position" : 352,
+        "type" : "test variable",
+        "mask" : 0,
+        "value" : 0,
+        "target" : 18
+      },
+      {
+        "position" : 360,
+        "type" : "speak",
+        "comments" : [
+          "We were attacked by many strange monsters, and my men panicked and we were killed."
+        ]
+      },
+      {
+        "position" : 364,
+        "type" : "test variable",
+        "mask" : 0,
+        "value" : 0,
+        "target" : 18
+      },
+      {
+        "position" : 372,
+        "type" : "speak",
+        "comments" : [
+          "We didn’t expect to find strange beasts like we discovered here.  We were entirely unprepared."
+        ]
+      },
+      {
+        "position" : 376,
+        "type" : "test variable",
+        "mask" : 0,
+        "value" : 0,
+        "target" : 18
+      },
+      {
+        "position" : 384,
+        "type" : "speak",
+        "comments" : [
+          "We would have brought bigger guns if we’d known what we’d find here."
+        ]
+      },
+      {
+        "position" : 388,
+        "type" : "test variable",
+        "mask" : 0,
+        "value" : 0,
+        "target" : 18
+      },
+      {
+        "position" : 396,
+        "type" : "speak",
+        "comments" : [
+          "What war?  The second great war."
+        ]
+      },
+      {
+        "position" : 400,
+        "type" : "test variable",
+        "mask" : 0,
+        "value" : 0,
+        "target" : 18
+      },
+      {
+        "position" : 408,
+        "type" : "speak",
+        "comments" : [
+          "There is a fortune in ancient relics behind these doors.  We almost retrieved them, but died after we had killed all the monsters guarding it."
+        ]
+      },
+      {
+        "position" : 412,
+        "type" : "test variable",
+        "mask" : 0,
+        "value" : 0,
+        "target" : 18
+      },
+      {
+        "position" : 420,
+        "type" : "speak",
+        "comments" : [
+          "We were looking for several lost Mayan artifacts."
+        ]
+      },
+      {
+        "position" : 424,
+        "type" : "test variable",
+        "mask" : 0,
+        "value" : 0,
+        "target" : 18
+      },
+      {
+        "position" : 432,
+        "type" : "speak",
+        "comments" : [
+          "I know nothing about the crystals."
+        ]
+      },
+      {
+        "position" : 436,
+        "type" : "test variable",
+        "mask" : 0,
+        "value" : 0,
+        "target" : 18
+      },
+      {
+        "position" : 444,
+        "type" : "speak",
+        "comments" : [
+          "Hans was a fool."
+        ]
+      },
+      {
+        "position" : 448,
+        "type" : "test variable",
+        "mask" : 0,
+        "value" : 0,
+        "target" : 18
+      },
+      {
+        "position" : 456,
+        "type" : "speak",
+        "comments" : [
+          "Joachim was lazy and insubordinate."
+        ]
+      },
+      {
+        "position" : 460,
+        "type" : "test variable",
+        "mask" : 0,
+        "value" : 0,
+        "target" : 18
+      },
+      {
+        "position" : 468,
+        "type" : "speak",
+        "comments" : [
+          "I allowed the men to use their grenades early, and it didn’t leave us any for later, like we needed."
+        ]
+      },
+      {
+        "position" : 472,
+        "type" : "test variable",
+        "mask" : 0,
+        "value" : 0,
+        "target" : 18
+      }
+    ]
+  },
+  "145" : {
+    "corpse type" : "nazi",
+    "instructions" : [
+      {
+        "position" : 14,
+        "type" : "speak",
+        "comments" : [
+          "Don’t open those doors, leave now!  Leave while you still can!"
+        ]
+      },
+      {
+        "position" : 18,
+        "type" : "listen",
+        "words" : [
+          "name",
+          "death",
+          "die",
+          "dead",
+          "door",
+          "rune",
+          "monsters",
+          "nightmare",
+          "ghoul",
+          "ooze",
+          "flying",
+          "beast",
+          "creature",
+          "humanoid",
+          "slime",
+          "machine",
+          "pistol",
+          "mp-41",
+          "muller",
+          "friedrich",
+          "behrens",
+          "claude",
+          "joachim",
+          "gunther",
+          "ammunition",
+          "magazine",
+          "bullets"
+        ],
+        "words jump positions" : [
+          90,
+          138,
+          138,
+          138,
+          174,
+          150,
+          162,
+          162,
+          162,
+          162,
+          162,
+          162,
+          162,
+          162,
+          162,
+          114,
+          114,
+          114,
+          126,
+          102,
+          102,
+          102,
+          102,
+          102,
+          186,
+          186,
+          186
+        ]
+      },
+      {
+        "position" : 78,
+        "type" : "speak",
+        "comments" : [
+          "Hurry, leave now!  Stop talking to me.",
+          "Get out of here, now!  Run!"
+        ]
+      },
+      {
+        "position" : 82,
+        "type" : "test variable",
+        "mask" : 0,
+        "value" : 0,
+        "target" : 18
+      },
+      {
+        "position" : 90,
+        "type" : "speak",
+        "comments" : [
+          "My name is Thomas."
+        ]
+      },
+      {
+        "position" : 94,
+        "type" : "test variable",
+        "mask" : 0,
+        "value" : 0,
+        "target" : 18
+      },
+      {
+        "position" : 102,
+        "type" : "speak",
+        "comments" : [
+          "He’s dead.  They’re all dead.  Muller should have turned back long before there were only four of us left.  We all wanted him to."
+        ]
+      },
+      {
+        "position" : 106,
+        "type" : "test variable",
+        "mask" : 0,
+        "value" : 0,
+        "target" : 18
+      },
+      {
+        "position" : 114,
+        "type" : "speak",
+        "comments" : [
+          "Do you need one?  They’re all over this room, but we’ve used most of the ammunition, sorry."
+        ]
+      },
+      {
+        "position" : 118,
+        "type" : "test variable",
+        "mask" : 0,
+        "value" : 0,
+        "target" : 18
+      },
+      {
+        "position" : 126,
+        "type" : "speak",
+        "comments" : [
+          "Muller hardly even warned us before he opened the doors.  I think he knew what was going to happen, which makes him even more stupid."
+        ]
+      },
+      {
+        "position" : 130,
+        "type" : "test variable",
+        "mask" : 0,
+        "value" : 0,
+        "target" : 18
+      },
+      {
+        "position" : 138,
+        "type" : "speak",
+        "comments" : [
+          "Muller stepped on that rune in front of the center door.  It killed us all."
+        ]
+      },
+      {
+        "position" : 142,
+        "type" : "test variable",
+        "mask" : 0,
+        "value" : 0,
+        "target" : 18
+      },
+      {
+        "position" : 150,
+        "type" : "speak",
+        "comments" : [
+          "The rune opens all three doors, and even with one person with a machine pistol covering each door it was hopeless."
+        ]
+      },
+      {
+        "position" : 154,
+        "type" : "test variable",
+        "mask" : 0,
+        "value" : 0,
+        "target" : 18
+      },
+      {
+        "position" : 162,
+        "type" : "speak",
+        "comments" : [
+          "All kinds of monsters.  Those ghastly pale humanoids, the flying beasts, the slimes.  It was too much.  We only killed a few."
+        ]
+      },
+      {
+        "position" : 166,
+        "type" : "test variable",
+        "mask" : 0,
+        "value" : 0,
+        "target" : 18
+      },
+      {
+        "position" : 174,
+        "type" : "speak",
+        "comments" : [
+          "There are hundreds of monsters in there, and they come swarming out and surround you.  There’s no way to kill them all!"
+        ]
+      },
+      {
+        "position" : 178,
+        "type" : "test variable",
+        "mask" : 0,
+        "value" : 0,
+        "target" : 18
+      },
+      {
+        "position" : 186,
+        "type" : "speak",
+        "comments" : [
+          "Especially when using the MP-41, you can run out of ammunition really quick in this place."
+        ]
+      },
+      {
+        "position" : 190,
+        "type" : "test variable",
+        "mask" : 0,
+        "value" : 0,
+        "target" : 18
+      }
+    ]
+  },
+  "146" : {
+    "corpse type" : "dude",
+    "instructions" : [
+      {
+        "position" : 14,
+        "type" : "test variable",
+        "mask" : 1,
+        "value" : 1,
+        "target" : 34
+      },
+      {
+        "position" : 22,
+        "type" : "speak",
+        "comments" : [
+          "Hey man, we all thought you were dead!  How’d you get down this far by yourself?  Never mind.  I’m glad to see you, but hurry up and catch the others."
+        ]
+      },
+      {
+        "position" : 26,
+        "type" : "test variable",
+        "mask" : 0,
+        "value" : 0,
+        "target" : 44
+      },
+      {
+        "position" : 34,
+        "type" : "speak",
+        "comments" : [
+          "Why are you back?  Go down, get the bomb, and blow this place up!"
+        ]
+      },
+      {
+        "position" : 38,
+        "type" : "set variable",
+        "mask" : 1,
+        "value" : 1
+      },
+      {
+        "position" : 44,
+        "type" : "listen",
+        "words" : [
+          "name",
+          "death",
+          "die",
+          "dead",
+          "nuclear",
+          "bomb",
+          "nuke",
+          "steven",
+          "authentication",
+          "code",
+          "radio",
+          "beacon",
+          "extraction",
+          "invisible",
+          "monsters",
+          "creatures",
+          "infra-red",
+          "goggles",
+          "hope",
+          "trouble",
+          "greg",
+          "m-16",
+          "rifle",
+          "joking",
+          "sorry",
+          "others"
+        ],
+        "words jump positions" : [
+          114,
+          138,
+          138,
+          138,
+          198,
+          198,
+          198,
+          198,
+          222,
+          222,
+          174,
+          174,
+          174,
+          162,
+          162,
+          162,
+          150,
+          150,
+          210,
+          210,
+          234,
+          44,
+          44,
+          126,
+          246,
+          198
+        ]
+      },
+      {
+        "position" : 102,
+        "type" : "speak",
+        "comments" : [
+          "What?  I didn’t understand.",
+          "I don’t know anything about that, man."
+        ]
+      },
+      {
+        "position" : 106,
+        "type" : "test variable",
+        "mask" : 0,
+        "value" : 0,
+        "target" : 44
+      },
+      {
+        "position" : 114,
+        "type" : "speak",
+        "comments" : [
+          "You know my name, come on.  I’m John, remember?  You’re joking, right?"
+        ]
+      },
+      {
+        "position" : 118,
+        "type" : "test variable",
+        "mask" : 0,
+        "value" : 0,
+        "target" : 44
+      },
+      {
+        "position" : 126,
+        "type" : "speak",
+        "comments" : [
+          "You shouldn’t joke with dead people, man, they’re in no mood for it."
+        ]
+      },
+      {
+        "position" : 130,
+        "type" : "test variable",
+        "mask" : 0,
+        "value" : 0,
+        "target" : 44
+      },
+      {
+        "position" : 138,
+        "type" : "speak",
+        "comments" : [
+          "After we’d been wandering around here for a few minutes, we were attacked by these invisible creatures.  Two of them got me."
+        ]
+      },
+      {
+        "position" : 142,
+        "type" : "test variable",
+        "mask" : 0,
+        "value" : 0,
+        "target" : 44
+      },
+      {
+        "position" : 150,
+        "type" : "speak",
+        "comments" : [
+          "I’ve got a pair, take mine.  It helps being able to see them, but the things are fast!  Be careful."
+        ]
+      },
+      {
+        "position" : 154,
+        "type" : "test variable",
+        "mask" : 0,
+        "value" : 0,
+        "target" : 44
+      },
+      {
+        "position" : 162,
+        "type" : "speak",
+        "comments" : [
+          "We could see the creatures through the infra-red goggles, but it didn’t help when they attacked.  I got hurt bad, the guys stayed with me until I died."
+        ]
+      },
+      {
+        "position" : 166,
+        "type" : "test variable",
+        "mask" : 0,
+        "value" : 0,
+        "target" : 44
+      },
+      {
+        "position" : 174,
+        "type" : "speak",
+        "comments" : [
+          "I was carrying one of the extraction beacons, but they took it after I died.  They left my broken M-16."
+        ]
+      },
+      {
+        "position" : 178,
+        "type" : "test variable",
+        "mask" : 0,
+        "value" : 0,
+        "target" : 44
+      },
+      {
+        "position" : 186,
+        "type" : "speak",
+        "comments" : [
+          "Where’s yours?  I bet it was damaged when your ’chute didn’t open, never mind.   I wish I had mine to give you."
+        ]
+      },
+      {
+        "position" : 190,
+        "type" : "test variable",
+        "mask" : 0,
+        "value" : 0,
+        "target" : 44
+      },
+      {
+        "position" : 198,
+        "type" : "speak",
+        "comments" : [
+          "Steven was carrying the bomb when they left.  But man, they’re in serious trouble.  You could see it.  They were losing hope."
+        ]
+      },
+      {
+        "position" : 202,
+        "type" : "test variable",
+        "mask" : 0,
+        "value" : 0,
+        "target" : 44
+      },
+      {
+        "position" : 210,
+        "type" : "speak",
+        "comments" : [
+          "Everybody was getting tired— nobody expected to be fighting the things we’ve been meeting.  It’s too weird.  Hurry up and find them, they need you."
+        ]
+      },
+      {
+        "position" : 214,
+        "type" : "test variable",
+        "mask" : 0,
+        "value" : 0,
+        "target" : 44
+      },
+      {
+        "position" : 222,
+        "type" : "speak",
+        "comments" : [
+          "Steven changed the code after you were lost, but I don’t know what it is."
+        ]
+      },
+      {
+        "position" : 226,
+        "type" : "test variable",
+        "mask" : 0,
+        "value" : 0,
+        "target" : 44
+      },
+      {
+        "position" : 234,
+        "type" : "speak",
+        "comments" : [
+          "If anybody survives, I bet it’ll be Greg.  No offense, of course, it just seems like he could live through anything."
+        ]
+      },
+      {
+        "position" : 238,
+        "type" : "test variable",
+        "mask" : 0,
+        "value" : 0,
+        "target" : 44
+      },
+      {
+        "position" : 246,
+        "type" : "speak",
+        "comments" : [
+          "Yeah, it’s ok.  Not like it bothers me much now."
+        ]
+      },
+      {
+        "position" : 250,
+        "type" : "test variable",
+        "mask" : 0,
+        "value" : 0,
+        "target" : 44
+      }
+    ]
+  },
+  "147" : {
+    "corpse type" : "dude",
+    "instructions" : [
+      {
+        "position" : 14,
+        "type" : "speak",
+        "comments" : [
+          "We gave you up for dead after the drop, I’m glad you made it.  I wish I could help you."
+        ]
+      },
+      {
+        "position" : 18,
+        "type" : "listen",
+        "words" : [
+          "name",
+          "ed",
+          "dead",
+          "death",
+          "die",
+          "bomb",
+          "nuke",
+          "radio",
+          "beacon",
+          "extraction",
+          "steven",
+          "greg",
+          "sean",
+          "jason",
+          "darren",
+          "john",
+          "nightmare",
+          "green",
+          "things",
+          "anna",
+          "parachute",
+          "paradrop",
+          "drop",
+          "doors",
+          "team",
+          "guys",
+          "promise",
+          "cooked",
+          "unpleasant",
+          "sensation",
+          "place",
+          "pyramid",
+          "hole",
+          "bosnia",
+          "somalia",
+          "joke",
+          "help",
+          "incapacitated",
+          "mission"
+        ],
+        "words jump positions" : [
+          150,
+          150,
+          162,
+          162,
+          162,
+          258,
+          258,
+          282,
+          282,
+          282,
+          234,
+          258,
+          270,
+          270,
+          270,
+          246,
+          198,
+          198,
+          198,
+          210,
+          138,
+          138,
+          138,
+          186,
+          294,
+          294,
+          222,
+          174,
+          174,
+          174,
+          114,
+          114,
+          114,
+          126,
+          126,
+          126,
+          306,
+          318,
+          330
+        ]
+      },
+      {
+        "position" : 102,
+        "type" : "speak",
+        "comments" : [
+          "I didn’t understand what you said.",
+          "I don’t know anything about that.",
+          "Say that again?"
+        ]
+      },
+      {
+        "position" : 106,
+        "type" : "test variable",
+        "mask" : 0,
+        "value" : 0,
+        "target" : 18
+      },
+      {
+        "position" : 114,
+        "type" : "speak",
+        "comments" : [
+          "I’d rather be in Bosnia, or even Somalia, rather than be dead at the bottom of this hole."
+        ]
+      },
+      {
+        "position" : 118,
+        "type" : "test variable",
+        "mask" : 0,
+        "value" : 0,
+        "target" : 18
+      },
+      {
+        "position" : 126,
+        "type" : "speak",
+        "comments" : [
+          "Ok, ok.  Bad joke"
+        ]
+      },
+      {
+        "position" : 130,
+        "type" : "test variable",
+        "mask" : 0,
+        "value" : 0,
+        "target" : 18
+      },
+      {
+        "position" : 138,
+        "type" : "speak",
+        "comments" : [
+          "This mission started out bad and only got worse.  We had a horrible getting this far down, and it only gets worse."
+        ]
+      },
+      {
+        "position" : 142,
+        "type" : "test variable",
+        "mask" : 0,
+        "value" : 0,
+        "target" : 18
+      },
+      {
+        "position" : 150,
+        "type" : "speak",
+        "comments" : [
+          "This is Ed, who do I look like?  Sorry, I guess it might be sort of hard to tell."
+        ]
+      },
+      {
+        "position" : 154,
+        "type" : "test variable",
+        "mask" : 0,
+        "value" : 0,
+        "target" : 18
+      },
+      {
+        "position" : 162,
+        "type" : "speak",
+        "comments" : [
+          "I accidentally triggered one of the doors after we came down the ladder.  One of those green things cooked me.  The guys carried me here."
+        ]
+      },
+      {
+        "position" : 166,
+        "type" : "test variable",
+        "mask" : 0,
+        "value" : 0,
+        "target" : 18
+      },
+      {
+        "position" : 174,
+        "type" : "speak",
+        "comments" : [
+          "An unpleasant sensation, I can assure you."
+        ]
+      },
+      {
+        "position" : 178,
+        "type" : "test variable",
+        "mask" : 0,
+        "value" : 0,
+        "target" : 18
+      },
+      {
+        "position" : 186,
+        "type" : "speak",
+        "comments" : [
+          "Man, I hate the doors in this place.  Half of them don’t open, but the half that does open makes you wish they’d all stay shut."
+        ]
+      },
+      {
+        "position" : 190,
+        "type" : "test variable",
+        "mask" : 0,
+        "value" : 0,
+        "target" : 18
+      },
+      {
+        "position" : 198,
+        "type" : "speak",
+        "comments" : [
+          "Yeah, one of those killed me.  I’ll never see Anna again.  Promise me you’ll call her when you get back ..."
+        ]
+      },
+      {
+        "position" : 202,
+        "type" : "test variable",
+        "mask" : 0,
+        "value" : 0,
+        "target" : 18
+      },
+      {
+        "position" : 210,
+        "type" : "speak",
+        "comments" : [
+          "Don’t joke with me, man, please call her."
+        ]
+      },
+      {
+        "position" : 214,
+        "type" : "test variable",
+        "mask" : 0,
+        "value" : 0,
+        "target" : 18
+      },
+      {
+        "position" : 222,
+        "type" : "speak",
+        "comments" : [
+          "Ok.  That makes me feel better.  You’ve got to make it out, now.  Don’t forget."
+        ]
+      },
+      {
+        "position" : 226,
+        "type" : "test variable",
+        "mask" : 0,
+        "value" : 0,
+        "target" : 18
+      },
+      {
+        "position" : 234,
+        "type" : "speak",
+        "comments" : [
+          "Steven was furious after your ’chute didn’t open.  It set the tone for the whole mission."
+        ]
+      },
+      {
+        "position" : 238,
+        "type" : "test variable",
+        "mask" : 0,
+        "value" : 0,
+        "target" : 18
+      },
+      {
+        "position" : 246,
+        "type" : "speak",
+        "comments" : [
+          "I don’t remember what happened to John.  I’m starting to forget lots of things."
+        ]
+      },
+      {
+        "position" : 250,
+        "type" : "test variable",
+        "mask" : 0,
+        "value" : 0,
+        "target" : 18
+      },
+      {
+        "position" : 258,
+        "type" : "speak",
+        "comments" : [
+          "About ten minutes after everybody left, I saw Greg come running through here.  He was carrying the bomb."
+        ]
+      },
+      {
+        "position" : 262,
+        "type" : "test variable",
+        "mask" : 0,
+        "value" : 0,
+        "target" : 18
+      },
+      {
+        "position" : 270,
+        "type" : "speak",
+        "comments" : [
+          "I don’t know what happened to him, or most of the others for that matter."
+        ]
+      },
+      {
+        "position" : 274,
+        "type" : "test variable",
+        "mask" : 0,
+        "value" : 0,
+        "target" : 18
+      },
+      {
+        "position" : 282,
+        "type" : "speak",
+        "comments" : [
+          "The team had all three beacons when they left me here.  I don’t know where they are now."
+        ]
+      },
+      {
+        "position" : 286,
+        "type" : "test variable",
+        "mask" : 0,
+        "value" : 0,
+        "target" : 18
+      },
+      {
+        "position" : 294,
+        "type" : "speak",
+        "comments" : [
+          "We lost John a few hours before I died, and that left Steven, Greg, Jason, Darren and Sean.  Greg was the only one I ever saw again."
+        ]
+      },
+      {
+        "position" : 298,
+        "type" : "test variable",
+        "mask" : 0,
+        "value" : 0,
+        "target" : 18
+      },
+      {
+        "position" : 306,
+        "type" : "speak",
+        "comments" : [
+          "I’m sort of incapacitated or I’d help, I mean."
+        ]
+      },
+      {
+        "position" : 310,
+        "type" : "test variable",
+        "mask" : 0,
+        "value" : 0,
+        "target" : 18
+      },
+      {
+        "position" : 318,
+        "type" : "speak",
+        "comments" : [
+          "That is, dead."
+        ]
+      },
+      {
+        "position" : 322,
+        "type" : "test variable",
+        "mask" : 0,
+        "value" : 0,
+        "target" : 18
+      },
+      {
+        "position" : 330,
+        "type" : "speak",
+        "comments" : [
+          "You remember the mission, don’t you?  Don’t mess with me, man ..."
+        ]
+      },
+      {
+        "position" : 334,
+        "type" : "test variable",
+        "mask" : 0,
+        "value" : 0,
+        "target" : 18
+      }
+    ]
+  },
+  "148" : {
+    "corpse type" : "dude",
+    "instructions" : [
+      {
+        "position" : 14,
+        "type" : "speak",
+        "comments" : [
+          "I ran, I ran all the way back here.  But it followed me.  It killed everyone else."
+        ]
+      },
+      {
+        "position" : 18,
+        "type" : "listen",
+        "words" : [
+          "name",
+          "death",
+          "die",
+          "dead",
+          "it",
+          "what",
+          "ran",
+          "him",
+          "everyone",
+          "steven",
+          "greg",
+          "ed",
+          "americans",
+          "soldiers",
+          "we",
+          "flames",
+          "fire",
+          "burning",
+          "searing",
+          "greg",
+          "locked",
+          "bomb",
+          "nuke",
+          "beacon",
+          "code",
+          "grenade",
+          "launcher",
+          "goggles",
+          "m-79",
+          "infra-red",
+          "infra",
+          "red"
+        ],
+        "words jump positions" : [
+          100,
+          14,
+          14,
+          14,
+          124,
+          124,
+          124,
+          124,
+          160,
+          160,
+          160,
+          160,
+          160,
+          160,
+          160,
+          148,
+          148,
+          148,
+          148,
+          172,
+          136,
+          184,
+          184,
+          184,
+          184,
+          184,
+          184,
+          184,
+          184,
+          184,
+          184,
+          184
+        ]
+      },
+      {
+        "position" : 88,
+        "type" : "speak",
+        "comments" : [
+          "I don’t know anything about that anymore.",
+          "I don’t understand ..."
+        ]
+      },
+      {
+        "position" : 92,
+        "type" : "test variable",
+        "mask" : 0,
+        "value" : 0,
+        "target" : 18
+      },
+      {
+        "position" : 100,
+        "type" : "speak",
+        "comments" : [
+          "My name doesn’t matter.  Yours won’t either, in a moment."
+        ]
+      },
+      {
+        "position" : 104,
+        "type" : "test variable",
+        "mask" : 0,
+        "value" : 0,
+        "target" : 18
+      },
+      {
+        "position" : 112,
+        "type" : "speak",
+        "comments" : [
+          "Shhh!  That’s my name, but don’t tell him!"
+        ]
+      },
+      {
+        "position" : 116,
+        "type" : "test variable",
+        "mask" : 0,
+        "value" : 0,
+        "target" : 18
+      },
+      {
+        "position" : 124,
+        "type" : "speak",
+        "comments" : [
+          "It, IT.  All I see are flames.  You’ll find out fast enough, you’re locked in here too, just like we were."
+        ]
+      },
+      {
+        "position" : 128,
+        "type" : "test variable",
+        "mask" : 0,
+        "value" : 0,
+        "target" : 18
+      },
+      {
+        "position" : 136,
+        "type" : "speak",
+        "comments" : [
+          "... and the only way to leave is through that thing— good luck!"
+        ]
+      },
+      {
+        "position" : 140,
+        "type" : "test variable",
+        "mask" : 0,
+        "value" : 0,
+        "target" : 18
+      },
+      {
+        "position" : 148,
+        "type" : "speak",
+        "comments" : [
+          "Burning and searing.  All I remember is smoke and fire."
+        ]
+      },
+      {
+        "position" : 152,
+        "type" : "test variable",
+        "mask" : 0,
+        "value" : 0,
+        "target" : 18
+      },
+      {
+        "position" : 160,
+        "type" : "speak",
+        "comments" : [
+          "Everyone’s dead.  Greg, Steven, Ed.  You too.  You shouldn’t have come down here.  You’ll never leave now."
+        ]
+      },
+      {
+        "position" : 164,
+        "type" : "test variable",
+        "mask" : 0,
+        "value" : 0,
+        "target" : 18
+      },
+      {
+        "position" : 172,
+        "type" : "speak",
+        "comments" : [
+          "Maybe I didn’t see Greg die, but he died somewhere else.  Everyone did."
+        ]
+      },
+      {
+        "position" : 176,
+        "type" : "test variable",
+        "mask" : 0,
+        "value" : 0,
+        "target" : 18
+      },
+      {
+        "position" : 184,
+        "type" : "speak",
+        "comments" : [
+          "Forget that, man!  Try to get out of here, maybe you can make it, who knows.  But forget that!"
+        ]
+      },
+      {
+        "position" : 188,
+        "type" : "test variable",
+        "mask" : 0,
+        "value" : 0,
+        "target" : 18
+      }
+    ]
+  },
+  "149" : {
+    "corpse type" : "dude",
+    "instructions" : [
+      {
+        "position" : 14,
+        "type" : "speak",
+        "comments" : [
+          "Beware the flames!  You need to find Greg.  How’d you get down the ladder at the base of the pyramid?  Those doors shut behind us."
+        ]
+      },
+      {
+        "position" : 18,
+        "type" : "listen",
+        "words" : [
+          "name",
+          "sean",
+          "dead",
+          "death",
+          "die",
+          "greg",
+          "ed",
+          "john",
+          "steven",
+          "bomb",
+          "nuke",
+          "code",
+          "authentication",
+          "radio",
+          "beacon",
+          "extraction",
+          "fire",
+          "brimstone",
+          "flames",
+          "it",
+          "thing",
+          "doors",
+          "base",
+          "pyramid",
+          "down",
+          "mission",
+          "remember",
+          "careful"
+        ],
+        "words jump positions" : [
+          92,
+          92,
+          104,
+          104,
+          104,
+          164,
+          212,
+          224,
+          188,
+          164,
+          164,
+          164,
+          164,
+          152,
+          152,
+          152,
+          140,
+          140,
+          140,
+          128,
+          128,
+          236,
+          236,
+          236,
+          236,
+          176,
+          176,
+          200
+        ]
+      },
+      {
+        "position" : 80,
+        "type" : "speak",
+        "comments" : [
+          "What?  I don’t understand.",
+          "Say again?",
+          "Sorry, man, you’re not making any sense."
+        ]
+      },
+      {
+        "position" : 84,
+        "type" : "test variable",
+        "mask" : 0,
+        "value" : 0,
+        "target" : 18
+      },
+      {
+        "position" : 92,
+        "type" : "speak",
+        "comments" : [
+          "I’m Sean, man, who do you think I am?  Are you sure you’re ok?"
+        ]
+      },
+      {
+        "position" : 96,
+        "type" : "test variable",
+        "mask" : 0,
+        "value" : 0,
+        "target" : 18
+      },
+      {
+        "position" : 104,
+        "type" : "speak",
+        "comments" : [
+          "We all died by fire.  Darren was the last, but after I died it chased him around the corner into that dead end."
+        ]
+      },
+      {
+        "position" : 108,
+        "type" : "test variable",
+        "mask" : 0,
+        "value" : 0,
+        "target" : 18
+      },
+      {
+        "position" : 116,
+        "type" : "speak",
+        "comments" : [
+          "He lost it as soon as he saw the thing, and I don’t think he was fully aware of what was happening even when he died."
+        ]
+      },
+      {
+        "position" : 120,
+        "type" : "test variable",
+        "mask" : 0,
+        "value" : 0,
+        "target" : 18
+      },
+      {
+        "position" : 128,
+        "type" : "speak",
+        "comments" : [
+          "You’ll find it soon enough."
+        ]
+      },
+      {
+        "position" : 132,
+        "type" : "test variable",
+        "mask" : 0,
+        "value" : 0,
+        "target" : 18
+      },
+      {
+        "position" : 140,
+        "type" : "speak",
+        "comments" : [
+          "You’ll find the flames soon enough."
+        ]
+      },
+      {
+        "position" : 144,
+        "type" : "test variable",
+        "mask" : 0,
+        "value" : 0,
+        "target" : 18
+      },
+      {
+        "position" : 152,
+        "type" : "speak",
+        "comments" : [
+          "I hope you can find an intact beacon, or you’re really toast."
+        ]
+      },
+      {
+        "position" : 156,
+        "type" : "test variable",
+        "mask" : 0,
+        "value" : 0,
+        "target" : 18
+      },
+      {
+        "position" : 164,
+        "type" : "speak",
+        "comments" : [
+          "Greg has the bomb.  You need to find him and complete the mission.  Steven changed the code, I don’t know what it is."
+        ]
+      },
+      {
+        "position" : 168,
+        "type" : "test variable",
+        "mask" : 0,
+        "value" : 0,
+        "target" : 18
+      },
+      {
+        "position" : 176,
+        "type" : "speak",
+        "comments" : [
+          "Yes, the mission.  Don’t tell me you don’t remember the mission ..."
+        ]
+      },
+      {
+        "position" : 180,
+        "type" : "test variable",
+        "mask" : 0,
+        "value" : 0,
+        "target" : 18
+      },
+      {
+        "position" : 188,
+        "type" : "speak",
+        "comments" : [
+          "Steve was the first one to die.  You’ll find his body up the corridor a bit.  Be careful."
+        ]
+      },
+      {
+        "position" : 192,
+        "type" : "test variable",
+        "mask" : 0,
+        "value" : 0,
+        "target" : 18
+      },
+      {
+        "position" : 200,
+        "type" : "speak",
+        "comments" : [
+          "That thing will probably attack you when you get close to Steven’s body, so watch out."
+        ]
+      },
+      {
+        "position" : 204,
+        "type" : "test variable",
+        "mask" : 0,
+        "value" : 0,
+        "target" : 18
+      },
+      {
+        "position" : 212,
+        "type" : "speak",
+        "comments" : [
+          "Ed bought it as soon as we reached this level.  It saved him the trouble of dying here, with the rest of us."
+        ]
+      },
+      {
+        "position" : 216,
+        "type" : "test variable",
+        "mask" : 0,
+        "value" : 0,
+        "target" : 18
+      },
+      {
+        "position" : 224,
+        "type" : "speak",
+        "comments" : [
+          "John died before we realized we needed the infra-red goggles to see those snakes a few levels ago."
+        ]
+      },
+      {
+        "position" : 228,
+        "type" : "test variable",
+        "mask" : 0,
+        "value" : 0,
+        "target" : 18
+      },
+      {
+        "position" : 236,
+        "type" : "speak",
+        "comments" : [
+          "The first few doors we walked through in this pyramid sealed behind us, and we had no way to go but down."
+        ]
+      },
+      {
+        "position" : 240,
+        "type" : "test variable",
+        "mask" : 0,
+        "value" : 0,
+        "target" : 18
+      }
+    ]
+  },
+  "150" : {
+    "corpse type" : "dude",
+    "instructions" : [
+      {
+        "position" : 14,
+        "type" : "speak",
+        "comments" : [
+          "Flames, I see flames everywhere."
+        ]
+      },
+      {
+        "position" : 18,
+        "type" : "listen",
+        "words" : [
+          "name",
+          "death",
+          "die",
+          "dead",
+          "flames",
+          "torch",
+          "blue",
+          "grinning",
+          "hurting",
+          "kill",
+          "thing",
+          "it",
+          "jason",
+          "pathways"
+        ],
+        "words jump positions" : [
+          60,
+          84,
+          84,
+          84,
+          96,
+          96,
+          96,
+          96,
+          108,
+          108,
+          132,
+          132,
+          72,
+          120
+        ]
+      },
+      {
+        "position" : 52,
+        "type" : "test variable",
+        "mask" : 0,
+        "value" : 0,
+        "target" : 14
+      },
+      {
+        "position" : 60,
+        "type" : "speak",
+        "comments" : [
+          "My name doesn’t matter anymore."
+        ]
+      },
+      {
+        "position" : 64,
+        "type" : "test variable",
+        "mask" : 0,
+        "value" : 0,
+        "target" : 18
+      },
+      {
+        "position" : 72,
+        "type" : "speak",
+        "comments" : [
+          "Of course I’m jason, man."
+        ]
+      },
+      {
+        "position" : 76,
+        "type" : "test variable",
+        "mask" : 0,
+        "value" : 0,
+        "target" : 18
+      },
+      {
+        "position" : 84,
+        "type" : "speak",
+        "comments" : [
+          "That huge, blue grinning thing torched us all."
+        ]
+      },
+      {
+        "position" : 88,
+        "type" : "test variable",
+        "mask" : 0,
+        "value" : 0,
+        "target" : 18
+      },
+      {
+        "position" : 96,
+        "type" : "speak",
+        "comments" : [
+          "We never stopped firing at it.  Back up around a corner, fire, back up, fire.  It’s gotta be hurting.  You can kill it."
+        ]
+      },
+      {
+        "position" : 100,
+        "type" : "test variable",
+        "mask" : 0,
+        "value" : 0,
+        "target" : 18
+      },
+      {
+        "position" : 108,
+        "type" : "speak",
+        "comments" : [
+          "We saw a little blood, our bullets were hurting it— but it didn’t seem to care."
+        ]
+      },
+      {
+        "position" : 112,
+        "type" : "test variable",
+        "mask" : 0,
+        "value" : 0,
+        "target" : 18
+      },
+      {
+        "position" : 120,
+        "type" : "speak",
+        "comments" : [
+          "I’m coding this script in the afternoon of July 22nd, do you think we’ll make MacWorld on August 3rd?"
+        ]
+      },
+      {
+        "position" : 124,
+        "type" : "test variable",
+        "mask" : 0,
+        "value" : 0,
+        "target" : 18
+      },
+      {
+        "position" : 132,
+        "type" : "speak",
+        "comments" : [
+          "I don’t know if you can kill it, man, but try as hard as you can."
+        ]
+      },
+      {
+        "position" : 136,
+        "type" : "test variable",
+        "mask" : 0,
+        "value" : 0,
+        "target" : 18
+      }
+    ]
+  },
+  "151" : {
+    "corpse type" : "dude",
+    "instructions" : [
+      {
+        "position" : 14,
+        "type" : "test variable",
+        "mask" : 1,
+        "value" : 1,
+        "target" : 34
+      },
+      {
+        "position" : 22,
+        "type" : "speak",
+        "comments" : [
+          "Wow, we all thought you were dead.  It’s a good thing you made it, you’re probably the last hope now."
+        ]
+      },
+      {
+        "position" : 26,
+        "type" : "test variable",
+        "mask" : 0,
+        "value" : 0,
+        "target" : 44
+      },
+      {
+        "position" : 34,
+        "type" : "speak",
+        "comments" : [
+          "Come on, get moving.  You’ve got to find Greg and the bomb and bring this whole place down.  Don’t worry about us."
+        ]
+      },
+      {
+        "position" : 38,
+        "type" : "set variable",
+        "mask" : 1,
+        "value" : 1
+      },
+      {
+        "position" : 44,
+        "type" : "listen",
+        "words" : [
+          "name",
+          "death",
+          "die",
+          "dead",
+          "nuclear",
+          "bomb",
+          "nuke",
+          "authentication",
+          "code",
+          "radio",
+          "beacon",
+          "extraction",
+          "fire",
+          "blue",
+          "thing",
+          "greg",
+          "john",
+          "ed",
+          "steven"
+        ],
+        "words jump positions" : [
+          100,
+          124,
+          124,
+          124,
+          148,
+          148,
+          148,
+          160,
+          160,
+          136,
+          136,
+          136,
+          112,
+          112,
+          112,
+          148,
+          172,
+          184,
+          100
+        ]
+      },
+      {
+        "position" : 88,
+        "type" : "speak",
+        "comments" : [
+          "I don’t understand what you mean.",
+          "Sorry, say that again?",
+          "I can’t help you with that."
+        ]
+      },
+      {
+        "position" : 92,
+        "type" : "test variable",
+        "mask" : 0,
+        "value" : 0,
+        "target" : 44
+      },
+      {
+        "position" : 100,
+        "type" : "speak",
+        "comments" : [
+          "I’m Steven.  If I weren’t dead I’d be insulted that you didn’t recognize me."
+        ]
+      },
+      {
+        "position" : 104,
+        "type" : "test variable",
+        "mask" : 0,
+        "value" : 0,
+        "target" : 44
+      },
+      {
+        "position" : 112,
+        "type" : "speak",
+        "comments" : [
+          "You’ll see soon enough, I can’t really describe what happened."
+        ]
+      },
+      {
+        "position" : 116,
+        "type" : "test variable",
+        "mask" : 0,
+        "value" : 0,
+        "target" : 44
+      },
+      {
+        "position" : 124,
+        "type" : "speak",
+        "comments" : [
+          "There’s this huge blue creature around the corner, watch out.  I was the first one to get burned.  I’m glad we left Greg outside the door."
+        ]
+      },
+      {
+        "position" : 128,
+        "type" : "test variable",
+        "mask" : 0,
+        "value" : 0,
+        "target" : 44
+      },
+      {
+        "position" : 136,
+        "type" : "speak",
+        "comments" : [
+          "I’ve got a beacon, and I think it survived the fire.  I hope it still works."
+        ]
+      },
+      {
+        "position" : 140,
+        "type" : "test variable",
+        "mask" : 0,
+        "value" : 0,
+        "target" : 44
+      },
+      {
+        "position" : 148,
+        "type" : "speak",
+        "comments" : [
+          "Greg was carrying the bomb when he got separated from us by that sliding door, we tried to stop it from closing but it was too strong.  Find him, he needs your help."
+        ]
+      },
+      {
+        "position" : 152,
+        "type" : "test variable",
+        "mask" : 0,
+        "value" : 0,
+        "target" : 44
+      },
+      {
+        "position" : 160,
+        "type" : "speak",
+        "comments" : [
+          "Thanks for reminding me, I almost forgot.  We changed the first three digits of the code from ‘287’ to ‘658’ because you were separated from us."
+        ]
+      },
+      {
+        "position" : 164,
+        "type" : "test variable",
+        "mask" : 0,
+        "value" : 0,
+        "target" : 44
+      },
+      {
+        "position" : 172,
+        "type" : "speak",
+        "comments" : [
+          "We lost john a day ago when we were attacked by these invisible monsters."
+        ]
+      },
+      {
+        "position" : 176,
+        "type" : "test variable",
+        "mask" : 0,
+        "value" : 0,
+        "target" : 44
+      },
+      {
+        "position" : 184,
+        "type" : "speak",
+        "comments" : [
+          "Ed is somewhere down the corridor behind me, I heard him die right after I did."
+        ]
+      },
+      {
+        "position" : 188,
+        "type" : "test variable",
+        "mask" : 0,
+        "value" : 0,
+        "target" : 44
+      }
+    ]
+  },
+  "152" : {
+    "corpse type" : "dude",
+    "instructions" : [
+      {
+        "position" : 14,
+        "type" : "test variable",
+        "mask" : 1,
+        "value" : 1,
+        "target" : 34
+      },
+      {
+        "position" : 22,
+        "type" : "speak",
+        "comments" : [
+          "Hey, welcome back from the dead.  I was wondering why you weren’t around when I showed up.  Is everybody else dead?  I thought so."
+        ]
+      },
+      {
+        "position" : 26,
+        "type" : "test variable",
+        "mask" : 0,
+        "value" : 0,
+        "target" : 44
+      },
+      {
+        "position" : 34,
+        "type" : "speak",
+        "comments" : [
+          "Did you plant the bomb already?  Did you even find it?  There isn’t much time, man, move it!"
+        ]
+      },
+      {
+        "position" : 38,
+        "type" : "set variable",
+        "mask" : 1,
+        "value" : 1
+      },
+      {
+        "position" : 44,
+        "type" : "listen",
+        "words" : [
+          "name",
+          "death",
+          "die",
+          "dead",
+          "state",
+          "nuclear",
+          "bomb",
+          "nuke",
+          "authentication",
+          "code",
+          "radio",
+          "beacon",
+          "extraction",
+          "exploding",
+          "spore",
+          "pod",
+          "heat",
+          "trigger",
+          "spider",
+          "monster",
+          "goo",
+          "web",
+          "sticky",
+          "dish",
+          "washer",
+          "earthquake",
+          "street",
+          "fighter",
+          "greg",
+          "steven",
+          "john",
+          "ed",
+          "everybody",
+          "bullets",
+          "m-16",
+          "magazine",
+          "zombie",
+          "ghast",
+          "earthquake",
+          "ninjas"
+        ],
+        "words jump positions" : [
+          154,
+          166,
+          166,
+          166,
+          166,
+          226,
+          226,
+          226,
+          250,
+          250,
+          214,
+          214,
+          214,
+          238,
+          238,
+          238,
+          238,
+          238,
+          202,
+          202,
+          202,
+          202,
+          202,
+          178,
+          178,
+          178,
+          190,
+          190,
+          154,
+          250,
+          262,
+          262,
+          262,
+          166,
+          166,
+          166,
+          142,
+          142,
+          142,
+          274
+        ]
+      },
+      {
+        "position" : 130,
+        "type" : "speak",
+        "comments" : [
+          "I don’t understand what you mean.",
+          "You’re not making any sense.",
+          "Say that again?"
+        ]
+      },
+      {
+        "position" : 134,
+        "type" : "test variable",
+        "mask" : 0,
+        "value" : 0,
+        "target" : 44
+      },
+      {
+        "position" : 142,
+        "type" : "speak",
+        "comments" : [
+          "Man, I hate those zombie things.  You’ve got to nail them as soon as they appear to stop them from causing an earthquake.  They can use that power even when they can’t see you, so watch out!"
+        ]
+      },
+      {
+        "position" : 146,
+        "type" : "test variable",
+        "mask" : 0,
+        "value" : 0,
+        "target" : 44
+      },
+      {
+        "position" : 154,
+        "type" : "speak",
+        "comments" : [
+          "This is Greg, dude.  I guess maybe it’s hard to recognize me in this state, that’s ok."
+        ]
+      },
+      {
+        "position" : 158,
+        "type" : "test variable",
+        "mask" : 0,
+        "value" : 0,
+        "target" : 44
+      },
+      {
+        "position" : 166,
+        "type" : "speak",
+        "comments" : [
+          "Those spider things were all around me, but I didn’t stop firing until I ran out of bullets.  Then something hit me like a dish washer— it must have been one of those zombies."
+        ]
+      },
+      {
+        "position" : 170,
+        "type" : "test variable",
+        "mask" : 0,
+        "value" : 0,
+        "target" : 44
+      },
+      {
+        "position" : 178,
+        "type" : "speak",
+        "comments" : [
+          "Yeah, like a dish washer dropped from three stories or something.  I don’t even remember getting hit before that.  I was spanking them until I died."
+        ]
+      },
+      {
+        "position" : 182,
+        "type" : "test variable",
+        "mask" : 0,
+        "value" : 0,
+        "target" : 44
+      },
+      {
+        "position" : 190,
+        "type" : "speak",
+        "comments" : [
+          "Man, I’ll never get to play Street Fighter again.  But Jason always beat me after I got that big bruise on my brain, so I guess it’s no big loss."
+        ]
+      },
+      {
+        "position" : 194,
+        "type" : "test variable",
+        "mask" : 0,
+        "value" : 0,
+        "target" : 44
+      },
+      {
+        "position" : 202,
+        "type" : "speak",
+        "comments" : [
+          "Spiders.  They’re everywhere.  Can’t stand ’em."
+        ]
+      },
+      {
+        "position" : 206,
+        "type" : "test variable",
+        "mask" : 0,
+        "value" : 0,
+        "target" : 44
+      },
+      {
+        "position" : 214,
+        "type" : "speak",
+        "comments" : [
+          "I don’t have a beacon.  I got cut off from the rest of the group two levels ago, and they had all three.  I hope you found one, you’ll need it."
+        ]
+      },
+      {
+        "position" : 218,
+        "type" : "test variable",
+        "mask" : 0,
+        "value" : 0,
+        "target" : 44
+      },
+      {
+        "position" : 226,
+        "type" : "speak",
+        "comments" : [
+          "I hid the bomb inside one of those exploding pods directly south of here, right before I died.  Somehow it just enveloped it, without blowing up."
+        ]
+      },
+      {
+        "position" : 230,
+        "type" : "test variable",
+        "mask" : 0,
+        "value" : 0,
+        "target" : 44
+      },
+      {
+        "position" : 238,
+        "type" : "speak",
+        "comments" : [
+          "I think the pods are triggered by heat, which is why the bomb— or the monsters for that matter— don’t set them off."
+        ]
+      },
+      {
+        "position" : 242,
+        "type" : "test variable",
+        "mask" : 0,
+        "value" : 0,
+        "target" : 44
+      },
+      {
+        "position" : 250,
+        "type" : "speak",
+        "comments" : [
+          "Steven changed the code after you were lost, but I never knew what it was.  Did you find Steven?  Did he tell you?"
+        ]
+      },
+      {
+        "position" : 254,
+        "type" : "test variable",
+        "mask" : 0,
+        "value" : 0,
+        "target" : 44
+      },
+      {
+        "position" : 262,
+        "type" : "speak",
+        "comments" : [
+          "I think everybody’s dead.  You’re the last hope.  You’ve got to find the bomb and detonate it."
+        ]
+      },
+      {
+        "position" : 266,
+        "type" : "test variable",
+        "mask" : 0,
+        "value" : 0,
+        "target" : 44
+      },
+      {
+        "position" : 274,
+        "type" : "speak",
+        "comments" : [
+          "Ninjas, too.  They’re everywhere."
+        ]
+      },
+      {
+        "position" : 278,
+        "type" : "test variable",
+        "mask" : 0,
+        "value" : 0,
+        "target" : 44
+      }
+    ]
+  },
+  "153" : {
+    "corpse type" : "cubn",
+    "instructions" : [
+      {
+        "position" : 14,
+        "type" : "test environment",
+        "condition" : "lock",
+        "target" : 34
+      },
+      {
+        "position" : 22,
+        "type" : "speak",
+        "comments" : [
+          "I don’t understand how you can still be alive, I just don’t understand ..."
+        ]
+      },
+      {
+        "position" : 26,
+        "type" : "test variable",
+        "mask" : 0,
+        "value" : 0,
+        "target" : 38
+      },
+      {
+        "position" : 34,
+        "type" : "speak",
+        "comments" : [
+          "I know what’s going to happen now: you’re going to suffocate here, just like me.  The doors won’t open for hours."
+        ]
+      },
+      {
+        "position" : 38,
+        "type" : "listen",
+        "words" : [
+          "name",
+          "death",
+          "die",
+          "dead",
+          "door",
+          "hours",
+          "open",
+          "oxygen",
+          "air",
+          "room",
+          "trapped",
+          "companions",
+          "friends",
+          "suffocate",
+          "consider",
+          "painful",
+          "alternatives",
+          "imagination",
+          "snake",
+          "snakebite",
+          "bite",
+          "venom",
+          "poison",
+          "juan",
+          "jungle",
+          "six",
+          "men",
+          "group",
+          "javier",
+          "leader",
+          "idea",
+          "carlos"
+        ],
+        "words jump positions" : [
+          144,
+          156,
+          156,
+          156,
+          168,
+          168,
+          168,
+          168,
+          168,
+          120,
+          120,
+          132,
+          132,
+          156,
+          228,
+          228,
+          228,
+          228,
+          192,
+          192,
+          192,
+          192,
+          192,
+          192,
+          192,
+          180,
+          180,
+          180,
+          204,
+          204,
+          204,
+          216
+        ]
+      },
+      {
+        "position" : 108,
+        "type" : "speak",
+        "comments" : [
+          "What?",
+          "I don’t understand you."
+        ]
+      },
+      {
+        "position" : 112,
+        "type" : "test variable",
+        "mask" : 0,
+        "value" : 0,
+        "target" : 38
+      },
+      {
+        "position" : 120,
+        "type" : "speak",
+        "comments" : [
+          "Somehow my companions got through, before the door shut, but I was trapped inside."
+        ]
+      },
+      {
+        "position" : 124,
+        "type" : "test variable",
+        "mask" : 0,
+        "value" : 0,
+        "target" : 38
+      },
+      {
+        "position" : 132,
+        "type" : "speak",
+        "comments" : [
+          "I was the last in line of six men, and the door slammed shut right as I was about to pass out of the room, trapping me.  They tried, I heard them, but there was no way to open the door."
+        ]
+      },
+      {
+        "position" : 136,
+        "type" : "test variable",
+        "mask" : 0,
+        "value" : 0,
+        "target" : 38
+      },
+      {
+        "position" : 144,
+        "type" : "speak",
+        "comments" : [
+          "My name is Pedro."
+        ]
+      },
+      {
+        "position" : 148,
+        "type" : "test variable",
+        "mask" : 0,
+        "value" : 0,
+        "target" : 38
+      },
+      {
+        "position" : 156,
+        "type" : "speak",
+        "comments" : [
+          "I was trapped here, like you, and suffocated.  It was very painful.  You should consider ... the alternatives."
+        ]
+      },
+      {
+        "position" : 160,
+        "type" : "test variable",
+        "mask" : 0,
+        "value" : 0,
+        "target" : 38
+      },
+      {
+        "position" : 168,
+        "type" : "speak",
+        "comments" : [
+          "Long after you’ve used up all the oxygen in this tiny room, the doors will open.  Just like they did after I died.  They will open and wait for someone else ..."
+        ]
+      },
+      {
+        "position" : 172,
+        "type" : "test variable",
+        "mask" : 0,
+        "value" : 0,
+        "target" : 38
+      },
+      {
+        "position" : 180,
+        "type" : "speak",
+        "comments" : [
+          "I can only remember Juan, who was slowly dying of a snakebite in the jungle, Javier and Carlos."
+        ]
+      },
+      {
+        "position" : 184,
+        "type" : "test variable",
+        "mask" : 0,
+        "value" : 0,
+        "target" : 38
+      },
+      {
+        "position" : 192,
+        "type" : "speak",
+        "comments" : [
+          "Juan got bitten by a snake none of us recognized in the jungle, a day before we found the pyramid.  He slowly got worse and worse, but he outlived me ..."
+        ]
+      },
+      {
+        "position" : 196,
+        "type" : "test variable",
+        "mask" : 0,
+        "value" : 0,
+        "target" : 38
+      },
+      {
+        "position" : 204,
+        "type" : "speak",
+        "comments" : [
+          "Javier was the leader of our little group.  It was his idea to come here."
+        ]
+      },
+      {
+        "position" : 208,
+        "type" : "test variable",
+        "mask" : 0,
+        "value" : 0,
+        "target" : 38
+      },
+      {
+        "position" : 216,
+        "type" : "speak",
+        "comments" : [
+          "I didn’t know Carlos very well."
+        ]
+      },
+      {
+        "position" : 220,
+        "type" : "test variable",
+        "mask" : 0,
+        "value" : 0,
+        "target" : 38
+      },
+      {
+        "position" : 228,
+        "type" : "speak",
+        "comments" : [
+          "I’ll leave that up to your imagination."
+        ]
+      },
+      {
+        "position" : 232,
+        "type" : "test variable",
+        "mask" : 0,
+        "value" : 0,
+        "target" : 38
+      }
+    ]
+  },
+  "154" : {
+    "corpse type" : "cubn",
+    "instructions" : [
+      {
+        "position" : 14,
+        "type" : "test variable",
+        "mask" : 1,
+        "value" : 1,
+        "target" : 34
+      },
+      {
+        "position" : 22,
+        "type" : "speak",
+        "comments" : [
+          "Who are you?  What’s happening?  I thought I was dead— are you just a dream?  I haven’t seen a living person in years."
+        ]
+      },
+      {
+        "position" : 26,
+        "type" : "test variable",
+        "mask" : 0,
+        "value" : 0,
+        "target" : 44
+      },
+      {
+        "position" : 34,
+        "type" : "speak",
+        "comments" : [
+          "Welcome back.  Come back as often as you like.  I’m so lonely."
+        ]
+      },
+      {
+        "position" : 38,
+        "type" : "set variable",
+        "mask" : 1,
+        "value" : 1
+      },
+      {
+        "position" : 44,
+        "type" : "listen",
+        "words" : [
+          "name",
+          "death",
+          "die",
+          "dead",
+          "dream",
+          "lonely",
+          "living",
+          "person",
+          "years",
+          "pedro",
+          "snake",
+          "venom",
+          "poison",
+          "group",
+          "companions",
+          "friends",
+          "green",
+          "humanoid",
+          "slimes",
+          "monsters",
+          "creatures",
+          "ambush",
+          "attack",
+          "juan",
+          "javier",
+          "carlos",
+          "enchanted",
+          "bottle",
+          "gold",
+          "power",
+          "destructive",
+          "jungle",
+          "absorbed",
+          "devoured",
+          "weapons",
+          "greed"
+        ],
+        "words jump positions" : [
+          158,
+          194,
+          194,
+          194,
+          278,
+          278,
+          290,
+          290,
+          290,
+          170,
+          266,
+          266,
+          266,
+          206,
+          206,
+          206,
+          230,
+          230,
+          230,
+          230,
+          230,
+          218,
+          218,
+          158,
+          182,
+          182,
+          302,
+          302,
+          314,
+          134,
+          134,
+          194,
+          254,
+          254,
+          242,
+          326
+        ]
+      },
+      {
+        "position" : 122,
+        "type" : "speak",
+        "comments" : [
+          "I don’t understand what you mean.",
+          "You’re not making sense."
+        ]
+      },
+      {
+        "position" : 126,
+        "type" : "test variable",
+        "mask" : 0,
+        "value" : 0,
+        "target" : 44
+      },
+      {
+        "position" : 134,
+        "type" : "speak",
+        "comments" : [
+          "Javier was obsessed with power.  From what he said, I gathered the type he was looking for was of the destructive sort."
+        ]
+      },
+      {
+        "position" : 138,
+        "type" : "test variable",
+        "mask" : 0,
+        "value" : 0,
+        "target" : 44
+      },
+      {
+        "position" : 146,
+        "type" : "speak",
+        "comments" : [
+          "I don’t know why, but the creatures weren’t in the least bit interested in me but they fell on my companions and devoured them.  Maybe it’s because I was weak with poison and hardly moved."
+        ]
+      },
+      {
+        "position" : 150,
+        "type" : "test variable",
+        "mask" : 0,
+        "value" : 0,
+        "target" : 44
+      },
+      {
+        "position" : 158,
+        "type" : "speak",
+        "comments" : [
+          "I think my name is Juan.  I can’t remember any of my companions names."
+        ]
+      },
+      {
+        "position" : 162,
+        "type" : "test variable",
+        "mask" : 0,
+        "value" : 0,
+        "target" : 44
+      },
+      {
+        "position" : 170,
+        "type" : "speak",
+        "comments" : [
+          "Pedro was trapped behind a door on a higher level.  We tried to get him out, but we couldn’t move the door, so we left.  I wonder what happened ..."
+        ]
+      },
+      {
+        "position" : 174,
+        "type" : "test variable",
+        "mask" : 0,
+        "value" : 0,
+        "target" : 44
+      },
+      {
+        "position" : 182,
+        "type" : "speak",
+        "comments" : [
+          "He ran past the monsters and around a corner.  I don’t know if he made it or not."
+        ]
+      },
+      {
+        "position" : 186,
+        "type" : "test variable",
+        "mask" : 0,
+        "value" : 0,
+        "target" : 44
+      },
+      {
+        "position" : 194,
+        "type" : "speak",
+        "comments" : [
+          "I was poisoned by a venomous snake in the jungle.  Down here, two days later, I suddenly became weak and collapsed.  I died quickly."
+        ]
+      },
+      {
+        "position" : 198,
+        "type" : "test variable",
+        "mask" : 0,
+        "value" : 0,
+        "target" : 44
+      },
+      {
+        "position" : 206,
+        "type" : "speak",
+        "comments" : [
+          "I was part of a six-man group looking for some sort of enchanted bottle— I never really believed it.  But we were ambushed here, and all died."
+        ]
+      },
+      {
+        "position" : 210,
+        "type" : "test variable",
+        "mask" : 0,
+        "value" : 0,
+        "target" : 44
+      },
+      {
+        "position" : 218,
+        "type" : "speak",
+        "comments" : [
+          "These green, humanoid slimes attacked us, and devoured everyone but myself.  For some reason they completely ignored me, and took my friends."
+        ]
+      },
+      {
+        "position" : 222,
+        "type" : "test variable",
+        "mask" : 0,
+        "value" : 0,
+        "target" : 44
+      },
+      {
+        "position" : 230,
+        "type" : "speak",
+        "comments" : [
+          "They killed and then absorbed everyone, until only their weapons were left.  Maybe Javier and Carlos escaped, but I doubt it.  I ran back here and hid."
+        ]
+      },
+      {
+        "position" : 234,
+        "type" : "test variable",
+        "mask" : 0,
+        "value" : 0,
+        "target" : 44
+      },
+      {
+        "position" : 242,
+        "type" : "speak",
+        "comments" : [
+          "You should be able to find their weapons, if someone else hasn’t taking them.  It’s nearby."
+        ]
+      },
+      {
+        "position" : 246,
+        "type" : "test variable",
+        "mask" : 0,
+        "value" : 0,
+        "target" : 44
+      },
+      {
+        "position" : 254,
+        "type" : "speak",
+        "comments" : [
+          "It was horrible, watching their bodies being pushed into those green thing’s chest and disappear."
+        ]
+      },
+      {
+        "position" : 258,
+        "type" : "test variable",
+        "mask" : 0,
+        "value" : 0,
+        "target" : 44
+      },
+      {
+        "position" : 266,
+        "type" : "speak",
+        "comments" : [
+          "I don’t know what kind of snake it was that got me in the jungle.  It was a very slow venom, finally becoming potent right before our group was ambushed."
+        ]
+      },
+      {
+        "position" : 270,
+        "type" : "test variable",
+        "mask" : 0,
+        "value" : 0,
+        "target" : 44
+      },
+      {
+        "position" : 278,
+        "type" : "speak",
+        "comments" : [
+          "Sometimes I have the most horrible dreams.  Or maybe they are real.  Do dead men dream?"
+        ]
+      },
+      {
+        "position" : 282,
+        "type" : "test variable",
+        "mask" : 0,
+        "value" : 0,
+        "target" : 44
+      },
+      {
+        "position" : 290,
+        "type" : "speak",
+        "comments" : [
+          "It seems like forever since my companions and I passed through here."
+        ]
+      },
+      {
+        "position" : 294,
+        "type" : "test variable",
+        "mask" : 0,
+        "value" : 0,
+        "target" : 44
+      },
+      {
+        "position" : 302,
+        "type" : "speak",
+        "comments" : [
+          "It was all Javier’s idea.  He said the bottle held great power, and that we would find much gold on the way."
+        ]
+      },
+      {
+        "position" : 306,
+        "type" : "test variable",
+        "mask" : 0,
+        "value" : 0,
+        "target" : 44
+      },
+      {
+        "position" : 314,
+        "type" : "speak",
+        "comments" : [
+          "We didn’t find any gold, and I doubt Javier ever found his bottle.  We were too greedy."
+        ]
+      },
+      {
+        "position" : 318,
+        "type" : "test variable",
+        "mask" : 0,
+        "value" : 0,
+        "target" : 44
+      },
+      {
+        "position" : 326,
+        "type" : "speak",
+        "comments" : [
+          "Greed is why I died."
+        ]
+      },
+      {
+        "position" : 330,
+        "type" : "test variable",
+        "mask" : 0,
+        "value" : 0,
+        "target" : 44
+      }
+    ]
+  },
+  "155" : {
+    "corpse type" : "cubn",
+    "instructions" : [
+      {
+        "position" : 14,
+        "type" : "speak",
+        "comments" : [
+          "Uncorking that vial was the biggest mistake I ever made in my life."
+        ]
+      },
+      {
+        "position" : 18,
+        "type" : "listen",
+        "words" : [
+          "javier",
+          "name",
+          "dead",
+          "death",
+          "die",
+          "vial",
+          "bottle",
+          "uncork",
+          "glass",
+          "ornate",
+          "carlos",
+          "old",
+          "man",
+          "germans",
+          "spy",
+          "camp",
+          "spied",
+          "maps",
+          "gold",
+          "key",
+          "body",
+          "others",
+          "juan",
+          "pedro",
+          "escape",
+          "leave",
+          "exit",
+          "alien",
+          "gemstone",
+          "fault",
+          "spirit",
+          "being",
+          "demon",
+          "something",
+          "powerful",
+          "friend",
+          "grandfather"
+        ],
+        "words jump positions" : [
+          110,
+          110,
+          122,
+          122,
+          122,
+          170,
+          170,
+          170,
+          170,
+          170,
+          182,
+          134,
+          134,
+          146,
+          146,
+          146,
+          146,
+          158,
+          206,
+          206,
+          206,
+          194,
+          218,
+          218,
+          230,
+          230,
+          230,
+          242,
+          242,
+          254,
+          266,
+          266,
+          266,
+          266,
+          266,
+          278,
+          278
+        ]
+      },
+      {
+        "position" : 98,
+        "type" : "speak",
+        "comments" : [
+          "I don’t understand.",
+          "You’re not making any sense.",
+          "What did you say?"
+        ]
+      },
+      {
+        "position" : 102,
+        "type" : "test variable",
+        "mask" : 0,
+        "value" : 0,
+        "target" : 18
+      },
+      {
+        "position" : 110,
+        "type" : "speak",
+        "comments" : [
+          "My name is Javier.  That’s Carlos, over there without his head."
+        ]
+      },
+      {
+        "position" : 114,
+        "type" : "test variable",
+        "mask" : 0,
+        "value" : 0,
+        "target" : 18
+      },
+      {
+        "position" : 122,
+        "type" : "speak",
+        "comments" : [
+          "I couldn’t wait to find out what was inside.  The old man told me it was powerful, I just didn’t understand what he meant."
+        ]
+      },
+      {
+        "position" : 126,
+        "type" : "test variable",
+        "mask" : 0,
+        "value" : 0,
+        "target" : 18
+      },
+      {
+        "position" : 134,
+        "type" : "speak",
+        "comments" : [
+          "He was a friend’s grandfather.  When he was young, a group of Germans camped near his village and he spied on them ..."
+        ]
+      },
+      {
+        "position" : 138,
+        "type" : "test variable",
+        "mask" : 0,
+        "value" : 0,
+        "target" : 18
+      },
+      {
+        "position" : 146,
+        "type" : "speak",
+        "comments" : [
+          "They were looking for this vial that killed me.  He stole their maps and copied them.  He gave them to us forty years later."
+        ]
+      },
+      {
+        "position" : 150,
+        "type" : "test variable",
+        "mask" : 0,
+        "value" : 0,
+        "target" : 18
+      },
+      {
+        "position" : 158,
+        "type" : "speak",
+        "comments" : [
+          "The maps I had have rotted by now.  They were mostly useless, anyway, but they told us the only way to escape this place."
+        ]
+      },
+      {
+        "position" : 162,
+        "type" : "test variable",
+        "mask" : 0,
+        "value" : 0,
+        "target" : 18
+      },
+      {
+        "position" : 170,
+        "type" : "speak",
+        "comments" : [
+          "The old man said it contained the trapped spirit of some powerful being.  I didn’t know how right he was."
+        ]
+      },
+      {
+        "position" : 174,
+        "type" : "test variable",
+        "mask" : 0,
+        "value" : 0,
+        "target" : 18
+      },
+      {
+        "position" : 182,
+        "type" : "speak",
+        "comments" : [
+          "Carlos never really wanted to come, I’m totally responsible for his death.  And the others, too."
+        ]
+      },
+      {
+        "position" : 186,
+        "type" : "test variable",
+        "mask" : 0,
+        "value" : 0,
+        "target" : 18
+      },
+      {
+        "position" : 194,
+        "type" : "speak",
+        "comments" : [
+          "All six of them.  And they’re all dead because of me and this stupid, useless bottle."
+        ]
+      },
+      {
+        "position" : 198,
+        "type" : "test variable",
+        "mask" : 0,
+        "value" : 0,
+        "target" : 18
+      },
+      {
+        "position" : 206,
+        "type" : "speak",
+        "comments" : [
+          "We took the gold key from a dead body, far above us, but we never found the gold door which it opened."
+        ]
+      },
+      {
+        "position" : 210,
+        "type" : "test variable",
+        "mask" : 0,
+        "value" : 0,
+        "target" : 18
+      },
+      {
+        "position" : 218,
+        "type" : "speak",
+        "comments" : [
+          "Juan and Pedro both died far above us.  It’s all my fault."
+        ]
+      },
+      {
+        "position" : 222,
+        "type" : "test variable",
+        "mask" : 0,
+        "value" : 0,
+        "target" : 18
+      },
+      {
+        "position" : 230,
+        "type" : "speak",
+        "comments" : [
+          "The German’s notes said that the only way to open the exit at the base of the pyramid was with an alien gemstone."
+        ]
+      },
+      {
+        "position" : 234,
+        "type" : "test variable",
+        "mask" : 0,
+        "value" : 0,
+        "target" : 18
+      },
+      {
+        "position" : 242,
+        "type" : "speak",
+        "comments" : [
+          "This stone is at the bottom of the pyramid’s dungeons, supposedly.  We never found it."
+        ]
+      },
+      {
+        "position" : 246,
+        "type" : "test variable",
+        "mask" : 0,
+        "value" : 0,
+        "target" : 18
+      },
+      {
+        "position" : 254,
+        "type" : "speak",
+        "comments" : [
+          "All I can do is think that I am responsible for their deaths."
+        ]
+      },
+      {
+        "position" : 258,
+        "type" : "test variable",
+        "mask" : 0,
+        "value" : 0,
+        "target" : 18
+      },
+      {
+        "position" : 266,
+        "type" : "speak",
+        "comments" : [
+          "I know something appeared, when I opened the bottle.  But I don’t know what it was.  I hardly got a glimpse of it."
+        ]
+      },
+      {
+        "position" : 270,
+        "type" : "test variable",
+        "mask" : 0,
+        "value" : 0,
+        "target" : 18
+      },
+      {
+        "position" : 278,
+        "type" : "speak",
+        "comments" : [
+          "We wondered why the old man never followed the Germans himself.  Now I guess we know."
+        ]
+      },
+      {
+        "position" : 282,
+        "type" : "test variable",
+        "mask" : 0,
+        "value" : 0,
+        "target" : 18
+      }
+    ]
+  }
+}

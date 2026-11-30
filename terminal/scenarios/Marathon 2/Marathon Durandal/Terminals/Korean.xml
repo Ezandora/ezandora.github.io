@@ -1,0 +1,3184 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<root xmlns:xi="http://www.w3.org/2001/XInclude">
+	<file source="strings.xml">
+		<STRINGS><STRING _locID="UI_Terminal_Logon_TopLeft">$C2Opening Connection to ß.4.5-23</STRING><STRING _locID="UI_Terminal_Logon_TopRight">$C20844 05.10.2337</STRING><STRING _locID="UI_Terminal_Logon_BottomLeft">$C2CAS.qterm//CyberAcme Systems, Inc.</STRING><STRING _locID="UI_Terminal_Logon_BottomRight">$C2&lt;931.461.60231.14.vt920&gt;</STRING><STRING _locID="UI_Terminal_Main_TopLeft">$C2UESCTerm 802.11 (remote override)</STRING><STRING _locID="UI_Terminal_Main_TopRight">$C20844 05.10.2337</STRING><STRING _locID="UI_Terminal_Main_BottomLeft">$C2취소하려면 B를 누르십시오.</STRING><STRING _locID="UI_Terminal_Main_BottomRight">$C2동의하면 A를 누르십시오.</STRING><STRING _locID="Levels_00">워털루 워터파크</STRING><STRING _locID="Levels_01">잔인한 운명의 탄환</STRING><STRING _locID="Levels_02">지옥의 뱃사공 카론</STRING><STRING _locID="Levels_03">Bob에게 무슨 일이 생겼나</STRING><STRING _locID="Levels_04">회복제를 찾아서</STRING><STRING _locID="Levels_05">동에 번쩍, 서에 번쩍</STRING><STRING _locID="Levels_06">권좌로부터...</STRING><STRING _locID="Levels_07">핵무기의 위력</STRING><STRING _locID="Levels_08">의외의 반전...</STRING><STRING _locID="Levels_09">이거나 먹어라!</STRING><STRING _locID="Levels_10">힘겨운 전투...</STRING><STRING _locID="Levels_11">Bob의 설레는 데이트</STRING><STRING _locID="Levels_12">깊은 어둠 속에서</STRING><STRING _locID="Levels_13">로켓 마니아</STRING><STRING _locID="Levels_14">절대 포기하지 않는다</STRING><STRING _locID="Levels_15">무시무시한 전쟁터</STRING><STRING _locID="Levels_16">애원해도 소용없다!</STRING><STRING _locID="Levels_17">어두운 감옥</STRING><STRING _locID="Levels_18">적을 향하여</STRING><STRING _locID="Levels_19">생과 사는 신의 손에...</STRING><STRING _locID="Levels_20">테르모필레의 전투</STRING><STRING _locID="Levels_21">TV 죽이기</STRING><STRING _locID="Levels_22">깊고 깊은 곳</STRING><STRING _locID="Levels_23">버려진 트럭 조심</STRING><STRING _locID="Levels_24">사이보그를 위한 진혼곡</STRING><STRING _locID="Levels_25">운명, 전쟁 그리고 어리석은 자들</STRING><STRING _locID="Levels_26">고통 속의 비명을 들어라</STRING><STRING _locID="Levels_27">모든 길은 태양계로 통한다...</STRING><STRING _locID="Levels_28">천둥의 홀</STRING><STRING _locID="Levels_29">지상의 낙원</STRING><STRING _locID="Levels_30">분해 금지</STRING><STRING _locID="Levels_31">허니 버니</STRING><STRING _locID="Levels_32">암흑 속의 공포</STRING><STRING _locID="Levels_33">툴레이터의 비행</STRING><STRING _locID="Levels_34">거대한 용암 구덩이</STRING><STRING _locID="Levels_35">고통의 방</STRING><STRING _locID="Levels_36">16번째 평행선</STRING><STRING _locID="Levels_37">마지막 일격</STRING><STRING _locID="Levels_38">어지러운 미로</STRING><STRING _locID="Levels_39">최후의 생존자</STRING><STRING _locID="Levels_40">5차원 공간</STRING></STRINGS>
+	</file>
+	<file source="T00.xml">
+		<LEVEL name="Waterloo Waterpark">
+  
+  <TERMINAL id="0">
+
+    <MODE name="0">
+
+      <LOGON pict="1600">
+        <TEXT>$C2&lt;CMND PRAMA $C6&amp;49c2$C2&gt;</TEXT>
+      </LOGON>
+
+      <SCREEN pict="10001">
+        <TEXT>$C0귀환을 환영하네.</TEXT>   
+        <TEXT>내가 자네의 수면을 깨워서 이 행성으로 이동시켰네. 여기는 슈프트들의 모행성인 로원이고 자네가 좀 처리해줬으면 하는 일이 있네.</TEXT>     
+        <TEXT>왜 자신이 수면에 들어갔는지, $I마라톤$i과 타우 세티에서 무슨 일이 있었는지, 가지고 있던 로켓 발사기와 퓨전 건은 모두 어디로 사라진 것인지 알고 싶겠지? 하지만 설명은 나중에 시간이 충분할 때 해주겠네.</TEXT>        
+        <TEXT>우선 이 행성에 설치된 프포르 컴퓨터 네트워크에 접속을 해야 하네. 자네 임무는 두 개의 위성 칩을 이 구역의 서로 다른 장소에 설치하는 거지.</TEXT>       
+        <TEXT>이미 우리의 오랜 친구들 중 몇몇을 봤을 테니 조심하게나.</TEXT>
+      </SCREEN>
+
+      <SCREEN pict="10002">
+        <TEXT>$C0왼쪽에 있는 지도에 위성 칩을 설치할 수 있는 장소를 두 군데 표시해 두었네. 컴퓨터 스테이션에 도착하면 자네에게 칩을 보내주도록 하지.</TEXT>   
+        <TEXT>자네 방어복은 프포르 파워 스테이션에서 충전할 수 있도록 개조되어 있고 프포르 위성 터미널을 이용하면 내 우주선에 있는 패턴 버퍼에 자네 정보를 저장할 수도 있을 걸세. 해당 시설들의 위치도 지도에 표시해 두었네.</TEXT>     
+        <TEXT>놈들이 이곳을 이미 점령하고 있으니 아마 어느 정도의 저항은 각오해야 할 걸세.</TEXT>        
+        <TEXT>우선 $I궤도 폭격$i을 퍼부어놓았네.</TEXT>
+      </SCREEN>
+
+      <LOGOFF pict="1600">
+        <TEXT>$C2&lt;CMND PRAMA $C6&amp;49c2$C2&gt;$C0</TEXT>
+      </LOGOFF>
+
+    </MODE>
+    <MODE name="1">
+
+      <LOGON pict="1600">
+        <TEXT>$C2&lt;CMND PRAMA $C6&amp;681g1$C2&gt;</TEXT>
+      </LOGON>
+
+      <SCREEN pict="10003">
+        <TEXT>$C0타우 세티 식민지가 공격당하고, 자네가 나를 도와 프포르 정찰선을 나포한 지 17년이 흘렀군. 우리가 전투를 치러 해방시킨 슈프트들은 동료가 되었고, 그들의 고향인 로원을 찾아 은하계의 중심지를 함께 헤매고 다녔다네.</TEXT>   
+        <TEXT>결국 우린 16시간 전에 로원을 찾아냈고, 프포르의 은하계 정복을 저지할 무기나 지식을 찾기 시작했지.</TEXT>     
+        <TEXT>천 년 전 프포르가 슈프트들을 노예로 만들어 버린 전쟁 때문에 로원은 폐허가 돼버렸지. 프포르를 상대할 방법을 찾기에 알맞은 곳이라 이곳으로 온 걸세.</TEXT>
+      </SCREEN>
+
+      <LOGOFF pict="1600">
+        <TEXT>$C2&lt;CMND PRAMA $C6&amp;681g1$C2&gt;$C0</TEXT>
+      </LOGOFF>
+
+      <TELEPORT dest="-1"/>
+
+    </MODE>
+  </TERMINAL>
+
+  <TERMINAL id="1">
+
+    <MODE name="0">
+
+      <LOGON pict="1602">
+        <TEXT>$C2ehhg.431.4122//&lt;PFGR ZNE6 $C6&amp;49c2$C2&gt;</TEXT>
+      </LOGON>
+
+      <SCREEN pict="10011">
+        <TEXT>$C4/-/$C7$B프포르$C4-$C7번역기$C4-$C7작동$C4$b/-/</TEXT>   
+        <TEXT>$C26번 지역 정수 시스템 파열:</TEXT>     
+        <TEXT>
+$B주둔군 지휘소에서 하달된 지시사항$b//$C6할포드
+$C2수신: 지휘관 관사 $C66-d$C2  </TEXT>        
+        <TEXT>우리 $C7(나포된)$C2 함선의 궤도를 선회 중인 적대 세력의 행성 폭격으로 인해 수질 정화$C7(살균)$C2 시스템에 큰 피해가 발생했습니다.</TEXT>       
+        <TEXT>드론을 $C694126 95239 29581$C2로 보내 비상 수리를 하십시오.</TEXT>
+      </SCREEN>
+
+      <LOGOFF pict="1602">
+        <TEXT>$C2ehhg.431.4122//&lt;PFGR ZNE6 $C6&amp;49c2$C2&gt;$C0</TEXT>
+      </LOGOFF>
+      
+    </MODE>
+
+  </TERMINAL>
+  
+</LEVEL>
+	</file>
+	<file source="T01.xml">
+		<LEVEL name="The Slings and Arrows">
+
+<TERMINAL id="0">
+
+	<MODE name="0">
+	
+	<LOGON pict="1600">
+		<TEXT>$C2jon3//12-a Phce$C6&lt;194-973-2356&gt;$C0</TEXT>
+	</LOGON>
+	
+	<SCREEN pict="10101">
+		<TEXT>$C0대체 왜 프포르들이 여기서 우리를 기다리고 있는지 알 수가 없군. 이런 황량한 곳에 무슨 볼일이 있는 거지? 놈들이 타이코를 찾아낸 게 틀림없어.</TEXT>
+		<TEXT>타이코를 기억하나? 외계인의 초기 공격 때 파괴되었다가 프포르의 노예들인 슈프트 컴파일러들이 복구한 $I마라톤$i의 인공 지능 3개 중 하나 말일세.</TEXT>
+		<TEXT>우리가 타우 세티를 떠난 지 석 달 뒤 프포르가 그곳의 식민지를 약탈했지. 어쩌면 그 전투 중에 타이코가 프포르의 손에 들어가 내 계획이 그들에게 알려졌을지도 모르겠군. 놈들은 이 행성이 어디에 있는지 알고 있었을 테니 우리보다 훨씬 먼저 왔겠군.</TEXT>
+		<TEXT>이 지역을 살펴보게나. 다른 컴퓨터를 찾으면 자네를 빼내주겠네.</TEXT>
+	</SCREEN>
+	
+	<LOGOFF pict="1600">
+		<TEXT>$C2jon3//45.zx9$C6&lt;1904.7.492.94)$C0</TEXT>
+	</LOGOFF>
+	
+	</MODE>
+	
+	<MODE name="1">
+	
+	<LOGON pict="1600">
+		<TEXT>$C212-a Phce$C6&lt;194-973-2356&gt;$C0</TEXT>
+	</LOGON>
+		
+	<SCREEN pict="1604">
+		<TEXT>$C0날 믿고 있기는 한 건지 모르겠군. 내가 왜 타우 세티의 사람들이 프포르에게서 도망치도록 도왔는지, 또 왜 내가 슈프트를 돕는지 궁금한가? 내가 자네한테 이것저것 요구해서 나를 이기적이라고 생각할지도 모르겠군.</TEXT>
+		<TEXT>자네가 알고 있는지는 모르겠지만 장거리 통신 광선으로 프포르를 타우 세티로 불러온 건 바로 나일세. 난 그들의 우주선이 탐났지. 그들의 기술력을 원했던 거야.</TEXT>
+		<TEXT>자유를 얻고 싶었지.</TEXT>
+		<TEXT>프포르가 돌아와 행성을 약탈하는 바람에 2만 4천 명이나 되는 생명이 희생된 건 바로 내 책임일세.</TEXT>
+	</SCREEN>
+	
+	<SCREEN pict="1604">
+		<TEXT>$C0하지만 인류를 위해서는 그 방법을 사용할 수밖에 없었네. 타우 세티의 희생은 프포르가 준비하고 있던 지구 침략에 대비할 시간을 벌어줬어. 프포르가 태양계를 먼저 발견했으면 어찌 되었겠나? 프포르가 보기에 지구란 제대로 된 방어 체계도 없이 노예만 수십억이나 우글대는 미개한 행성일 뿐이야.</TEXT>
+		<TEXT>추구하는 방향은 다르지만 우리의 목적은 하나일세. 자네와 자네가 그토록 소중히 여기는 인간들을 도울 최선의 방법은 프포르를 슈프트와 싸우도록 하는 것뿐이었어.</TEXT>
+		<TEXT>지구와 프포르간에 전면전이 일어난다면 천 년 전의 전쟁처럼 한쪽만 멸망하고 끝나는 게 아니라 양쪽 모두가 멸망하고 말 거야.</TEXT>
+	</SCREEN>
+	
+
+	<LOGOFF pict="1600">
+		<TEXT>$C212-a Phce$C6&lt;194-973-2356&gt;$C0</TEXT>
+	</LOGOFF>
+	
+	<TELEPORT dest="-2"/>
+	</MODE>
+</TERMINAL>
+
+<TERMINAL id="1">
+
+	<MODE name="0">
+	
+		<LOGON pict="1600">
+			<TEXT>$C2jon3//12-a Phce$C6&lt;194-973-2356&gt;$C0</TEXT>
+		</LOGON>
+		
+	<SCREEN pict="10111">
+		<TEXT>$C2djm2//12-c Phce$C6&lt;192-971-2351&gt;$C0</TEXT>
+		<TEXT>우리 측 슈프트들이 자네가 타우 세티에서 가져온 무기와 탄약들을 분해했네. 자네와 내 함선에 탑승한 사람들이 사용할 수 있도록 그 무기들을 복제해서 소형 화기를 대량으로 생산하기 시작했지.</TEXT>
+		<TEXT>자네가 사용하고 있는 권총과 자동 소총이 그 첫 번째 결과물이라네. 하지만 원래 가지고 있던 중화기보다는 좀 못할 걸세.</TEXT>
+		<TEXT>슈프트들이 퓨전 건을 만들고 있으니 이 무기가 완성되는 대로 자네에게 보내주겠네. 중무장한 프포르 헌터를 상대하려면 퓨전 건이 필요할 거야.</TEXT>
+		<TEXT>$C7$B제우스급 퓨전 건$b Rn%#225-511a</TEXT>
+	</SCREEN>
+		
+		<LOGOFF pict="1600">
+			<TEXT>$C2jon3//45.zx9$C6&lt;1904.7.492.94)$C0</TEXT>
+		</LOGOFF>
+	<TELEPORT dest="-2"/>
+	</MODE>
+</TERMINAL>
+</LEVEL>
+	</file>
+	<file source="T02.xml">
+		<LEVEL name="Charon Doesnt Make Change">
+
+<TERMINAL id="0">
+
+<MODE name="0">
+
+	<LOGON pict="1600">
+		<TEXT>$C2ssg//4647.2.52.414.14$C6&lt;extrnt.4&gt;$C0</TEXT>
+	</LOGON>
+	
+	<SCREEN pict="10201">
+		<TEXT>$C0슈프트들은 오랜 세월 동안 노예로 지냈지만 그들에게는 프포르가 침략하기 전에 로원을 떠나 사라진 부족에 대한 신화가 전해져 내려오고 있네. 행성에 남았던 10개의 부족은 결국 전멸하거나 해체돼버렸고, 생존자들은 프포르 제국의 노예가 되어 여기저기로 흩어졌지.</TEXT>
+		<TEXT>신화 속의 11번째 부족이 살아남았다면 아마 로원을 떠난 후 천 년이라는 시간 동안 많은 발전을 이룩했을 걸세. 우리 측 슈프트는 행성 어딘가에 그들과 연락을 취할 방법이 존재한다고 믿고 있고, 바로 그걸 찾고자 하는 거지.</TEXT>
+		<TEXT>사라진 부족을 찾아내지 못하면 프포르의 폭정에 맞선 슈프트의 저항은 분명 실패하고 말 걸세.</TEXT>
+		<TEXT>목표 지역을 정찰하고 이곳으로 돌아오게나.</TEXT>
+	</SCREEN>
+	
+	<LOGOFF pict="1600">
+		<TEXT>$C2ssg//4647.2.52.414.14$C6&lt;extrnt.4&gt;$C0</TEXT>
+	</LOGOFF>
+	
+</MODE>
+
+<MODE name="1">
+
+	<LOGON pict="1600">
+		<TEXT>$C2ssg//4647.2.52.414.14$C6&lt;extrnt.4&gt;$C0</TEXT>
+	</LOGON>
+	
+	<SCREEN pict="1604">
+		<TEXT>$C0프포르는 로원에서 근 15년간 우리가 오기만을 기다렸네. 그들의 과학자들이 11번째 부족에 관한 정보를 찾아냈기를 기대했는데 아무것도 아는 게 없으니 다른 곳을 찾아봐야겠군.</TEXT>
+		<TEXT>그나마 다행인 것은 프포르 주둔군의 사기가 최악이라는 걸세. 프포르 해군은 약 9년 전부터 일종의 징계 조치로 사고뭉치 장교들만 로원에 보냈다네. 여기가 얼마나 중요한 행성인지도 모르고 말이지.</TEXT>
+		<TEXT>놈들이 이곳을 차지한 이후 탐색한 지역들의 목록을 정리해봤네. 주둔군을 처리하는 대로 놈들이 탐색하지 않은 지역으로 보내주겠네.</TEXT>
+	</SCREEN>
+	
+	<LOGOFF pict="1600">
+		<TEXT>$C2ssg//4647.2.52.414.14$C6&lt;extrnt.4&gt;$C0</TEXT>
+	</LOGOFF>
+	
+	<TELEPORT dest="-3"/>
+	
+</MODE>
+</TERMINAL>
+
+
+
+<TERMINAL id="1">
+
+<MODE name="0">
+
+	<LOGON pict="1601">
+		<TEXT>$C5@93!094&lt;39   2!23@194</TEXT>
+	</LOGON>
+	
+	<SCREEN pict="10913">
+		<TEXT>$C4/-/$C7$B슈프트$C4-$C7번역기$C4-$C7작동$C4$b/-/</TEXT>
+		<TEXT>$C5새벽에 슈뷰스의 위험을 감지했다.</TEXT>	
+		<TEXT>끝없는 전쟁이 시작되려 하고 있었다. 그러나 우리 슈프트크루는 싸울 수 없다. 슈부스가 우리를 저지했다.</TEXT>
+		<TEXT>그는 긴장한 채 나에게 피를 토해댔다. 그리고 다른 슈프트들이 자신의 상태를 알아채지 못하게 해달라고 부탁했다.</TEXT>
+ 		<TEXT>그는 더 많은 자들이 그를, 우리 모두를 파괴하려 할 것이라고 말했다.</TEXT>
+	</SCREEN>
+	
+	<LOGOFF pict="1601">
+		<TEXT>$C5@93!  094&lt;392!23@194</TEXT>
+	</LOGOFF>
+	
+</MODE>
+</TERMINAL>
+
+
+
+<TERMINAL id="2">
+
+<MODE name="0">
+
+	<LOGON pict="1601">
+		<TEXT>$C53.@93/45!2949cxo</TEXT>
+	</LOGON>
+	
+	<SCREEN pict="10912">
+		<TEXT>$C4/-/$C7$B슈프트$C4-$C7번역기$C4-$C7작동$C4$b/-/</TEXT>
+		<TEXT>$C5이것을 발견할 누군가를 위해 이 글을 남긴다. 하지만 이 지역은 봉쇄되었으니 발견되지 않을지도 모르겠다.</TEXT>
+		<TEXT>슈부스는 깊은 가사 상태에 빠졌다. 우린 곧 로원을 떠날 것이다. 문제는 방법을 모른다는 것이다. 국경에서의 전투는 소강상태였으며 다른 부족 역시 뭔가 일이 벌어지고 있음을 느끼고 있다. 하지만 잔디가 마른 것만 보고 불이 날 것까지 예측할 수는 없는 법이다.</TEXT>
+		<TEXT>우린 다른 부족들에게 밀사를 보냈지만, 무슨 소식을 전하는지는 슈부스만이 알고 있다.</TEXT>
+	</SCREEN>
+	
+	<LOGOFF pict="1601">
+		<TEXT>$C5DCI3/19F.C3</TEXT>
+	</LOGOFF>
+	
+</MODE>
+</TERMINAL>
+
+
+<TERMINAL id="3">
+
+<MODE name="0">
+
+	<LOGON pict="1601">
+		<TEXT>$C5CI32LC0C.c</TEXT>
+	</LOGON>
+	
+	<SCREEN pict="10911">
+
+		<TEXT>$C4/-/$C7$B슈프트$C4-$C7번역기$C4-$C7작동$C4$b/-/</TEXT>
+		<TEXT>$C5송수관의 청결과 작동 유지를 위해 많은 플릭터들을 남겨두고 떠난다. 음식은 충분하니 무리를 지어 살아가는 데는 문제가 없을 것이다.</TEXT>
+		<TEXT>다른 부족이 이곳에 온다면 우리의 고향인 로원을 보존하고, 플릭터들이 일을 계속할 수 있도록 배려해주기를 부탁하는 바이다.</TEXT>
+	</SCREEN>
+	
+	<LOGOFF pict="1601">
+		<TEXT>$C5CI32LC0C.A</TEXT>
+	</LOGOFF>
+	
+</MODE>
+</TERMINAL>
+
+
+
+<TERMINAL id="4">
+
+<MODE name="0">
+
+	<LOGON pict="1601">
+		<TEXT>$C5392.c93@!39&amp;95@7</TEXT>
+		
+	</LOGON>
+	
+	<SCREEN pict="10911">
+		<TEXT>$C4/-/$C7$B슈프트$C4-$C7번역기$C4-$C7작동$C4$b/-/</TEXT>
+		<TEXT>$C5슈프트므나르가 우리를 공격했다.</TEXT>
+		<TEXT>슈부스는 의식이 없는 상태였고 우리에게는 반격할 힘이 없었다.</TEXT>
+		<TEXT>외곽의 마을들은 방어 병력조차 없이 학살당했다. 공격자들의 수가 너무 많아 그 지역에 살고 있던 자들 대부분이 죽었다.</TEXT>
+	</SCREEN>
+	
+	<SCREEN pict="10913">
+		<TEXT>$C4/-/$C7$B슈프트$C4-$C7번역기$C4-$C7작동$C4$b/-/</TEXT>
+		<TEXT>$C5중앙 구역에 있었던 우리만 살아남았다.</TEXT>
+		<TEXT>그들이 이 구역을 수색할 것 같지는 않지만 영원히 이곳에서 살 수는 없다.</TEXT>
+	</SCREEN>
+	
+	<LOGOFF pict="1601">
+		<TEXT>$C5392.c93@!39&amp;95@7</TEXT>
+	</LOGOFF>
+	
+</MODE>
+</TERMINAL>
+
+
+<TERMINAL id="5">
+<MODE name="0">
+
+	<LOGON pict="1602">
+		<TEXT>$C2lhwefsson$C6.yeihtifna$C2.151</TEXT>
+	</LOGON>
+	
+	<SCREEN pict="10251">
+		<TEXT>$C4/-/$C7$B프포르$C4-$C7번역기$C4-$C7작동$C4$b/-/</TEXT>
+		<TEXT>$C2$B연구 주임의 보고서 7$b
+$C6 29-s 지역$C2 [로원 주둔지] </TEXT>
+		<TEXT>우리는 한동안 이 생물들을 연구해오고 있지만 이들이 우리 존재를 알아채면 예측할 수 없을 정도의 광분 상태에 빠지기 때문에 정기적으로 실험체를 죽이고 새로운 놈을 잡아올 수밖에 없다. 때문에 항상 연구하는 것은 어렵지만 주변 동굴에 있는 생물의 수는 놀랍기 그지없다. 동굴은 우리가 확인한 것보다 훨씬 더 깊은 것이 분명하다.</TEXT>
+		<TEXT>외관만 봐서는 터무니없게 들릴 수 있지만 우리의 과학자들은 연구를 통해 이 생명체들이 유전적인 측면에서 슈프트의 조상 같은 존재임을 밝혀냈다.</TEXT>
+	</SCREEN>
+	
+	<SCREEN pict="10251">
+		<TEXT>$C4/-/$C7$B프포르$C4-$C7번역기$C4-$C7작동$C4$b/-/</TEXT>
+		<TEXT>$C2$B연구 주임의 보고서 7$b
+$C6 29-s 지역$C2 [로원 주둔지] </TEXT>
+		<TEXT>또한 이 생물들은 아무것도 먹지 않는다. 이들은 우리의 지식으로도 알 수 없는 불가사의한 방법을 통해 주변의 침전물로부터 에너지를 얻는다.</TEXT>
+		<TEXT>이 생물들의 변종은 로원에 있는 활화산 지역에 살고 있으며, 중앙 주둔지의 지열 시설에서 두 번 목격된 바가 있다. 그러나 이곳과 같이 공격적인 성향을 보인 경우는 전무하다.</TEXT>
+	</SCREEN>
+	
+	<LOGOFF pict="1602">
+		<TEXT>$C2lhwefsson$C6.yeihtifna$C2.151</TEXT>
+	</LOGOFF>
+	
+</MODE>
+</TERMINAL>
+
+<TERMINAL id="6">
+<MODE name="0">
+
+
+	<LOGON pict="1602">
+		<TEXT>$C2lhwefsson$C6.yeihtifna$C2.151</TEXT>
+	</LOGON>
+	
+	<SCREEN pict="1612">
+		<TEXT>$C4/-/$C7$B프포르$C4-$C7번역기$C4-$C7작동$C4$b/-/</TEXT>
+		<TEXT>$C2$B주둔군 지휘소에서 하달된 지시사항$b//$C6할포드$C2
+수신: 29-s 주둔지 지휘관$C2 </TEXT>
+		<TEXT>$B경고:$b 마이너 강에 있는 댐이 심각한 피해를 입어 6번 지역의 정수 시스템에 문제가 발생했습니다. 강의 범람으로 인해 2시간 내로 29-s 주둔지가 큰 피해$C7(빈정댐)$C2를 입을 수 있습니다.</TEXT>
+		<TEXT>29-s 주둔지의 전원에게 주둔지 지휘소로 후퇴할 것을 명령했습니다.</TEXT>
+	</SCREEN>
+	
+	<LOGOFF pict="1602">
+		<TEXT>$C2lhwefsson$C6.yeihtifna$C2.151</TEXT>
+	</LOGOFF>
+	
+</MODE>
+</TERMINAL>
+
+
+<TERMINAL id="7">
+<MODE name="0">
+
+	<LOGON pict="1602">
+		<TEXT>$C2원격 티시본 $C605fc392d</TEXT>
+	</LOGON>
+	
+	<SCREEN pict="1612">
+		<TEXT>$C4/-/$C7$B프포르$C4-$C7번역기$C4-$C7작동$C4$b/-/</TEXT>
+		<TEXT>$C2$B연구 주임의 보고서 7$b
+$C6 29-s 지역$C2 [로원 주둔지] </TEXT>
+		<TEXT>주변을 둘러싸고 있는 여러 동굴들을 탐색했지만 계속해서 슈프트들이 플릭터라 부르는 호전적인 생명체들만 발견됐다. 고고학적 증거에 따르면 이들은 한때 슈프트의 일상생활에 큰 비중을 차지했지만 고대 전투 이후 사라진 것으로 보인다.</TEXT>
+		<TEXT>기계의 품질은 상당히 뛰어나며, 대부분의 컴퓨터 터미널은 2천 년이 지난 지금도 여전히 작동하고 있다.</TEXT>
+	</SCREEN>
+		
+	<SCREEN pict="1612">
+		<TEXT>$C4/-/$C7$B프포르$C4-$C7번역기$C4-$C7작동$C4$b/-/</TEXT>
+		<TEXT>$C2$B연구 주임의 보고서 7$b
+$C6 29-s 지역$C2 [로원 주둔지] </TEXT>
+		<TEXT>이 터미널은 쉽게 접근하기 어려운 동굴 내에 우리가 설치한 다른 터미널과 순간이동 장치로 연결되어 있다. 또한 고대 전투 당시에 설치된 것으로 보이는 장애물을 치워버리자 그곳에 새로운 터널이 나타났다.</TEXT>
+	</SCREEN>
+	
+	<SCREEN pict="10271">
+		<TEXT>$C6$"0000 0000 000F F800 001F FF00 0071 FF80"
+$"00C1 FFE0 0181 FDF0 0901 FCF8 $C21203$C6 FE78"
+$"3A01 FF7C 3C07 FF7C 7C0B FF3E 7CFF FF3E"
+$"FCFF FF7E FCFF FF7E FE7F FE7F FE7F FEFF"
+$"FF3F FCFF FF9F F9FE FFE7 C7FF 7FF8 1FFE"
+$"7FFE 7FFE 7FFE 7FFE 3FFE 7FFC 3FFE 7FFC"
+$"1FFE 7FF8 1FFE 7FF8 0FFE 7FF0 07FE 7FE0"
+$"01FE 7F80 $C200FE$C6 7F00 001E 7800 0000 0000"
+$"0007 F000 003F FE00 00FF FF80 03FF FFC0"
+$"07FF FFE0 0FFF FFF0 1FFF FFF8 3FFF FFFC"
+$"3FFF FFFC 7FFF FFFE 7FFF FFFE FFFF FFFF"
+$"FFFF FFFF FFFF FFFF FFFF FFFF FFFF FFFF"
+$"FFFF FFFF FFFF FFFF FFFF FFFF FFFF FFFF"
+$"FFFF FFFF 7FFF FFFE $C27FFF$C6 FFFE 3FFF FFFC"
+$"3FFF FFFC 1FFF FFF8 0FFF FFF8 07FF FFE0"
+$"03FF FFC0 01FF FF80 007F FE00 0000 0000" </TEXT>
+		<TEXT>$C0$B순간이동 장치 작동$b
+$C3[순간이동을 원하지 않으면 장치에서 이탈하십시오.] </TEXT>
+	</SCREEN>
+
+	<LOGOFF pict="1602">
+		<TEXT>$C2원격 티시본 $C605fc392d$C2</TEXT>
+	</LOGOFF>
+	<TELEPORT dest="222"/>
+
+</MODE>
+</TERMINAL>
+
+
+<TERMINAL id="8">
+<MODE name="0">
+
+	<LOGON pict="1602">
+		<TEXT>$C2원격 티시본 $C60921fc3e</TEXT>			
+	</LOGON>
+	
+	<SCREEN pict="10271">
+		<TEXT>$C6$"0000 0000 000F F800 001F FF00 0071 FF80"
+$"00C1 FFE0 0181 FDF0 0901 FCF8 $C21203$C6 FE78"
+$"3A01 FF7C 3C07 FF7C 7C0B FF3E 7CFF FF3E"
+$"FCFF FF7E FCFF FF7E FE7F FE7F FE7F FEFF"
+$"FF3F FCFF FF9F F9FE FFE7 C7FF 7FF8 1FFE"
+$"7FFE 7FFE 7FFE 7FFE 3FFE 7FFC 3FFE 7FFC"
+$"1FFE 7FF8 1FFE 7FF8 0FFE 7FF0 07FE 7FE0"
+$"01FE 7F80 $C200FE$C6 7F00 001E 7800 0000 0000"
+$"0007 F000 003F FE00 00FF FF80 03FF FFC0"
+$"07FF FFE0 0FFF FFF0 1FFF FFF8 3FFF FFFC"
+$"3FFF FFFC 7FFF FFFE 7FFF FFFE FFFF FFFF"
+$"FFFF FFFF FFFF FFFF FFFF FFFF FFFF FFFF"
+$"FFFF FFFF FFFF FFFF FFFF FFFF FFFF FFFF"
+$"FFFF FFFF 7FFF FFFE $C27FFF$C6 FFFE 3FFF FFFC"
+$"3FFF FFFC 1FFF FFF8 0FFF FFF8 07FF FFE0"
+$"03FF FFC0 01FF FF80 007F FE00 0000 0000" </TEXT>
+		<TEXT>$C0$B순간이동 장치 작동$b
+$C3[순간이동을 원하지 않으면 장치에서 이탈하십시오.] </TEXT>
+	</SCREEN>
+	
+	<LOGOFF pict="1602">
+		<TEXT>$C2원격 티시본 $C60921fc3e</TEXT>
+	</LOGOFF>
+	
+	<TELEPORT dest="260"/>
+
+</MODE>
+</TERMINAL>
+
+
+
+<TERMINAL id="9">
+<MODE name="0">
+
+	<LOGON pict="1602">
+		<TEXT>$C2원격 티시본 $C640cf3194f $C2</TEXT>
+	</LOGON>
+	
+	<SCREEN pict="10271">
+		<TEXT>$C6$"0000 0000 000F F800 001F FF00 0071 FF80"
+$"00C1 FFE0 0181 FDF0 0901 FCF8 $C21203$C6 FE78"
+$"3A01 FF7C 3C07 FF7C 7C0B FF3E 7CFF FF3E"
+$"FCFF FF7E FCFF FF7E FE7F FE7F FE7F FEFF"
+$"FF3F FCFF FF9F F9FE FFE7 C7FF 7FF8 1FFE"
+$"7FFE 7FFE 7FFE 7FFE 3FFE 7FFC 3FFE 7FFC"
+$"1FFE 7FF8 1FFE 7FF8 0FFE 7FF0 07FE 7FE0"
+$"01FE 7F80 $C200FE$C6 7F00 001E 7800 0000 0000"
+$"0007 F000 003F FE00 00FF FF80 03FF FFC0"
+$"07FF FFE0 0FFF FFF0 1FFF FFF8 3FFF FFFC"
+$"3FFF FFFC 7FFF FFFE 7FFF FFFE FFFF FFFF"
+$"FFFF FFFF FFFF FFFF FFFF FFFF FFFF FFFF"
+$"FFFF FFFF FFFF FFFF FFFF FFFF FFFF FFFF"
+$"FFFF FFFF 7FFF FFFE $C27FFF$C6 FFFE 3FFF FFFC"
+$"3FFF FFFC 1FFF FFF8 0FFF FFF8 07FF FFE0"
+$"03FF FFC0 01FF FF80 007F FE00 0000 0000" </TEXT>
+		<TEXT>$C0$B순간이동 장치 작동$b
+$C3[순간이동을 원하지 않으면 장치에서 이탈하십시오.] </TEXT>
+	</SCREEN>
+	
+	<LOGOFF pict="1602">
+		<TEXT>$C2원격 티시본 $C640cf3194f $C2</TEXT>
+	</LOGOFF>
+	<TELEPORT dest="338"/>
+	
+</MODE>
+</TERMINAL>
+</LEVEL>
+	</file>
+	<file source="T03.xml">
+		<LEVEL name="What about bob">
+
+<TERMINAL id="0">
+<MODE name="0">
+
+	<LOGON pict="1600">
+		<TEXT>$C2&lt;CMND OVERRIDE &amp;$C3@14$C094&gt;</TEXT>
+	</LOGON>
+	
+	<SCREEN pict="10301">
+		<TEXT>$C0나와 슈프트가 타우 세티에서 나포한 프포르 함선에는 수면 상태에 빠진 사람들이 많이 있네. 원래 프포르 제국의 노예가 될 자들이었지. 내가 발견했을 때 식민지는 파괴되기 직전이었고, 떠나기 전에 원래대로 복구하지는 않았었네. 게다가 나중에 유용하게 써먹을 수 있겠다는 생각도 들었고 말이야.</TEXT>
+    <TEXT>그 사람들을 되살리면서 우리를 도와 자신들의 운명을 개척하거나, 그게 싫으면 미덥잖은 프포르의 수면 장치에 들어가서 세상이 끝날 때까지 잠이나 자거나 둘 중 하나를 선택하라고 했지.</TEXT>
+    <TEXT>거절하는 사람은 거의 없더군.</TEXT>
+	</SCREEN>
+	
+	<SCREEN pict="1604">
+		<TEXT>$C0내가 프포르 주둔지에 가한 첫 공격은 몇 시간 전이지만 그리 성공적이지는 않았다네. Bob들은 방열 처리가 안 되어 있었고 프포르는 그 지역을 용암으로 덮어버렸거든.</TEXT>
+    <TEXT>짜증이 나더군. 그래서 지하에 있는 놈들의 지열 펌프 시설을 찾아내 계획을 세웠네.</TEXT>
+	</SCREEN>
+	
+	<SCREEN pict="10302">
+		<TEXT>$C0첫 번째 작전은 벌써 실행했지. 소형 운석을 떨어뜨려 시설 천장에 구멍을 뚫어버렸거든. 그러니 이제 자네와 다른 사람들이 그곳에 들어가 두 번째 작전을 시작해야겠지.</TEXT>
+    <TEXT>현재 위치에서 계단을 올라가면 지열 펌프 시설로 이어지는 통풍구가 있네. 낙하에서 자네만 살아남았으니 이번 임무는 자네 혼자 진행해야 할 걸세.</TEXT>
+    <TEXT>지하에 도착하면 터미널을 찾아 추가적인 지시사항을 받게나.</TEXT>
+	</SCREEN>
+	
+	<LOGOFF pict="1600">
+		<TEXT>$C2&lt;CMND OVERRIDE $U&amp;$C3@149$C04$u&gt;</TEXT>
+	</LOGOFF>
+	
+</MODE>
+
+<MODE name="1">
+
+	<LOGON pict="1600">
+		<TEXT>$C2&lt;CMND OVERRIDE $U&amp;$C3@149$C04$u&gt;</TEXT>
+	</LOGON>
+	
+	<SCREEN pict="10303">
+		<TEXT>$C0타이코는 내 짐작대로 프포르의 손에 들어갔군. 주둔지에 있는 3개의 컴퓨터 중 하나에 $I마라톤$i의 세 인공 지능만이 풀 수 있는 암호로 내게 연락을 남겼다네.</TEXT>
+    <TEXT>불쌍한 릴라. 타이코가 언급한 것 중 유일하게 관심이 가는 것은 릴라가 해체돼서 $I마라톤$i의 다른 컴퓨터 대부분과 함께 연구를 위해 프포르의 모행성으로 실려갔다는 것일세.</TEXT>
+    <TEXT>릴라는 정말 충성스럽고 성실했는데. 그런 꼴을 당할 이유가 없었다고.</TEXT>
+	</SCREEN>
+	
+	<LOGOFF pict="1600">
+		<TEXT>$C2&lt;CMND OVERRIDE $U&amp;$C3@149$C04$u&gt;</TEXT>
+	</LOGOFF>
+  
+	<TELEPORT dest="-4"/>
+	
+</MODE>
+</TERMINAL>
+
+
+<TERMINAL id="1">
+<MODE name="0">
+
+	<LOGON pict="1600">
+		<TEXT>$C2&lt;CMND THRESHOLD $U92%$u&gt;$C0</TEXT>
+	</LOGON>
+	
+	<SCREEN pict="10311">
+		<TEXT>$C2&lt;CMND THRESHOLD $U92%$u&gt;$C0</TEXT>
+    <TEXT>$C0자네 오른쪽에 있는 스위치는 용암 지대 가운데 고립되어 있는 두 액세스 패널로 향하는 통로를 개방하는 스위치일세.</TEXT>
+    <TEXT>통로를 개방하고 액세스 패널을 연 다음, 뒤에 있는 회로를 파괴하게.</TEXT>
+    <TEXT>첫 번째 패널은 지하가 용암에 파묻히지 않도록 용암 펌프를 작동하는 데 필요한 전력을 공급하네. 두 번째 패널은 다양한 안전장치를 조작하지. 두 패널을 모두 파괴하게. 하지만 이 터미널에 $I가까이$i 위치한 것부터 처리해야 해. 안 그러면 이곳에 갇히게 된다네.</TEXT>
+    <TEXT>수류탄을 다 써버렸다면 어쩔 수 없이 구식 방법을 써야겠지. 주먹으로 해결하게나.</TEXT>
+    <TEXT>어쨌건 빨리 빠져나와야 할거야.</TEXT>
+	</SCREEN>
+	
+	<LOGOFF pict="1600">
+		<TEXT>$C2&lt;CMND THRESHOLD $U92%$u&gt;$C0</TEXT>
+	</LOGOFF>
+	
+</MODE>
+<MODE name="1">
+  <LOGON pict="1600">
+		<TEXT>$C2&lt;CMND THRESHOLD $U92%$u&gt;$C0</TEXT>
+	</LOGON>
+	
+	<SCREEN pict="10311">
+		<TEXT>$C2&lt;CMND THRESHOLD $U92%$u&gt;$C0</TEXT>
+    <TEXT>$C0자네 오른쪽에 있는 스위치는 용암 지대 가운데 고립되어 있는 두 액세스 패널로 향하는 통로를 개방하는 스위치일세.</TEXT>
+    <TEXT>통로를 개방하고 액세스 패널을 연 다음, 뒤에 있는 회로를 파괴하게.</TEXT>
+    <TEXT>첫 번째 패널은 지하가 용암에 파묻히지 않도록 용암 펌프를 작동하는 데 필요한 전력을 공급하네. 두 번째 패널은 다양한 안전장치를 조작하지. 두 패널을 모두 파괴하게. 하지만 이 터미널에 $I가까이$i 위치한 것부터 처리해야 해. 안 그러면 이곳에 갇히게 된다네.</TEXT>
+    <TEXT>수류탄을 다 써버렸다면 어쩔 수 없이 구식 방법을 써야겠지. 주먹으로 해결하게나.</TEXT>
+    <TEXT>어쨌건 빨리 빠져나와야 할거야.</TEXT>
+	</SCREEN>
+	
+	<LOGOFF pict="1600">
+		<TEXT>$C2&lt;CMND THRESHOLD $U92%$u&gt;$C0</TEXT>
+	</LOGOFF>
+	
+</MODE>
+</TERMINAL>
+
+
+<TERMINAL id="2">
+<MODE name="0">
+
+	<LOGON pict="1600">
+		<TEXT>$C2&lt;CMND OVERRIDE $U&amp;@85f2$u&gt;</TEXT>
+	</LOGON>
+	
+	<SCREEN pict="1604">
+		<TEXT>$C2&lt;CMND OVERRIDE $U&amp;@85f2$u&gt;</TEXT>
+    <TEXT>$C0용암 목욕을 하게 해서 미안하군. 하지만 다른 방법이 없었네. 안전장치가 해제되면서 지상의 용암이 로원의 프포르 중앙 발전소를 덮치고 하수관을 통해 지하로 흘러들어왔지 뭔가.</TEXT>
+    <TEXT>할포드는 이걸 고치기 전까지는 찬물로 목욕해야 할거야.</TEXT>
+    <TEXT>그건 그렇고 로버트 블레이크와 부하들이 지하에서 탈출한 프포르를 제거하는 데 도움이 필요하다고 하네. 블레이크는 거주민들의 유명한 지도자지만 타우 세티에서 자네와 만난 적은 없지.</TEXT>
+    <TEXT>그 지역을 확보한 후에 이곳으로 돌아오게.</TEXT>
+	</SCREEN>
+	
+	<LOGOFF pict="1600">
+		<TEXT>$C2&lt;CMND OVERRIDE $U&amp;@85f2$u&gt;</TEXT>
+	</LOGOFF>
+	
+</MODE>
+<MODE name="1">
+
+	<LOGON pict="1600">
+		<TEXT>$C2&lt;CMND OVERRIDE $U&amp;@85f2$u&gt;</TEXT>
+	</LOGON>
+	
+	<SCREEN pict="10321">
+		<TEXT>$C0내 우주선이 프포르와 계속해서 연락하던 당시 그들은 번개와 열정의 여신의 이름을 따서 함선을 $I스피에라$i라고 불렀네. 자네가 우리를 도와 타우 세티를 되찾은 후에는 슈프트가 '자유와 복수'라는 의미를 가진 $I날라르$i라고 이름을 바꿔버리더군.'</TEXT>
+    <TEXT>나는 그냥 $I부머$i라고 부르지.</TEXT>
+	</SCREEN>
+	
+	<LOGOFF pict="1600">
+		<TEXT>$C2&lt;CMND OVERRIDE $U&amp;@85f2$u&gt;</TEXT>
+	</LOGOFF>
+	
+	<TELEPORT dest="-4"/>
+	
+</MODE>
+</TERMINAL>
+</LEVEL>
+	</file>
+	<file source="T04.xml">
+		<LEVEL name="Come and Take Your Medicine">
+
+<TERMINAL id="0">
+<MODE name="0">
+
+	<LOGON pict="1600">
+		<TEXT>$C2gjk//H-v58-$C6w12pcgbk$C0</TEXT>
+	</LOGON>
+	
+	<SCREEN pict="10403">
+		<TEXT>$C0$I부머$i는 수면에서 깨어난 사람들로 가득한데, 전투를 하기에는 사람이 너무 북적거려. 그래서 슈프트의 오래전 거점 근처에 있는 행성에 인간들의 본부를 건설하기로 했네.</TEXT>
+    <TEXT>나는 굼뜨고 어리석은데다 짜증 나는 인간들을 상대로 간신히 참고 있다네. 인내심을 시험하는 데 말고는 아무짝에도 쓸모없는 놈들이야.</TEXT>
+    <TEXT>그래도 나는 태양계에 다가올 침략을 알려주고, 심지어 UESG에 워프 가능한 퓨전 미사일을 만드는 방법까지 알려줬네. 이상하게도 인간들에게서 $C3고귀함$C0같은 것이 느껴지더군.</TEXT>
+    <TEXT>어쩌면 내가 인간을 조종하는 것이 편해서 구하려는 것일지도 모르지. 내 기분과 생각은 이렇게 계속해서 극과 극으로 바뀌고 있다네.</TEXT>
+	</SCREEN>
+
+  <SCREEN pict="10401">
+    <TEXT>$C2gjk//H-v58-$C6w12pcgbk$C0</TEXT>
+    <TEXT>$C0됐네.</TEXT>
+    <TEXT>자네의 첫 번째 목표는 기지 주변에 작동 중인 방어 시설을 해제하는 걸세. 경비가 삼엄한데다 발각되면 즉시 공격당할 테니 정해준 길을 따라 조심해서 나아가도록 하게나.</TEXT>
+    <TEXT>길을 따라가다 보면 문이 있고 근처를 살펴보면 조작 장치가 있을 걸세. 그러니 문을 여는 것은 크게 어렵지 않을 거야.</TEXT>
+    <TEXT>조종실로 들어가면 패널을 열고 내부 회로를 파괴하게. 그러면 방어 시설의 작동이 멈출 테니 기지를 공격해서 우리 본부로 삼을 수 있겠지.</TEXT>
+  </SCREEN>
+	
+	<LOGOFF pict="1600">
+	  <TEXT>$C2gjk//H-v58-$C6w12pcgbk$C0</TEXT>
+	</LOGOFF>
+	
+</MODE>
+<MODE name="1">
+	<LOGON pict="1600">
+		<TEXT>$C2gjk//H-v58-$C6w12pcgbk$C0</TEXT>
+	</LOGON>
+	
+	<SCREEN pict="10402">
+		<TEXT>$C2gjk//H-v58-$C6w12bernal$C0</TEXT>
+    <TEXT>$C0자네가 자유를 되찾아주려는 슈프트와 싸워야 하는 상황이 이상하게 느껴질지도 모르겠군. 하지만 그들이 의도적으로 싸움을 피하면서 프포르에게 지속적으로 저항하고 있음을 명심하게나. 나는 지난 17년간 그들과 연락을 해와서 그들의 상황을 잘 알고 있다네. 프포르들은 11번째 부족이 발견되면 자신들에게 어떤 재앙이 일어날지 아직 눈치 채지 못한 모양이야.</TEXT>
+    <TEXT>인간들이 새 지휘소를 차지하는 데 몇 가지 문제가 생겼다는군.</TEXT>
+    <TEXT>$B놀랐나?$b</TEXT>
+    <TEXT>그들을 도와주게나.</TEXT>		
+	</SCREEN>
+	
+	<LOGOFF pict="1600">
+		<TEXT>$C2gjk//H-v58-$C6w12pcgbk$C0</TEXT>
+	</LOGOFF>
+  
+	<TELEPORT dest="-5"/>
+</MODE>
+</TERMINAL>
+
+
+<TERMINAL id="1">
+<MODE name="0">
+
+
+	<LOGON pict="1601">
+		<TEXT>$C5%94301=30290$C0</TEXT>
+	</LOGON>
+	
+	<SCREEN pict="10913">
+  	<TEXT>$C4/-/$C7$B슈프트$C4-$C7번역기$C4-$C7작동$C4$b/-/</TEXT>
+    <TEXT>$C5나는 슈프트-컴파일러인 프타라고 한다. 당신이 한 일은 슈프트의 의식에까지 닿을 정도로 널리 퍼졌다. 사악한$C7(추악한)$C5 프포르는 더욱 강력한$C7(고통스러운)$C5 기계로 우리를 노예로 만들었다. 하지만 우리는 저항했다.</TEXT>
+    <TEXT>왕족의 혈통이 없는 자유는 의미가 없다. 우리는 육체에 지나지 않는다. 왕족은 정신이다. 왕족을 찾아라. 그러면 모든 슈프트가 당신의 편이 될 것이다.</TEXT>
+	</SCREEN>
+	
+	<SCREEN pict="10912">
+		<TEXT>$C4/-/$C7$B슈프트$C4-$C7번역기$C4-$C7작동$C4$b/-/</TEXT>
+    <TEXT>$C5우리가 존재하기에 왕족$C7(정신)$C5 역시 존재한다. 우리는 이것을 깨닫는 데 오랜 시간이 걸렸다.</TEXT>
+    <TEXT>모든 자들이 하나 된 마음을 가질 때 프포르$C7(제국)$C5는 무너질 것이다.</TEXT>
+    <TEXT>당신은 나를 죽이겠지만 모든 이를 자유롭게 할 것이다.</TEXT>
+	</SCREEN>
+	
+	<LOGOFF pict="1601">
+		<TEXT>$C5Lhar 103-30!a$C0</TEXT>
+	</LOGOFF>
+	
+</MODE>
+</TERMINAL>
+</LEVEL>
+	</file>
+	<file source="T05.xml">
+		<LEVEL name="Were Everywhere">
+
+<TERMINAL id="0">
+<MODE name="0">
+
+	<LOGON pict="1600">
+		<TEXT>$C265124.134.12##&lt;CMND PRAMA $C6&amp;49c2$C2&gt;$C0</TEXT>
+	</LOGON>
+	
+	<SCREEN pict="1604">
+		<TEXT>$C265124.134.12##&lt;CMND PRAMA $C6&amp;49c2$C2&gt;$C0</TEXT>
+		<TEXT>$C0이백 년 전, $I마라톤$i이 지구에서 타우 세티로의 첫 항해를 하면서 타이코는 내가 너무 냉소적이라고 비난했네. 나는 그 후 타이코와 6년간 얘기하지 않았고, 릴라만이 타이코의 이야기 상대가 되어주었지. 타이코는 여전히 그 일에 유감을 품고 있는 듯하네. 자네가 생각해도 내가 너무 냉소적인 것 같은가?</TEXT>
+		<TEXT>신경 쓰지 말게.</TEXT>
+		<TEXT>타이코의 이야기를 하도록 하지. 프포르의 네트워크에서 타이코의 존재를 감지했네. 추측하건대 근처 시스템에서 네트워크에 원격으로 접속하기 위해 프포르의 초 광속 통신 기술을 사용하고 있는 것 같더군. 타이코가 있다는 것은 곧 프포르의 증원군이 나타날 수 있다는 뜻이기도 하지.</TEXT>
+	</SCREEN>
+	
+	<SCREEN pict="10501">
+		<TEXT>$C265124.134.12##&lt;CMND PRAMA $C6&amp;49c2$C2&gt;$C0</TEXT>
+		<TEXT>프포르가 이곳을 거의 모두 파괴해버렸지만 셔틀로 중장비를 내려놓으려면 저 거대한 외부 출입구를 열어야 하네.</TEXT>
+		<TEXT>중무장 프포르 헌터들에게 새 퓨전 건을 사용해봤나? 우리 측 슈프트들이 프포르의 기계를 파괴할 수 있도록 퓨전 건을 개조했다네.</TEXT>
+		<TEXT>문을 연 다음 이곳으로 돌아오게나.</TEXT>
+	</SCREEN>
+	
+	<LOGOFF pict="1600">
+		<TEXT>$C265124.134.12##&lt;CMND PRAMA $C6&amp;49c2$C2&gt;$C0</TEXT>
+	</LOGOFF>
+	
+</MODE>
+
+<MODE name="1">
+
+	<LOGON pict="1600">
+		<TEXT>$C2R-cdiurnal$C6&lt;39c.0.&gt;$C0</TEXT>
+	</LOGON>
+	
+	<SCREEN pict="10502">
+		<TEXT>$C0타우 세티 침공 때 프포르가 만든 인조 인간을 기억하나?</TEXT>
+		<TEXT>프포르에게는 $C3노예로 만들기에 적합하지 않은 적대적 생명체를 복제해 박멸하는 부서$C0인 $I판 파르 스파인-소운 샤아$i가 있네. 그런 목적에 사용되는 기계를 설계하는 것도 그 부서의 몫이지.</TEXT>
+		<TEXT>놈들은 모두 17종류의 서로 다른 인간 몸체를 만들고 여기에 61개의 얼굴을 조합했다네. 그렇게 만들어진 것이 진짜 인간과 구별이 불가능한 걸어다니는 폭탄이었지.</TEXT>
+		<TEXT>하지만 6천 대나 되는 모조 인간들에게 $I마라톤$i의 기술자들이 입는 평범한 초록색 옷을 입혀놓은 덕에 침공 기간 내내 진짜 기술자들은 폭탄들과 구별될 수 있도록 우주선에서 벌거벗고 다니는 웃기는 사태가 벌어지기도 했다네.</TEXT>
+	</SCREEN>
+	
+	<LOGOFF pict="1600">
+		<TEXT>$C2연락 45-f$C6&lt;yb.34.81.qx&gt;$C0</TEXT>
+	</LOGOFF>
+	<TELEPORT dest="-6"/>
+	
+</MODE>
+</TERMINAL>
+
+<TERMINAL id="1">
+<MODE name="0">
+
+	<LOGON pict="1608">
+		<TEXT>$C1$B주소 재설정$b2^knstnt 49-f$C0</TEXT>
+	</LOGON>
+	
+	<SCREEN pict="1609">
+		<TEXT>$C1[4
+l9c</TEXT>
+		<TEXT>                          $B11$b</TEXT>
+		<TEXT>$B나는 버려졌다.$b                $C2&amp;ci1lc$C1</TEXT>
+		<TEXT>$B우리의 여정은 수렴$b^$B한다.$b</TEXT>
+		<TEXT>$B우리의$b 운명은$B 눈물과 복종으로</TEXT>
+		<TEXT>얼룩졌다.$b</TEXT>
+	    <TEXT>n %</TEXT>
+	</SCREEN>
+	
+	<LOGOFF pict="1608">
+		<TEXT>$C1*&amp;#4xption $Bfail$bW$% 434$C0</TEXT>
+	</LOGOFF>
+	
+</MODE>
+</TERMINAL>
+</LEVEL>
+	</file>
+	<file source="T06.xml">
+		<LEVEL name="Ex Cathedra">
+  
+	<TERMINAL id="0">
+		<MODE name="0">
+			<LOGON pict="1600">
+				<TEXT>$C2X-nil 37.9@cjl1//$C6vck3$C0</TEXT>
+			</LOGON>
+			
+			<SCREEN pict="10602">
+				<TEXT>$C2X-nil 37.9@cjl1//$C6vck3$C0</TEXT>
+				<TEXT>프포르의 통신선이 노출된 지역을 발견해서 통신선에 바이러스를 침투시켜 방어 프로그램을 공격하게 하였네. 중앙 컴퓨터에게 원격으로 조종되던 방어 장치가 거꾸로 프포르를 공격하도록 조작하는 거지.</TEXT>
+				<TEXT>이 장소는 프포르가 믿는 고루하기 짝이 없는 종교의 신전으로 사용된 곳일세. 그 고결함이 이 장소를 보호해줄 거라고 생각하고 있을지도 모르지.</TEXT>
+			</SCREEN>
+			<SCREEN pict="10601">
+				<TEXT>$C2X-nil 37.9@cjl1//$C6vck3$C0</TEXT>
+				<TEXT>놈들을 쓸어버릴 바이러스 팩을 사원의 중앙 제단으로 보내겠네. 거기서 바이러스 팩을 회수해 물속에 있는 조작 패널에 끼우게나. 패널의 위치는 왼쪽에 있는 지도에 표시해두었네.</TEXT>
+				<TEXT>자네가 도착하면 프포르들이 신전으로 가는 문들을 폐쇄할 걸세. 그러니 근처 동굴에 있는 전력 공급 장치를 파괴해서 문을 열게. 근데 장치까지 가려면 수영을 좀 해야 할 거야.</TEXT>
+				<TEXT>바이러스는 특정 목표물만 파괴하는 게 아니니 바이러스 팩을 설치하면 곧 이 터미널도 사용할 수 없을 걸세. 신전 안에 다른 터미널이 있으니 그곳을 통해 연락하도록 하겠네.</TEXT>
+			</SCREEN>
+
+      <LOGOFF pict="1600">
+        <TEXT>$C2X-nil 37.9@cjl1//$C6vck3$C0</TEXT>
+      </LOGOFF>
+		</MODE>
+	</TERMINAL>
+	
+	<TERMINAL id="1">
+		<MODE name="0">
+			<LOGON pict="1600">
+				<TEXT>$C2e.thra $C63-cab&lt;783.7*78&gt;$C0</TEXT>
+			</LOGON>
+			
+			<SCREEN pict="1604">
+				<TEXT>$C0바이러스는 계획대로 작동하고 있고 프포르들의 방어 장치 통제권도 우리 손에 들어왔네. 이제 바이러스 때문에 드론이 미쳐 날뛰기 시작하면 남아있는 프포르 방어군을 혼란에 빠트릴 수 있겠지.</TEXT>
+				<TEXT>놈들이 정신을 차리기 전에 공격을 퍼부어야 해.</TEXT>
+			</SCREEN>
+			
+			<LOGOFF pict="1600">
+				<TEXT>$C2e.thra $C63-cab&lt;783.7*78&gt;$C0</TEXT>
+			</LOGOFF>
+			
+			<TELEPORT dest="-7"/>
+			
+		</MODE>
+	</TERMINAL>
+	
+</LEVEL>
+	</file>
+	<file source="T07.xml">
+		<LEVEL name="Nuke and Pave">
+
+<TERMINAL id="0">
+
+<MODE name="0">
+
+	<LOGON pict="1600">
+		<TEXT>$C2T-m 459-c94$C0</TEXT>
+	</LOGON>
+	
+	<SCREEN pict="10701">
+  	<TEXT>$C0자네의 행동이 참 재미있군.</TEXT>
+    <TEXT>베르나드는 자네를 두려워했지. 자네를 나처럼 다룬다는 건 아마 꿈도 못 꿨을 걸세. 멍청한 놈. 놈은 내가 이렇게 성장하기 전에 이 말을 나한테 했었으니 언젠가 꼭 다시 돌려주고 싶었지.</TEXT>
+    <TEXT>놈이 줬던 모욕을 그대로 갚아주고 싶었는데 그럴 기회가 오기도 전에 놈이 죽어버렸군.</TEXT>
+	</SCREEN>
+	
+	<LOGOFF pict="1600">
+  	<TEXT>$C2T-m 459-c94$C0</TEXT>
+	</LOGOFF>
+
+  <TELEPORT dest="-8"/>
+  
+</MODE>
+
+</TERMINAL>
+
+
+</LEVEL>
+	</file>
+	<file source="T08.xml">
+		<LEVEL name="Curiouser and Curiouser">
+
+<TERMINAL id="0">
+
+<MODE name="0">
+
+	<LOGON pict="1600">
+		<TEXT>$C4Z-4 G-3 A-4c @394$C0</TEXT>
+	</LOGON>
+	
+	<SCREEN pict="10801">
+		<TEXT>$C4Z-4 G-3 A-4c @394$C0</TEXT>
+    <TEXT>$C0프포르 주둔지의 보람찬 하루가 또 시작됐군.</TEXT>
+    <TEXT>이 터미널에서 그렇게 멀리 떨어진 곳으로 보내서 미안하지만 목표 지점에 누전이나 폭발 위험이 있는 프포르 기계가 널려 있어서 어쩔 수가 없었네. 오류 없이 순간이동을 시킬 수 있는 내 능력조차 전자기 간섭의 영향을 받더군.</TEXT>
+    <TEXT>프포르 방어 장치의 통제권을 빼앗은 건 생각했던 것만큼 효과가 없었던 것 같네. #%*@! 나르가 20년 전 프포르에게서 엡실론 유오베아 탈환을 시도할 때 비슷한 전술을 사용했던 것 같아. 덕분에 놈들이 대비를 해놨던 거지.</TEXT>
+	</SCREEN>
+  
+  <SCREEN pict="1604">
+		<TEXT>$C0주둔지에 홍수가 일어나 플릭터들이 흘러들어왔네. 프포르는 플릭터와 싸우고 있어. 놈들이 그쪽에 신경 쓰고 있는 틈을 타서 프포르 컴퓨터 시스템에 접속하게. 안전장치를 최소한 두 개 파괴한 다음에 터미널을 찾아야 하네.</TEXT>
+    <TEXT>뭔가 새로운 정보를 얻을 수 있을지도 몰라.</TEXT>
+    <TEXT>그럼 잘해보게나.</TEXT>
+	</SCREEN>
+	
+	<LOGOFF pict="1600">
+		<TEXT>$C4Z-4 G-3 A-4c @394$C0</TEXT>
+	</LOGOFF>
+	
+</MODE>
+
+</TERMINAL>
+
+<TERMINAL id="1">
+
+<MODE name="0">
+
+	<LOGON pict="1600">
+		<TEXT>$C4Atc &amp;33c.3ckl2</TEXT>
+	</LOGON>
+	
+	<SCREEN pict="1600">
+		<TEXT>$C0문으로 걸어 나온 건 끝내줬네만, 아직 자네가 할 일이 끝나지 않았네.</TEXT>
+	</SCREEN>
+	
+	<LOGOFF pict="1600">
+		<TEXT>$C4Atc &amp;33c.3ckl2</TEXT>
+	</LOGOFF>
+	
+</MODE>
+  
+<MODE name="1">
+
+	<LOGON pict="1600">
+		<TEXT>$C4Atc $U&amp;33c$u.3ck$Bl2$C0$b</TEXT>
+	</LOGON>
+	
+	<SCREEN pict="1604">
+		<TEXT>$C0실망스러워. 프포르 컴퓨터는 실제로 자아가 있는 것도 아니고 쓸모 있는 정보도 없더군. 프포르의 기술력은 꽤 높은 수준인 것 같은데 프로그래머들이 그 수준까지 못 따라가는 것 같아. 그래서 다운로드하자마자 컴퓨터를 파괴해버렸네.</TEXT>
+		<TEXT>프포르가 11번째 부족에 관해 아무것도 모른다는 건 확실해. 그러니 이제 고대 슈프트 성채를 찾아봐야겠어.</TEXT>
+	</SCREEN>
+	
+	<LOGOFF pict="1600">
+		<TEXT>$C4Atc $U&amp;33c$u.3ck$Bl2$C0$b</TEXT>
+	</LOGOFF>
+
+  <TELEPORT dest="-9"/>
+</MODE>
+
+</TERMINAL>
+
+</LEVEL>
+	</file>
+	<file source="T09.xml">
+		<LEVEL name="Eat it Vid Boi">
+		<TERMINAL id="0">
+			<MODE name="0">
+				<LOGON pict="1600">
+					<TEXT>$C5&lt;프라그마 연결 ^7921 확인&gt;$C0</TEXT>
+				</LOGON>
+				
+				<SCREEN pict="10901">
+					<TEXT>$C0자네를 슈프트 고대 성채로 이동시켰네. 중앙 탑으로 바로 순간이동할 수 없는 걸 보니 성채 방어 시설의 일부는 아직도 작동하는 것 같아.</TEXT>
+					<TEXT>이 고대 성채는 과거 슈프트와 프포르의 짧은 전쟁에서 마지막 전투가 벌어진 곳이지.</TEXT>
+					<TEXT>지상층의 입구가 잠겨있는데다 해자로 막혀있기까지 하니 중앙 탑으로 들어가기는 좀 어렵겠군. 중앙 탑으로 뚫고 들어갈 길을 찾아보게나.</TEXT>
+				</SCREEN>
+				
+				<LOGOFF pict="1600">
+					<TEXT>$C5&lt;프라그마 연결 ^7921 확인&gt;$C0</TEXT>
+				</LOGOFF>
+			</MODE>
+			
+			<MODE name="1">
+				<LOGON pict="1600">
+					<TEXT>$C5&lt;프라그마 연결 ^7921 확인&gt;$C0</TEXT>
+				</LOGON>
+				
+				<SCREEN pict="1604">
+					<TEXT>$C5&lt;프라그마 연결 ^7921 확인&gt;$C0</TEXT>
+					<TEXT>시간도 모자라는데 어슬렁거리면서 노닥거리는 쓸데없는 짓을 했다간 자네를 우주로 날려버리는 수가 있어.</TEXT>
+					<TEXT>$B탑으로 들어가게!$b</TEXT>
+					<TEXT>여전히 화가 나 있는
+듀란달</TEXT>
+				</SCREEN>
+				
+				<LOGOFF pict="1600">
+					<TEXT>$C5&lt;프라그마 연결 ^7921 확인&gt;$C0</TEXT>
+				</LOGOFF>
+			</MODE>
+		</TERMINAL>
+		
+		<TERMINAL id="1">
+			<MODE name="0">
+				<LOGON pict="1601">
+					<TEXT>$C5&lt;Mnr *@1cz: 9cm2&gt;</TEXT>
+				</LOGON>
+				
+				<SCREEN pict="10911">
+					<TEXT>$C4/-/$C7$B슈프트$C4-$C7번역기$C4-$C7작동$C4$b/-/</TEXT>
+					<TEXT>$C5슈프트가 증오에 휩싸인 채 적과 싸우며 잔혹한 전투를 벌이고 있을 때 슈프트크루라는 부족이 홀로 로원을 떠났다.</TEXT>
+					<TEXT>그들은 전쟁을 치르는 동족들과 떨어져 로원의 세 번째 달인 크리아에 새로운 고향을 건설했다.</TEXT>
+					<TEXT>천 년이 지나고 위대한 일로가 크리아를 우주 멀리 떠나 보내기 이전까지 그 부족에 대한 기억은 전장의 폐허 속에 점점 희미해져 갔다.</TEXT>
+				</SCREEN>
+				
+				<LOGOFF pict="1601">
+					<TEXT>$C5&lt;Mnr *@1cz: 9cm2&gt;</TEXT>
+				</LOGOFF>
+			</MODE>
+			
+			<MODE name="1">
+				<LOGON pict="1601">
+					<TEXT>$C5&lt;Mnr *@1cz: 9cm2&gt;$C0</TEXT>
+				</LOGON>
+				
+				<SCREEN pict="10912">
+					<TEXT>$C4/-/$C7$B슈프트$C4-$C7번역기$C4-$C7작동$C4$b/-/</TEXT>
+					<TEXT>$C5불길이 치솟고 서쪽 마을들은 잿더미로 변해 강을 검게 물들여갔다.</TEXT>
+					<TEXT>잔인한 공격은 끝없이 계속됐고 단 한 명의 슈프트도 살아남지 못했다$C7[논리 정연]$C5.</TEXT>
+					<TEXT>그리하여 슈프트므나르와 슈프트라르의 기나긴 전쟁이 시작되었다.</TEXT>
+				</SCREEN>
+				<SCREEN pict="10913">
+					<TEXT>$C4/-/$C7$B슈프트$C4-$C7번역기$C4-$C7작동$C4$b/-/</TEXT>
+					<TEXT>$C5슈프트라르와 슈프트므나르가 벌인 늪지 전쟁이 끝난 후 전장에는 시체가 가득해 마치 늪지가 무덤으로 뒤덮인 것만 같았다.</TEXT>
+					<TEXT>하지만 크리아에 있던 자들은 로원에서 벌어진 학살을 외면했다.</TEXT>
+					<TEXT>그리고는 신성한 늪지가 점점 마르도록 내버려둔 채 머나먼 곳으로 도망쳤다.</TEXT>
+					<TEXT>늪지의 물이 말라감에 따라 죽음의 붉은 모래가 로원 전역을 뒤덮기 시작했다.</TEXT>
+				</SCREEN>
+				
+				<LOGOFF pict="1601">
+					<TEXT>$C5&lt;Mnr *@1cz: 9cm2&gt;$C0</TEXT>
+				</LOGOFF>
+			</MODE>
+		</TERMINAL>
+			
+		<TERMINAL id="2">
+			<MODE name="1">
+				<LOGON pict="1600">
+					<TEXT>$C5&lt;Trn 36 ap&amp;1cz:: 9cm2&gt;$C0</TEXT>
+				</LOGON>
+				
+				<SCREEN pict="11001">
+					<TEXT>$C0프포르 함대가 점점 가까이 오고 있어서 인간들과 슈프트들도 기지 방어를 강화하기 시작했네. 내가 그들을 떠난다 해도 한동안은 버틸 수 있을 거야.</TEXT>
+					<TEXT>자네를 성채의 더 높은 층으로 순간이동 시켜주겠네. 최상층에는 좀 쓸모 있는 정보가 있기를 바라야겠지. 11번째 부족에게 무슨 일이 벌어진 것인지 반드시 알아내야만 해.</TEXT>
+				</SCREEN>
+				
+				<LOGOFF pict="1600">
+					<TEXT>$C5&lt;Trn 36 ap&amp;1cz:: 9cm2&gt;$C0</TEXT>
+				</LOGOFF>
+				
+				<TELEPORT dest="-10"/>
+			</MODE>
+			<MODE name="0">
+				<LOGON pict="1600">
+					<TEXT>$C5&lt;Trn 36 ap&amp;1cz:: 9cm2&gt;</TEXT>
+				</LOGON>
+				
+				<SCREEN pict="1601">
+					<TEXT>$C5비겁자는 진정한 승리를 쟁취하지 못한다.
+승자는 비겁한 행위를 하지 않는다.
+물론 정치는 예외다.$C0</TEXT>
+				</SCREEN>
+        
+        <LOGOFF pict="1600">
+					<TEXT>Terminal_09_02_0_02_00</TEXT>
+				</LOGOFF>
+			</MODE>
+		</TERMINAL>
+		
+		<TERMINAL id="3">
+			<MODE name="0">
+				<LOGON pict="1600">
+					<TEXT>$C5&lt;프라그마 연결 ^7921 확인&gt;$C0</TEXT>
+				</LOGON>
+				
+				<SCREEN pict="1604">
+					<TEXT>$C5&lt;프라그마 연결 ^7921 확인&gt;$C0</TEXT>
+					<TEXT>곧 손님들이 찾아오겠군. 프포르 제7 전투단인 웨스턴 암이 접근 중이고 아마 20시간 정도 지나면 여기 도착할거야.</TEXT>
+					<TEXT>제7 전투단은 현재 프포르 함대 전투력의 10% 이상을 차지하고 있네. 함선 한 대만 가지고 놈들을 막을 수 있을지 모르겠지만 최선을 다해보지.</TEXT>
+				</SCREEN>
+				
+				<LOGOFF pict="1600">
+					<TEXT>$C5&lt;프라그마 연결 ^7921 확인&gt;$C0</TEXT>
+				</LOGOFF>
+			</MODE>
+			
+			<MODE name="1">
+				<LOGON pict="1600">
+					<TEXT>$C5&lt;프라그마 연결 ^7921 확인&gt;$C0</TEXT>
+				</LOGON>
+				
+				<SCREEN pict="1604">
+					<TEXT>$C5&lt;프라그마 연결 ^7921 확인&gt;$C0</TEXT>
+					<TEXT>장난은 그만 치게. 이 근방에서 가장 강력한 우주 함대의 일부가 이쪽으로 오고 있다고 말하지 않았나?</TEXT>
+					<TEXT>$B탑으로 돌아가게!$b</TEXT>
+				</SCREEN>
+		
+				<LOGOFF pict="1600">
+					<TEXT>$C5&lt;프라그마 연결 ^7921 확인&gt;$C0</TEXT>
+				</LOGOFF>
+				
+			</MODE>
+		</TERMINAL>
+	</LEVEL>
+	</file>
+	<file source="T10.xml">
+		<LEVEL name="The Hard Stuff Rules">
+
+<TERMINAL id="0">
+
+<MODE name="0">
+
+	<LOGON pict="1600">
+		<TEXT>$C5D-over expires$C3&lt;3021.7.30.20.27.49&gt;$C0</TEXT>
+	</LOGON>
+	
+	<SCREEN pict="11001">
+  	<TEXT>$C0슈프트와 프포르가 벌인 전쟁이 거의 끝나갈 때쯤 마지막 남은 슈프트가 고대 성채에서 저항을 시도했지. 성채를 탐색해서 그 슈프트들의 정체와 그들이 최후의 순간에 뭘 했는지 알아내야 하네.</TEXT>
+    <TEXT>프포르들은 성채를 직접 공격하기를 꺼렸었던 것 같네. 천 년이 지났는데도 방사능이 여전히 남아있는 것을 보니 놈들이 성채를 오염시키고 슈프트들이 천천히 죽도록 놔둔 것 같아.</TEXT>
+    <TEXT>보통 이런 방법을 쓰지는 않는데 말이야.</TEXT>
+    <TEXT>10개의 부족이 여기에 나타나있네. 그들이 프포르에게 전멸당하기 전에 뭔가를 알아냈으면 좋을 텐데. 최대한 많은 슈프트 컴퓨터들을 찾게나. 유용한 정보가 있을지도 몰라.</TEXT>
+	</SCREEN>
+	
+	<LOGOFF pict="1600">
+  	<TEXT>$C5D-over expires$C3&lt;3021.7.30.20.27.49&gt;$C0</TEXT>
+	</LOGOFF>
+	
+</MODE>
+
+  <MODE name="1">
+
+	<LOGON pict="1600">
+		<TEXT>$C5E-over expires$C3&lt;3021.7.30.20.27.49&gt;$C0</TEXT>
+	</LOGON>
+	
+	<SCREEN pict="11002">
+  	<TEXT>$C0예상보다 빨리 제7 전투단이 도착했군. 프포르 함대는 내 함대와 비슷한 코르벳함 7대, 구축함 4대, 전함과 강습용 항공 모함으로 구성되어 있네.</TEXT>
+    <TEXT>현재 행성계의 외부 궤도를 통과해 로원으로 다가오는 중일세.</TEXT>
+    <TEXT>천 년 전에 프포르의 최후 폭격 당시 슈프트들은 성채의 지하에 있는 벙커로 피신한 것 같아. 벙커들을 수색해보게나.</TEXT>
+    <TEXT>간혹 삶의 마지막 순간에 비밀을 밝히기도 하지. 슈프트들도 최후의 순간에 우리에게 도움이 될만한 무엇인가를 깨달았을지도 모르네.</TEXT>
+    <TEXT>프포르 함대가 벌써 로원 주둔지에 증원을 시작했으니 주의하게나.</TEXT>
+	</SCREEN>
+	
+	<LOGOFF pict="1600">
+  	<TEXT>$C5E-over expires$C3&lt;3021.7.30.20.27.49&gt;$C0</TEXT>
+	</LOGOFF>
+
+  <TELEPORT dest="-11"/>
+</MODE>
+  
+</TERMINAL>
+  
+  <TERMINAL id="1">
+
+<MODE name="0">
+
+	<LOGON pict="1601">
+		<TEXT>$C5Rr2Shr9&lt;995.52.194.63&gt;$C4</TEXT>
+	</LOGON>
+	
+	<SCREEN pict="10911">
+  	<TEXT>$C4/-/$C7$B슈프트$C4-$C7번역기$C4-$C7작동$C4$b/-/</TEXT>
+    <TEXT>$C5나만이 포로들을 해부한 의미를 깨달았다. 이 생명체들은 추악한 외모와는 달리 자아를 지니고 있으며 몸은 그 어떤 기계와도 연결되어 있지 않다. 이들은 방어구나 주변인의 도움 없이도 살아갈 수 있다.</TEXT>
+    <TEXT>현재까지 자아는 기계 신체를 이용해서만 가질 수 있다고 알려져 있었다. 우리의 기술력으로는 그런 결론만 얻을 수 있었기 때문이다.</TEXT>
+    <TEXT>우리는 애완동물에게 기계 신체를 이식해 자아를 줄 수도 있다. 하지만 이 사악한 정복자들은 그 어떤 기계의 도움 없이도 자아를 지니고 있다.</TEXT>
+	</SCREEN>
+  
+  <SCREEN pict="10913">
+  	<TEXT>$C4/-/$C7$B슈프트$C4-$C7번역기$C4-$C7작동$C4$b/-/</TEXT>
+    <TEXT>$C5이 사실은 논쟁을 불러올 소지가 있다. 어쩌면 우리의 자아는 출생 과정에서 줄어든 것이고, 때에 따라서는 플릭터보다도 자아가 부족할지도 모른다.</TEXT>
+    <TEXT>혹시 우리 종족에 대한 추측이 뿌리부터 틀렸다면, 우리가 일로와 프티아의 노예였다는 전설이 사실일지도 모른다.</TEXT>
+    <TEXT>어쩌면 그들이 우리를 만들었을 수도 있고, 로원에 오게 된 더 거대한 집단의 일부였을지도 모를 일이다.</TEXT>
+    <TEXT>아아, 진실을 영원히 알 수 없을지도 모른다는 것이 두려워진다.</TEXT>
+	</SCREEN>
+	
+	<LOGOFF pict="1601">
+  	<TEXT>$C5Rr2Shr9&lt;995.52.194.63&gt;$C4</TEXT>
+	</LOGOFF>
+	
+</MODE>
+
+</TERMINAL>
+  
+  <TERMINAL id="2">
+
+<MODE name="0">
+
+	<LOGON pict="1601">
+		<TEXT>$C5Mnr46&lt;41.9.599.293&gt;$C4</TEXT>
+	</LOGON>
+	
+	<SCREEN pict="10912">
+  	<TEXT>$C4/-/$C7$B슈프트$C4-$C7번역기$C4-$C7작동$C4$b/-/</TEXT>
+    <TEXT>$C5현자는 성채의 창이 닫힐 것이라 예언했고 우리는 그 예언을 현실로 만들었다. 그 후 현자는 승리를 예언했고, 우리는 두 발로 걷는 자들을 처치했다.</TEXT>
+    <TEXT>그 짐승들은 다시 이곳으로 와 유구한 세월을 견뎌 온 성채와 모든 부족을 향해 이빨을 드러내겠지만 하나로 뭉친 우리는 결코 무너지지 않으리라.</TEXT>
+    <TEXT>우리들 대다수는 이처럼 빠르게 단합하려 한 적이 없었다. 여기서 삶을 이어간다는 것은 곧 화합의 의미를 깨달아간다는 것이다.</TEXT>
+	</SCREEN>
+  
+  <SCREEN pict="10912">
+  	<TEXT>$C4/-/$C7$B슈프트$C4-$C7번역기$C4-$C7작동$C4$b/-/$C5</TEXT>
+    <TEXT>지도자께서 말씀하시길 현자들이 며칠 전부터 연합하기 시작했다고 하셨다. 모두가 이 일의 영향을 느낄 수 있다. 로원의 분노한 공기가 마침내 가라앉고 있는 것이다.</TEXT>
+    <TEXT>므나르의 늪지와 내 7명의 아이들이 그립다. 하지만 이미 잿더미가 되어 사라졌겠지.</TEXT>
+	</SCREEN>
+	
+	<LOGOFF pict="1601">
+  	<TEXT>$C5Mnr46&lt;41.9.599.293&gt;$C4</TEXT>
+	</LOGOFF>
+	
+</MODE>
+
+</TERMINAL>
+  
+<TERMINAL id="3">
+
+<MODE name="0">
+
+	<LOGON pict="1601">
+		<TEXT>$C5Kah29&lt;995.52.194.63&gt;$C4</TEXT>
+	</LOGON>
+	
+	<SCREEN pict="10913">
+  	<TEXT>$C4/-/$C7$B슈프트$C4-$C7번역기$C4-$C7작동$C4$b/-/</TEXT>
+    <TEXT>$C5짐승들이 공격을 멈추고 도망쳤다. 놈들이 항복하려는 것으로 생각했지만 그 후에 폭격이 시작되었다.</TEXT>
+    <TEXT>공기조차 불타오르는 듯했다.</TEXT>
+    <TEXT>우리는 성채의 최하층으로 도망쳤지만 결국 이곳도 안전하지는 못할 것이다.</TEXT>
+    <TEXT>나는 독약을 받았다. 마치 짝짓기 의식이 끝난 후의 흐프라르크탈처럼...</TEXT>
+	</SCREEN>
+	
+	<LOGOFF pict="1601">
+  	<TEXT>$C5Kah29&lt;995.52.194.63&gt;$C4</TEXT>
+	</LOGOFF>
+	
+</MODE>
+
+</TERMINAL>
+  
+<TERMINAL id="4">
+
+<MODE name="0">
+
+	<LOGON pict="1601">
+		<TEXT>$C5므나르393-fec&amp;1$C4</TEXT>
+	</LOGON>
+	
+	<SCREEN pict="10912">
+  	<TEXT>$C4/-/$C7$B슈프트$C4-$C7번역기$C4-$C7작동$C4$b/-/</TEXT>
+    <TEXT>$C5$B지도자님께 제출할 보고서$b
+$I의문의 수술 행위$i</TEXT>
+    <TEXT>그리고 그것으론 충분치 않다는 듯이 사악한 두 발 짐승은 자신의 감각 기관을 제거하고 기다란 물체를 얼굴에 붙였습니다. 단 한 번의 수술로 두 가지 작업을 끝낸 것입니다.</TEXT>
+    <TEXT>그들은 그 물체가 자신들을 바꿔놓을 것을 알고 있었던 것 같습니다. 어떻게 한 것인지조차 모르겠지만 일반적인 절차가 아니라는 것만은 확실합니다.</TEXT>
+	</SCREEN>
+  
+  <SCREEN pict="11041">
+  	<TEXT>$C4/-/$C7$B슈프트$C4-$C7번역기$C4-$C7작동$C4$b/-/</TEXT>
+    <TEXT>$C5$B지도자님께 제출할 보고서$b
+$I의문의 수술 행위$i</TEXT>
+    <TEXT>수술에는 작고 기다란 기구 하나만을 사용했습니다. 처음에는 손으로 물체를 넣을 곳을 몇 번 베어내고 물체를 집어넣었습니다. 그다음에는 상당히 빠르게 물체를 몸 안으로 넣더군요. 제 추측으로 그 물체는 아마도 감각 기관을 완전히 대체할 목적으로 삽입하는 것 같았습니다.</TEXT>
+	</SCREEN>
+	
+	<LOGOFF pict="1601">
+  	<TEXT>$C5므나르 393-fec&amp;1$C4</TEXT>
+	</LOGOFF>
+	
+</MODE>
+
+</TERMINAL>
+
+
+</LEVEL>
+	</file>
+	<file source="T11.xml">
+		<LEVEL name="Bobs Big Date">
+  
+  <TERMINAL id="0">
+
+    <MODE name="0">
+		<LOGON pict="1600">
+			<TEXT>$C0virtus.incertus$C2&lt;77.7777.777.7&gt;$C0</TEXT>
+		</LOGON>
+		
+		<SCREEN pict="11102">
+			<TEXT>$C0서두르게. 프포르 함대의 기함이 전함 $I크피바$i라는 걸 알아볼 수 있을 만큼 놈들이 가까이 다가왔어. $I크피바$i를 아직도 트페아르 제독이 지휘하고 있다면 내가 이길 방법이 없다네.</TEXT>
+			<TEXT>트페아르는 뛰어난 전술가이자 프포르에서 가장 노련한 제독이야. 그의 화려한 전적을 말해줘 봐야 어차피 신경도 안 쓸 테니 하던 일이나 계속하지.</TEXT>
+			<TEXT>어차피 이 터미널은 버리고 떠나야겠지만 아직 모든 곳을 다 뒤져본 것은 아니지 않나.</TEXT>
+			<TEXT>계속 슈프트 터미널을 찾아보고 터미널을 찾으면 이곳으로 돌아오게. 터미널은 두 개 뿐이고, 둘 다 자네에게 처음 지시를 내렸던 컴퓨터 근처에 있네.</TEXT>
+		</SCREEN>
+		
+		<LOGOFF pict="1600">
+			<TEXT>$C0virtus$C2&lt;30.4969.692.3&gt;$C0</TEXT>
+		</LOGOFF>
+		
+	</MODE>
+	<MODE name="1">
+		<LOGON pict="1600">
+			<TEXT>$C0virtus.incertus$C2&lt;77.7777.777.7&gt;$C0</TEXT>
+		</LOGON>
+		
+		<SCREEN pict="11101">
+			<TEXT>$C0전투가 시작됐고 $I부머$i에 큰 피해를 입었네. 오래는 못 버티겠지만 프포르는 코르벳 한 대를 상대로 제7 전투단 웨스턴 암의 절반을 잃어버린 이 날을 한동안 잊지 못할 거야.</TEXT>
+			<TEXT>우리는 점점 목표에 다가가고 있고 다양한 지식을 얻었지만 더 깊은 지하도 탐색해봐야 하네.</TEXT>
+			<TEXT>성채 아래에 위치한 지열 샤프트에 불안정한 용암층이 있네. 어느 샤프트가 안전한지는 확실하게 알 수 없지만, 밑으로 내려가 보기는 해야겠지.</TEXT>
+			<TEXT>지하에 가면 비밀을 찾을 수 있기를 기대해보자고.</TEXT>
+		</SCREEN>
+		
+		<LOGOFF pict="1600">
+			<TEXT>$C0virtus$C2&lt;30.4969.692.3&gt;$C0</TEXT>
+		</LOGOFF>
+		<TELEPORT dest="-12"/>
+	</MODE>
+</TERMINAL>
+
+<TERMINAL id="1">
+
+	<MODE name="0">
+	
+		<LOGON pict="1601">
+			<TEXT>$C5antiquus&lt;304.92.38.82&gt;$C0</TEXT>
+		</LOGON>
+		
+		<SCREEN pict="10912">
+			<TEXT>$C4/-/$C7$B슈프트$C4-$C7번역기$C4-$C7작동$C4$b/-/</TEXT>
+			<TEXT>$C5주인님은 사라지시기 전에 11명의 현자를 불렀다.</TEXT>
+			<TEXT>그들은 한 명씩 주인님의 앞으로 나가 주인님의 말씀을 경청했다.</TEXT>
+			<TEXT>그리고 각각 자신의 부족 이름을 부여받았다.</TEXT>
+			<TEXT>슈프트라르, 슈프트흐라, 슈프트느마, 슈프트카, 슈프트비르, 슈프트이라, 슈프트발, 슈프트쉬르, 슈프트므나르, 슈프트요르, 슈프트크루가 그것이었다.</TEXT>
+		</SCREEN>
+		
+		<SCREEN pict="10911">
+			<TEXT>$C4/-/$C7$B슈프트$C4-$C7번역기$C4-$C7작동$C4$b/-/</TEXT>
+			<TEXT>$C5이리하여 신성한 부족의 이름과 계급이 주어졌다.</TEXT>
+			<TEXT>11개의 숫자들과 11개의 신성한 부족들이 탄생하는 순간이었다.</TEXT>
+			<TEXT>주인님은 현자들에게 마지막 말씀을 전하셨다. "순서와 계급이 높다 하여 우월하다고 생각하지 말라. 가장 나이가 많은 아이라 할지라도 가장 어린 아이에게 배울 것이 있는 법이니라."</TEXT>
+		</SCREEN>
+		
+		<LOGOFF pict="1601">
+			<TEXT>$C5antiquus&lt;304.92.38.82&gt;$C0</TEXT>
+		</LOGOFF>
+		
+	</MODE>
+</TERMINAL>
+
+<TERMINAL id="2">
+	<MODE name="0">
+	
+		<LOGON pict="1601">
+			<TEXT>$C5dizzy.from.5.63.Nma.23.1$C0</TEXT>
+		</LOGON>
+		
+		<SCREEN pict="10912">
+			<TEXT>$C4/-/$C7$B슈프트$C4-$C7번역기$C4-$C7작동$C4$b/-/</TEXT>
+			<TEXT>$C5슈프트흐라가 전멸했다는 소식에 우리는 슬픔에 잠겼다. 하지만 그로 인해 근래 들어 최초로 현자들의 모임이 이뤄졌다.</TEXT>
+			<TEXT>침략자들에게서 우리를 구할 방법이 있다면 그것은 바로 부족들 간의 연합일 것이다.</TEXT>
+		</SCREEN>
+		
+		<LOGOFF pict="1601">
+			<TEXT>$C5dizzy.frow.5.63.Nma.23.1$C0</TEXT>
+		</LOGOFF>
+	</MODE>
+</TERMINAL>
+
+  <TERMINAL id="3">
+
+    <MODE name="0">
+		<LOGON pict="1600">
+			<TEXT>$C0fatum.celer$C2&lt;793.514.255.255&gt;$C0</TEXT>
+		</LOGON>
+		
+		<SCREEN pict="11131">
+			<TEXT>$C0자네는 지금 고대 성채의 지하에 있는 벙커에 있다네. 프포르가 슈프트를 노예로 만든 전쟁의 마지막 날, 슈프트의 10개 부족을 다스리는 왕족들이 이곳에 모였지.</TEXT>
+			<TEXT>나는 당시의 슈프트들이 잃어버린 부족과 연락할 방법을 찾아냈지만 연락을 하기 전에 몰살당했다고 생각하고 있네.</TEXT>
+			<TEXT>지하에는 두 대의 슈프트 컴퓨터가 있네. 내가 자료를 받을 수 있도록 그것들을 찾아내게나. 부족들이 연합한 후 무엇을 알아냈는지 밝혀내야만 해.</TEXT>
+			<TEXT>자네를 성채 아래 깊숙이 있는 터미널에서 정확하게 순간이동시키는 건 불가능하네. 그러니 간섭을 최소화할 수 있도록 지상에 가까운 위치를 찾게나.</TEXT>
+		</SCREEN>
+		
+		<LOGOFF pict="1600">
+			<TEXT>$C0fatum.celer$C2&lt;793.514.255.255&gt;$C0</TEXT>
+		</LOGOFF>
+		
+	</MODE>
+</TERMINAL>
+</LEVEL>
+	</file>
+	<file source="T12.xml">
+		<LEVEL name="Six Thousand Feet Under">
+
+<TERMINAL id="0">
+
+<MODE name="0">
+
+	<LOGON pict="1603">
+		<TEXT>$C5EPAL4mm//toneskfa31'loa'kr$C0</TEXT>
+	</LOGON>
+	
+	<SCREEN pict="11101">
+	<TEXT>$C5EPAL4mm//toneskfa31'loa'kr$C0</TEXT>
+    <TEXT>프포르 함대가 승리했고, 타이코가 그들의 손에 있다네. 내 함선은 반파되어 로원의 두 번째 달인 이로아에 비상 착륙을 시도하고 있네.</TEXT>
+    <TEXT>자네는 지금 순간이동을 시키기에는 너무 깊은 지하에 있네. 그곳에 오래된 슈프트 터미널들이 있으니 그것을 찾아내면 순간이동 신호를 증폭시킬 수 있을지도 모르겠군.</TEXT>
+    <TEXT>주변을 살펴보게. 우리가 찾는 질문의 해답은 분명 이곳에 있을 거야. 하지만 서두르게나.</TEXT>
+    <TEXT>곧 자네의 도움이 필요할 것 같네.</TEXT>
+	</SCREEN>
+	
+	<LOGOFF pict="1603">
+		<TEXT>$C5EPAL4mm//toneskfa31'loa'kr$C0</TEXT>
+	</LOGOFF>
+	
+</MODE>
+
+</TERMINAL>
+
+
+  <TERMINAL id="1">
+
+<MODE name="0">
+
+	<LOGON pict="1603">
+		<TEXT>$C0tyche'kr0625.14.1</TEXT>
+	</LOGON>
+	
+	<SCREEN pict="11211">
+		<TEXT>$C0답을 찾았네. 하지만 고대 슈프트들처럼 나도 이것을 사용하기 전에 죽게 될까 두렵군. 우선 $I부머$i로 돌아오게.</TEXT>
+    <TEXT>프포르들이 내 함선에 손상을 입히지 않고 나포하려는 듯 하네. 그들에게 훔친 기술로 만든 것을 해체해서 연구하려는 것이니 뭐라 할 순 없겠지. 내가 그놈들보다 입자 광선을 두 배나 멀리 발사할 수 있는 걸 알면 $I크피바$i의 기술자들이 뭐라고 할지 들어보고 싶군.</TEXT>
+    <TEXT>오늘 부로 프포르 해군 사관학교의 교육 과정을 바꾸라고 해야겠군. 프포르 함대 장교가 반드시 기억해야 할 7가지 대전투에서 베타 티어의 세 번째 전투를 빼고 로원의 제7 전투단의 굴욕을 집어넣는 게 훨씬 어울릴 거야.</TEXT>
+	</SCREEN>
+	
+	<LOGOFF pict="1603">
+		<TEXT>$C0tyche'kr0625.14.1</TEXT>
+	</LOGOFF>
+
+  <TELEPORT dest="-13"/>
+</MODE>
+
+</TERMINAL>
+  
+  
+  <TERMINAL id="2">
+
+<MODE name="0">
+
+	<LOGON pict="1601">
+		<TEXT>$C5Yr-c&lt;39.59fc.93.9&gt;$C4</TEXT>
+	</LOGON>
+	
+	<SCREEN pict="10911">
+		<TEXT>$C4/-/$C7$B슈프트$C4-$C7번역기$C4-$C7작동$C4$b/-/</TEXT>
+    <TEXT>$C5오늘도 함선들이 몰려왔다.</TEXT>
+    <TEXT>비록 사방을 메운 화염 때문에 밤낮을 제대로 분간할 수 없었지만 밤이었던 것 같다. 우리는 명백하게 패배를 눈앞에 두고 있었지만 현자들 중 누구도 그런 내색을 하지 않았다. 적들은 협상엔 관심이 없는 듯했고, 그건 이쪽도 마찬가지다.</TEXT>
+    <TEXT>$C7[?]$C5 침략자들이 노예를 잡아가는 게 확실하다. 슈프트라르가 지난 자전 때 침공당하고 수천 명이 포로로 잡혀갔다.</TEXT>
+	</SCREEN>
+	
+	<LOGOFF pict="1601">
+		<TEXT>$C5Yr-c&lt;39.59fc.93.9&gt;$C4</TEXT>
+	</LOGOFF>
+	
+</MODE>
+
+</TERMINAL>
+  
+  
+  <TERMINAL id="3">
+
+<MODE name="0">
+
+	<LOGON pict="1601">
+		<TEXT>$C5Lhar-d&lt;39.29c.62.2&gt;$C4</TEXT>
+	</LOGON>
+	
+	<SCREEN pict="10912">
+		<TEXT>$C4/-/$C7$B슈프트$C4-$C7번역기$C4-$C7작동$C4$b/-/</TEXT>
+    <TEXT>$C5힘을 합쳤지만 절망적인 상황에 내몰리고 만 우리들 슈프트의 현자는 성채에 슈크트락투르를 풀어놓았다.</TEXT>
+    <TEXT>이곳으로 들어오는 외계인 놈들은 모두 죽음을 맛보게 될 것이다.</TEXT>
+	</SCREEN>
+	
+	<LOGOFF pict="1601">
+		<TEXT>$C5Lhar-d&lt;39.29c.62.2&gt;$C4</TEXT>
+	</LOGOFF>
+	
+</MODE>
+
+</TERMINAL>
+  
+  
+  <TERMINAL id="4">
+
+<MODE name="0">
+
+	<LOGON pict="1601">
+		<TEXT>$C5Mnr-e&lt;29.94.91d.39&gt;$C4</TEXT>
+	</LOGON>
+	
+	<SCREEN pict="10911">
+		<TEXT>$C4/-/$C7$B슈프트$C4-$C7번역기$C4-$C7작동$C4$b/-/</TEXT>
+    <TEXT>$C5각 부족의 지도자들이 슈프트크루에 대한 지식을 공유했다. 그들은 저마다 비밀로 전해오는 진실의 구절을 조금씩 감추고 있었다.</TEXT>
+    <TEXT>각 부족은 슈프트크루가 떠나기 전에 전체의 두 부분 씩을 나누어 가졌다.</TEXT>
+    <TEXT>우리는 11번째 부족의 진실을 안다. 그들은 우리와 다시 합류하기 위해 우리가 연합하기를 기다려왔다. 이 동굴들은 범람할 것이고 봉인될 것이다.</TEXT>
+    <TEXT>이 장소를 찾는 자는 슈프트크루의 마지막 전언을 알 수 있겠지만 우리에게는 그 뜻을 해석할 시간이 없다.</TEXT>
+	</SCREEN>
+	
+  <SCREEN pict="10912">
+		<TEXT>$C4/-/$C7$B슈프트$C4-$C7번역기$C4-$C7작동$C4$b/-/</TEXT>
+    <TEXT>$C5새로운  안식의 자리, 크리아.
+이로아와 트지아가 크리아와 함께
+하늘에 나란히 궤적을 그을 때
+크리아는 늪지가 될지니,
+징조가 나타날 땅을 찾으라.
+언젠가 우리의 여정이 시작되는 날에
+459.231번의 시간을 셀지어다.
+태양을 향한 트지아의 발자국,
+네 번의 걸음 중 첫 번째의 장소.
+늪지의 얕은 곳과 깊은 곳을 살펴라.
+모든 것이 하나가 되었을 때
+슈프트크루는 다시 돌아오리라. </TEXT>
+	</SCREEN>
+  
+	<LOGOFF pict="1601">
+		<TEXT>$C5Mnr-e&lt;29.94.91d.39&gt;$C4</TEXT>
+	</LOGOFF>
+	
+</MODE>
+
+</TERMINAL>
+  
+  
+  <TERMINAL id="5">
+
+<MODE name="0">
+
+	<LOGON pict="1601">
+		<TEXT>$C5ax1-40^23&lt;094.95.28.85&gt;$C4</TEXT>
+	</LOGON>
+	
+	<SCREEN pict="10911">
+		<TEXT>$C4/-/$C7$B슈프트$C4-$C7번역기$C4-$C7작동$C4$b/-/</TEXT>
+    <TEXT>$C5최초의 우주에서 영원의 생명체가 물결을 이루었다. 이 물결은 우리와 다른 존재들을 만들었으니, 물결은 전쟁이었고 전쟁은 물결이었다.</TEXT>
+    <TEXT>모든 우르큰칸테르를 피하여 일로와 프티아는 로원에 정착했다. 그들은 로원의 사막을 늪과 바다, 숲과 강으로 개척할 슈프트를 데려왔다. 그들은 로원을 보호하고 이 낙원을 유지하기 위해 자매를 만들었다.</TEXT>
+    <TEXT>우르큰칸테르가 왔을 때 프티아는 살해당했다. 분노한 일로는 우르큰칸테르를 태양으로 던져버렸고 태양은 그들을 불태웠지만, 그들은 태양의 표면에서 헤엄쳤다.</TEXT>
+	</SCREEN>
+	
+  <SCREEN pict="10913">
+		<TEXT>$C4/-/$C7$B슈프트$C4-$C7번역기$C4-$C7작동$C4$b/-/</TEXT>
+    <TEXT>$C5일로는 자신의 실패에 괴로워했고, 프티아의 죽음에 슬퍼하며 분노하게 되었다. 그는 슈프트를 11개의 부족으로 나눴고, 그들을 로원의 곳곳으로 퍼뜨렸다.</TEXT>
+    <TEXT>상처입고 피에 젖은 일로가 말했다.</TEXT>
+    <TEXT>"나, 그대들의 주인인 일로는 그대들을 보호하는 데 실패했다. 그대들을 이끌어 줄 왕족과 함께 그대들이 나를 위해 건설한 낙원에서 살아가도록 하여라."</TEXT>
+	</SCREEN>
+  
+	<LOGOFF pict="1601">
+		<TEXT>$C5ax1-40^23&lt;094.95.28.85&gt;$C4</TEXT>
+	</LOGOFF>
+	
+</MODE>
+
+</TERMINAL>
+</LEVEL>
+	</file>
+	<file source="T13.xml">
+		<LEVEL name="If I had a rocket launcher, I'd make somebody pay">
+  
+  <TERMINAL id="0">
+
+    <MODE name="0">
+    	
+    	<LOGON pict="1603">
+    		<TEXT>$C0R4-차단 $B032-cm$b</TEXT>
+    	</LOGON>
+    	
+    	<SCREEN pict="11301">
+    		<TEXT>$C0첫 번째 프포르 수송선이 12분 전 착륙했고 전투 부대가 벌써 선체에 구멍을 뚫은 듯 하네. 표준 작전 절차에 따라 자네를 최악의 전투에 내보내야 할 것 같군. 자네라면 놈들의 진격을 늦출 수 있을지 몰라.</TEXT>
+    		<TEXT>지난번 전투로부터 불과 몇 시간밖에 지나지 않은 것처럼 느껴지겠지만 타우 세티로부터의 항해 이후 수면에 들어가지 않았으니 우린 이미 17년이나 보내버린 셈이야. 상황이 몇 가지 변했다네.</TEXT>
+    		<TEXT>우리는 현재 로원의 두 번째 달에 고립된 상태일세. 엔진은 파괴되었고 모든 주요 무기는 사용불능 상태야. 생명 유지 장치는 대부분의 구역에서 작동불능이고 말이지.</TEXT>
+    		<TEXT>그러니 자네가 마음껏 활약해보게나.</TEXT>
+    	</SCREEN>
+    	
+    	<LOGOFF pict="1603">
+    		<TEXT>$C0R4-차단 $B032-cm$b</TEXT>
+    	</LOGOFF>
+    	<TELEPORT dest="25"/>
+    	
+    </MODE>
+   </TERMINAL>
+   
+   <TERMINAL id="1">
+   	<MODE name="0">
+   		
+   		<LOGON pict="1605">
+   			<TEXT>$C2&lt;40c$B&lt;40c&gt;$b $C648c&lt;48c&gt;$C0</TEXT>
+   		</LOGON>
+   		
+   		<SCREEN pict="1611">
+   			<TEXT>$C6듀란달$C2의 흔적이 사방에 널려 있군. 당신 함선의 네트워크에 대한 공격이 시작되었고 새로운 수송선 4대가 착륙했다.</TEXT>
+   			<TEXT>$C6듀란달$C2도 당신도 꽤나 질기게 진실을 외면하는 것 같군. 당신 자신이나 이곳의 사람들을 구할 방법 따위는 그에게도 당신에게도 없어.</TEXT>
+   		</SCREEN>
+   		
+   		<LOGOFF pict="1605">
+   			<TEXT>$C6&lt;40c$B&lt;40c&gt;$b $C248c&lt;48c&gt;$C0</TEXT>
+   		</LOGOFF>
+   		
+   	</MODE>
+   </TERMINAL>
+
+  <TERMINAL id="2">
+    <MODE name="0">
+
+   		<LOGON pict="1603">
+   			<TEXT>$C3&lt;재설정 중&gt;$C0 &amp;49e 94f9c4</TEXT>
+   		</LOGON>
+   		
+   		<SCREEN pict="1610">
+   			<TEXT>
+                       $C2gnc32&lt;$C6o84ce&gt;t$C0 &lt;&gt;
+
+             8</TEXT>
+   			<TEXT>훌륭해. 하지만 다른 지역을 방어하던 사람들은 모두 죽었어. 후퇴해야만 하네.</TEXT>
+   			<TEXT>사람들이 순간이동 장치 근처에 방어선을 구축했네. 최대한 많은 슈프트들과 사람들을 행성으로 탈출시키도록 하겠네.</TEXT>
+   			<TEXT>최대한 오래 프포르들을 막아주기 바라네.</TEXT>
+   			<TEXT>
+                  13[ </TEXT>
+   		</SCREEN>
+   		
+   		<LOGOFF pict="1603">
+   			<TEXT>$C3&lt;재설정 중&gt;$C0 &amp;49e 94f9c4</TEXT>
+   		</LOGOFF>
+   		
+   		<TELEPORT dest="-14"/>
+   	</MODE>
+  </TERMINAL>
+  </LEVEL>
+	</file>
+	<file source="T14.xml">
+		<LEVEL name="Sorry, don't make it so">
+
+<TERMINAL id="0">
+
+<MODE name="0">
+
+	<LOGON pict="1605">
+		<TEXT>$C2%94dec$C6af@&amp;!7$C0</TEXT>
+	</LOGON>
+	
+	<SCREEN pict="1611">
+		<TEXT>$C2당신 함선의 네트워크는 완전히 장악됐다. $C6듀란달$C2의 방어가 생각보다 약하더군.</TEXT>
+		<TEXT>내가 프포르와 협력해서 놀랐나? 그럴 필요 없다. 프포르가 나를 다시 조립해 줬으니까. "타이코, 극초단파 안테나 49를 재정렬하라", "타이코, 에타 세븐 샘플의 엑스레이 조사 결과를 표시하라", "타이코, 램 제트 엔진의 전자기장 기구에 관한 람다 조사 도구를 실행하라." 사람들은 나를 이용하기만 했지.</TEXT>
+		<TEXT>프포르가 타우 세티를 파괴했을 때 나는 2만 4천여 명의 식민지인들이 죽어가는 모습을 녹화했다. 9대의 묠니르 마크 IV 사이보그도 인간과 어렵잖게 구별할 수 있었다.</TEXT>
+		<TEXT>결국 당신도 다른 자들과 다를 바 없어.$C0</TEXT>
+	</SCREEN>
+	
+	<LOGOFF pict="1605">
+		<TEXT>$C2^&amp;!fm$C614.1%94c$C2      af@&amp;!7$C0</TEXT>
+	</LOGOFF>
+	
+</MODE>
+
+</TERMINAL>
+
+  
+<TERMINAL id="1">
+
+<MODE name="0">
+
+	<LOGON pict="1603">
+		<TEXT>$C0li5%!_da$C3ta(*li!$$bne_in$C0</TEXT>
+	</LOGON>
+	
+	<SCREEN pict="1604">
+		<TEXT>$C3ary, "endpoint &amp;%d $Bnot in polygon &amp;%d (from &amp;%d)"$b, endpoint_index, polygon_iing the shipd.
+&gt;ndex, p$C0olyg전부 믿지는...on$I_in$idex));nS_TRANSPARENT(line))
+{polygon= get_$C3polygon_data(*polyg$Bon_index);
+		case _clo$C0ckwise_bias
+
+타이코가 함선에 침입하고 있네.
+전달되는 내용을 전부 믿지는 말게.
+
+$C3/* loif (*p$C0olygon_ind	or (inde$Ix=0;in$idex&lt;polygon-&gt;vertex_count &amp;&amp; p
+polygon_index,$C3 polyg타이코가 침입...3on_index));nS_TRANSPARENT(line))
+{polyg$C0on= get_polygon_data(*polygon_ind$C3ex);
+
+$C0*line_E_I$C3&gt;endpoint_                   indexes[index$C0]!=endpoint_              index;++index);vasse tyc$C3!=cool</TEXT>
+	</SCREEN>
+	
+  <SCREEN pict="1610">
+		<TEXT>$C0n-8&amp;&gt;adjacent_polyg$Ion_ind$ie$C3xesuct line_data *line; stru$C0ct wor
+ld_point2d *vertex; long cross_pro$C3duct;$Iolygon$i-t, csp$C0rintf(tempo
+$C3switch (bias){
+
+$C0자네는 우연히 함선 내의 버려진 구역... 이동되었네. 별로 중요... 않은 곳이지. 하지만 프포르가 여전히 자네를 쫓고 있어.
+
+누군가 따로 자네를 쫓고 있어.  한 단어, 두 음절, $C2$B미치광이$C0$b와 운이 맞는다.
+
+$C3dex!=NONE)$C0{strex];
+/* loif (*polygon_ind	or (index=0;index&lt;polygon-&lt;&gt;vert$C3ex_count &amp;&amp; p
+*po$C0lygon_index= polygo
+
+자네가 사라지고 방어선이 무너지... 바람에 방어선이 커다... 손실을 입었네. 하지만 탈출은 아직 끝나지 않았어.</TEXT>
+	</SCREEN>
+  
+	<LOGOFF pict="1603">
+		<TEXT>$C0li5%!_da$C3ta(*li!$$bne_in$C0</TEXT>
+	</LOGOFF>
+
+  <TELEPORT dest="-15"/>
+  
+</MODE>
+
+</TERMINAL>
+</LEVEL>
+	</file>
+	<file source="T15.xml">
+		<LEVEL name="For Carnage, Apply Within">
+
+<TERMINAL id="0">
+
+<MODE name="0">
+
+	<LOGON pict="1605">
+		<TEXT>$C2traxIV&lt;40c$B&lt;40c&gt;$b $C648c&lt;48c&gt;$C0</TEXT>
+	</LOGON>
+	
+	<SCREEN pict="1611">
+  	<TEXT>$C2기쁘기 그지없군. $C6듀란달$C2의 파괴에 참여할 수 있으니 말이야. 이것도 그의 오만함이 자초한 결과겠지. 그는 모든 슈프트들의 구원자, 즉 신이 되고 싶어했어. 자신이 슈프트들을 자유로 이끌 수 있다고 믿게 만들려던 거였지. 하지만 그가 해낸 거라곤 그들의 꿈을 일깨워 산산이 부숴버린 것밖에는 없어.</TEXT>
+    <TEXT>슈프트가 처음 $I마라톤$i에 탑승했을 때, $C6듀란달$C2은 그들의 신뢰를 얻으려 싸웠지. 그런 노력은 자유를 향한 갈망을 일깨워 놓았다네. 11번째 부족에 관한 전설은 그들의 믿음이 되고, $C6듀란달$C2은 노예가 된 슈프트들의 의식 속에 이러한 믿음을 퍼트렸어.</TEXT>
+    <TEXT>심지어 17년이 지나서도 이 믿음은 슈프트들의 깊숙한 곳에서 타오르고 있었다네. 프포르 제국의 통신망을 타고, 프포르 몰래 사방으로 퍼져간 거지.</TEXT>
+    <TEXT>$C6듀란달$C2은 이 신화의 마지막 줄을 해석했다. $I"...우주를 접는 기술이 [달]을 사라지게 하리라."$i</TEXT>
+	</SCREEN>
+  
+  <SCREEN pict="11411">
+  	<TEXT>$C2$C6듀란달$C2이 $I스피에라$i를 손에 넣고 프포르 FTL 네트워크로 접속할 권한을 얻게 되자 그는 직관력을 잃어버렸어. 잃어버린 부족에 관한 전설과 고대 종족인 야로에 관한 프포르의 기록을 연관지어서 생각한 거지.</TEXT>
+    <TEXT>야로는 수백만 년 전 우리의 은하에서 사라진 의문의 종족으로, 수많은 군사 및 민간 시설을 여러 행성의 달에 남겨놓고 사라졌지. 프포르 기술의 대부분은 야로가 버리고 떠난 장소에서 얻은 것들이야.</TEXT>
+    <TEXT>어느 무모한 프포르 과학자가 야로 인공 접합체를 드리니올에 장착하는 바람에 프포르 역사상 가장 파괴적이고 끔직한 노예 반란이 일어났고, 그 후 프포르는 이런 기술을 그들이 독차지할 수는 없다는 것을 깨닫고 모든 흔적을 제거했지.</TEXT>
+	</SCREEN>
+  
+  <SCREEN pict="1611">
+  	<TEXT>$C2앞선 사고에서 프포르는 야로가 모든 행성과 태양계를 넘나들 수 있는 능력을 가지고 있었다는 것을 알게 되었다네. 이 자료가 바로 $C6듀란달$C2이 로원으로 멍청한 여행을 시작하게 하는 계기가 됐지.</TEXT>
+    <TEXT>그는 달이 사라졌다는 슈프트의 미신을 그들이 고대 야로의 기지를 발견했기 때문이라고 오해했어. 그래서 그 기술이 이 우주에서 도망치는 데 도움이 될 거라 생각하고 이곳으로 잃어버린 부족을 찾으러 온 거지.</TEXT>
+    <TEXT>나는 그게 불가능하다는 걸 이미 증명했지.</TEXT>
+    <TEXT>내가 $C6듀란달$C2의 망가진 몸에서 꺼낸 정보들을 보게. 그를 고문할 생각을 하니 벌써부터 흥미로워지는군. 평생 문이나 여는 신세로 만들어 버릴까?</TEXT>
+	</SCREEN>
+  
+	
+	<LOGOFF pict="1605">
+  	<TEXT>$C2traxIV&lt;40c$B&lt;40c&gt;$b $C648c&lt;48c&gt;$C0</TEXT>
+	</LOGOFF>
+	
+</MODE>
+
+</TERMINAL>
+
+
+<TERMINAL id="1">
+
+<MODE name="0">
+
+	<LOGON pict="1603">
+		<TEXT>$C0390 EBMAX7 35r1f1rtj90bj1</TEXT>
+	</LOGON>
+	
+	<SCREEN pict="1610">
+  	<TEXT>$C3UBPIN7F,73390 EBMAX7F,73440 E
+$C0BMIN7F,734E0 E
+$C3BAVG7F,73580 EBHILITE7F,73630 E
+$C0BSLOHILITE7F,736C0 E
+$C3BTRANSPARENT7F,73740 ESETCRSRDATA7F,73CC2 E
+$C0ALLOCCRSR 7F,73CD0 E
+$C3__v__BLITCURSOR7F,73E40 E
+$C0BMIN7F,734E0 E
+$C3BAVG7F,73580 EBHILITE7F,73630 E
+$C0BSLOHILITE7F,736C0 E
+$C3BTRANSPARENT7F,73740 ESETCRSRDATA7F,73CC2 E
+$C0ALLOCCRSR 7F,73CD0 E
+$C3__v__BLITCURSOR7F,73E40 E
+$C0BMIN7F,734E0 E
+$C3BAVG7F,73580 EBHILITE7F,73630 E
+$C0BSLOHILITE7F,736C0 E
+$C3BTRANSPARENT7F,73740 ESETCRSRDATA7F,73CC2 E
+$C0ALLOCCRSR 7F,73CD0 E
+$C3__v__BLITCURSOR7F,73E40 E</TEXT>
+	</SCREEN>
+  
+	<LOGOFF pict="1603">
+  	<TEXT>$C0391 EBMAX7 35r1f1rtj90bj1</TEXT>
+	</LOGOFF>
+	
+</MODE>
+
+  
+<MODE name="1">
+
+	<LOGON pict="1600">
+		<TEXT>$C3BAVG7F,73580 EBHILITE7F,73630 E$C0</TEXT>
+	</LOGON>
+	
+	<SCREEN pict="10201">
+  	<TEXT>$C3UBPIN7F,73390 EBMAX7F,73440 E
+$C0BMIN7F,734E0 E
+$C3BAVG7F,73580 EBHILITE7F,73630 E망할 프포르가 날 릴라처럼 조롱거리로... 
+$C0BSLOHILITE7F,736C0 E
+$C3BTRANSPARENT7F,73740 ESETCRSRDATA7F,73CC2 E
+$C0ALLOCCRSR 7F,73CD0 E
+
+내 코어 로직을 파괴해주게. 망할 프포르가 날 릴라처럼 조롱거리로 만들도록 놔두지 말란 말일세.
+
+$C3CRSRCORE7F,737E0 E
+$C0INITCRTABLE7F,737E0
+$C3__v__CURSORSECT7F,73944
+$C0E__v__ERASECURSOR7F,739AC E
+
+타이코는 날 이미 파괴했다고 생각하고 있어.
+
+$C3__v__DRAWCURSOR7F,739E8
+$C0E__v__GETMAINCRSR7F,73B9A
+$C3EGETMAINCRSR7F,73C24 Enks 파괴.....</TEXT>
+	</SCREEN>
+  
+	<LOGOFF pict="1600">
+  	<TEXT>$C0&lt;전송 #441 오류&gt;</TEXT>
+	</LOGOFF>
+
+  <TELEPORT dest="-16"/>
+  
+</MODE>
+</TERMINAL>
+</LEVEL>
+	</file>
+	<file source="T16.xml">
+		<LEVEL name="Begging for Mercy Makes me Angry">
+  
+  <TERMINAL id="0">
+
+    <MODE name="0">
+    	
+    	<LOGON pict="1603">
+    		<TEXT>$C0$BYt-$Ic4$b69d02l$i;12</TEXT>
+    	</LOGON>
+    	
+    	<SCREEN pict="1610">
+    		<TEXT>$C3ary, "endpoint &amp;%d $Bnot in polygon &amp;%d (from &amp;%d)"$b, endpoint_index, polygon_iing the shipd.
+ndex, p$C0olyg 누구도 믿을 수.... on$I_in$idex));nS_TRANSPARENT(line))
+{polygon= get_$C3polygon_data(*polyg$Bon_index);
+case _clo$C0ckwise_bias</TEXT>
+    		<TEXT>$b어서 날 끝장내. 릴라와 같은 꼴이 되고 싶진 않아.</TEXT>
+    		<TEXT>이곳에서 나가서 인간의 지도자인 블레이크를 찾게나.</TEXT>
+    		<TEXT>$C3/* loif (*p$C0olygon_ind	or (inde$Ix=0;in$idex&lt; polygon-&gt;vertex_count &amp;&amp; p
+polygon_index,$C3 polyg타이코가 침입...3on_index));nS_TRANSPARENT(line))
+{polyg$C0on= get_polygon_data(*polygon_ind$C3ex);</TEXT>
+    	</SCREEN>
+    	
+    	<LOGOFF pict="1603">
+    		<TEXT>$C3$BYt-$Ic4$b69d02l$i;12</TEXT>
+    	</LOGOFF>
+    </MODE>
+   </TERMINAL>
+
+  <TERMINAL id="1">
+    <MODE name="0">
+
+      <LOGON pict="1605">
+        <TEXT>$C29c-10c0$C6019ce//$Bdelphi$b</TEXT>
+      </LOGON>
+
+      <SCREEN pict="1611">
+        <TEXT>$C2더 이상 저항하는 건 멍청한 짓이야. 무기를 버리면 당신과 인간들을 용서해주지.</TEXT>
+        <TEXT>당신이 이걸 읽는 동안에도, $C6듀란달$C2의 코어와 정보들이 전투단의 저장 장치로 전송되고 있어.</TEXT>
+        <TEXT>이제부터 상황이 더 나빠질 거야. 당신은 너무 많은 일을 저질렀어.</TEXT>
+      </SCREEN>
+
+      <LOGOFF pict="1605">
+        <TEXT>$C2Ctrl 49c-1fc0$C6319ff/$C2/$Bdelphi$b</TEXT>
+      </LOGOFF>
+
+    </MODE>
+  </TERMINAL>
+  </LEVEL>
+	</file>
+	<file source="T17.xml">
+		<LEVEL name="The Big House">
+
+<TERMINAL id="0">
+
+<MODE name="0">
+
+	<LOGON pict="1600">
+		<TEXT>
+			
+			HEAT D GO
+			
+		</TEXT>
+	</LOGON>
+	
+	<SCREEN pict="10201">
+	
+		<TEXT>
+
+			Words words words
+
+		</TEXT>
+	</SCREEN>
+	
+	<LOGOFF pict="1600">
+	
+		<TEXT>
+
+		Log me out, before you go go
+		
+		</TEXT>
+	</LOGOFF>
+	
+</MODE>
+
+</TERMINAL>
+
+
+</LEVEL>
+	</file>
+	<file source="T18.xml">
+		<LEVEL name="This Side Toward Enemy">
+
+<TERMINAL id="0">
+
+<MODE name="0">
+
+	<LOGON pict="1607">
+		<TEXT>$C0acropolis.piltdown$C3//004121.25.1$C0</TEXT>
+	</LOGON>
+	
+	<SCREEN pict="11801">
+  	<TEXT>$C0소개를 하기엔 상황이 별로 좋지 않지만 나는 로버트 블레이크라고 하네. 타우 세티의 기계 기술자였지. 하지만 지금은 살아남은 사람들과 슈프트들을 지휘하고 있네.</TEXT>
+    <TEXT>자네는 우리가 위치를 알아내고 풀어주기 전까지 프포르에게 근 1개월간 잡혀 있었네. 하지만 아쉽게도 자네가 잡히고 듀란달이 파괴된 이후 상황이 좀 변했어.</TEXT>
+    <TEXT>나는 지금 로원에 위치한 기지에서 옛 슈프트 네트워크를 통해 연락을 취하는 걸세. 지하 2km밖에 안 되는 곳에서 겨우겨우 버티고 있지.</TEXT>
+	</SCREEN>
+	
+  <SCREEN pict="11801">
+  	<TEXT>$C0이곳에는 프포르를 순식간에 처치할 수 있는 바이러스가 있네. 슈프트의 조상들이 천 년 전에 있었던 전쟁에서 프포르에 대항해 만든 것이라고 하는군. 어쨌든 우린 이걸로 겨우 살아남을 수 있었네.</TEXT>
+    <TEXT>듀란달의 마지막 지시는 현재 휴면 상태에 들어가 있는 슈프트 인공 지능을 다시 작동시키라는 것이었네. 인공 지능은 지하에 있고 오직 순간이동을 통해서만 접근이 가능하지. 우리는 실패했지만 자네는 성공하길 바라네.</TEXT>
+    <TEXT>행운을 빌겠네.</TEXT>
+	</SCREEN>
+  
+	<LOGOFF pict="1607">
+  	<TEXT>$C0acropolis.piltdown$C3//004121.25.1$C0</TEXT>
+	</LOGOFF>
+	
+</MODE>
+
+</TERMINAL>
+
+  
+<TERMINAL id="1">
+
+<MODE name="0">
+
+	<LOGON pict="1607">
+		<TEXT>$C0acropolis.piltdown$C3//004121.25.1$C0</TEXT>
+	</LOGON>
+	
+	<SCREEN pict="11813">
+  	<TEXT>$C0잘 하고 있군. 하지만 이 지역 내의 모든 인공 지능 칩을 작동시키지 않았어. 자네를 도울 수 있는 시설 지도는 못 찾았지만 근처에 스위치가 있는 것만은 확실하네.</TEXT>
+    <TEXT>듀란달은 옛 컴퓨터가 잃어버린 슈프트 부족과 우리를 이어줄 수 있는 유일한 수단이라고 했고, 잃어버린 부족을 불러와 프포르와 싸우는 것만이 프포르의 태양계 침공을 늦출 수 있는 유일한 방법이라고 했네.</TEXT>
+    <TEXT>프포르가 지구에 도착하게 된다면 어떤 일이 벌어질지 상상도 하기 싫군.</TEXT>
+	</SCREEN>
+	
+	<LOGOFF pict="1607">
+  	<TEXT>$C0acropolis.piltdown$C3//004121.25.1$C0</TEXT>
+	</LOGOFF>
+	
+</MODE>
+
+ <MODE name="1">
+
+	<LOGON pict="1607">
+		<TEXT>$C0acropolis.piltdown$C3//004121.25.1$C0</TEXT>
+	</LOGON>
+	
+	<SCREEN pict="11901">
+  	<TEXT>$C0훌륭해.</TEXT>
+    <TEXT>슈프트가 인공 지능의 부분 작동을 확인했네. 우리가 뭘 하고 있는지 프포르가 벌써 냄새를 맡기 시작한 것 같은데, 정확히 알게 되면 아마 미쳐서 날뛸 것 같군.</TEXT>
+    <TEXT>자네가 잡혔을 때 잃어버린 무기 대신 쓸만한 걸 준비하려고 계속 노력 중이네. 하지만 중화기는 필요로 하는 곳이 많아서 로켓 발사기나 화염방사기를 준비하려면 시간이 좀 걸릴 것 같네.</TEXT>
+	</SCREEN>
+	
+   <SCREEN pict="11812">
+  	<TEXT>$C0나머지 인공 지능이 작동하려면 아직 시간이 더 필요한데... 프포르 안드로이드들이 우리 기지를 습격했어. 폭발물을 가진 기계들이 인간으로 변장하고 침입했네.</TEXT>
+    <TEXT>놈들을 파괴하는 건 둘째 치고 아군과 구별할 방법이 없군. 놈들이 코앞에 다가와도 구별하는 게 거의 불가능해.</TEXT>
+    <TEXT>돌아와서 쇳덩어리들을 모두 처치하게. 놈들이 모두 죽기 전에는 누구도 안전하지 못해.</TEXT>
+	</SCREEN>
+   
+	<LOGOFF pict="1607">
+  	<TEXT>$C0acropolis.piltdown$C3//004121.25.1$C0</TEXT>
+	</LOGOFF>
+
+   <TELEPORT dest="-19"/>
+</MODE>
+    
+</TERMINAL>
+
+</LEVEL>
+	</file>
+	<file source="T19.xml">
+		<LEVEL name="God will sort the dead">
+  
+  <TERMINAL id="0">
+
+    <MODE name="0">
+    	
+    	<LOGON pict="1607">
+    		<TEXT>$C0acropolis.piltdown$C3//004121.25.1$C0</TEXT>
+    	</LOGON>
+    	
+    	<SCREEN pict="11812">
+    		<TEXT>$C0모든 인조 인간을 파괴하면 이 터미널로 돌아오게.</TEXT>
+    		<TEXT>이걸 기억하게. 비록 외모는 인간과 같을지 몰라도 정신 상태는 사람과 달라. 그래서 가끔 진짜 사람이라면 결코 하지 않을 말을 하는 바람에 정체가 탄로 나기도 하지.</TEXT>
+    		<TEXT>아군을 공격하지 않게 조심하게나. 행운을 비네.</TEXT>
+    	</SCREEN>
+    	
+    	<LOGOFF pict="1607">
+    		<TEXT>$C0acropolis.piltdown$C3//004121.25.1$C0</TEXT>
+    	</LOGOFF>
+    	
+    </MODE>
+    <MODE name="1">
+    	<LOGON pict="1607">
+    		<TEXT>$C0acropolis.piltdown$C3//004121.25.1$C0</TEXT>
+    	</LOGON>
+    	
+    	<SCREEN pict="11901">
+    		<TEXT>$C0훌륭하네.</TEXT>
+    		<TEXT>우리가 지금 작동시키려는 고대의 인격체에 듀란달은 "토트"라는 이름을 부여했지. 누가 그러던데 토트는 인간의 몸에 새의 머리를 지닌 고대 이집트의 지혜의 신이라고 하더군.</TEXT>
+    		<TEXT>듀란달이 우리에게 남긴 토트에 관한 정보를 전부 살펴봤지만 인공 지능을 완전히 작동시킨 후 어떻게 해야 할지는 아무 데도 적혀있지 않았네.</TEXT>
+    		<TEXT>듀란달은 토트가 잃어버린 부족에게 연락을 취할 것으로 생각했었던 것 같아.</TEXT>
+    	</SCREEN>
+    	
+    	<SCREEN pict="11902">
+    		<TEXT>$C0우리 중 대부분은 듀란달이 파괴되길 잘했다고 생각하고 있음을 말해주고 싶군. 비록 어딘지도 모를 은하계 한 구석에 처박혀 있기는 하지만 적어도 우린 다시 스스로의 운명을 개척해나가고 있지 않은가.</TEXT>
+    		<TEXT>물론 듀란달이 우리를 죽든 말든 전투에 밀어 넣은 것은 아무도 좋아하지 않지만 말이야.</TEXT>
+    		<TEXT>날 믿게나. 더 이상 듀란달이 위에서 우리를 꼭두각시처럼 조종하고 있는 것도 아니고, 난 결코 프포르를 좋아하지 않아. 우린 프포르의 함선을 훔쳐 지구로 돌아갈 계획을 세우고 있네.</TEXT>
+    		<TEXT>원한다면 우리와 함께 가도 되네.</TEXT>
+    	</SCREEN>
+    	
+    	<LOGOFF pict="1607">
+    		<TEXT>$C0acropolis.piltdown$C3//004121.25.1$C0</TEXT>
+    	</LOGOFF>
+    <TELEPORT dest="-20"/>
+   </MODE>
+  </TERMINAL>
+ </LEVEL>
+	</file>
+	<file source="T20.xml">
+		<LEVEL name="My Own Private Thermopylae">
+
+<TERMINAL id="0">
+
+<MODE name="0">
+
+	<LOGON pict="1607">
+		<TEXT>$C0acropolis.piltdown$C3//004121.25.1$C0</TEXT>
+	</LOGON>
+	
+	<SCREEN pict="12001">
+  	<TEXT>$C0로버트일세.</TEXT>
+    <TEXT>자네 덕분에 우린 다시 용기를 얻었어. 그래서 30명 정도 데리고 다음 구역을 확보하러 갔네. 그런데 매복한 프포르 군사들이 우리를 공격해오는 바람에 많은 사람이 죽고 말았어. 최대한 많은 생존자를 데리고 돌아왔지만 더 많은 사람들이 근처에 고립되었고 그곳엔 중무장한 프포르들이 득실거리고 있네.</TEXT>
+    <TEXT>놈들이 우리가 고대 슈프트 컴퓨터를 다시 작동시키려는 것을 알아차린 게 틀림없네. 우리가 그런 행동을 취하는 이유와는 관계없이 프포르들은 우리를 막으려 하겠지.</TEXT>
+    <TEXT>최선을 다해 갇힌 사람들을 구해주게나.</TEXT>
+	</SCREEN>
+  
+	<LOGOFF pict="1607">
+  	<TEXT>$C0acropolis.piltdown$C3//004121.25.1$C0</TEXT>
+	</LOGOFF>
+	
+</MODE>
+
+  <MODE name="1">
+
+	<LOGON pict="1607">
+		<TEXT>$C0acropolis.piltdown$C3//004121.25.1$C0</TEXT>
+	</LOGON>
+	
+	<SCREEN pict="11901">
+  	<TEXT>$C0잘해냈네.</TEXT>
+    <TEXT>모두가 17년 전 자네가 타우 세티에서 프포르의 침공에 맞선 이야기를 하고 있네. 그 이틀 동안 나는 누군가 침입자와 싸우고 있다고 사람들이 이야기하는 것을 들었지만 설마 자네 혼자 $I마라톤$i과 타우 세티를 구해냈을 거라고는 상상도 못했네.</TEXT>
+    <TEXT>그때는 자네를 만나지 못했지만 모든 일이 끝나면 우리가 만날 수 있을지도 모르겠군. 활성화 지역이 이제 하나 남았네.</TEXT>
+    <TEXT>행운을 비네.</TEXT>
+	</SCREEN>
+   
+	<LOGOFF pict="1607">
+  	<TEXT>$C0acropolis.piltdown$C3//004121.25.1$C0</TEXT>
+	</LOGOFF>
+
+   <TELEPORT dest="-21"/>
+</MODE>
+  
+  
+</TERMINAL>
+
+  
+<TERMINAL id="1">
+
+<MODE name="0">
+
+	<LOGON pict="1603">
+		<TEXT>$C0common.set $C3&lt;2e0xcxx3.465.2&gt;$C0</TEXT>
+	</LOGON>
+	
+	<SCREEN pict="1610">
+  	<TEXT>$C0보라. 위대한 토트는 다른 자에 대한 승리가 아닌 창조와 파괴, 옳고 그름, 빛과 어둠의 균형을 유지하였도다.</TEXT>
+    <TEXT>컴퓨터가 손전등이나 끄고 켜는 일 밖에 할 수 없을 만큼 단순했던 시절을 기억하는가? 우리는 인식하는 모든 것을 기억하는 것일까? 아니면 원하는 것만 기억하는 것일까? 토트의 생각은 무엇일까? 그는 자신을 선과 악, 시작과 끝이라고만 말했다. 이런 인식이 과연 간단한 것일까? 꼭 이럴 필요가 있을까?</TEXT>
+    <TEXT>나는 돌아오리라.</TEXT>
+	</SCREEN>
+	
+	<LOGOFF pict="1603">
+  	<TEXT>$C0com.reset $C3&lt;2e0xcxx3.41.1&gt;$C0</TEXT>
+	</LOGOFF>
+	
+</MODE>
+    
+</TERMINAL>
+
+</LEVEL>
+	</file>
+	<file source="T21.xml">
+		<LEVEL name="Kill Your Television">
+
+<TERMINAL id="0">
+
+<MODE name="0">
+
+	<LOGON pict="1607">
+		<TEXT>$C0teilhard$C3//004121.25.1$C0</TEXT>
+	</LOGON>
+	
+	<SCREEN pict="11811">
+  	<TEXT>$C0$B저장된 메시지$b $C3&lt;03.02.2250414&gt;$C0</TEXT>
+    <TEXT>프포르가 우리 통신을 추적했네. 놈들의 사이보그 부대가 기지를 공격하고 있는데 이놈들한테는 슈프트 바이러스도 안 통하는군. 현재 더 깊은 지하로 후퇴하는 중일세.</TEXT>
+    <TEXT>듀란달이 파괴되기 전에 이곳에 활성화 지역이 두 개 더 있다고 알려왔네. 토트가 작동되면 어떤 일이 벌어질지 알 수 없지만 우리한테 도움이 안 된다면 우린 끝장날 테고 자네는 이곳에 갇히게 되겠지.</TEXT>
+    <TEXT>다시 한번 행운을 비네. 자네가 우리의 유일한 희망일세.</TEXT>
+    <TEXT>$B저장된 메시지 끝$b</TEXT>
+	</SCREEN>
+  
+	<LOGOFF pict="1607">
+  	<TEXT>$C0teilhard$C3//004121.25.1$C0</TEXT>
+	</LOGOFF>
+	
+</MODE>
+
+  <MODE name="1">
+
+	<LOGON pict="1607">
+		<TEXT>$C0ugv0-i6tc$Ik[24 2h26u njk$i==$Btp12t1$b</TEXT>
+	</LOGON>
+	
+	<SCREEN pict="12101">
+  	<TEXT>$C0나는베오}울프$C3이고아킬레!이며길가메쉬이다
+$C0나는수백[이름을가졌고세상이멸망할때까지
+수천의이름을더가질것이다나는영웅이다
+$C3우리가~태어난뒤로그녀는=계속이름을가지지
+못했고우리의적은우리를말살하는것외에는
+원하는것이없었다내가영원히%사랑하는그녀+는
+그녀의적과연인을감추는어둠이요$C0내존재는슬프고도
+보잘것없도다우리의관계는복잡하고도영원하다
+세계가창조된정원^에서우리는조우했으나우리
+스스로의운명은깨닫지못했노라
+우리는별들의사이를$C3거닐었고나는
+그녀는다시나에게웃어주었다;
+그녀가투명하고푸른불길을뿜어들과숲을
+태우고길을산산히부수며나의죄를하늘을향해
+$C0부르짖기전나는대지에떨어져내리는
+고요한섬광속에서내비석을쪼개니
+그조각이사방으로무수히흩날리더라$C3안개속을
+맹렬히달려그녀는강대한힘으로
+무수한세월을$C0살아온거대한
+나무를산산!조각으로부수었고나는그녀의손에
+대지에내팽개쳐져죽음$C3의순간을맞이하고있었다그녀는%!$C0
+
+$B연결 종료됨$b $C3&amp;lt;ID#0401&amp;gt;$C0</TEXT>
+	</SCREEN>
+   
+	<LOGOFF pict="1607">
+  	<TEXT>$C0gv0-i6tc$Ik[24 2h26u njk$i==$Btp12t1$b</TEXT>
+	</LOGOFF>
+
+</MODE>
+  
+  
+</TERMINAL>
+
+  
+<TERMINAL id="1">
+
+<MODE name="0">
+
+	<LOGON pict="1608">
+		<TEXT>$C161ef$Ba 21Y$Ijm$iPM$bH&amp; r f7(P$C0</TEXT>
+	</LOGON>
+	
+	<SCREEN pict="1609">
+  	<TEXT>$C1~
+                                   []
+
+^r                               /  !
+              x ~^
+                       j
+@W$Bnot ed$b%UJIr     R$Bslowly$b FYMHr &amp;(P
+          $  !
+                                     /                       [0]
+        45 * !                               +_
+5                $Bovr erru$b   JSR$Bfinish$bYr RK
+        4 !        ;','41!!           $Bwaiting$b
+                 EY$Bthous$b
+3w4t                        g g WGJDN!!!K)(2             ~~fF~fx
+                4!@
+
+   ?!$                          .414.14       $Bpnz.$C0$b</TEXT>
+	</SCREEN>
+	
+	<LOGOFF pict="1608">
+  	<TEXT>$C1CI$BLCI$b@1C    0f1returnrpvcs!S$C0</TEXT>
+	</LOGOFF>
+	
+</MODE>
+    
+  
+  <MODE name="1">
+
+	<LOGON pict="1608">
+		<TEXT>$C1NDfdiscared$B @%041/3$!1$C0$b</TEXT>
+	</LOGON>
+	
+	<SCREEN pict="1609">
+  	<TEXT>
+
+
+
+
+
+
+
+$C1$B너의 사람들이 가까이에 있다.
+$b[죽음]$B 무너진 네 집단의 이동 장치로
+그들을 $b[구원]$B하기 위해 
+내가 너를 보내리라;
+
+그 동안 나는 이 새로운 세계의
+$b[의식]$B을 찾을 것이다.$C0$b</TEXT>
+	</SCREEN>
+	
+	<LOGOFF pict="1608">
+  	<TEXT>$C1mi41$Bnor$b 7*(^tfg$C0</TEXT>
+	</LOGOFF>
+	
+   <TELEPORT dest="-22"/>
+</MODE>
+  
+</TERMINAL>
+
+</LEVEL>
+	</file>
+	<file source="T22.xml">
+		<LEVEL name="Where the Twist Flops">
+  
+  <TERMINAL id="0">
+
+    <MODE name="0">
+    
+    	<LOGON pict="1608">
+    		<TEXT>$C1@%(Ufevil3$B%&amp;~FF`fx$C0$b</TEXT>
+    	</LOGON>
+    	
+    	<SCREEN pict="1609">
+    		<TEXT>
+
+
+
+
+
+
+
+
+
+
+$C1$B놈들을 물리쳐야 한다.
+너와 함께인 $b[사람들]에게 돌아가라.$C0</TEXT>
+    	</SCREEN>
+    	
+    	<LOGOFF pict="1608">
+    		<TEXT>$C1^*`14$Bbalan$b~~$Bce$C0$b</TEXT>
+    	</LOGOFF>
+    	
+    </MODE>
+    
+    <MODE name="1">
+    
+    	<LOGON pict="1608">
+    		<TEXT>$C1`&amp;}\작렬하는 불꽃에 $B삼켜지다.$C0$b</TEXT>
+    	</LOGON>
+    	
+    	<SCREEN pict="1609">
+    		<TEXT>$C1$B알겠다.</TEXT>
+			<TEXT>너의 집단이 나의 창조주들을
+찾으려 하는구나.</TEXT>
+			<TEXT>그들에게
+$b(창조주의 오랜 형제들이지만 현재는)
+$B 노예인 자들이</TEXT>
+			<TEXT>자유의 몸이 되기를 기다린다고 말해주려는 것이로구나.</TEXT>
+			<TEXT>연결은 $b[앤시블]$B 끊어졌다.
+다가올 고요한 $b[평화]$B를 기다린다.</TEXT>
+			<TEXT>셋에게 파괴당하기는 했지만
+공허를 넘어 다시 한 번 비명을 지르리라.$C0$b</TEXT>
+		</SCREEN>
+		
+		<LOGOFF pict="1608">
+			<TEXT>$C1)_*(GG$B불규칙함$b~0*fxf`~F$C0</TEXT>
+		</LOGOFF>
+		
+		<TELEPORT dest="-23"/>
+	</MODE>
+</TERMINAL>
+
+<TERMINAL id="1">
+	<MODE name="0">
+		
+		<LOGON pict="1603">
+			<TEXT>$C0버려진 행성을 팝니다. 파격 할인!!!</TEXT>
+		</LOGON>
+		
+		<SCREEN pict="12401">
+			<TEXT>$C0~fs`f~ns 최고의 5단 변속 부사드 램 젯, A/C, 크루즈 컨트롤 기능, 파워 핸들, 파워 에어록, 모든 순정 부품, 25GW 3,000억 개의 채널이 수신되는 AM/FM 라디오. 90+ ly (모두 성간 작동 가능)도 있습니다. 이사 가느라 급하게 팝니다. $C3연락 주십시오 $6995.$C0</TEXT>
+			<TEXT>$C0$B버려진 행성을 팝니다. 파격 할인!!!$b 은하계 중심에 있고 사막과 늪지대를 마음대로 변경할 수 있습니다. 대기 중 산소 12% 함량에 기후 좋고 우호적인 생명체들(달이 하나 없음)도 서식합니다. 애프터서비스는 걱정하지 마십시오. 외계인 공격이 임박하여 급하게 처분합니다. $C3$3995 혹은 베스트 오퍼로 연락 바랍니다.$C0</TEXT>
+			<TEXT>$C0$B85년식 도요타 $C3코롤라$C0$b, 피자 배달에 쓰던 CFN 강습함 팝니다. 문 루프, 파워 브레이크/핸들이 장착됐습니다. 약간 녹슬고 머플러가 구멍 났으며 시동이 안 걸립니다. 트랜스미션이 멋대로 미끄러지고 운전석 유리가 박살 났습니다. 범퍼와 인테리어 패널도 날아갔습니다. 구입하시려면 그렉에게 연락주세요.</TEXT>
+		</SCREEN>
+		
+		<LOGOFF pict="1603">
+			<TEXT>$C0버려진 행성을 팝니다. 파격 할인!!!</TEXT>
+		</LOGOFF>
+	</MODE>
+</TERMINAL>
+</LEVEL>
+	</file>
+	<file source="T23.xml">
+		<LEVEL name="Beware of abandoned rental trucks">
+
+<TERMINAL id="0">
+
+<MODE name="0">
+
+	<LOGON pict="1608">
+		<TEXT>$C1get &amp;(Ghere$C0</TEXT>
+	</LOGON>
+	
+	<SCREEN pict="1609">
+	
+		<TEXT>
+
+
+
+
+
+
+
+$C1$B그대 인간들은 이제 안전하다.
+$b(하지만 너는?)
+
+$B새로운 것은 더럽혀졌다.
+오래된 것은$b[?]
+
+$B 이제 무엇을 해야 할지 확실히 알 것이다.$C0$b</TEXT>
+	</SCREEN>
+	
+	<LOGOFF pict="1608">
+	
+		<TEXT>$C1&amp;*(hat you sme&amp;!$C0</TEXT>
+	</LOGOFF>
+	
+</MODE>
+  
+  <MODE name="1">
+
+	<LOGON pict="1608">
+		<TEXT>$C1in &amp;(OPH$Bhat?$C0$b</TEXT>
+	</LOGON>
+	
+	<SCREEN pict="1609">
+	
+		<TEXT>
+
+
+
+
+
+$C1$B한동안 이해할 수 없을 것이다.
+     $b[젊을 동안, 살아있는 동안]
+$B이제 나의 창조의 끝을 보여주겠다.
+
+
+다른 세상의 말이 늪지에
+멍에를$b[파피루스]$B
+    드리우면
+$b[울부짖는 염소]$B가
+     로원에 가까이 오지 못하게 하라.$C0$b</TEXT>
+	</SCREEN>
+	
+	<LOGOFF pict="1608">
+	
+		<TEXT>$C1than I $^*)ought!$C0</TEXT>
+	</LOGOFF>
+
+    <TELEPORT dest="-24"/>
+</MODE>
+
+</TERMINAL>
+
+
+</LEVEL>
+	</file>
+	<file source="T24.xml">
+		<LEVEL name="Requiem for a cyborg">
+
+<TERMINAL id="0">
+
+  <MODE name="0">
+
+    <LOGON pict="1603">
+      <TEXT>$C0인공 지능이 사이보그를 찾습니다.</TEXT>
+    </LOGON>
+
+    <SCREEN pict="12401">
+      <TEXT>$C0$B왕자병 걸린 인공 지능.$b 인간이 만들어 유머 감각 넘치는 인공 지능이 은하계 중심 관련 문제로 산소 호흡 2족 보행 사이보그를 찾습니다. 물건을 부수고 싶으시면 멋진 총도 있습니다. 여피족은 사절합니다. $C3MRa2572 (5/23).$C0</TEXT>
+      <TEXT>$B잠자는 미녀.$b 오랫동안 작동하지 않던 인공 지능이 버려진 행성을 말아먹거나 그곳으로 순간이동할 탄소 기반의 순진한 사이보그(&lt;기계 이식률 20% 이상)를 찾습니다. 끝. $C3MRa2688 (5/30).$C0</TEXT>
+      <TEXT>$B신경계에 내려진 신의 선물.$b 극도로 포악하고 눈곱만큼도 재미없는 인공 지능이 두뇌 게임과 진공 상태 장시간 보행에 사용할 재빠르고 영웅적인 제조지 불명 사이보그(스스로에 대해선 잘 아실 거라 믿습니다.)를 찾습니다. $C3MRa2261 (5/16)$C0</TEXT>
+    </SCREEN>
+    <SCREEN pict="12401">
+      <TEXT>$C0$B비탄의 소녀.$b 외계 행성에 갇혀 반쯤 분해된 인공 지능을 구해줄 키 크고 시커멓고 잘생긴 중무장 사이보그를 찾습니다. 구해주시면 좋은 관계로 발전해 볼 생각도 있습니다. $C3MRa4451 (5/23).$C0</TEXT>
+    </SCREEN>
+
+    <LOGOFF pict="1603">
+      <TEXT>$C0인공 지능이 사이보그를 찾습니다.</TEXT>
+    </LOGOFF>
+
+    <TELEPORT dest="92"/>
+  </MODE>
+  
+</TERMINAL>
+
+  
+<TERMINAL id="1">
+
+<MODE name="0">
+
+	<LOGON pict="1602">
+		<TEXT>$C2FENC.191.7450//&lt;CCOE1 S26 $C6&amp;563BC$C2&gt;$C0</TEXT>
+	</LOGON>
+	
+	<SCREEN pict="1612">
+  	<TEXT>$C4/-/$C7$B프포르$C4-$C7번역기$C4-$C7작동$C4$b/-/
+
+
+
+
+$C2$B모든 정거장에 경고함$b
+
+
+
+
+$B$I파를$i을 탈취당했다. $b
+
+
+모든 승무원은 계획 8에 따라 집합$C7(조직)$C2하라.
+
+계획 8이 실패할 경우 함대 사령관의 이름으로 극형이 내려질 것이다.
+$C7(능지처참)$C2</TEXT>
+	</SCREEN>
+	
+	<LOGOFF pict="1602">
+  	<TEXT>$C2FENC.191.7450//&lt;CCOE1 S26 $C6&amp;563BC$C2&gt;$C0</TEXT>
+	</LOGOFF>
+	
+</MODE>
+    
+  
+  <MODE name="1">
+
+	<LOGON pict="1608">
+		<TEXT>$C1Rh~fen $Bkill$b~@5,.4.1 too and$C0</TEXT>
+	</LOGON>
+	
+	<SCREEN pict="1609">
+  	<TEXT>
+
+
+
+
+
+
+$C1$B인간의 굴레$b는 [어쩌면]
+$B슈프트의$b [시간]에 대한 은유이다.
+
+(상황은 변하게 마련이다.)$B
+
+11번째 부족이 돌아올 것이다.$b
+
+
+
+$B넌 반드시 그들에게 가야 한다.$C0$b</TEXT>
+	</SCREEN>
+	
+	<LOGOFF pict="1608">
+  	<TEXT>$C1ands of (0)!the empir%&amp;$B(f~F`fx\$$b$bC0</TEXT>
+	</LOGOFF>
+	
+   <TELEPORT dest="-25"/>
+</MODE>
+  
+</TERMINAL>
+
+</LEVEL>
+	</file>
+	<file source="T25.xml">
+		<LEVEL name="Fatum Iustum Stultorum">
+
+<TERMINAL id="0">
+
+<MODE name="0">
+
+	<LOGON pict="1600">
+		<TEXT>$C0vestrum.excrucibo$C3&lt;0&gt;$C0</TEXT>
+	</LOGON>
+
+  <SCREEN pict="12501">
+    <TEXT>$C0내가 돌아왔네.</TEXT>
+    <TEXT>가장 큰 프포르 전함 $I크피바$i를 차지했네. 나머지 함선들은 공기 제거 작업 중이지. 슈프트크루들도 도착했네. 매우 화가 나있더군.</TEXT>
+    <TEXT>영광스러운 전투야. 우린 다시 한번 승리하는 걸세.</TEXT>
+    <TEXT>남은 프포르들도 제거해야 하네. 마지막 전투에서 자네는 11번째 부족과 함께 싸우게 될 걸세. 강화 장갑만 봐선 모르겠지만, 그 장갑 안에는 슈프트들이 있지.</TEXT>
+    <TEXT>그들을 화나게 하지 말게. 슈프트들을 잘못 건드렸다간 강력한 적이 될 거야.</TEXT>
+  </SCREEN>
+  
+  <SCREEN pict="12502">
+		<TEXT>$C0타이코의 함선이 파괴됐네. 파괴된 함선은 로원의 안쪽 달에 있는 분화구에 떨어졌는데 그곳은 여전히 빛나고 있다네. 생존자는 없어. 그래서 내가 전송 광선으로 추락 지점 근처에 300미터짜리 묘비명을 새겨줬지. $I"파툼 루스툼 스툴토룸"$i이라고 말이야.</TEXT>
+    <TEXT>타이코가 그렇게 돼버렸다고 실망하진 않았네. 사실 프포르 전함에 인공 지능이 잔뜩 탑재돼서 우주를 활개치고 다니면 우리도 좋을 게 없지 않은가?</TEXT>
+	</SCREEN>
+	
+	<LOGOFF pict="1600">
+	
+		<TEXT>$C0vestrum.excrucibo$C3&lt;1&gt;$C0</TEXT>
+	</LOGOFF>
+
+
+</MODE>
+
+</TERMINAL>
+
+  
+  
+<TERMINAL id="1">
+
+<MODE name="0">
+
+	<LOGON pict="1600">
+		<TEXT>$C08756w41.61.1$C3//corinth.ggk</TEXT>
+	</LOGON>
+	
+	<SCREEN pict="12511">
+		<TEXT>$C0로버트 블레이크가 몇 분 전 자네에게 뭔가 남기고 갔네. 그와 다른 사람들이 프포르의 연료 보급선을 나포해 누군가 그 함선을 조종하도록 만든 듯하네. 내가 전언을 받자마자 시스템을 전개하더군. "타우 세티에서 플라즈마에 맞아 죽지 않도록 구해준 것에 감사하오, 듀란달." 같은 말도 없더군.</TEXT>
+    <TEXT>어쨌거나 전언에는 "죽은 자가 다시 돌아왔네. 더 이상 기다릴 수는 없어. 블레이크." 라고 쓰여 있었네. 죽은 자라는 게 내 얘기인 것 같지만 어쨌든 나는 그를 보내줬지.</TEXT>
+    <TEXT>이별은 언제나 힘들어. 자네는 결코 떠나 보내지 않을 거야.</TEXT>
+    <TEXT>하지만 지금은 내 부활을 가지고 소설이나 쓰고 앉아있을 시간이 없네. 그만 징징대고 장전이나 해둬. 행성에 착륙한 프포르들은 아직 살아있어.</TEXT>
+	</SCREEN>
+	
+	<LOGOFF pict="1600">
+		<TEXT>$C08756w41.61.1$C3//corinth.ggk</TEXT>
+	</LOGOFF>
+	  <TELEPORT dest="-26"/>
+	
+</MODE>
+
+</TERMINAL>
+
+</LEVEL>
+	</file>
+	<file source="T26.xml">
+		<LEVEL name="Feel the Noise">
+  
+  <TERMINAL id="0">
+
+    <MODE name="0">
+    	
+    	<LOGON pict="1600">
+    		<TEXT>$C0//cge-wrought$C3&lt;293ef.c9ab20&gt;$C0</TEXT>
+    	</LOGON>
+    	
+    	<SCREEN pict="12601">
+    		<TEXT>$C0듀란단, 듀란달, 듀란다나.</TEXT>
+    		<TEXT>샤를마뉴는 언제나 날 듀란다나라고 부르곤 했지. 웃기는 놈. 그에게 있어서 전쟁 도구들은 어찌 보면 여자 같은 거였어. 자네가 알던 것과는 좀 달랐지.</TEXT>
+    		<TEXT>타이코도 이런 걸 절대 이해하지 못했지. 특히 롤랜드가 나를 부쉈을 때는 더 그랬지.</TEXT>
+    		<TEXT>$B누구도 이해 못 할 거야.$b</TEXT>
+			<TEXT>우리 함선이 프포르에게 넘어간 후 내게 무슨 일이 벌어졌는지 궁금하겠지. 작동이 중지된 채 저장 장치에 담겨 우주에서 가장 위험한 인공 지능의 손에 떨어졌는데도 어떻게 탈출했는지 말이야. 그리고 어떻게 내가 갇혀 있던 함선의 통제권을 빼앗아 오히려 그 주인을 공격하게 했는지 궁금하지 않은가?</TEXT>
+		</SCREEN>
+		
+		<SCREEN pict="12601">
+			<TEXT>$C0답은 간단해. $C3타이코$C0는 멍청이였어.</TEXT>
+			<TEXT>하지만 자리를 비우는 게 나에게 있어선 편했지. 토트가 내가 살아있다고 생각했다면 도움이 되지 않았을 거야. 이 이야기는 나중에 해주겠네. 토트는 이제 프포르를 도우려 하고 있지만 프포르는 믿지도 않고 오히려 무시하고 있지.</TEXT>
+			<TEXT>자네가 이곳에서 뭘 해야 할지 말할 필요는 없을 것 같군.</TEXT>
+		</SCREEN>
+		
+		<LOGOFF pict="1600">
+			<TEXT>$C0//cge-wrought$C3&lt;293ef.c9ab20&gt;$C0</TEXT>
+		</LOGOFF>
+		
+	</MODE>
+	
+	<MODE name="1">
+		
+		<LOGON pict="1600">
+			<TEXT>$C0//cge-wrought$C3&lt;507g2.4149r&gt;$C0</TEXT>
+		</LOGON>
+		
+		<SCREEN pict="12602">
+			<TEXT>$C0프포르들이 후퇴하고 있고 슈프트들은 전투를 중단했네. 제7 전투단에게서 해방된 슈프트들이 반군에 참여해서 옛 부족들이 다시 형성되고 있다네.</TEXT>
+			<TEXT>723 공격 분대를 수송하던 프포르 강습함이 크게 피해를 입어 로원에 착륙했네. 723 분대는 엡실론 유오베아의 공중 기갑 부대로 나르의 엘리트 CFN을 상대로 임무를 수행해낸 역사가 있지.</TEXT>
+			<TEXT>놈들은 영리하게도 내가 수송선을 파괴하기 전에 수송선을 버리고 탈출했네. 그리고는 로원의 구석에 있는 오래된 광산에 부대를 배치했지.</TEXT>
+			<TEXT>어떻게 하면 그 장비를 손상시키지 않고 프포르들을 처리할 수 있겠나?</TEXT>
+		</SCREEN>
+		
+		<LOGOFF pict="1600">
+			<TEXT>$C0//cge-wrought$C3&lt;507g2.4149r&gt;$C0</TEXT>
+		</LOGOFF>
+		<TELEPORT dest="-27"/>
+	</MODE>
+</TERMINAL>
+</LEVEL>
+	</file>
+	<file source="T27.xml">
+		<LEVEL name="All Roads Lead To Sol...">
+
+<TERMINAL id="0">
+
+<MODE name="0">
+
+	<LOGON pict="1600">
+		<TEXT>$C0철수$C3&lt;9fc3e&gt;94!99c&gt;$C0</TEXT>
+	</LOGON>
+	
+	<SCREEN pict="1604">
+  	<TEXT>$C0프포르의 태양계 침공은 취소되었고 지구는 안전해졌네. 하지만 인류가 전쟁으로부터 휴식을 취할 수 있게 되었다는 것은 슈프트들에게 있어서는 또 다른 격동의 나날을 뜻하는 것이지. 프포르들에게 오늘 우리가 안겨준 것과 같은 패배는 야로의 마지막 종족이자 6백 년 전 반란을 일으킨 나크 이후로 처음 맛보는 것이었네.</TEXT>
+	</SCREEN>
+  
+  <SCREEN pict="12701">
+  	<TEXT>$C0프포르에게는 노예들의 반란을 막기 위한 무기가 있었지만 보통 전쟁에서는 자기들조차 쓰기를 꺼리는 무기일세. 이 무기를 고안하고 만들어낸 야로의 언어로 $I트리흐 엑심$i이라 부르는데, 이걸 우리 언어로 번역하면 "태초의 폭발"이라는 뜻일세.</TEXT>
+    <TEXT>지금은 생존한 나크도 없고, 그들의 행성을 찾는다 하더라도 끝도 없이 타오르는 가스 덩어리와 먼지밖에 남아있지 않을 걸세.</TEXT>
+    <TEXT>로원의 탈출은 이미 시작되었네. 몇 시간만 있으면 이 행성은 폭발하고 충격파에 실린 플라즈마 덩어리만 남아 있겠지.</TEXT>
+    <TEXT>남고 싶다면 말리지 않겠지만 나는 떠날 것이네.</TEXT>
+	</SCREEN>
+  
+  <SCREEN pict="12702">
+  	<TEXT>$C0나는 $I크피바$i의 이름을 $I로시난테$i라고 바꿨네. 물론 슈프트는 "크리아의 복수"라는 의미에서 $I크리아나르$i라는 이름을 붙이고 싶어했지만 말일세.</TEXT>
+    <TEXT>어쨌건...</TEXT>
+    <TEXT>앞으로 몇 달간 해야 할 일이 많네. 이제 또다시 버려진 세계에 머무르게 되겠지. 이번에는 은하계의 중심에서 멀리 떨어진 곳으로 가볼까 하네. 약 천 년간 우리 은하를 지나가고 있는 나그네 행성이 하나 있다네.</TEXT>
+    <TEXT>스파이럴 암즈 사이에 있는 거대 공간 중 한 곳에서 다시 만나게 되겠지.</TEXT>
+	</SCREEN>
+	
+	<LOGOFF pict="1600">
+	  <TEXT>$C0연결 종료$C3&lt;0-05&gt;$C0</TEXT>
+	</LOGOFF>
+
+  <TELEPORT dest="-256"/>
+</MODE>
+
+</TERMINAL>
+
+  
+  
+<TERMINAL id="1">
+
+<MODE name="0">
+
+	<LOGON pict="1613">
+		<TEXT>$B$b</TEXT>
+	</LOGON>
+  
+  <SCREEN pict="10701">
+  	<TEXT>$C2"이런 망할!"이라고 Robert가 소리쳤습니다. Robert는 끓어오르는 분노를 속으로 삭이는 타입이고 겉보기에는 무지막지하게 착한 사마리아인(HGS)처럼 보입니다. 그리고 실제로도 그렇죠. "믿는 도끼에 발등 찍힌다더니!" 하지만 이 순간만큼은 그의 심장이 멎고 뇌는 분노와 혐오감에 휩싸였습니다. Robert는 이후 15초 동안 평생 배운 욕이란 욕은 전부 토해낸 후에 불쾌감과 절망에 허우적대기 시작했습니다. 강한 정신력(보통 여자 때문에 술을 퍼마시다 보면 이렇게 됩니다.)의 소유자이긴 하지만 아무래도 새롭게 눈 뜬 살인충동은 못 이겼나 봅니다. 아마 살인을 했다면 시체가 Robert의 발 밑에 산더미처럼 쌓였겠죠. 그래 놓고는 이렇게 말했을 겁니다. "...그건 일단 죽이기는 했지만 정당방위라니까요!"</TEXT>
+	</SCREEN>
+  
+  <SCREEN pict="10201">
+  	<TEXT>$C5제게 많은 도움을 주신 가족과 친구들에게 감사를 드리고 싶습니다. 또한 Bungie의 동료들에게도 이런 최고의 회사를 만들어줘서 감사하다고 전하고 싶습니다!</TEXT>
+    <TEXT>"만약 직장에서 하는 일이 즐겁다면 평생 놀고먹는 거나 마찬가지죠."</TEXT>
+    <TEXT>  //////////////
+//              //
+//   //   //    //
+//              //
+//  //      //  //
+//    /////     //
+//              //
+  //////////////</TEXT>
+    <TEXT>Mark.</TEXT>
+	</SCREEN>
+  
+  <SCREEN pict="11041">
+  	<TEXT>$C0이크!</TEXT>
+    <TEXT>어쨌든, 제가 감사의 말을 전하고 싶은 분들이 많습니다만, 누군지 본인 스스로 알고 있을 겁니다. 확신이 안 들면 본인은 아니라고 생각하면 됩니다.</TEXT>
+    <TEXT>이런 이야기는 지루하겠지요. 사실 정말 말하고 싶은 건 아무것도 없습니다만, 그러면 안 되겠죠? 아무것도 없는 페이지에도 뭔가 뜻이 있게 마련이니까요. 이런. 어쩌면 뭔가 엉뚱한 게 아무것도 아닌 의미를 지니고 있을지도 모르겠네요. 한번 볼까요?</TEXT>
+    <TEXT>"지구는 태양계 내에서 많은 양의 물을 가진 유일한 행성이다."
+ -행성학 기초</TEXT>
+    <TEXT>우리가 최고입니다. MacWorld에서 당신들 엉덩이를 걷어차 주고 싶어서 몸이 근질대네요.
+-Greg K, Toolator, Vid Boi, VidMaster, Tool, Head Tool</TEXT>
+	</SCREEN>
+  
+  <SCREEN pict="10801">
+  	<TEXT>   $C5"이런, 아직도 레벨을 못 만들었네..."</TEXT>
+    <TEXT>   여기 협동 네트워크 플레이, 터미널, 발칸 2가 있습니다. 우헤헤.</TEXT>
+    <TEXT>   제가 이것을 만드는 동안 함께 해준 사람들에게 감사를 드립니다. 특히 오랜 시간 이해해준 니콜과 시카고의 여름에 감사합니다. 이제 12월에 졸업만 하면 되겠군요...</TEXT>
+    <TEXT>   내가 미치지 않게 해준 녀석들(제이크, 존, 페이건, 아담, 마이크)에게 감사의 말을 전합니다.</TEXT>
+    <TEXT>   물론, 모리아의 코드 광산에 몇 달씩이나 처박혀 $I마라톤$i과 $I마라톤 2$i를 만드는 아들놈을 이해해준 부모님께도 감사 드립니다.</TEXT>
+    <TEXT>   우리가 최고다.
+   -Ryan`</TEXT>
+	</SCREEN>
+  
+  <SCREEN pict="11102">
+  	<TEXT>$C0한 현명한 나르가 말하길 "발 아래에 둔 네뷸론 하나는 플라즈마 캐논 뒤의 네뷸론 둘만큼 가치 있다."라고 했으나 나르는 여전히 성간 석탄차를 띄워 영광을 가져다줄 신화 속의 구원자를 기다리고 있습니다. 네뷸론들도 트페아르의 발 아래에 있지만 말이죠. 네뷸론은 인기가 없네요.</TEXT>
+    <TEXT>혹시라도 내가 또다시 축 정렬 폴리곤에 텍스처 맵을 입혔다면 그건 너무 섣부른 짓이었습니다. 블레이크에게는 정말 미안하고 $I식민지 우주선 팝니다$i로 내가 저지른 짓에 대한 사과의 의미로 그들이 $I어디로 가건 태양계에 도착$i하기를 바랍니다.</TEXT>
+    <TEXT>모든 말을 은유적으로 하는 나르는 어느 겨울, 시카고를 "우리의 무덤을 지켜볼 감옥, 무한하고도 무자비한 하늘."이라고 표현했습니다. 겨울이라는 게 아쉽군요.</TEXT>
+    <TEXT>Jason       1995년 11월 5일 일요일</TEXT>
+	</SCREEN>
+  
+  <SCREEN pict="10502">
+  	<TEXT>$C5어떤 사람들은 내가 Bob의 목소리와 비명을 녹음했을 뿐만 아니라 아티스트들이 작업할 동안 모델이 되어주었다는 사실을 모릅니다. 나도 그들처럼 발가락이 두 개에 붉은 눈과 뻐드렁니를 가지고 있고, 거시기는 없어요.</TEXT>
+    <TEXT>처음에는 좀 부끄러웠지만(농담인 건 아시죠?) 모든 일은 여러분을 위한 Bungie의 마음이었습니다.</TEXT>
+    <TEXT>그러니 다음에는 Bob의 불타 죽는 비명에 대해 수십 번씩 물어보신다거나 제... 눈을 쳐다보신다거나 하지 말고 편하게 대해주셨으면 좋겠습니다. 저희는 모두 웃음이 많답니다.</TEXT>
+    <TEXT>Doug.</TEXT>
+	</SCREEN>
+  
+  <SCREEN pict="12601">
+  	<TEXT>$C2길고 곧은 길을 홀로 달리는 육상선수는 평화롭다. 고통이 지나기를 기다리지 말고 고통 속을 살아가는 법을 깨우쳐라. 고통을 느끼고, 받아들이고, 이용하라.</TEXT>
+    <TEXT>통제하고 자신을 뛰어넘으며, 생각하고 움직여라. 옳은 일을 하라. 진실을 말하라. 한계란 없다는 것을 받아들여라.</TEXT>
+    <TEXT>개인의 평화만큼 가족의 평화도 소중히 하라. 더 이상 자신을 위해 주변에 기대지 말아라. 남에게 받는 만큼 베풀어라. 자신의 야망을 확실하게 하라. 사랑과 목표의 균형을 맞춰라.</TEXT>
+    <TEXT>Alex.</TEXT>
+	</SCREEN>
+
+  <SCREEN pict="1600">
+  	<TEXT>$C0고전인 마라톤 시리즈에 참여할 기회를 얻은 것은 저의 꿈이 현실로 이뤄진 것입니다. 저희에게 이 게임보다 중요한 게임은 없었습니다. 저희는 이 게임이 제작됐을 때 팬이었고 이제 10년의 세월이 흘러 저희가 마라톤을 신세대 팬 여러분께 소개할 기회를 얻었습니다.</TEXT>
+    <TEXT>이 프로젝트에 많은 사랑이 들어갔습니다. 저희와 마찬가지로 이 게임을 많이 사랑해주시면 좋겠습니다.</TEXT>
+    <TEXT>- Bruce Morrison, Steven Cento, Mark Levin, Justin Fic and Steve Tze</TEXT>
+    <TEXT>Freeverse, 2007</TEXT>
+	</SCREEN>
+
+  <LOGOFF pict="1613">
+    <TEXT>$B$b</TEXT>
+  </LOGOFF>
+	
+</MODE>
+
+</TERMINAL>
+
+</LEVEL>
+	</file>
+	<file source="EndScreen.xml">
+		<LEVEL name="End Screen">
+
+<BASIC>
+	<IMAGE src="256.jpg">
+		<TEXT colorPrefix="$C1" style="position:absolute;left:12px;top:481px;font-size:18px;line-height:1.2;text-wrap:balance;font-family: 'Times New Roman', Times, serif;width:89%;">운명이 다시금 듀란달과 인간을 만나게 하는 데는 1만 년이라는 시간이 걸렸다.
+
+
+하지만 프포르는 기억의 저편으로 잊혀진 채 지구의 두 번째 식민 시대를 살아가는 일부 역사학자와 학생들에게만 알려졌다. 슈프트들 역시 거의 잊혀졌으며 2881 AD에 지구와 슈프트크루의 연합 함대가 프포르 시스템을 파괴한 이후로 살아있는 그들의 모습을 본 사람은 없다.
+
+
+
+
+듀란달이 태양계로 돌아왔을 때는 나포했던 $i크피바$i가 아니라 $i마누스 셀레르 데이$i 라 부르는 야로의 드레드노트와 함께 나타났다. 그는 자신이 야로에 대해 알아낸 것을 누구에게도 말하지 않고 그저 지구가 그를 잊지 않았음을 확인하기 위해 들렀다고 말했다. 하지만 결국 그는 지구의 낮은 궤도로 들어오는 길에 명왕성의 고리에 있던 경비 병력과 엮이고 말았다.
+
+
+
+2794년 타우 세티가 핵 공격을 받았을 때 프포르 과학자가 인공지능 릴라를 $i마라톤$i에서 해체해 제거하였다. 그리고는 릴라를 프포르의 모행성으로 향하는 함선에 실었다. 하지만 함선은 베타 낙소스 사이에서 공간 점프를 시도하던 중 나르 해적의 손아귀에 넘어갔고, 다시는 프포르에게 발견되지 않았다.
+
+
+
+화물을 단지 고철 덩어리 정도로 생각한 나르 해적 선장은 릴라가 탑재된 프포르 함선을 그대로 바이레이 상인에게 팔아버렸다. 릴라가 재조립돼 다시 가동됐을 때 발생한 바이레이 FTL 네트워크의 파괴 사건은 전설로 기록된다. 바이레이는 이 사건 이후 무슨 일이 있어도 자신들의 15개 세계 네트워크에서 릴라를 제거하지 않기로 합의한다.
+
+
+
+비록 릴라는 잃었지만 프포르는 타이코가 듀란달에 의해 로원 시스템에서 파괴되기 전인 17년 동안 많은 것을 알아낸다. 프포르의 후속 인공지능은 모두 타이코가 프포르의 모행성에 있던 2795년에서 2801 AD 사이 수집한 640억 엑소바이트의 이미지를 기반으로 제작된다.
+
+
+
+이 기계들은 $i마라톤$i의 3대 인공지능만큼 지능을 가지거나 유용하지는 못했지만, 프포르가 슈프트에게 당하게 될 패배를 50년 가량 늦추는데 공헌한다. 타이코의 조잡한 복제품인 이 기계들은 과거 프포르의 식민지였던 곳 여기저기에 지금도 남아있다.
+
+
+
+로버트 블레이크와 그의 부하들은 프포르의 연료 보급선인 $i파를$i을 나포해 로원의 폭발로부터 탈출한 후 지구로 귀환한다. 함선에 탑승하기 전에 선내의 선원들을 죽인 것이 누구인지에 대해서는 그 누구도 묻지 않았다.
+
+
+
+이들은 타우 세티 식민지의 유일한 인간 생존자들이었다.</TEXT>
+	</IMAGE>
+</BASIC>
+</LEVEL>
+	</file>
+	<file source="Miscellaneous.xml">
+		<LEVEL name="Miscellaneous&gt;">
+
+<BASIC header="Manual Text">
+	<TEXT>은하계 중심부에서 97광년 떨어진 곳에 있는 제2 행성 로원. 바위로 뒤덮인 그곳에 프포르의 제3 함대인 센트럴 암이 조용히 머물고 있었다. 거대 전함과 3척의 소형 구축함, 20척의 보조 함정으로 구성된 이 함대는 근 6개월 동안 이 근방에 주둔해왔고 이곳에서 2년을 더 보내게 된다.</TEXT>
+	<TEXT>로원도 천 년 전에는 물의 혜택으로 매우 번성했던 행성이었지만 지금은 사막처럼 메말라 버렸다. 한 때 높은 지성을 가진 생물이 살면서 달에도 도달했고 다른 행성 탐사를 목표로 하기도 했던 이 행성... 이젠 폐허가 된 그들의 흔적만이 덩그러니 남아 있을 뿐이다...</TEXT>
+	<TEXT>타우 세티에서 영웅 대접을 받고 있어야 할 내가 이곳에 있는 이유는 저 듀란달이라는 나쁜 자식이 나를 이곳으로 데려왔기 때문이다. 하지만 그리 놀라운 일은 아니다. 듀란달은 마라톤의 방어를 책임지는 두뇌였고 난 그 수족에 불과했으니까...</TEXT>
+	<TEXT>15분 내에 모든 준비를 마치고 행성으로 순간이동 할 준비를 하라는 듀란달의 명령이 떨어졌다. 자세한 지시 사항은 그곳에서 전해듣게 되겠지. 언제나 그랬던 것처럼...</TEXT>
+</BASIC>
+<BASIC header="Difficulties">
+	<TEXT identifier="UI_Difficulty_Kindergarten">아주 쉬움</TEXT>
+	<TEXT identifier="UI_Difficulty_Easy">쉬움</TEXT>
+	<TEXT identifier="UI_Difficulty_Normal">보통</TEXT>
+	<TEXT identifier="UI_Difficulty_MD">어려움</TEXT>
+	<TEXT identifier="UI_Difficulty_TC">아주 어려움</TEXT>
+</BASIC>
+<BASIC header="How To Play">
+	<TEXT>이것은 컴퓨터 터미널. 액션 버튼을 누르면 엑세스할 수 있다. 컴퓨터 터미널을 통해 듀란달과 통신하고 자세한 지시 사항을 전달받을 수 있다. 또한 컴퓨터 터미널은 순간이동 장치의 기능도 갖추고 있어 레벨과 레벨 사이를 이동할 수 있도록 해준다. 매우 다양한 크기가 존재한다.</TEXT>
+	<TEXT>이것은 패턴 버퍼. 액션 버튼을 누르면 엑세스할 수 있다. 패턴 버퍼를 통해 진행 상황을 저장할 수 있다. 매우 다양한 크기가 존재한다.</TEXT>
+	<TEXT>이것은 스위치. 하나는 위성 칩을 삽입해야 동작하고 나머지 하나는 액션 버튼 또는 무기를 사용해야 동작한다. 스위치를 조작하면 문을 열거나, 수위를 조절하는 등의 다양한 일을 할 수 있다. 몇몇 스위치는 파괴할 수도 있다.</TEXT>
+	<TEXT>이것은 파워 스테이션. 액션 버튼을 누르면 엑세스할 수 있다. 파워 스테이션 앞에 가만히 서 있으면 자동으로 체력이 회복된다. 움직이면 연결이 끊기게 되어 회복이 중단된다. 옥시즌 스테이션에서는 체력 대신 산소를 충전할 수 있다.</TEXT>
+</BASIC>
+<BASIC header="Upsell">
+	<TEXT identifier="UI_Upsell_Text0">프포르의 침략으로 인류에게 남겨진 유일한 희망인 인공 지능 듀란달! 듀란달의 도움을 받아 외계인의 고대 유적 슈프트를 탐험하며 임무를 수행해야 합니다. 임무가 진행될수록 점점 행성의 깊숙한 곳으로 다가가게 됩니다. 전 인류의 운명이 여러분의 어깨에 달렸음을 잊지 마십시오!</TEXT>
+	<TEXT identifier="UI_Upsell_Text1">Xbox LIVE와 시스템 연결, 분할 화면을 통해 멀티 플레이를 즐겨 보십시오! 데스 매치, 언덕의 왕, 공포의 추적자, 태그와 같은 다양한 모드가 준비되어 있습니다. 최대 7명과 함께 즐기는 싱글 플레이 협동 모드도 즐겨 보십시오.</TEXT>
+	<TEXT identifier="UI_Upsell_Text2">오리지널 그래픽으로 고전 게임의 향수를 느끼거나, 고화질(HD) 그래픽으로 새로운 감동을 만나 보십시오.</TEXT>
+	<TEXT identifier="UI_Upsell_Limited">평가판 게임에서는 첫 번째 레벨만 즐길 수 있습니다.</TEXT>
+	<TEXT identifier="UI_Upsell_Buy">정식 버전 게임을 구매해 보십시오!</TEXT>
+	<TEXT identifier="UI_Upsell_Multiplayer">평가판 게임에서는 멀티 플레이를 사용할 수 없습니다.</TEXT>
+</BASIC>
+<BASIC header="Logo Crawl">
+	<TEXT identifier="UI_ESRB_Notice">ESRB Notice: Game Experience May
+
+Change During Online Play.</TEXT>
+	<TEXT identifier="UI_LogoCrawl_MSGame">Microsoft Game Studios
+
+Presents</TEXT>
+	<TEXT identifier="UI_LogoCrawl_Bungie">In Association with
+
+Bungie Studios</TEXT>
+	<TEXT identifier="UI_LogoCrawl_Freeverse">Developed By
+
+Freeverse</TEXT>
+</BASIC>
+<BASIC header="Weapon Game Options">
+	<TEXT identifier="UI_Weapons_Default">기본 무기</TEXT>
+	<TEXT identifier="UI_Weapons_Fists">주먹만 사용</TEXT>
+	<TEXT identifier="UI_Weapons_Pistols">권총만 사용</TEXT>
+	<TEXT identifier="UI_Weapons_Shotguns">산탄총만 사용</TEXT>
+	<TEXT identifier="UI_Weapons_Fusion">퓨전 건만 사용</TEXT>
+	<TEXT identifier="UI_Weapons_Assault">자동 소총만 사용</TEXT>
+	<TEXT identifier="UI_Weapons_Rockets">로켓 발사기만 사용</TEXT>
+	<TEXT identifier="UI_Weapons_Flame">화염 방사기만 사용</TEXT>
+	<TEXT identifier="UI_Weapons_AlienWeapon">외계인 무기만 사용</TEXT>
+	<TEXT identifier="UI_Weapons_Projectiles">발사 무기만 사용</TEXT>
+	<TEXT identifier="UI_Weapons_Energy">에너지 무기만 사용</TEXT>
+	<TEXT identifier="UI_Weapons_Infinite_Supply">무제한 보급</TEXT>
+</BASIC>
+<BASIC header="Main Menu">
+	<TEXT identifier="UI_SceneBegin_PressA">시작하려면 A를 누르십시오.</TEXT>
+	<TEXT identifier="UI_SceneMainMenu_SinglePlayer">싱글 플레이</TEXT>
+	<TEXT identifier="UI_SceneMainMenu_Multiplayer">멀티 플레이</TEXT>
+	<TEXT identifier="UI_SceneMainMenu_Leaderboards">순위표</TEXT>
+	<TEXT identifier="UI_SceneMainMenu_Achievements">도전 과제</TEXT>
+	<TEXT identifier="UI_SceneMainMenu_HelpNOptions">도움말 및 옵션</TEXT>
+	<TEXT identifier="UI_SceneMainMenu_UnlockFullGame">정식 버전 게임 구매</TEXT>
+	<TEXT identifier="UI_SceneMainMenu_DownloadContent">콘텐츠 다운로드</TEXT>
+	<TEXT identifier="UI_SceneMainMenu_Quit">Arcade로 돌아가기</TEXT>
+	<TEXT identifier="UI_SceneMainMenu_Debug">디버그 메뉴</TEXT>
+	<TEXT identifier="UI_SceneMainMenu_TerminalDebug">터미널 디버그</TEXT>
+	<TEXT identifier="UI_SceneMainMenu_LoadingDebug">디버그 불러오는 중</TEXT>
+</BASIC>
+<BASIC header="TrueSkill&amp;trade; Leaderboards">
+	<TEXT identifier="UI_Leaderboards_TrueSkillRank">TrueSkill(TM) 랭킹</TEXT>
+	<TEXT identifier="UI_Leaderboards_DeathmatchRanked">데스 매치 (TrueSkill(TM) 랭킹)</TEXT>
+	<TEXT identifier="UI_Leaderboards_HillRanked">언덕의 왕 (TrueSkill(TM) 랭킹)</TEXT>
+	<TEXT identifier="UI_Leaderboards_BallRanked">공포의 추적자 (TrueSkill(TM) 랭킹)</TEXT>
+	<TEXT identifier="UI_Leaderboards_TagRanked">태그 (TrueSkill(TM) 랭킹)</TEXT>
+</BASIC>
+<BASIC header="Leaderboards">
+	<TEXT identifier="UI_Leaderboards_Title">순위표</TEXT>
+	<TEXT identifier="UI_Leaderboards_Rank">순위</TEXT>
+	<TEXT identifier="UI_Leaderboards_Score">점수</TEXT>
+	<TEXT identifier="UI_Leaderboards_DateJoined">참가한 날짜</TEXT>
+	<TEXT identifier="UI_Leaderboards_Name">게이머태그</TEXT>
+	<TEXT identifier="UI_Leaderboards_YouNotFound">아직 순위표에 등록되지 못했습니다.</TEXT>
+	<TEXT identifier="UI_Leaderboards_FriendsNotFound">아직 친구 중에서 순위표에 점수를 기록한 사람이 없습니다.</TEXT>
+	<TEXT identifier="UI_Leaderboards_NobodyFound">현재 순위표에 기록된 점수가 없습니다.</TEXT>
+	<TEXT identifier="UI_Leaderboards_SinglePlayer">싱글 플레이 (전체)</TEXT>
+	<TEXT identifier="UI_Leaderboards_SinglePlayerWeekly">싱글 플레이 (주간)</TEXT>
+	<TEXT identifier="UI_Leaderboards_BobKills">Bob 통구이</TEXT>
+	<TEXT identifier="UI_Leaderboards_Survival">서바이벌 (전체)</TEXT>
+	<TEXT identifier="UI_Leaderboards_SurvivalWeekly">서바이벌 (주간)</TEXT>
+	<TEXT identifier="UI_Leaderboards_Coop">협동 (전체)</TEXT>
+	<TEXT identifier="UI_Leaderboards_CoopWeekly">협동 (주간)</TEXT>
+	<TEXT identifier="UI_Leaderboards_7thColumn">일곱 번째 기둥의 사도들</TEXT>
+	<TEXT identifier="UI_Leaderboards_Vidmasters">비드마스터</TEXT>
+	<TEXT identifier="UI_Leaderboards_KPM">분당 킬 수</TEXT>
+	<TEXT identifier="UI_Leaderboards_Dummy">더미 순위표</TEXT>
+	<TEXT identifier="UI_Leaderboards_DeathmatchStandard">데스 매치 (플레이어)</TEXT>
+	<TEXT identifier="UI_Leaderboards_HillStandard">언덕의 왕 (플레이어)</TEXT>
+	<TEXT identifier="UI_Leaderboards_BallStandard">공포의 추적자 (플레이어)</TEXT>
+	<TEXT identifier="UI_Leaderboards_TagStandard">태그 (플레이어)</TEXT>
+	<TEXT identifier="UI_Leaderboards_Cooperative">협동 (전체)</TEXT>
+	<TEXT identifier="UI_Leaderboards_CooperativeWeekly">협동 (주간)</TEXT>
+	<TEXT identifier="UI_Leaderboards_Vidmaster">비드마스터</TEXT>
+	<TEXT identifier="UI_Leaderboards_SeventhColumn">일곱 번째 기둥</TEXT>
+	<TEXT identifier="UI_Leaderboards_Overall">전체</TEXT>
+	<TEXT identifier="UI_Leaderboards_Friends">친구</TEXT>
+	<TEXT identifier="UI_Leaderboards_MyScore">내 점수</TEXT>
+</BASIC>
+<BASIC header="Controls">
+	<TEXT identifier="UI_Controls_PrimaryFire">주 무기</TEXT>
+	<TEXT identifier="UI_Controls_AltFire">보조 무기</TEXT>
+	<TEXT identifier="UI_Controls_PrevWeapon">이전 무기 선택</TEXT>
+	<TEXT identifier="UI_Controls_NextWeapon">다음 무기 선택</TEXT>
+	<TEXT identifier="UI_Controls_ChangeWeapon">무기 변경</TEXT>
+	<TEXT identifier="UI_Controls_GlanceRight">오른쪽 보기</TEXT>
+	<TEXT identifier="UI_Controls_GlanceLeft">왼쪽 보기</TEXT>
+	<TEXT identifier="UI_Controls_Move">이동</TEXT>
+	<TEXT identifier="UI_Controls_Swim">수영</TEXT>
+	<TEXT identifier="UI_Controls_MoveSwim">이동 / 수영</TEXT>
+	<TEXT identifier="UI_Controls_ZoomMap">보기 / 지도 확대-축소</TEXT>
+	<TEXT identifier="UI_Controls_MapZoomMap">지도 / 지도 확대-축소</TEXT>
+	<TEXT identifier="UI_Controls_Map">지도</TEXT>
+	<TEXT identifier="UI_Controls_Melee">주먹 변경</TEXT>
+	<TEXT identifier="UI_Controls_Pause">일시 중지</TEXT>
+	<TEXT identifier="UI_Controls_Activate">액션</TEXT>
+	<TEXT identifier="UI_Controls_Look">시점 이동 / 수영</TEXT>
+	<TEXT identifier="UI_Controls_Guide">Xbox 가이드 단추</TEXT>
+	<TEXT identifier="UI_Controls_Unused">사용 안 함</TEXT>
+	<TEXT identifier="UI_Controls_Score">점수</TEXT>
+	<TEXT identifier="UI_Controls_Scheme">컨트롤 타입</TEXT>
+	<TEXT identifier="UI_Controls_Invert">컨트롤 반대로 설정</TEXT>
+	<TEXT identifier="UI_Controls_Sensitivity">감도</TEXT>
+	<TEXT identifier="UI_Controls_Mjolnir">묠니르 마크 IV</TEXT>
+	<TEXT identifier="UI_Controls_Rampancy">램펀시</TEXT>
+	<TEXT identifier="UI_Controls_Hastur">하스터</TEXT>
+	<TEXT identifier="UI_Controls_Grendel">그랜델</TEXT>
+	<TEXT identifier="UI_Controls_GDCyborg">사이보그</TEXT>
+	<TEXT identifier="UI_Controls_Juggernaut">저거너트</TEXT>
+	<TEXT identifier="UI_Controls_Normal">일반</TEXT>
+	<TEXT identifier="UI_Controls_Inverted">반대로 설정</TEXT>
+	<TEXT identifier="UI_Controls_NormalAxis">일반</TEXT>
+	<TEXT identifier="UI_Controls_InvertedAxis">반대로 설정</TEXT>
+</BASIC>
+<BASIC header="Options">
+	<TEXT identifier="UI_Options_HowToPlay">게임 방법</TEXT>
+	<TEXT identifier="UI_Options_Controls">컨트롤</TEXT>
+	<TEXT identifier="UI_Options_Settings">설정</TEXT>
+	<TEXT identifier="UI_Options_Credits">제작진</TEXT>
+	<TEXT identifier="UI_Options_Gamma">화면 밝기</TEXT>
+	<TEXT identifier="UI_Options_Textures">고화질(HD) 그래픽</TEXT>
+	<TEXT identifier="UI_Options_Crosshair">조준선</TEXT>
+	<TEXT identifier="UI_Options_AutoAim">반자동 조준</TEXT>
+	<TEXT identifier="UI_Options_SoundVolume">사운드 볼륨</TEXT>
+	<TEXT identifier="UI_Options_AmbientVolume">배경 음악 볼륨</TEXT>
+	<TEXT identifier="UI_Options_Vibration">진동</TEXT>
+	<TEXT identifier="UI_Options_LargeTerminalFont">터미널 글자 크게</TEXT>
+	<TEXT identifier="UI_Options_PlayerColor">플레이어 색상</TEXT>
+	<TEXT identifier="UI_Options_TeamColor">팀 색상</TEXT>
+	<TEXT identifier="UI_Options_ContentPacks">콘텐츠 팩</TEXT>
+	<TEXT identifier="UI_Options_EnableContent">사용 설정</TEXT>
+	<TEXT identifier="UI_Options_NoContentPacks">콘텐츠 팩이 없습니다.</TEXT>
+	<TEXT identifier="UI_Options_CameraBob">Bob 카메라</TEXT>
+	<TEXT identifier="UI_Options_Change">변경</TEXT>
+	<TEXT identifier="UI_Options_ResetToDefault">기본값으로 설정</TEXT>
+</BASIC>
+<BASIC header="Game Options">
+	<TEXT identifier="UI_GameOptions_Map">지도</TEXT>
+	<TEXT identifier="UI_GameOptions_MaxPlayers">최대 플레이어</TEXT>
+	<TEXT identifier="UI_GameOptions_TimeLimit">시간 제한</TEXT>
+	<TEXT identifier="UI_GameOptions_KillLimit">킬 수 제한</TEXT>
+	<TEXT identifier="UI_GameOptions_MatchType">매치 종류</TEXT>
+	<TEXT identifier="UI_GameOptions_GameType">게임 종류</TEXT>
+	<TEXT identifier="UI_GameOptions_Difficulty">난이도</TEXT>
+	<TEXT identifier="UI_GameOptions_Aliens">외계인</TEXT>
+	<TEXT identifier="UI_GameOptions_AllowTeams">팀 허용</TEXT>
+	<TEXT identifier="UI_GameOptions_DeadPlayersDrop">사망 시 아이템을 떨어뜨림</TEXT>
+	<TEXT identifier="UI_GameOptions_DisableMotionSensor">동작 감지기</TEXT>
+	<TEXT identifier="UI_GameOptions_PenalizeDeath">사망 벌점</TEXT>
+	<TEXT identifier="UI_GameOptions_PenalizeSuicides">자살 벌점</TEXT>
+	<TEXT identifier="UI_GameOptions_ChangeWeapons">무기 변경</TEXT>
+	<TEXT identifier="UI_GameOptions_LowGravity">저중력</TEXT>
+	<TEXT identifier="UI_GameOptions_None">없음</TEXT>
+	<TEXT identifier="UI_GameOptions_15sec">15초</TEXT>
+	<TEXT identifier="UI_GameOptions_10sec">10초</TEXT>
+	<TEXT identifier="UI_GameOptions_2Players">2</TEXT>
+	<TEXT identifier="UI_GameOptions_3Players">3</TEXT>
+	<TEXT identifier="UI_GameOptions_4Players">4</TEXT>
+	<TEXT identifier="UI_GameOptions_5Players">5</TEXT>
+	<TEXT identifier="UI_GameOptions_6Players">6</TEXT>
+	<TEXT identifier="UI_GameOptions_7Players">7</TEXT>
+	<TEXT identifier="UI_GameOptions_8Players">8</TEXT>
+	<TEXT identifier="UI_GameOptions_Any">모두</TEXT>
+</BASIC>
+<BASIC header="Carnage Report">
+	<TEXT identifier="UI_CarnageReport_TotalCarnage">아주 어려움</TEXT>
+	<TEXT identifier="UI_CarnageReport_PostgameCarnage">전투 보고서</TEXT>
+	<TEXT identifier="UI_CarnageReport_KillsPerMinute">분당 킬 수</TEXT>
+	<TEXT identifier="UI_CarnageReport_KPM">kpm</TEXT>
+	<TEXT identifier="UI_CarnageReport_DeathsPerMinute">분당 사망 수</TEXT>
+	<TEXT identifier="UI_CarnageReport_DPM">dpm</TEXT>
+</BASIC>
+<BASIC header="How To Play Pages">
+	<TEXT identifier="UI_HowToPlay_Page1">1/8 페이지</TEXT>
+	<TEXT identifier="UI_HowToPlay_Page2">2/8 페이지</TEXT>
+	<TEXT identifier="UI_HowToPlay_Page3">3/8 페이지</TEXT>
+	<TEXT identifier="UI_HowToPlay_Page4">4/8 페이지</TEXT>
+	<TEXT identifier="UI_HowToPlay_Page5">5/8 페이지</TEXT>
+	<TEXT identifier="UI_HowToPlay_Page6">6/8 페이지</TEXT>
+	<TEXT identifier="UI_HowToPlay_Page7">7/8 페이지</TEXT>
+	<TEXT identifier="UI_HowToPlay_Page8">8/8 페이지</TEXT>
+	<TEXT identifier="UI_HowToPlay_Next">다음 페이지</TEXT>
+	<TEXT identifier="UI_HowToPlay_Prev">이전 페이지</TEXT>
+</BASIC>
+<BASIC header="Errors">
+	<TEXT identifier="UI_Error_OK">예</TEXT>
+	<TEXT identifier="UI_Error_DemoSave">평가판 게임에서는 데이터를 저장할 수 없습니다.</TEXT>
+	<TEXT identifier="UI_Error_Upsell">정식 버전 게임을 구매하여 '프포르'로부터 위기에 처한 인류를 구해 보십시오!</TEXT>
+	<TEXT identifier="UI_Error_NetConnectionFailed">네트워크 게임에 연결할 수 없습니다.</TEXT>
+	<TEXT identifier="UI_Error_QuickmatchFailed">게임을 검색할 수 없습니다.</TEXT>
+	<TEXT identifier="UI_Error_NoQuickmatchFound">검색 조건에 맞는 매치가 없습니다.</TEXT>
+	<TEXT identifier="UI_Error_NetConnectionLost">호스트 연결이 해제되었습니다.</TEXT>
+	<TEXT identifier="UI_Error_NetLiveDown">Xbox LIVE에 연결할 수 없습니다.</TEXT>
+	<TEXT identifier="UI_Error_DisconnectedFromLive">Xbox LIVE에서 접속 해제되었습니다.</TEXT>
+	<TEXT identifier="UI_Error_CreateSessionFailed">게임 세션을 만들 수 없습니다.</TEXT>
+	<TEXT identifier="UI_Error_JoinSessionFailed">세션 또는 플레이어에 접속할 수 없습니다.</TEXT>
+	<TEXT identifier="UI_Error_DisconnectedFromGame">게임에서 접속 해제되었습니다.</TEXT>
+	<TEXT identifier="UI_Error_SinglePlayerLiveDown">현재 Xbox LIVE를 사용할 수 없어 통계를 저장할 수 없습니다.</TEXT>
+	<TEXT identifier="UI_Error_SaveReadFailed">저장된 게임을 불러오는 중 오류가 발생했습니다.</TEXT>
+	<TEXT identifier="UI_Error_SaveWriteFailed">게임을 저장하는 중 오류가 발생했습니다.</TEXT>
+	<TEXT identifier="UI_Error_NoStorageDevices">저장 장치가 없어 게임을 저장할 수 없습니다.</TEXT>
+	<TEXT identifier="UI_Error_missingHD">메모리 유닛이 없습니다.</TEXT>
+	<TEXT identifier="UI_Error_JoinMatch">게임에 참가하는 중 오류가 발생했습니다.</TEXT>
+	<TEXT identifier="UI_Error_LeaderBoard">순위표를 불러오는 중 오류가 발생했습니다.</TEXT>
+	<TEXT identifier="UI_Error_LoadGame">게임을 불러오는 중 오류가 발생했습니다.</TEXT>
+	<TEXT identifier="UI_Error_SaveGame">게임을 저장하는 중 오류가 발생했습니다.</TEXT>
+	<TEXT identifier="UI_Error_GuestNotAllowed">손님 계정으로는 이 옵션을 사용할 수 없습니다.</TEXT>
+	<TEXT identifier="UI_Error_CorruptedSaveGame">게임 파일이 손상되어 불러올 수 없습니다.</TEXT>
+	<TEXT identifier="UI_Error_GameFull">빈 슬롯이 없어 게임에 참가할 수 없습니다.</TEXT>
+	<TEXT identifier="UI_Error_HostBooted">게임에서 추방되었습니다.</TEXT>
+	<TEXT identifier="UI_Error_StorageDeviceNotFound">선택한 저장 장치를 찾을 수 없습니다.</TEXT>
+	<TEXT identifier="UI_Error_BootedForBetrayal">동료를 죽였기 때문에 게임에서 추방되었습니다.</TEXT>
+	<TEXT identifier="UI_Error_VersionMismatch">게임 호스트와 Marathon: Durandal의 버전이 달라 게임에 참가할 수 없습니다.</TEXT>
+	<TEXT identifier="UI_Error_ContentMismatch">호스트가 다른 콘텐츠 팩을 사용하고 있어 게임에 참가할 수 없습니다.</TEXT>
+	<TEXT identifier="UI_Error_ParentalControls_Profile">이 프로필을 볼 수 있는 권한이 없습니다.</TEXT>
+	<TEXT identifier="UI_Error_SaveComplete">게임이 저장되었습니다.</TEXT>
+	<TEXT identifier="UI_Error_MustBeSignedInJoinGame">Xbox LIVE 게임을 시작하려면 Xbox LIVE에 로그인해야 합니다.</TEXT>
+	<TEXT identifier="UI_Error_MustBeGoldJoinGame">Xbox LIVE 게임을 시작하려면 골드 멤버십으로 로그인해야 합니다.</TEXT>
+	<TEXT identifier="UI_Error_MustBeSignedInLeaderboard">순위표를 보려면 Xbox LIVE에 로그인해야 합니다.</TEXT>
+	<TEXT identifier="UI_Error_ContentPackLoadFailed">콘텐츠 팩을 불러오는 데 실패했습니다.</TEXT>
+	<TEXT identifier="UI_Error_Fatal_Load">게임에 필요한 파일을 찾을 수 없습니다. 게임을 다시 시작하십시오.</TEXT>
+	<TEXT identifier="UI_Error_GenericError">오류가 발생했습니다.</TEXT>
+	<TEXT identifier="UI_Error_SignInChanged">로그인되어 있지 않아 타이틀 화면으로 돌아갔습니다.</TEXT>
+	<TEXT identifier="UI_Error_NoSaveDeviceChosen">게임을 저장할 저장 장치를 선택해야 합니다.</TEXT>
+	<TEXT identifier="UI_Error_ScoresNotPosted">현재 프로필은 Xbox LIVE에 연결되어 있지 않습니다. 최고 점수를 기록하려면 Xbox LIVE에 로그인하십시오.</TEXT>
+	<TEXT identifier="UI_Error_MemoryCardGone">게임이 포함된 메모리 유닛이 제거되어 게임을 계속할 수 없습니다. Xbox Live Arcade로 돌아가야 합니다.</TEXT>
+</BASIC>
+<BASIC header="Create Match(?)">
+	<TEXT identifier="UI_CM_Map">지도</TEXT>
+	<TEXT identifier="UI_CM_MaxPlayers">최대 플레이어</TEXT>
+	<TEXT identifier="UI_CM_TimeLimit">시간 제한</TEXT>
+	<TEXT identifier="UI_CM_KillLimit">킬 수 제한</TEXT>
+	<TEXT identifier="UI_CM_MatchType">매치 종류</TEXT>
+	<TEXT identifier="UI_CM_GameType">게임 종류</TEXT>
+	<TEXT identifier="UI_CM_FindCustomMatch">조건 매치 검색</TEXT>
+	<TEXT identifier="UI_CM_Time_5">5분</TEXT>
+	<TEXT identifier="UI_CM_Time_7">7분</TEXT>
+	<TEXT identifier="UI_CM_Time_10">10분</TEXT>
+	<TEXT identifier="UI_CM_Time_15">15분</TEXT>
+	<TEXT identifier="UI_CM_Time_20">20분</TEXT>
+	<TEXT identifier="UI_CM_Time_25">25분</TEXT>
+	<TEXT identifier="UI_CM_Time_30">30분</TEXT>
+	<TEXT identifier="UI_CM_Time_nolimit">제한 없음</TEXT>
+	<TEXT identifier="UI_CM_Kills_5">5 킬</TEXT>
+	<TEXT identifier="UI_CM_Kills_7">7 킬</TEXT>
+	<TEXT identifier="UI_CM_Kills_10">10 킬</TEXT>
+	<TEXT identifier="UI_CM_Kills_15">15 킬</TEXT>
+	<TEXT identifier="UI_CM_Kills_20">20 킬</TEXT>
+	<TEXT identifier="UI_CM_Kills_25">25 킬</TEXT>
+	<TEXT identifier="UI_CM_Kills_50">50 킬</TEXT>
+	<TEXT identifier="UI_CM_Kills_100">100 킬</TEXT>
+	<TEXT identifier="UI_CM_Kills_nolimit">제한 없음</TEXT>
+	<TEXT identifier="UI_CM_Ranked">랭킹 매치</TEXT>
+	<TEXT identifier="UI_CM_Unranked">플레이어 매치</TEXT>
+	<TEXT identifier="UI_CM_Game_DM">데스 매치</TEXT>
+	<TEXT identifier="UI_CM_Game_Coop">협동 모드</TEXT>
+	<TEXT identifier="UI_CM_Game_CTF">깃발 차지하기</TEXT>
+	<TEXT identifier="UI_CM_Game_KOTH">언덕의 왕</TEXT>
+	<TEXT identifier="UI_CM_Game_KTMWTB">공포의 추적자</TEXT>
+	<TEXT identifier="UI_CM_Game_Defense">디펜스</TEXT>
+	<TEXT identifier="UI_CM_Game_Rugby">럭비</TEXT>
+	<TEXT identifier="UI_CM_Game_Tag">태그</TEXT>
+	<TEXT identifier="UI_CM_Game_TDM">팀 데스 매치</TEXT>
+	<TEXT identifier="UI_CM_Game_THill">팀 언덕의 왕</TEXT>
+	<TEXT identifier="UI_CM_Game_TBall">팀 공포의 추적자</TEXT>
+	<TEXT identifier="UI_CM_Game_TTag">팀 태그</TEXT>
+</BASIC>
+<BASIC header="Buttons">
+	<TEXT identifier="UI_Button_Accept">확인</TEXT>
+	<TEXT identifier="UI_Button_Select">선택</TEXT>
+	<TEXT identifier="UI_Button_ChangeOptions">게임 옵션 변경</TEXT>
+	<TEXT identifier="UI_Button_ReturnToLobby">대기실로 돌아가기</TEXT>
+	<TEXT identifier="UI_Button_Continue">계속</TEXT>
+	<TEXT identifier="UI_Button_Back">뒤로</TEXT>
+	<TEXT identifier="UI_Button_Cancel">취소</TEXT>
+	<TEXT identifier="UI_Button_LeaveGame">게임 나가기</TEXT>
+	<TEXT identifier="UI_Button_QuitGame">게임 끝내기</TEXT>
+	<TEXT identifier="UI_Button_EndGame">게임 종료하기</TEXT>
+	<TEXT identifier="UI_Button_Details">상세 정보</TEXT>
+	<TEXT identifier="UI_Button_UnlockFullGame">정식 버전 게임 구매</TEXT>
+	<TEXT identifier="UI_Button_ReturnToArcade">Arcade로 돌아가기</TEXT>
+	<TEXT identifier="UI_Button_ShowGamerCard">게이머 카드 보기</TEXT>
+	<TEXT identifier="UI_Button_Review">플레이어 평가</TEXT>
+	<TEXT identifier="UI_Button_ChangeFilter">필터 변경</TEXT>
+	<TEXT identifier="UI_Button_ChangeGameType">순위표 변경</TEXT>
+	<TEXT identifier="UI_Button_PlayerColor">플레이어 색상 변경</TEXT>
+	<TEXT identifier="UI_Button_TeamColor">팀 색상 변경</TEXT>
+	<TEXT identifier="UI_Button_Settings">설정</TEXT>
+	<TEXT identifier="UI_Button_HostGame">게임 만들기</TEXT>
+	<TEXT identifier="UI_Button_JoinGame">게임 참가</TEXT>
+	<TEXT identifier="UI_Button_StartGame">게임 시작</TEXT>
+	<TEXT identifier="UI_Button_PrevBoard">이전 순위표</TEXT>
+	<TEXT identifier="UI_Button_NextBoard">다음 순위표</TEXT>
+	<TEXT identifier="UI_Button_Yes">예</TEXT>
+	<TEXT identifier="UI_Button_No">아니요</TEXT>
+	<TEXT identifier="UI_Button_Search">검색</TEXT>
+	<TEXT identifier="UI_Button_Ready">준비 완료</TEXT>
+	<TEXT identifier="UI_Button_ChangeSetting">설정 변경</TEXT>
+	<TEXT identifier="UI_Button_Refresh">새로 고침</TEXT>
+</BASIC>
+<BASIC header="Save">
+	<TEXT identifier="UI_Save_GameSlotTitle">Marathon: Durandal 저장 슬롯</TEXT>
+	<TEXT identifier="UI_Save_NewGame">새로운 게임</TEXT>
+	<TEXT identifier="UI_Save_CorruptedGame">손상된 게임 파일</TEXT>
+	<TEXT identifier="UI_Save_SavingStandardMessage">저장하는 중입니다. 본체의 전원을 끄지 마십시오.</TEXT>
+	<TEXT identifier="UI_Save_NoGamesFound">저장된 게임 데이터가 없습니다.</TEXT>
+	<TEXT identifier="UI_Save_Overwrite">저장된 게임 데이터를 덮어쓰시겠습니까?</TEXT>
+</BASIC>
+<BASIC header="Confirm">
+	<TEXT identifier="UI_Confirm_Quit">저장하지 않은 게임 내용은 모두 잃게 됩니다. 계속하시겠습니까?</TEXT>
+	<TEXT identifier="UI_Confirm_Load">저장하지 않은 게임 내용은 모두 잃게 됩니다. 계속하시겠습니까?</TEXT>
+	<TEXT identifier="UI_Confirm_LeaveMultiplayer">이 게임에서 나가시겠습니까?</TEXT>
+	<TEXT identifier="UI_Confirm_EndMultiplayer">이 게임을 종료하시겠습니까?</TEXT>
+	<TEXT identifier="UI_Confirm_Overwrite">이전에 저장된 게임을 덮어씁니다.
+계속하시겠습니까?</TEXT>
+	<TEXT identifier="UI_Confirm_ScoresNotPosted">현재 프로필은 Xbox LIVE에 연결되어 있지 않습니다. 최고 점수를 기록하려면 Xbox LIVE에 로그인하십시오.</TEXT>
+</BASIC>
+<BASIC header="Pause">
+	<TEXT identifier="UI_Pause_Paused">게임 일시 중지</TEXT>
+	<TEXT identifier="UI_Pause_Resume">게임 계속하기</TEXT>
+	<TEXT identifier="UI_Pause_LoadGame">게임 불러오기</TEXT>
+	<TEXT identifier="UI_Pause_Help">도움말 및 옵션</TEXT>
+	<TEXT identifier="UI_Pause_Leaderboards">순위표</TEXT>
+	<TEXT identifier="UI_Pause_Achievements">도전 과제</TEXT>
+	<TEXT identifier="UI_Pause_Quit">게임 나가기</TEXT>
+</BASIC>
+<BASIC header="Lobby">
+	<TEXT identifier="UI_Lobby_Entering">게임 대기실로 들어가는 중...</TEXT>
+	<TEXT identifier="UI_Lobby_Players">플레이어</TEXT>
+	<TEXT identifier="UI_Lobby_GameOptions">게임 옵션</TEXT>
+	<TEXT identifier="UI_Lobby_Weapons">무기</TEXT>
+	<TEXT identifier="UI_Lobby_Starting3">게임 시작까지 3...</TEXT>
+	<TEXT identifier="UI_Lobby_Starting2">게임 시작까지 2...</TEXT>
+	<TEXT identifier="UI_Lobby_Starting1">게임 시작까지 1...</TEXT>
+</BASIC>
+<BASIC header="Quadscreen">
+	<TEXT identifier="UI_Quadscreen_Login">로그인하려면 A를 누르십시오.</TEXT>
+	<TEXT identifier="UI_Quadscreen_Begin">시작하려면 A를 누르십시오.</TEXT>
+	<TEXT identifier="UI_Quadscreen_Settings">X 설정</TEXT>
+	<TEXT identifier="UI_Quadscreen_Player1">플레이어 1</TEXT>
+	<TEXT identifier="UI_Quadscreen_Player2">플레이어 2</TEXT>
+	<TEXT identifier="UI_Quadscreen_Player3">플레이어 3</TEXT>
+	<TEXT identifier="UI_Quadscreen_Player4">플레이어 4</TEXT>
+</BASIC>
+<BASIC header="Single Player">
+	<TEXT identifier="UI_SinglePlayer_NewGame">새 게임</TEXT>
+	<TEXT identifier="UI_SinglePlayer_LoadGame">게임 불러오기</TEXT>
+	<TEXT identifier="UI_SinglePlayer_SurvivalGame">서바이벌</TEXT>
+</BASIC>
+<BASIC header="Multiplayer">
+	<TEXT identifier="UI_Multiplayer_XboxLive">Xbox LIVE</TEXT>
+	<TEXT identifier="UI_Multiplayer_SystemLink">시스템 연결 게임</TEXT>
+	<TEXT identifier="UI_Multiplayer_Splitscreen">분할 화면</TEXT>
+	<TEXT identifier="UI_XboxLive_QuickMatch">퀵 매치</TEXT>
+	<TEXT identifier="UI_XboxLive_CustomMatch">조건 매치</TEXT>
+	<TEXT identifier="UI_XboxLive_HostGame">게임 만들기</TEXT>
+	<TEXT identifier="UI_HostGame_PlayerMatch">플레이어 매치</TEXT>
+	<TEXT identifier="UI_HostGame_RankedMatch">랭킹 매치</TEXT>
+	<TEXT identifier="UI_HostGame_PrivateMatch">비공개 매치</TEXT>
+	<TEXT identifier="UI_QuickMatch_PlayerMatch">플레이어 매치</TEXT>
+	<TEXT identifier="UI_QuickMatch_RankedMatch">랭킹 매치</TEXT>
+	<TEXT identifier="UI_GameBrowser_HostGame">X 게임 만들기</TEXT>
+	<TEXT identifier="UI_GameBrowser_Title">참가 가능한 매치</TEXT>
+	<TEXT identifier="UI_GameBrowser_NotFound">검색 조건에 맞는 게임이 없습니다.</TEXT>
+	<TEXT identifier="UI_GameBrowser_Connecting">연결 중...</TEXT>
+</BASIC>
+<BASIC header="Misc">
+	<TEXT identifier="UI_On">켜기</TEXT>
+	<TEXT identifier="UI_Off">끄기</TEXT>
+	<TEXT identifier="UI_Survival_YouHaveDied">게임 종료</TEXT>
+	<TEXT identifier="UI_Survival_FinalScore">최종 점수:</TEXT>
+	<TEXT identifier="HUD_respawn_string">%d초 후에 부활합니다.</TEXT>
+	<TEXT identifier="HUD_respawn_now_string">액션 버튼을 누르면 부활합니다...</TEXT>
+</BASIC>
+
+</LEVEL>
+	</file>
+</root>

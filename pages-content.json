@@ -1,0 +1,18 @@
+{
+  "entries" : [
+    {
+      "title" : "Terminal",
+      "subheader" : "Marathon series terminals",
+      "url":"/terminal/",
+      "image url base" : "images/",
+      "image formats available": ["jxl"],
+      "images" : [
+        {
+          "urls" : ["terminal"],
+          "description" : "A logon terminal from Marathon 2."
+        }
+      ],
+      "description" : "Terminals from the Marathon series, and conversations from Pathways Into Darkness."
+    }
+  ]
+}

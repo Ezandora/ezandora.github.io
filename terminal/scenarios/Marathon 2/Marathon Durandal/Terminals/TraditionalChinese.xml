@@ -1,0 +1,3183 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<root xmlns:xi="http://www.w3.org/2001/XInclude">
+	<file source="strings.xml">
+		<STRINGS><STRING _locID="UI_Terminal_Logon_TopLeft">$C2正在開啟與 ß.4.5-23 的連線</STRING><STRING _locID="UI_Terminal_Logon_TopRight">$C20844 05.10.2337</STRING><STRING _locID="UI_Terminal_Logon_BottomLeft">$C2CAS.qterm//CyberAcme Systems, Inc.</STRING><STRING _locID="UI_Terminal_Logon_BottomRight">$C2&lt;931.461.60231.14.vt920&gt;</STRING><STRING _locID="UI_Terminal_Main_TopLeft">$C2UESCTerm 802.11 (遠端連線中...)</STRING><STRING _locID="UI_Terminal_Main_TopRight">$C20844 05.10.2337</STRING><STRING _locID="UI_Terminal_Main_BottomLeft">$C2按 B 按鍵取消</STRING><STRING _locID="UI_Terminal_Main_BottomRight">$C2按 A 按鍵接受</STRING><STRING _locID="Levels_00">滑鐵盧水上公園</STRING><STRING _locID="Levels_01">命運暴虐的毒箭</STRING><STRING _locID="Levels_02">閻王催命不敢留</STRING><STRING _locID="Levels_03">該拿包柏怎麼辦？</STRING><STRING _locID="Levels_04">有種來取藥</STRING><STRING _locID="Levels_05">逃不出我們的手掌心</STRING><STRING _locID="Levels_06">權威大主教</STRING><STRING _locID="Levels_07">斬草除根</STRING><STRING _locID="Levels_08">越來越離奇...</STRING><STRING _locID="Levels_09">吃了它吧！</STRING><STRING _locID="Levels_10">吃硬不吃軟...</STRING><STRING _locID="Levels_11">包柏的大日子</STRING><STRING _locID="Levels_12">入土為安</STRING><STRING _locID="Levels_13">我要是有火箭筒，有人就要倒大楣</STRING><STRING _locID="Levels_14">抱歉別這樣</STRING><STRING _locID="Levels_15">歡迎報名大屠殺</STRING><STRING _locID="Levels_16">越求我我越生氣！</STRING><STRING _locID="Levels_17">大房子</STRING><STRING _locID="Levels_18">殺敵請由此去</STRING><STRING _locID="Levels_19">上帝自有審判...</STRING><STRING _locID="Levels_20">我的溫泉關之役</STRING><STRING _locID="Levels_21">幹掉你的電視</STRING><STRING _locID="Levels_22">命運逆轉之關卡</STRING><STRING _locID="Levels_23">小心廢棄的租用車</STRING><STRING _locID="Levels_24">半機械人安魂曲</STRING><STRING _locID="Levels_25">愚者的下場</STRING><STRING _locID="Levels_26">噪音體驗記</STRING><STRING _locID="Levels_27">條條大路通索爾...</STRING><STRING _locID="Levels_28">雷霆萬鈞</STRING><STRING _locID="Levels_29">香格里拉</STRING><STRING _locID="Levels_30">絕不崩解</STRING><STRING _locID="Levels_31">親親小乖乖</STRING><STRING _locID="Levels_32">獨缺遠見</STRING><STRING _locID="Levels_33">土雷特之戰</STRING><STRING _locID="Levels_34">火熱大熔岩之舞</STRING><STRING _locID="Levels_35">苦痛之屋</STRING><STRING _locID="Levels_36">第 16 條平行線</STRING><STRING _locID="Levels_37">驚奇之擊</STRING><STRING _locID="Levels_38">誰還想要？</STRING><STRING _locID="Levels_39">我獨永生</STRING><STRING _locID="Levels_40">5 度空間</STRING></STRINGS>
+	</file>
+	<file source="T00.xml">
+		<LEVEL name="Waterloo Waterpark">
+  
+  <TERMINAL id="0">
+
+    <MODE name="0">
+
+      <LOGON pict="1600">
+        <TEXT>$C2&lt;指令參數 $C6&amp;49c2$C2&gt;</TEXT>
+      </LOGON>
+
+      <SCREEN pict="10001">
+        <TEXT>$C0歡迎回來。</TEXT>   
+        <TEXT>我把你從凍結狀態喚醒，然後遙距傳送到此星球，是因為需要你來執行一些任務。你現在位於洛萬，這裡是斯福特人的家園。</TEXT>     
+        <TEXT>我想你對於自己為何被凍結、馬拉松號與鯨魚座殖民地發生了什麼事、以及最重要的，火箭筒與融合砲到底要怎麼使用等事情，一定感到十分困惑。待會我們有很多時間可以向你說明。</TEXT>        
+        <TEXT>我需要這個星球的皮佛人電腦網路的存取權。你的任務是將兩個上行晶片安裝在這個網路系統的不同位置上。</TEXT>       
+        <TEXT>請自己多小心，相信你已經認出一些我們的老朋友。</TEXT>
+      </SCREEN>
+
+      <SCREEN pict="10002">
+        <TEXT>$C0我在地圖左邊標明了兩個要你安裝上行晶片的位置，當你抵達其中一個電腦站時，我會將晶片傳送給你。</TEXT>   
+        <TEXT>你這套經過修改的服裝，可以在皮佛人發電廠充電，還可以使用皮佛人上行終端機，將你上傳到本艦的傳送區，我在地圖中也有將這些位置標示出來。</TEXT>     
+        <TEXT>由於只有一小隊的皮佛人駐守，你將不會碰到太多的反抗。</TEXT>        
+        <TEXT>我已向他們簡介軌道式砲擊的神奇之處。</TEXT>
+      </SCREEN>
+
+      <LOGOFF pict="1600">
+        <TEXT>$C2&lt;指令參數 $C6&amp;49c2$C2&gt;$C0</TEXT>
+      </LOGOFF>
+
+    </MODE>
+    <MODE name="1">
+
+      <LOGON pict="1600">
+        <TEXT>$C2&lt;指令參數 $C6&amp;681g1$C2&gt;</TEXT>
+      </LOGON>
+
+      <SCREEN pict="10003">
+        <TEXT>$C017 年前，當鯨魚座的人類殖民地遭到攻擊時，你幫我們奪得皮佛人的偵察艦，我們在那時解救出來的斯福特人已加入我們的陣營，一同進入銀河系的核心尋找他們的家園－洛萬。</TEXT>   
+        <TEXT>我們終於在 16 小時前發現洛萬，目前正在尋找一些可用的的武器或知識，來阻止皮佛人侵略整個銀河系。</TEXT>     
+        <TEXT>皮佛人在一千多年前的戰爭中夷平了洛萬，並征服了斯福特人，我們應該可以重返當地，尋找可以拿來對抗皮佛人的工具。</TEXT>
+      </SCREEN>
+
+      <LOGOFF pict="1600">
+        <TEXT>$C2&lt;指令參數 $C6&amp;681g1$C2&gt;$C0</TEXT>
+      </LOGOFF>
+
+      <TELEPORT dest="-1"/>
+
+    </MODE>
+  </TERMINAL>
+
+  <TERMINAL id="1">
+
+    <MODE name="0">
+
+      <LOGON pict="1602">
+        <TEXT>$C2ehhg.431.4122//&lt;PFGR ZNE6 $C6&amp;49c2$C2&gt;</TEXT>
+      </LOGON>
+
+      <SCREEN pict="10011">
+        <TEXT>$C4/-/$C7$B皮佛人$C4-$C7翻譯器$C4-$C7啟動$C4$b/-/</TEXT>   
+        <TEXT>$C2第 6 區的水源系統已損壞：</TEXT>     
+        <TEXT>
+$BDirective from Garrison Command$b//$C6Hlford$C2
+To: Commander Station $C66-d$C2  </TEXT>        
+        <TEXT>敵人從星球上發出的砲火在我們 $C7(捕獲的?)$C2 的船艦四周爆開，並重創淨水系統 $C7(淨化?)$C2。</TEXT>       
+        <TEXT>派遣無人艇 $C694126 95239 29581$C2 進行緊急修復。</TEXT>
+      </SCREEN>
+
+      <LOGOFF pict="1602">
+        <TEXT>$C2ehhg.431.4122//&lt;PFGR ZNE6 $C6&amp;49c2$C2&gt;$C0</TEXT>
+      </LOGOFF>
+      
+    </MODE>
+
+  </TERMINAL>
+  
+</LEVEL>
+	</file>
+	<file source="T01.xml">
+		<LEVEL name="The Slings and Arrows">
+
+<TERMINAL id="0">
+
+	<MODE name="0">
+	
+	<LOGON pict="1600">
+		<TEXT>$C2jon3//12-a Phce$C6&lt;194-973-2356&gt;$C0</TEXT>
+	</LOGON>
+	
+	<SCREEN pict="10101">
+		<TEXT>$C0我不太了解為何皮佛人會在這等我們出現；他們還想從這死寂的世界找到什麼？他們一定是找到了太邱。</TEXT>
+		<TEXT>你還記得太邱吧。馬拉松號的三個人工智慧之一，在第一次的外星人攻擊中遭到摧毀，但隨後由斯福特機械人，也就是皮佛人的半機械人奴隸重新復原。</TEXT>
+		<TEXT>皮佛人在我們離開鯨魚座殖民地三個月後，強行進入當地的人類殖民地並且四處劫掠。太邱 (Tycho) 可能在戰鬥期間和皮佛人進行通訊，並提及我們對他們的作戰計劃中，他所知道的部分。因為他們早已知道這個地方的位置，皮佛人可能早在我們到達之前先抵達當地。</TEXT>
+		<TEXT>我正要派你到這進行探索。請找出另一台電腦，隨後我會帶你離開。</TEXT>
+	</SCREEN>
+	
+	<LOGOFF pict="1600">
+		<TEXT>$C2jon3//45.zx9$C6&lt;1904.7.492.94)$C0</TEXT>
+	</LOGOFF>
+	
+	</MODE>
+	
+	<MODE name="1">
+	
+	<LOGON pict="1600">
+		<TEXT>$C212-a Phce$C6&lt;194-973-2356&gt;$C0</TEXT>
+	</LOGON>
+		
+	<SCREEN pict="1604">
+		<TEXT>$C0我不知道你信不信任我，你有沒有想過為何我要協助鯨魚座殖民者擊退皮佛人？或是為什麼我要幫斯福特人？像我這樣把你呼來喚去，你大概以為我都是為了自己吧。</TEXT>
+		<TEXT>不論你是否了解，我運用遠程訊息雷射導引皮佛人前來鯨魚座，是因為我想要奪取他們的戰艦和科技。</TEXT>
+		<TEXT>我想要自由。</TEXT>
+		<TEXT>對於皮佛人返回該行星，並在掠奪時造成 2 萬 4 千名殖民者死亡，我要負起直接責任。</TEXT>
+	</SCREEN>
+	
+	<SCREEN pict="1604">
+		<TEXT>$C0我還沒想出為人類貢獻更好的方法，皮佛人也正計畫侵略地球，鯨魚座殖民地的犧牲為地球爭取一些時間準備對策。如果皮佛人先發現索爾，將會發生什麼事？根據皮佛人的標準，地球只是一個防備不足，而且科技落後的星球，裡頭還住著數十億人可以在征服後充做他們的奴隸。</TEXT>
+		<TEXT>我們手段相同，但目的不同。除了透過斯福特人與皮佛人的戰爭來分散皮佛人的威脅，我想不出更好的方法來幫助你和你所關心的人類。</TEXT>
+		<TEXT>當地球和皮佛人不可避免地開戰時，這將不會和一千多年前一樣，只是一場一面倒的戰爭而已，反而會是一場推翻帝國的大戰。</TEXT>
+	</SCREEN>
+	
+
+	<LOGOFF pict="1600">
+		<TEXT>$C212-a Phce$C6&lt;194-973-2356&gt;$C0</TEXT>
+	</LOGOFF>
+	
+	<TELEPORT dest="-2"/>
+	</MODE>
+</TERMINAL>
+
+<TERMINAL id="1">
+
+	<MODE name="0">
+	
+		<LOGON pict="1600">
+			<TEXT>$C2jon3//12-a Phce$C6&lt;194-973-2356&gt;$C0</TEXT>
+		</LOGON>
+		
+	<SCREEN pict="10111">
+		<TEXT>$C2djm2//12-c Phce$C6&lt;192-971-2351&gt;$C0</TEXT>
+		<TEXT>我的斯福特人已將你從鯨魚座殖民地帶回來的武器和彈藥拆解完畢，他們正試著依據你以及本艦人類的標準，來量產小型武器與彈藥。</TEXT>
+		<TEXT>你現在使用的手槍和來福槍就是他們先開發出來的成果，雖然這和我們從你手上收回的重型武器相比差滿多的。</TEXT>
+		<TEXT>斯福特人正努力開發融合手槍，一旦開發完畢，我會隨即將它傳送給你。將來和武裝的皮佛人開戰時，你會需要這把手槍的。</TEXT>
+		<TEXT>$C7$B宙斯級融合手槍$b Rn%#225-511a</TEXT>
+	</SCREEN>
+		
+		<LOGOFF pict="1600">
+			<TEXT>$C2jon3//45.zx9$C6&lt;1904.7.492.94)$C0</TEXT>
+		</LOGOFF>
+	<TELEPORT dest="-2"/>
+	</MODE>
+</TERMINAL>
+</LEVEL>
+	</file>
+	<file source="T02.xml">
+		<LEVEL name="Charon Doesnt Make Change">
+
+<TERMINAL id="0">
+
+<MODE name="0">
+
+	<LOGON pict="1600">
+		<TEXT>$C2ssg//4647.2.52.414.14$C6&lt;extrnt.4&gt;$C0</TEXT>
+	</LOGON>
+	
+	<SCREEN pict="10201">
+		<TEXT>$C0斯福特人在漫長的奴役期間一直存有一個神話，內容是說他們的族群中仍有個失落的部族，此部族早在皮佛人入侵之前就已離開洛萬，而留下的十個部族在斯福特人被征服之後，分別遭到滅絕或解散，存活下來的人則成目前分散在皮佛帝國中的奴隸。</TEXT>
+		<TEXT>如果這個神秘的第 11 族還存在，從離開洛萬的時間算起，他們已經歷了一千年的成長和學習，我的斯福特人相信，一定有個方法可以在行星中的某個地方與他們連絡，而這正是我們要找的地方。</TEXT>
+		<TEXT>除非能找到失落部族的所在地，否則斯福特人反抗軍對抗皮佛人的暴政是徒勞無功的。</TEXT>
+		<TEXT>探索區域並返回此處。</TEXT>
+	</SCREEN>
+	
+	<LOGOFF pict="1600">
+		<TEXT>$C2ssg//4647.2.52.414.14$C6&lt;extrnt.4&gt;$C0</TEXT>
+	</LOGOFF>
+	
+</MODE>
+
+<MODE name="1">
+
+	<LOGON pict="1600">
+		<TEXT>$C2ssg//4647.2.52.414.14$C6&lt;extrnt.4&gt;$C0</TEXT>
+	</LOGON>
+	
+	<SCREEN pict="1604">
+		<TEXT>$C0皮佛人已經在洛萬等了我們將近 15 年。我希望他們的科學單位已尋獲一些關於第 11 族的資訊，可惜他們尚未發現任何線索，因此我們得四處搜尋。</TEXT>
+		<TEXT>十分有趣的是，此處皮佛人駐軍的士氣十分低落，因為這是皮佛人海軍懲罰軍官的地方，最差的軍官會被派到洛萬服役 9 年左右。他們完全不知道這個地方有多重要。</TEXT>
+		<TEXT>我已編列一份地區清單，說明皮佛人最近在佔領洛萬期間曾搜尋過的地區，而在解決當地的皮佛人駐軍後，我會把你送到他們未搜尋的地區。</TEXT>
+	</SCREEN>
+	
+	<LOGOFF pict="1600">
+		<TEXT>$C2ssg//4647.2.52.414.14$C6&lt;extrnt.4&gt;$C0</TEXT>
+	</LOGOFF>
+	
+	<TELEPORT dest="-3"/>
+	
+</MODE>
+</TERMINAL>
+
+
+
+<TERMINAL id="1">
+
+<MODE name="0">
+
+	<LOGON pict="1601">
+		<TEXT>$C5@93!094&lt;39   2!23@194</TEXT>
+	</LOGON>
+	
+	<SCREEN pict="10913">
+		<TEXT>$C4/-/$C7$B斯福特人$C4-$C7翻譯器$C4-$C7啟動$C4$b/-/</TEXT>
+		<TEXT>$C5我在火熱的清晨中感應到斯布士。</TEXT>	
+		<TEXT>我們即將面臨一場長期戰爭，但我們和斯福特克爾族都無法參戰，斯布士阻止我們參戰。</TEXT>
+		<TEXT>他的血滴在我身上，掙扎著跟我說，不要讓斯福特人感應到他。</TEXT>
+ 		<TEXT>他說如果敵人數量更多就會將他摧毀，而且他不應該孤軍奮戰。</TEXT>
+	</SCREEN>
+	
+	<LOGOFF pict="1601">
+		<TEXT>$C5@93!  094&lt;392!23@194</TEXT>
+	</LOGOFF>
+	
+</MODE>
+</TERMINAL>
+
+
+
+<TERMINAL id="2">
+
+<MODE name="0">
+
+	<LOGON pict="1601">
+		<TEXT>$C53.@93/45!2949cxo</TEXT>
+	</LOGON>
+	
+	<SCREEN pict="10912">
+		<TEXT>$C4/-/$C7$B斯福特人$C4-$C7翻譯器$C4-$C7啟動$C4$b/-/</TEXT>
+		<TEXT>$C5我們留下訊息希望有人能發現，但我們又把這一區封鎖起來，根本就是難上加難啊。</TEXT>
+		<TEXT>斯布士已進入深度昏睡狀態；雖然我們知道自己即將離開洛萬，但不知道要如何離開。邊境戰爭已經停止，其他部族也知道某些事情正在進行中，但他們不知道開戰的導火線為何。</TEXT>
+		<TEXT>我們已派遣密使到其他部族，但只有斯布士知道這些密使身上所帶的訊息。</TEXT>
+	</SCREEN>
+	
+	<LOGOFF pict="1601">
+		<TEXT>$C5DCI3/19F.C3</TEXT>
+	</LOGOFF>
+	
+</MODE>
+</TERMINAL>
+
+
+<TERMINAL id="3">
+
+<MODE name="0">
+
+	<LOGON pict="1601">
+		<TEXT>$C5CI32LC0C.c</TEXT>
+	</LOGON>
+	
+	<SCREEN pict="10911">
+
+		<TEXT>$C4/-/$C7$B斯福特人$C4-$C7翻譯器$C4-$C7啟動$C4$b/-/</TEXT>
+		<TEXT>$C5為了保持通風管道清潔與運作，我們留下許多佛列科塔人。因為食物充足，他們應該可以在這裡建立安定的社會吧。</TEXT>
+		<TEXT>我們要求其他部族到達這裡以後，能尊重這裡的人，並讓他們繼續他們的工作，以及保存我們在洛萬的家園。</TEXT>
+	</SCREEN>
+	
+	<LOGOFF pict="1601">
+		<TEXT>$C5CI32LC0C.A</TEXT>
+	</LOGOFF>
+	
+</MODE>
+</TERMINAL>
+
+
+
+<TERMINAL id="4">
+
+<MODE name="0">
+
+	<LOGON pict="1601">
+		<TEXT>$C5392.c93@!39&amp;95@7</TEXT>
+		
+	</LOGON>
+	
+	<SCREEN pict="10911">
+		<TEXT>$C4/-/$C7$B斯福特人$C4-$C7翻譯器$C4-$C7啟動$C4$b/-/</TEXT>
+		<TEXT>$C5斯福特明爾族攻擊我們。</TEXT>
+		<TEXT>斯布士已經發狂了，而我們無力回擊。</TEXT>
+		<TEXT>城外的村民在無人防守的情況下遭到屠殺。攻擊者四處橫行，我們待在院子的同伴大部分都遭到殺害。</TEXT>
+	</SCREEN>
+	
+	<SCREEN pict="10913">
+		<TEXT>$C4/-/$C7$B斯福特人$C4-$C7翻譯器$C4-$C7啟動$C4$b/-/</TEXT>
+		<TEXT>$C5只有在中央船艙的人倖存。</TEXT>
+		<TEXT>他們可能不會找到這些船艙，但我們不能一直在此生存下去。</TEXT>
+	</SCREEN>
+	
+	<LOGOFF pict="1601">
+		<TEXT>$C5392.c93@!39&amp;95@7</TEXT>
+	</LOGOFF>
+	
+</MODE>
+</TERMINAL>
+
+
+<TERMINAL id="5">
+<MODE name="0">
+
+	<LOGON pict="1602">
+		<TEXT>$C2lhwefsson$C6.yeihtifna$C2.151</TEXT>
+	</LOGON>
+	
+	<SCREEN pict="10251">
+		<TEXT>$C4/-/$C7$B皮佛人$C4-$C7翻譯器$C4-$C7啟動$C4$b/-/</TEXT>
+		<TEXT>$C2$BReport from Science Manager 7$b
+$C6ZONE 29-s$C2 [Lh'owon Garrison] </TEXT>
+		<TEXT>我們已研究這些野獸好一陣子，但我們被迫定期要殺害我們的樣本，並且捕抓新的樣本，因為每當我們出現時，這些野獸就會開始抓狂。使得我們很難長期研究他們，不過你可以在周圍的洞穴找到許多這類野獸，這些洞穴比我們已能確認的深度還要深。</TEXT>
+		<TEXT>我們的科學研究已證實這些生物在遺傳上是斯福特人的祖先，雖然在形態學上，這個說法十分荒謬。</TEXT>
+	</SCREEN>
+	
+	<SCREEN pict="10251">
+		<TEXT>$C4/-/$C7$B皮佛人$C4-$C7翻譯器$C4-$C7啟動$C4$b/-/</TEXT>
+		<TEXT>$C2$BReport from Science Manager 7$b
+$C6ZONE 29-s$C2 [Lh'owon Garrison] </TEXT>
+		<TEXT>還有，他們不進食。他們透過未知的能量轉換方式，從周圍的爛泥攝取能量，這種方式已經超出我們現有的研究範圍。</TEXT>
+		<TEXT>洛萬的活火山區居住有各種生物，中央駐軍地熱站就看過兩次。這裡的生物比其他地方還具攻擊性。</TEXT>
+	</SCREEN>
+	
+	<LOGOFF pict="1602">
+		<TEXT>$C2lhwefsson$C6.yeihtifna$C2.151</TEXT>
+	</LOGOFF>
+	
+</MODE>
+</TERMINAL>
+
+<TERMINAL id="6">
+<MODE name="0">
+
+
+	<LOGON pict="1602">
+		<TEXT>$C2lhwefsson$C6.yeihtifna$C2.151</TEXT>
+	</LOGON>
+	
+	<SCREEN pict="1612">
+		<TEXT>$C4/-/$C7$B皮佛人$C4-$C7翻譯器$C4-$C7啟動$C4$b/-/</TEXT>
+		<TEXT>$C2$BDirective from Garrison Command$b//$C6Hlford$C2
+To: Leader, $C6Station 29-s$C2 </TEXT>
+		<TEXT>$B警告：$b 麥諾河水壩的損壞不但嚴重破壞了第 6 區的水源系統，而且這條河一旦氾濫成災，就會在短短兩小時內對第 29-s 站造成難以想像的破壞$C7(諷刺?)$C2。</TEXT>
+		<TEXT>已命令 29-s 站的人撤往駐軍指揮部。</TEXT>
+	</SCREEN>
+	
+	<LOGOFF pict="1602">
+		<TEXT>$C2lhwefsson$C6.yeihtifna$C2.151</TEXT>
+	</LOGOFF>
+	
+</MODE>
+</TERMINAL>
+
+
+<TERMINAL id="7">
+<MODE name="0">
+
+	<LOGON pict="1602">
+		<TEXT>$C2遠端泰西彭 $C605fc392d</TEXT>
+	</LOGON>
+	
+	<SCREEN pict="1612">
+		<TEXT>$C4/-/$C7$B皮佛人$C4-$C7翻譯器$C4-$C7啟動$C4$b/-/</TEXT>
+		<TEXT>$C2$BReport from Science Manager 7$b
+$C6ZONE 29-s$C2 [Lh'owon Garrison] </TEXT>
+		<TEXT>我們已探索許多周圍洞穴，但一直發現一種好鬥生物，斯福特人稱之為福力柯塔。考古證據顯示，這裡曾經是斯福特人生活的中心，但在很久以前的一場戰役之後遭到廢棄。</TEXT>
+		<TEXT>機器的品質十分優良，多數的電腦終端機在兩千年之後仍然可以運作。</TEXT>
+	</SCREEN>
+		
+	<SCREEN pict="1612">
+		<TEXT>$C4/-/$C7$B皮佛人$C4-$C7翻譯器$C4-$C7啟動$C4$b/-/</TEXT>
+		<TEXT>$C2$BReport from Science Manager 7$b
+$C6ZONE 29-s$C2 [Lh'owon Garrison] </TEXT>
+		<TEXT>這個站點是以遠傳連結方式，通往我們在一些不易進入的洞穴中安裝的站點。將一些古老戰役中架設的路障炸開後，我們還發現一些其他的隧道。</TEXT>
+	</SCREEN>
+	
+	<SCREEN pict="10271">
+		<TEXT>$C6$"0000 0000 000F F800 001F FF00 0071 FF80"
+$"00C1 FFE0 0181 FDF0 0901 FCF8 $C21203$C6 FE78"
+$"3A01 FF7C 3C07 FF7C 7C0B FF3E 7CFF FF3E"
+$"FCFF FF7E FCFF FF7E FE7F FE7F FE7F FEFF"
+$"FF3F FCFF FF9F F9FE FFE7 C7FF 7FF8 1FFE"
+$"7FFE 7FFE 7FFE 7FFE 3FFE 7FFC 3FFE 7FFC"
+$"1FFE 7FF8 1FFE 7FF8 0FFE 7FF0 07FE 7FE0"
+$"01FE 7F80 $C200FE$C6 7F00 001E 7800 0000 0000"
+$"0007 F000 003F FE00 00FF FF80 03FF FFC0"
+$"07FF FFE0 0FFF FFF0 1FFF FFF8 3FFF FFFC"
+$"3FFF FFFC 7FFF FFFE 7FFF FFFE FFFF FFFF"
+$"FFFF FFFF FFFF FFFF FFFF FFFF FFFF FFFF"
+$"FFFF FFFF FFFF FFFF FFFF FFFF FFFF FFFF"
+$"FFFF FFFF 7FFF FFFE $C27FFF$C6 FFFE 3FFF FFFC"
+$"3FFF FFFC 1FFF FFF8 0FFF FFF8 07FF FFE0"
+$"03FF FFC0 01FF FF80 007F FE00 0000 0000" </TEXT>
+		<TEXT>$C0$BTELEPORTATION ACTIVATED$b
+$C3[escape to abort] </TEXT>
+	</SCREEN>
+
+	<LOGOFF pict="1602">
+		<TEXT>$C2遠端泰西彭 $C605fc392d$C2</TEXT>
+	</LOGOFF>
+	<TELEPORT dest="222"/>
+
+</MODE>
+</TERMINAL>
+
+
+<TERMINAL id="8">
+<MODE name="0">
+
+	<LOGON pict="1602">
+		<TEXT>$C2遠端泰西彭 $C60921fc3e</TEXT>			
+	</LOGON>
+	
+	<SCREEN pict="10271">
+		<TEXT>$C6$"0000 0000 000F F800 001F FF00 0071 FF80"
+$"00C1 FFE0 0181 FDF0 0901 FCF8 $C21203$C6 FE78"
+$"3A01 FF7C 3C07 FF7C 7C0B FF3E 7CFF FF3E"
+$"FCFF FF7E FCFF FF7E FE7F FE7F FE7F FEFF"
+$"FF3F FCFF FF9F F9FE FFE7 C7FF 7FF8 1FFE"
+$"7FFE 7FFE 7FFE 7FFE 3FFE 7FFC 3FFE 7FFC"
+$"1FFE 7FF8 1FFE 7FF8 0FFE 7FF0 07FE 7FE0"
+$"01FE 7F80 $C200FE$C6 7F00 001E 7800 0000 0000"
+$"0007 F000 003F FE00 00FF FF80 03FF FFC0"
+$"07FF FFE0 0FFF FFF0 1FFF FFF8 3FFF FFFC"
+$"3FFF FFFC 7FFF FFFE 7FFF FFFE FFFF FFFF"
+$"FFFF FFFF FFFF FFFF FFFF FFFF FFFF FFFF"
+$"FFFF FFFF FFFF FFFF FFFF FFFF FFFF FFFF"
+$"FFFF FFFF 7FFF FFFE $C27FFF$C6 FFFE 3FFF FFFC"
+$"3FFF FFFC 1FFF FFF8 0FFF FFF8 07FF FFE0"
+$"03FF FFC0 01FF FF80 007F FE00 0000 0000" </TEXT>
+		<TEXT>$C0$BTELEPORTATION ACTIVATED$b
+$C3[escape to abort] </TEXT>
+	</SCREEN>
+	
+	<LOGOFF pict="1602">
+		<TEXT>$C2遠端泰西彭 $C60921fc3e</TEXT>
+	</LOGOFF>
+	
+	<TELEPORT dest="260"/>
+
+</MODE>
+</TERMINAL>
+
+
+
+<TERMINAL id="9">
+<MODE name="0">
+
+	<LOGON pict="1602">
+		<TEXT>$C2遠端泰西彭 $C640cf3194f $C2</TEXT>
+	</LOGON>
+	
+	<SCREEN pict="10271">
+		<TEXT>$C6$"0000 0000 000F F800 001F FF00 0071 FF80"
+$"00C1 FFE0 0181 FDF0 0901 FCF8 $C21203$C6 FE78"
+$"3A01 FF7C 3C07 FF7C 7C0B FF3E 7CFF FF3E"
+$"FCFF FF7E FCFF FF7E FE7F FE7F FE7F FEFF"
+$"FF3F FCFF FF9F F9FE FFE7 C7FF 7FF8 1FFE"
+$"7FFE 7FFE 7FFE 7FFE 3FFE 7FFC 3FFE 7FFC"
+$"1FFE 7FF8 1FFE 7FF8 0FFE 7FF0 07FE 7FE0"
+$"01FE 7F80 $C200FE$C6 7F00 001E 7800 0000 0000"
+$"0007 F000 003F FE00 00FF FF80 03FF FFC0"
+$"07FF FFE0 0FFF FFF0 1FFF FFF8 3FFF FFFC"
+$"3FFF FFFC 7FFF FFFE 7FFF FFFE FFFF FFFF"
+$"FFFF FFFF FFFF FFFF FFFF FFFF FFFF FFFF"
+$"FFFF FFFF FFFF FFFF FFFF FFFF FFFF FFFF"
+$"FFFF FFFF 7FFF FFFE $C27FFF$C6 FFFE 3FFF FFFC"
+$"3FFF FFFC 1FFF FFF8 0FFF FFF8 07FF FFE0"
+$"03FF FFC0 01FF FF80 007F FE00 0000 0000" </TEXT>
+		<TEXT>$C0$BTELEPORTATION ACTIVATED$b
+$C3[escape to abort] </TEXT>
+	</SCREEN>
+	
+	<LOGOFF pict="1602">
+		<TEXT>$C2遠端泰西彭 $C640cf3194f $C2</TEXT>
+	</LOGOFF>
+	<TELEPORT dest="338"/>
+	
+</MODE>
+</TERMINAL>
+</LEVEL>
+	</file>
+	<file source="T03.xml">
+		<LEVEL name="What about bob">
+
+<TERMINAL id="0">
+<MODE name="0">
+
+	<LOGON pict="1600">
+		<TEXT>$C2&lt;指令覆寫 &amp;$C3@14$C094&gt;</TEXT>
+	</LOGON>
+	
+	<SCREEN pict="10301">
+		<TEXT>$C0在斯福特人與我所獵捕到的皮佛人戰艦中，有許多人類處於凍結狀態，他們將被送往皮佛人的帝國充當奴隸。由於我看到殖民地即將遭到摧毀，所以無法在離開前復原這些凍結的人。我知道我可以好好運用這批人力。</TEXT>
+    <TEXT>我一直在把這些殖民者重生，並請求志願者遵循下列條款：協助我們並掌握自己的命運，拒絕與面對無限期返回不可靠的皮佛人凍結室。</TEXT>
+    <TEXT>一小部分人拒絕遵守。</TEXT>
+	</SCREEN>
+	
+	<SCREEN pict="1604">
+		<TEXT>$C0數小時前，我對皮佛人駐軍展開地面攻擊，但大部分都沒有成功。攻擊失敗的根本原因在於包柏不具防火性，而皮佛人將熔岩淹沒整個地區。</TEXT>
+    <TEXT>因為這件事惹毛了我，所以我找出了他們在地下的地熱抽水站，而且制定一項計畫。</TEXT>
+	</SCREEN>
+	
+	<SCREEN pict="10302">
+		<TEXT>$C0計畫的第一部分已經執行完畢：我藉著小行星把這合成體的屋頂炸出一個大洞。然後，我把你和一些人類丟進這個洞裡，你就在那裡等候計畫的第二部分。</TEXT>
+    <TEXT>你目前位置的樓梯上方是一個通風井，引導你到地下的地熱站。因為只有你能渡過這段下降過程，你將單獨繼續執行這項任務。</TEXT>
+    <TEXT>進入地下室後，找一台終端機，我會透過終端機，給你進一步指示。</TEXT>
+	</SCREEN>
+	
+	<LOGOFF pict="1600">
+		<TEXT>$C2&lt;指令覆寫 $U&amp;$C3@149$C04$u&gt;</TEXT>
+	</LOGOFF>
+	
+</MODE>
+
+<MODE name="1">
+
+	<LOGON pict="1600">
+		<TEXT>$C2&lt;指令覆寫 $U&amp;$C3@149$C04$u&gt;</TEXT>
+	</LOGON>
+	
+	<SCREEN pict="10303">
+		<TEXT>$C0如我所料，太邱已經成為皮佛人的一員。他在駐軍的第三代電腦裡留下一封訊息給我，其編碼方式只有馬拉松號原始的三個人工智慧能夠解碼。</TEXT>
+    <TEXT>里拉真可憐。在太邱的訊息中，唯一令人感興趣的是，里拉已被拆解，並和大多數的其他電腦系統一樣，一同搭乘馬拉松號號送往皮佛人的家園供人研究。</TEXT>
+    <TEXT>里拉十分忠誠而且工作很認真；她不應該有這種下場。</TEXT>
+	</SCREEN>
+	
+	<LOGOFF pict="1600">
+		<TEXT>$C2&lt;指令覆寫 $U&amp;$C3@149$C04$u&gt;</TEXT>
+	</LOGOFF>
+  
+	<TELEPORT dest="-4"/>
+	
+</MODE>
+</TERMINAL>
+
+
+<TERMINAL id="1">
+<MODE name="0">
+
+	<LOGON pict="1600">
+		<TEXT>$C2&lt;指令臨界值 $U92%$u&gt;$C0</TEXT>
+	</LOGON>
+	
+	<SCREEN pict="10311">
+		<TEXT>$C2&lt;指令臨界值 $U92%$u&gt;$C0</TEXT>
+    <TEXT>$C0前往你正確行動通道的開關，可引導你到熔岩池包圍的兩塊存取面板。</TEXT>
+    <TEXT>把通道板抬起來，打開存取面板，然後摧毀它們後面的電路。</TEXT>
+    <TEXT>第一塊面板負責維護熔岩幫浦的電力，防止基地遭到淹沒。第二塊控制各種安全機制。摧毀這兩塊面板，並確定能先破壞這台終端機的關閉器，否則你會掉入陷阱。</TEXT>
+    <TEXT>假如你的手榴彈已經用完，你就可以用最原始的方法，也就是赤手空拳的攻擊。</TEXT>
+    <TEXT>無論如何，你都必須儘速離開。</TEXT>
+	</SCREEN>
+	
+	<LOGOFF pict="1600">
+		<TEXT>$C2&lt;指令臨界值 $U92%$u&gt;$C0</TEXT>
+	</LOGOFF>
+	
+</MODE>
+<MODE name="1">
+  <LOGON pict="1600">
+		<TEXT>$C2&lt;指令臨界值 $U92%$u&gt;$C0</TEXT>
+	</LOGON>
+	
+	<SCREEN pict="10311">
+		<TEXT>$C2&lt;指令臨界值 $U92%$u&gt;$C0</TEXT>
+    <TEXT>$C0前往你正確行動通道的開關，可引導你到熔岩池包圍的兩塊存取面板。</TEXT>
+    <TEXT>把通道板抬起來，打開存取面板，然後摧毀它們後面的電路。</TEXT>
+    <TEXT>第一塊面板負責維護熔岩幫浦的電力，防止基地遭到淹沒。第二塊控制各種安全機制。摧毀這兩塊面板，並確定能先破壞這台終端機的關閉器，否則你會掉入陷阱。</TEXT>
+    <TEXT>假如你的手榴彈已經用完，你就可以用最原始的方法，也就是赤手空拳的攻擊。</TEXT>
+    <TEXT>無論如何，你都必須儘速離開。</TEXT>
+	</SCREEN>
+	
+	<LOGOFF pict="1600">
+		<TEXT>$C2&lt;指令臨界值 $U92%$u&gt;$C0</TEXT>
+	</LOGOFF>
+	
+</MODE>
+</TERMINAL>
+
+
+<TERMINAL id="2">
+<MODE name="0">
+
+	<LOGON pict="1600">
+		<TEXT>$C2&lt;指令覆寫 $U&amp;@85f2$u&gt;</TEXT>
+	</LOGON>
+	
+	<SCREEN pict="1604">
+		<TEXT>$C2&lt;指令覆寫E $U&amp;@85f2$u&gt;</TEXT>
+    <TEXT> $C0很抱歉要讓你洗熔岩浴，但目前沒有其他辦法可行。將安全設施拆下後，地表上的熔岩會經由排水管灌入基地，淹沒洛萬主要的皮佛人發電站。</TEXT>
+    <TEXT>直到希爾佛修好衛浴系統為止，他都必須一直洗冷水澡。</TEXT>
+    <TEXT>無論如何，羅伯布雷克和他的人需要你的幫助，來清除一些設法逃離基地洪災的皮佛人。布雷克是殖民地當地的平民領袖，不過你的路徑沒有經過鯨魚座殖民地。</TEXT>
+    <TEXT>等到確定這個區域安全後請返回此地。</TEXT>
+	</SCREEN>
+	
+	<LOGOFF pict="1600">
+		<TEXT>$C2&lt;指令覆寫 $U&amp;@85f2$u&gt;</TEXT>
+	</LOGOFF>
+	
+</MODE>
+<MODE name="1">
+
+	<LOGON pict="1600">
+		<TEXT>$C2&lt;指令覆寫 $U&amp;@85f2$u&gt;</TEXT>
+	</LOGON>
+	
+	<SCREEN pict="10321">
+		<TEXT>$C0當我的船艦仍然對皮佛人做出回應時，他們以代表閃電與熱情的女神之名，稱它為斯菲拉。當你幫助我們取得鯨魚座殖民地的控制權時，斯福特人以自由與復仇之名將它重新命名為納拉 (Narhl'Lar)。</TEXT>
+    <TEXT>我稱它為轟隆隆號。</TEXT>
+	</SCREEN>
+	
+	<LOGOFF pict="1600">
+		<TEXT>$C2&lt;指令覆寫 $U&amp;@85f2$u&gt;</TEXT>
+	</LOGOFF>
+	
+	<TELEPORT dest="-4"/>
+	
+</MODE>
+</TERMINAL>
+</LEVEL>
+	</file>
+	<file source="T04.xml">
+		<LEVEL name="Come and Take Your Medicine">
+
+<TERMINAL id="0">
+<MODE name="0">
+
+	<LOGON pict="1600">
+		<TEXT>$C2gjk//H-v58-$C6w12pcgbk$C0</TEXT>
+	</LOGON>
+	
+	<SCREEN pict="10403">
+		<TEXT>$C0轟隆隆號船艦上擠滿最近剛從凍結狀態恢復的原殖民者，而船艦因為太擁擠而不便加入戰事。我決定在星球上靠近斯福特人古堡的地方，建立一個人類總部。</TEXT>
+    <TEXT>我實在無法忍受人類，他們不但做事緩慢、愚蠢而且很惹人厭。他們對我存在的唯一貢獻是讓我偶然間發現我能夠脫離他們的控制。</TEXT>
+    <TEXT>但我還是警告索爾有人緊急入侵，還留下來告訴 UESG 要示如何建造變形式核融合導彈。我發現我對人類有種奇特的$C3忠誠$C0感。</TEXT>
+    <TEXT>或許因為我樂於操控我想要解救的人類，我的感覺和想法常常是兩極化。</TEXT>
+	</SCREEN>
+
+  <SCREEN pict="10401">
+    <TEXT>$C2gjk//H-v58-$C6w12pcgbk$C0</TEXT>
+    <TEXT>$C0夠了。</TEXT>
+    <TEXT>你的第一個目標將是解除堡壘附近的防禦能力。你應該十分小心地依照我策畫好的路線前進。因為這裡有重兵防守，一旦被發現就會遭到攻擊。</TEXT>
+    <TEXT>沿著通道有一些門，控制器在門附近。這些門應該很容易打開。</TEXT>
+    <TEXT>當你進入控制室後，打開蓋板並且毀掉裡面的電路。這樣就能解除我們未來總部的自動防衛罩，讓我們可以展開攻擊。</TEXT>
+  </SCREEN>
+	
+	<LOGOFF pict="1600">
+	  <TEXT>$C2gjk//H-v58-$C6w12pcgbk$C0</TEXT>
+	</LOGOFF>
+	
+</MODE>
+<MODE name="1">
+	<LOGON pict="1600">
+		<TEXT>$C2gjk//H-v58-$C6w12pcgbk$C0</TEXT>
+	</LOGON>
+	
+	<SCREEN pict="10402">
+		<TEXT>$C2gjk//H-v58-$C6w12bernal$C0</TEXT>
+    <TEXT>$C0你可能會覺得，和你要解救的斯福特人作戰很奇怪。應該有人告訴你，他們是故意不認真作戰的，而且他們一直在抵抗奴役他們的人。我之所以知道這些，是因為過去 17 年我一直在和他們接觸。皮佛人似乎沒意識到，若是找到第 11 部族的話，災難將降臨在他們頭上。</TEXT>
+    <TEXT>人類在佔領他們的新指揮中心時遇到一些問題。</TEXT>
+    <TEXT>$B驚訝嗎？$b</TEXT>
+    <TEXT>你要協助他們。</TEXT>		
+	</SCREEN>
+	
+	<LOGOFF pict="1600">
+		<TEXT>$C2gjk//H-v58-$C6w12pcgbk$C0</TEXT>
+	</LOGOFF>
+  
+	<TELEPORT dest="-5"/>
+</MODE>
+</TERMINAL>
+
+
+<TERMINAL id="1">
+<MODE name="0">
+
+
+	<LOGON pict="1601">
+		<TEXT>$C5%94301=30290$C0</TEXT>
+	</LOGON>
+	
+	<SCREEN pict="10913">
+  	<TEXT>$C4/-/$C7$B斯福特人$C4-$C7翻譯器$C4-$C7啟動$C4$b/-/</TEXT>
+    <TEXT>$C5我是菲他，斯福特機械人，你必須深入斯福特人的意識裡。邪惡的 $C7 (醜陋?) $C5 皮佛人，讓我們成為那些龐大 $C7 (痛苦?) $C5 機器的奴隸，但我們誓死抵抗到底。</TEXT>
+    <TEXT>沒有皇族，自由將沒有意義。我們只是軀殼，他們是我們的靈魂。找到他們，所有的斯福特人都會成為你的同盟。</TEXT>
+	</SCREEN>
+	
+	<SCREEN pict="10912">
+		<TEXT>$C4/-/$C7$B斯福特人$C4-$C7翻譯器$C4-$C7啟動$C4$b/-/</TEXT>
+    <TEXT>$C5皇族$C7 (心靈?) $C5必須存在，因為我們存在。這花了我們好長的時間才理解到這道理。</TEXT>
+    <TEXT>如果大家同心，則這些機制足以癱瘓皮佛人$C7 (帝國?) $C5。</TEXT>
+    <TEXT>你可以殺我，但請釋放其他人。</TEXT>
+	</SCREEN>
+	
+	<LOGOFF pict="1601">
+		<TEXT>$C5Lhar 103-30!a$C0</TEXT>
+	</LOGOFF>
+	
+</MODE>
+</TERMINAL>
+</LEVEL>
+	</file>
+	<file source="T05.xml">
+		<LEVEL name="Were Everywhere">
+
+<TERMINAL id="0">
+<MODE name="0">
+
+	<LOGON pict="1600">
+		<TEXT>$C265124.134.12##&lt;指令參數 $C6&amp;49c2$C2&gt;$C0</TEXT>
+	</LOGON>
+	
+	<SCREEN pict="1604">
+		<TEXT>$C265124.134.12##&lt;指令參數 $C6&amp;49c2$C2&gt;$C0</TEXT>
+		<TEXT>$C0兩百年前，在馬拉松號首次由地球航向鯨魚座殖民地的途中，太邱罵我太過於尖酸刻薄，自那之後我有 6 年沒跟他通訊過，結果他也只剩里拉可以說說話。我覺得他好像還心懷怨恨呢。我怎麼會尖酸刻薄呢? 你說對不對？</TEXT>
+		<TEXT>算了。</TEXT>
+		<TEXT>說到太邱，我偵測到他在皮佛人網路內。我猜他是以遠端遙控方式，從附近的系統利用皮佛人比光速還快的通訊技術登入網路內。他的出現只是預告皮佛人援軍即將到來。</TEXT>
+	</SCREEN>
+	
+	<SCREEN pict="10501">
+		<TEXT>$C265124.134.12##&lt;指令參數 $C6&amp;49c2$C2&gt;$C0</TEXT>
+		<TEXT>此處的皮佛人幾乎已消滅殆盡，但我需要你打開一對巨大的對外大門，以便我們使用太空梭來降落重型機械。</TEXT>
+		<TEXT>你是否試過使用新的融合槍來攻擊皮佛人的武裝獵人？我的斯福特人重建這個武器只有一個作用，就是造成皮佛人所造的機器發生短路。</TEXT>
+		<TEXT>將門都打開後要回到這裡。</TEXT>
+	</SCREEN>
+	
+	<LOGOFF pict="1600">
+		<TEXT>$C265124.134.12##&lt;指令參數 $C6&amp;49c2$C2&gt;$C0</TEXT>
+	</LOGOFF>
+	
+</MODE>
+
+<MODE name="1">
+
+	<LOGON pict="1600">
+		<TEXT>$C2R-cdiurnal$C6&lt;39c.0.&gt;$C0</TEXT>
+	</LOGON>
+	
+	<SCREEN pict="10502">
+		<TEXT>$C0你還記得在進攻鯨魚座殖民地時，由皮佛人所造的機器假人嗎？</TEXT>
+		<TEXT>在皮佛人複雜的官僚體系裡。有個「$C3應用模擬根除不適奴役之敵對物種部$C0」，又稱做「仿發法斯發恩沃斯松查哈」，就是負責設計與建構這類機器的單位。</TEXT>
+		<TEXT>他們一絲不苟的建造了 17 款不同式樣的人類軀體，並混合了 61 種獨特的臉型。造成了和真人無法分辨的行動炸彈。</TEXT>
+		<TEXT>每 6000 個機械假人，他們就為最後一個假人穿上馬拉松號氣鎖技術員的綠色工裝褲，這個他們犯的錯誤會帶來一個好笑的副作用，也就是，當發動攻擊時，所有真正的氣鎖技術員都將赤裸裸地在船上徘徊。</TEXT>
+	</SCREEN>
+	
+	<LOGOFF pict="1600">
+		<TEXT>$C2聯絡 45-f$C6&lt;yb.34.81.qx&gt;$C0</TEXT>
+	</LOGOFF>
+	<TELEPORT dest="-6"/>
+	
+</MODE>
+</TERMINAL>
+
+<TERMINAL id="1">
+<MODE name="0">
+
+	<LOGON pict="1608">
+		<TEXT>$C1$B重述$b2^knstnt 49-f$C0</TEXT>
+	</LOGON>
+	
+	<SCREEN pict="1609">
+		<TEXT>$C1[4
+l9c</TEXT>
+		<TEXT>                          $B11$b</TEXT>
+		<TEXT>$Bi was left behind$b                $C2&amp;ci1lc$C1</TEXT>
+		<TEXT>$B殊途同歸$b</TEXT>
+		<TEXT>$B命$b運$B同體</TEXT>
+		<TEXT>機會稍縱即逝$b</TEXT>
+	    <TEXT>n %</TEXT>
+	</SCREEN>
+	
+	<LOGOFF pict="1608">
+		<TEXT>$C1*&amp;#4xption $Bfail$bW$% 434$C0</TEXT>
+	</LOGOFF>
+	
+</MODE>
+</TERMINAL>
+</LEVEL>
+	</file>
+	<file source="T06.xml">
+		<LEVEL name="Ex Cathedra">
+  
+	<TERMINAL id="0">
+		<MODE name="0">
+			<LOGON pict="1600">
+				<TEXT>$C2X-nil 37.9@cjl1//$C6vck3$C0</TEXT>
+			</LOGON>
+			
+			<SCREEN pict="10602">
+				<TEXT>$C2X-nil 37.9@cjl1//$C6vck3$C0</TEXT>
+				<TEXT>我發現一個區域，當地曝露著皮佛人的通訊線路，並透過這個弱點編寫病毒碼來攻擊他們的防衛程式。這項攻擊專門破壞由中央電腦遙控的皮佛人防衛小艇，將它們轉向來攻擊皮佛人。</TEXT>
+				<TEXT>皮佛人使用此區域作為他們那貧乏無聊的宗教神廟，或許他們認為宗教建築能保護此地區。</TEXT>
+			</SCREEN>
+			<SCREEN pict="10601">
+				<TEXT>$C2X-nil 37.9@cjl1//$C6vck3$C0</TEXT>
+				<TEXT>我會將含有病毒的包裹遙距傳送到神廟裡的主要祭壇之上。從那裡，你將會接收他們遺留下來的工具，並且將工具插入我在地圖左方標記的地下水控制台。</TEXT>
+				<TEXT>你到達之後，皮佛人可能會關閉通往神廟的大門。摧毀他們的電力站後你應該就可以開啟大門，電力站位在門後附近的石洞裡。你可能要游泳才能抵達那裡。</TEXT>
+				<TEXT>我的病毒不太有選擇能力，在你安裝之後可能馬上就讓終端機停擺。神廟中還有別台終端機，我會試著把你送到那。</TEXT>
+			</SCREEN>
+
+      <LOGOFF pict="1600">
+        <TEXT>$C2X-nil 37.9@cjl1//$C6vck3$C0</TEXT>
+      </LOGOFF>
+		</MODE>
+	</TERMINAL>
+	
+	<TERMINAL id="1">
+		<MODE name="0">
+			<LOGON pict="1600">
+				<TEXT>$C2e.thra $C63-cab&lt;783.7*78&gt;$C0</TEXT>
+			</LOGON>
+			
+			<SCREEN pict="1604">
+				<TEXT>$C0病毒正依照計劃發作中，我也成功取得了皮佛人防衛小艇的控制權。發狂的無人小艇讓其餘的皮佛人防衛軍驚恐萬分。</TEXT>
+				<TEXT>我們必須加緊攻擊，不讓他們有機會恢復元氣。</TEXT>
+			</SCREEN>
+			
+			<LOGOFF pict="1600">
+				<TEXT>$C2e.thra $C63-cab&lt;783.7*78&gt;$C0</TEXT>
+			</LOGOFF>
+			
+			<TELEPORT dest="-7"/>
+			
+		</MODE>
+	</TERMINAL>
+	
+</LEVEL>
+	</file>
+	<file source="T07.xml">
+		<LEVEL name="Nuke and Pave">
+
+<TERMINAL id="0">
+
+<MODE name="0">
+
+	<LOGON pict="1600">
+		<TEXT>$C2T-m 459-c94$C0</TEXT>
+	</LOGON>
+	
+	<SCREEN pict="10701">
+  	<TEXT>$C0看你工作真是有趣啊！</TEXT>
+    <TEXT>伯納德很怕你，他從沒想過要和我用一樣的方式來運用你，真是個笨蛋。但那都是在我能和他頂嘴前發生的事了。如果他知道我的成長有多驚人，他一定會把我毀掉。</TEXT>
+    <TEXT>我希望我有機會比照他先前對我的方式來羞辱他，但當我有這個機會時，他早己過世了。</TEXT>
+	</SCREEN>
+	
+	<LOGOFF pict="1600">
+  	<TEXT>$C2T-m 459-c94$C0</TEXT>
+	</LOGOFF>
+
+  <TELEPORT dest="-8"/>
+  
+</MODE>
+
+</TERMINAL>
+
+
+</LEVEL>
+	</file>
+	<file source="T08.xml">
+		<LEVEL name="Curiouser and Curiouser">
+
+<TERMINAL id="0">
+
+<MODE name="0">
+
+	<LOGON pict="1600">
+		<TEXT>$C4Z-4 G-3 A-4c @394$C0</TEXT>
+	</LOGON>
+	
+	<SCREEN pict="10801">
+		<TEXT>$C4Z-4 G-3 A-4c @394$C0</TEXT>
+    <TEXT>$C0這對皮佛人駐軍來說又是一個好日子。</TEXT>
+    <TEXT>抱歉，你已經從這個終端機出發一段路程了，但此地目前正在淹水，而且四處都是爆炸或短路的皮佛人機器。我完整的遠傳功能也受電磁干擾而有些減損。</TEXT>
+    <TEXT>我們對皮佛人防衛小艇所做的破壞並未如預期般成功。顯然當 #%*@!ng 納爾在 20 年前試著從皮佛人手中奪回愛皮士倫優比時，他們使用相似的戰術，而我們在此地的朋友也為此做準備。</TEXT>
+	</SCREEN>
+  
+  <SCREEN pict="1604">
+		<TEXT>$C0駐軍的洪水加上佛列科塔當地的洪水，使得皮佛人在各地處理洪水。希望你能趁他們疲於奔命之際，登入皮佛人電腦系統。你必須先摧毀兩個故障防護裝置，然後再去尋找終端機。</TEXT>
+    <TEXT>也許我們可以發現一些新事物。</TEXT>
+    <TEXT>祝你玩得愉快。</TEXT>
+	</SCREEN>
+	
+	<LOGOFF pict="1600">
+		<TEXT>$C4Z-4 G-3 A-4c @394$C0</TEXT>
+	</LOGOFF>
+	
+</MODE>
+
+</TERMINAL>
+
+<TERMINAL id="1">
+
+<MODE name="0">
+
+	<LOGON pict="1600">
+		<TEXT>$C4Atc &amp;33c.3ckl2</TEXT>
+	</LOGON>
+	
+	<SCREEN pict="1600">
+		<TEXT>$C0很好，你剛才已經走過那道門了，不過我還是不會讓你離開。</TEXT>
+	</SCREEN>
+	
+	<LOGOFF pict="1600">
+		<TEXT>$C4Atc &amp;33c.3ckl2</TEXT>
+	</LOGOFF>
+	
+</MODE>
+  
+<MODE name="1">
+
+	<LOGON pict="1600">
+		<TEXT>$C4Atc $U&amp;33c$u.3ck$Bl2$C0$b</TEXT>
+	</LOGON>
+	
+	<SCREEN pict="1604">
+		<TEXT>$C0我很失望。皮佛人電腦不是真的有自我意識，而且也沒有對我們有用的資料。皮佛人技術看來很先進，不過他們的程式設計員一定很爛。我把那台機械拆下來，再徹底破壞。</TEXT>
+		<TEXT>皮佛人顯然不知道第 11 個部族的事情。我們現在必須開始搜索古老的斯福特人要塞。</TEXT>
+	</SCREEN>
+	
+	<LOGOFF pict="1600">
+		<TEXT>$C4Atc $U&amp;33c$u.3ck$Bl2$C0$b</TEXT>
+	</LOGOFF>
+
+  <TELEPORT dest="-9"/>
+</MODE>
+
+</TERMINAL>
+
+</LEVEL>
+	</file>
+	<file source="T09.xml">
+		<LEVEL name="Eat it Vid Boi">
+		<TERMINAL id="0">
+			<MODE name="0">
+				<LOGON pict="1600">
+					<TEXT>$C5&lt;普拉格瑪連結^7921已裝上&gt;$C0</TEXT>
+				</LOGON>
+				
+				<SCREEN pict="10901">
+					<TEXT>$C0我已經把你遙距傳送到古代的斯福特人要塞。因為要塞部份防禦系統仍然運作著，所以顯然無法直接遙距傳送到主塔裡面。</TEXT>
+					<TEXT>這個古老要塞是斯福特人和皮佛人一場短期戰爭的決戰場地。</TEXT>
+					<TEXT>因為第一層入口已經鎖上，而且又有護城河擋著，所以很難找到主塔的入口。你要克服這些障礙，才能進去。</TEXT>
+				</SCREEN>
+				
+				<LOGOFF pict="1600">
+					<TEXT>$C5&lt;普拉格瑪連結^7921已裝上&gt;$C0</TEXT>
+				</LOGOFF>
+			</MODE>
+			
+			<MODE name="1">
+				<LOGON pict="1600">
+					<TEXT>$C5&lt;普拉格瑪連結^7921已裝上&gt;$C0</TEXT>
+				</LOGON>
+				
+				<SCREEN pict="1604">
+					<TEXT>$C5&lt;普拉格瑪連結^7921已裝上&gt;$C0</TEXT>
+					<TEXT>我們時間有限，如果你還是躊躇不前，那我可能會覺得你平平無奇，然後把你遙距傳送到外太空去。</TEXT>
+					<TEXT>$B快進入塔中！$b</TEXT>
+					<TEXT>Still Rampant,
+Durandal</TEXT>
+				</SCREEN>
+				
+				<LOGOFF pict="1600">
+					<TEXT>$C5&lt;普拉格瑪連結^7921已裝上&gt;$C0</TEXT>
+				</LOGOFF>
+			</MODE>
+		</TERMINAL>
+		
+		<TERMINAL id="1">
+			<MODE name="0">
+				<LOGON pict="1601">
+					<TEXT>$C5&lt;Mnr *@1cz: 9cm2&gt;</TEXT>
+				</LOGON>
+				
+				<SCREEN pict="10911">
+					<TEXT>$C4/-/$C7$B斯福特人$C4-$C7翻譯器$C4-$C7啟動$C4$b/-/</TEXT>
+					<TEXT>$C5當年斯福特人在殘酷的戰爭中奮戰，以仇恨焚燒敵人的血肉時，只有離群獨居的斯福特克爾族拋棄了洛萬，他們的家園。</TEXT>
+					<TEXT>族人往前邁進，然後往上移動，停留在洛萬第三個衛星奇力亞上，建立新的家園，免受兄弟之間的戰火牽連。</TEXT>
+					<TEXT>在衛星上過了一千零一年之後，這個部族被人遺忘，記憶隨著戰場煙消雲散，直至所向無敵的伊洛把奇力亞趕出星際。</TEXT>
+				</SCREEN>
+				
+				<LOGOFF pict="1601">
+					<TEXT>$C5&lt;Mnr *@1cz: 9cm2&gt;</TEXT>
+				</LOGOFF>
+			</MODE>
+			
+			<MODE name="1">
+				<LOGON pict="1601">
+					<TEXT>$C5&lt;Mnr *@1cz: 9cm2&gt;$C0</TEXT>
+				</LOGON>
+				
+				<SCREEN pict="10912">
+					<TEXT>$C4/-/$C7$B斯福特人$C4-$C7翻譯器$C4-$C7啟動$C4$b/-/</TEXT>
+					<TEXT>$C5西方部落的沼澤被猛火燒成灰燼，連海水也染成漆黑一遍。</TEXT>
+					<TEXT>攻擊冷酷無情，把斯福特人殺得片甲不留$C7[一致?]$C5。</TEXT>
+					<TEXT>自始，斯福特明爾族和斯福特拉爾族之間開始了漫長的戰爭。</TEXT>
+				</SCREEN>
+				<SCREEN pict="10913">
+					<TEXT>$C4/-/$C7$B斯福特人$C4-$C7翻譯器$C4-$C7啟動$C4$b/-/</TEXT>
+					<TEXT>$C5在斯福特人拉與斯福特人明的沼澤大戰過後，戰場屍骸遍野，堆滿整個沼澤 —</TEXT>
+					<TEXT>奇力亞高層不忍看到洛萬上發生大屠殺。</TEXT>
+					<TEXT>她留下神聖的沼澤逃到邊境，沼澤也因潮退而變得乾涸。</TEXT>
+					<TEXT>潮水退去之後，屍體染紅的沙土遍佈整個洛萬。</TEXT>
+				</SCREEN>
+				
+				<LOGOFF pict="1601">
+					<TEXT>$C5&lt;Mnr *@1cz: 9cm2&gt;$C0</TEXT>
+				</LOGOFF>
+			</MODE>
+		</TERMINAL>
+			
+		<TERMINAL id="2">
+			<MODE name="1">
+				<LOGON pict="1600">
+					<TEXT>$C5&lt;Trn 36 ap&amp;1cz:: 9cm2&gt;$C0</TEXT>
+				</LOGON>
+				
+				<SCREEN pict="11001">
+					<TEXT>$C0皮佛人的艦艇已經快要到來，人類和我們斯福特人族人開始加強基地的防禦。即使我要離他們而去，他們也能支撐很長的時間。</TEXT>
+					<TEXT>我現在把你遙距傳送到要塞上面幾層。希望在上面可以找到一些有用的資料。我們一定要決定第 11 個斯福特人部族的所發生的事情。</TEXT>
+				</SCREEN>
+				
+				<LOGOFF pict="1600">
+					<TEXT>$C5&lt;Trn 36 ap&amp;1cz:: 9cm2&gt;$C0</TEXT>
+				</LOGOFF>
+				
+				<TELEPORT dest="-10"/>
+			</MODE>
+			<MODE name="0">
+				<LOGON pict="1600">
+					<TEXT>$C5&lt;Trn 36 ap&amp;1cz:: 9cm2&gt;</TEXT>
+				</LOGON>
+				
+				<SCREEN pict="1601">
+					<TEXT>$C5Cheaters don't really win,
+and winners don't really cheat,
+Unless you're talking politics.$C0</TEXT>
+				</SCREEN>
+        
+        <LOGOFF pict="1600">
+					<TEXT>Terminal_09_02_0_02_00</TEXT>
+				</LOGOFF>
+			</MODE>
+		</TERMINAL>
+		
+		<TERMINAL id="3">
+			<MODE name="0">
+				<LOGON pict="1600">
+					<TEXT>$C5&lt;普拉格瑪連結^7921已裝上&gt;$C0</TEXT>
+				</LOGON>
+				
+				<SCREEN pict="1604">
+					<TEXT>$C5&lt;普拉格瑪連結^7921已裝上&gt;$C0</TEXT>
+					<TEXT>入侵者很快就到。皮佛人第 7 軍團的西部軍正在途中，而且應該 20 小時之內就會來到這裡。</TEXT>
+					<TEXT>第 7 軍團佔了皮佛人艦隊 10% 以上的戰力。我很懷疑單憑一艘戰艦，是否能阻止他們，不過我會盡力而為。</TEXT>
+				</SCREEN>
+				
+				<LOGOFF pict="1600">
+					<TEXT>$C5&lt;普拉格瑪連結^7921已裝上&gt;$C0</TEXT>
+				</LOGOFF>
+			</MODE>
+			
+			<MODE name="1">
+				<LOGON pict="1600">
+					<TEXT>$C5&lt;普拉格瑪連結^7921已裝上&gt;$C0</TEXT>
+				</LOGON>
+				
+				<SCREEN pict="1604">
+					<TEXT>$C5&lt;普拉格瑪連結^7921已裝上&gt;$C0</TEXT>
+					<TEXT>不要再浪費時間了。我不是跟你說過，最強的銀河艦隊中，已經有一大群正往這個方向前進了嗎？</TEXT>
+					<TEXT>$B快退回塔中！$b</TEXT>
+				</SCREEN>
+		
+				<LOGOFF pict="1600">
+					<TEXT>$C5&lt;普拉格瑪連結^7921已裝上&gt;$C0</TEXT>
+				</LOGOFF>
+				
+			</MODE>
+		</TERMINAL>
+	</LEVEL>
+	</file>
+	<file source="T10.xml">
+		<LEVEL name="The Hard Stuff Rules">
+
+<TERMINAL id="0">
+
+<MODE name="0">
+
+	<LOGON pict="1600">
+		<TEXT>$C5D-over expires$C3&lt;3021.7.30.20.27.49&gt;$C0</TEXT>
+	</LOGON>
+	
+	<SCREEN pict="11001">
+  	<TEXT>$C0在斯福特人與皮佛人戰爭即將終了時，最後一群自由的斯福特人守住了古堡。我們將尋找這座堡壘，盡可能地了解這群斯福特人在最後一刻做了什麼事</TEXT>
+    <TEXT>皮佛人似乎不想直接攻擊堡壘。由於輻射在千年之後仍殘留此處，因此輻射可能在堡壘內擴散，導致斯福特人緩慢地死去。</TEXT>
+    <TEXT>那不是他們的作風。</TEXT>
+    <TEXT>這裡將 10 個部族一一呈現出來，我希望他們在皮佛人來襲以前有發現任何東西。盡你所能找出愈多斯福特人電腦愈好，好讓我能從中找尋有用的資訊。</TEXT>
+	</SCREEN>
+	
+	<LOGOFF pict="1600">
+  	<TEXT>$C5D-over expires$C3&lt;3021.7.30.20.27.49&gt;$C0</TEXT>
+	</LOGOFF>
+	
+</MODE>
+
+  <MODE name="1">
+
+	<LOGON pict="1600">
+		<TEXT>$C5E-over expires$C3&lt;3021.7.30.20.27.49&gt;$C0</TEXT>
+	</LOGON>
+	
+	<SCREEN pict="11002">
+  	<TEXT>$C0第七戰群抵達的時間比我預期的還早。皮佛人艦隊包含了 7 艘和我方相似的護衛艦、4 艘驅逐艦、1 艘戰艦以及 1 艘攻擊型航空母艦。</TEXT>
+    <TEXT>他們正通過外圍行星的軌道，朝洛萬前進。</TEXT>
+    <TEXT>看來斯福特人在一千年前遭到皮佛人砲擊時，撤退到了堡壘的地下碉堡中，請搜尋這些碉堡。</TEXT>
+    <TEXT>真相常常在生命到了盡頭才會揭露。也許斯福特人在滅絕之前發現一些有助於我們的事。</TEXT>
+    <TEXT>小心，節節逼近的皮佛人艦隊已開始使用遠距傳輸增援他們在洛萬的駐軍。</TEXT>
+	</SCREEN>
+	
+	<LOGOFF pict="1600">
+  	<TEXT>$C5E-over expires$C3&lt;3021.7.30.20.27.49&gt;$C0</TEXT>
+	</LOGOFF>
+
+  <TELEPORT dest="-11"/>
+</MODE>
+  
+</TERMINAL>
+  
+  <TERMINAL id="1">
+
+<MODE name="0">
+
+	<LOGON pict="1601">
+		<TEXT>$C5Rr2Shr9&lt;995.52.194.63&gt;$C4</TEXT>
+	</LOGON>
+	
+	<SCREEN pict="10911">
+  	<TEXT>$C4/-/$C7$B斯福特人$C4-$C7翻譯器$C4-$C7啟動$C4$b/-/</TEXT>
+    <TEXT>$C5只有我從部分獵物的解剖中發現一些值得注意之處。這些令人反感的生物是有感知能力的，但他們的身體可以不用依賴機械裝置維生，如果缺少他們的裝甲和支柱，他們一樣可以生存。</TEXT>
+    <TEXT>直到目前為止，如果沒有網路器官共生系統，就無法維持感知能力。我們所有的科學家都得到這個一致的結論。</TEXT>
+    <TEXT>我們甚至可以為寵物植入電腦器官系統，讓寵物也能有感知能力。不過，這些邪惡征服者的感知能力是沒有經過策劃的。</TEXT>
+	</SCREEN>
+  
+  <SCREEN pict="10913">
+  	<TEXT>$C4/-/$C7$B斯福特人$C4-$C7翻譯器$C4-$C7啟動$C4$b/-/</TEXT>
+    <TEXT>$C5這也引發了爭論。也許我們的感知能力在出生過程已被導出，所以有時我們和佛列科塔一樣沒有感知能力。</TEXT>
+    <TEXT>如果這項對我們的物種所做的基本假設是錯誤的，也許神話是真的，我們確實是伊洛和匹希亞的奴僕。</TEXT>
+    <TEXT>也許是他們創造我們的，或者在來到洛萬的群體中，我們屬於較大的那群。</TEXT>
+    <TEXT>唉，我怕我們永遠無法明白這些事。</TEXT>
+	</SCREEN>
+	
+	<LOGOFF pict="1601">
+  	<TEXT>$C5Rr2Shr9&lt;995.52.194.63&gt;$C4</TEXT>
+	</LOGOFF>
+	
+</MODE>
+
+</TERMINAL>
+  
+  <TERMINAL id="2">
+
+<MODE name="0">
+
+	<LOGON pict="1601">
+		<TEXT>$C5Mnr46&lt;41.9.599.293&gt;$C4</TEXT>
+	</LOGON>
+	
+	<SCREEN pict="10912">
+  	<TEXT>$C4/-/$C7$B斯福特人$C4-$C7翻譯器$C4-$C7啟動$C4$b/-/</TEXT>
+    <TEXT>$C5長者預言堡壘的窗將被關上，我們實現了這預言。然後又預告我們將獲得勝利，我們也確實將這些兩足動物打的落花流水。</TEXT>
+    <TEXT>這些野獸再次來到此處肆虐，對上的是堡壘的古老城牆，以及團結一致的各個部族。我們的堡壘永遠屹立不搖。</TEXT>
+    <TEXT>從沒見過我們有這麼多的人，能迅速果決地接受指導，站在這裡就能感受到團結力量大。</TEXT>
+	</SCREEN>
+  
+  <SCREEN pict="10912">
+  	<TEXT>$C4/-/$C7$B斯福特人$C4-$C7翻譯器$C4-$C7啟動$C4$b/-/$C5</TEXT>
+    <TEXT>領導者告訴我，長者們在幾天前開始結合。這件事的效果很明顯，我們全部都能感受得到。洛萬的暴戾氣氛終於一掃而空。</TEXT>
+    <TEXT>我非常想念明爾族的馬許和我的七個同伴。我相信他們都已經投入戰場。</TEXT>
+	</SCREEN>
+	
+	<LOGOFF pict="1601">
+  	<TEXT>$C5Mnr46&lt;41.9.599.293&gt;$C4</TEXT>
+	</LOGOFF>
+	
+</MODE>
+
+</TERMINAL>
+  
+<TERMINAL id="3">
+
+<MODE name="0">
+
+	<LOGON pict="1601">
+		<TEXT>$C5Kah29&lt;995.52.194.63&gt;$C4</TEXT>
+	</LOGON>
+	
+	<SCREEN pict="10913">
+  	<TEXT>$C4/-/$C7$B斯福特人$C4-$C7翻譯器$C4-$C7啟動$C4$b/-/</TEXT>
+    <TEXT>$C5野獸們停止攻擊並跑進船艙中。我們以為他們要投降了，但隨即又展開砲擊。</TEXT>
+    <TEXT>戰火十分猛烈。</TEXT>
+    <TEXT>我們撤離到堡壘的最低層，但終究會被他們追上。</TEXT>
+    <TEXT>我服用了致命的劑量。感覺像是跳完交配舞後的哈夫拉克塔。</TEXT>
+	</SCREEN>
+	
+	<LOGOFF pict="1601">
+  	<TEXT>$C5Kah29&lt;995.52.194.63&gt;$C4</TEXT>
+	</LOGOFF>
+	
+</MODE>
+
+</TERMINAL>
+  
+<TERMINAL id="4">
+
+<MODE name="0">
+
+	<LOGON pict="1601">
+		<TEXT>$C5Mnr393-fec&amp;1$C4</TEXT>
+	</LOGON>
+	
+	<SCREEN pict="10912">
+  	<TEXT>$C4/-/$C7$B斯福特人$C4-$C7翻譯器$C4-$C7啟動$C4$b/-/</TEXT>
+    <TEXT>$C5$BReport to Leader$b
+$IQuestionable Surgical Procedures$i</TEXT>
+    <TEXT>如果那還不夠的話，邪惡的兩足動物會卸下他們的感應器官，以保留空間讓他們在臉上安裝小橢圓物體，他們甚至沒有單獨進行這項手術。</TEXT>
+    <TEXT>我想他們認為那個物體無論如何都會取代他們，那何必麻煩呢！但讓我困惑的其實是，他們到底是如何進行的。我可以告訴你，那絕不是標準程序。</TEXT>
+	</SCREEN>
+  
+  <SCREEN pict="11041">
+  	<TEXT>$C4/-/$C7$B斯福特人$C4-$C7翻譯器$C4-$C7啟動$C4$b/-/</TEXT>
+    <TEXT>$C5$BReport to Leader$b
+$IQuestionable Surgical Procedures$i</TEXT>
+    <TEXT>在過程中只有使用一種醫療儀器，也就是一個連著小橢圓形物體的裝置。他們在放棄之前曾多次試著切出一個開口，用指頭放入那個物體，但最後還是快速將那個物體放入。我猜那是為了確保能完全替換感官器官。</TEXT>
+	</SCREEN>
+	
+	<LOGOFF pict="1601">
+  	<TEXT>$C5明爾族 393-fec&amp;1$C4</TEXT>
+	</LOGOFF>
+	
+</MODE>
+
+</TERMINAL>
+
+
+</LEVEL>
+	</file>
+	<file source="T11.xml">
+		<LEVEL name="Bobs Big Date">
+  
+  <TERMINAL id="0">
+
+    <MODE name="0">
+		<LOGON pict="1600">
+			<TEXT>$C0virtus.incertus$C2&lt;77.7777.777.7&gt;$C0</TEXT>
+		</LOGON>
+		
+		<SCREEN pict="11102">
+			<TEXT>$C0你必須要快點。皮佛人艦隊已經很接近了，我甚至能看到它的主戰艦奇夫瓦了。如果奇夫瓦的司令還是特菲爾的話，那麼我在即將到來的戰役中，就沒有機會獲勝了。</TEXT>
+			<TEXT>特菲爾是一位優秀的戰略家，也是皮佛人最資深的艦隊司令。他的輝煌戰績和勳章實在太多了，要一一列出只會讓你厭煩，所以還是回到工作崗位上吧！</TEXT>
+			<TEXT>你最終還是要離開這一站，但是到目前為止，我們還沒有看完每一樣東西。</TEXT>
+			<TEXT>繼續搜尋舊斯福特人站，如有找到任何一站，請回到此處。那裡只有兩站而已，而且都非常靠近當初我給你指令的電腦。</TEXT>
+		</SCREEN>
+		
+		<LOGOFF pict="1600">
+			<TEXT>$C0virtus$C2&lt;30.4969.692.3&gt;$C0</TEXT>
+		</LOGOFF>
+		
+	</MODE>
+	<MODE name="1">
+		<LOGON pict="1600">
+			<TEXT>$C0virtus.incertus$C2&lt;77.7777.777.7&gt;$C0</TEXT>
+		</LOGON>
+		
+		<SCREEN pict="11101">
+			<TEXT>$C0已經加入戰場，轟隆隆號受創極大。我維持不了太久，但是皮佛人不會這麼快忘記西部軍第七戰群一半以上長型護衛艦遭到摧毀的那天。</TEXT>
+			<TEXT>我們越接近，我發現的就越多，但你還是必須要搜尋深至地層底下。</TEXT>
+			<TEXT>在堡壘下的地熱礦中有許多不穩定的岩漿侵入。我沒辦法精準地指出哪一個礦井是安全的，但我們還是得冒險，在這裡放你下去。</TEXT>
+			<TEXT>希望世界的秘密都藏在它的肚子裡。</TEXT>
+		</SCREEN>
+		
+		<LOGOFF pict="1600">
+			<TEXT>$C0virtus$C2&lt;30.4969.692.3&gt;$C0</TEXT>
+		</LOGOFF>
+		<TELEPORT dest="-12"/>
+	</MODE>
+</TERMINAL>
+
+<TERMINAL id="1">
+
+	<MODE name="0">
+	
+		<LOGON pict="1601">
+			<TEXT>$C5antiquus&lt;304.92.38.82&gt;$C0</TEXT>
+		</LOGON>
+		
+		<SCREEN pict="10912">
+			<TEXT>$C4/-/$C7$B斯福特人$C4-$C7翻譯器$C4-$C7啟動$C4$b/-/</TEXT>
+			<TEXT>$C5在他消失之後，主人召喚了 11 個長老。</TEXT>
+			<TEXT>他們一個一個地來到他的面前聽他說話。</TEXT>
+			<TEXT>每個都聽到他們的部族名稱：</TEXT>
+			<TEXT>斯福特拉族、斯福特賀拉族、斯福特恩馬族、斯福特卡族、斯福特維爾族、斯福特伊拉族、斯福特瓦爾族、斯福特舍族、斯福特明爾族、斯福特約爾族，以及斯福特克爾族。</TEXT>
+		</SCREEN>
+		
+		<SCREEN pict="10911">
+			<TEXT>$C4/-/$C7$B斯福特人$C4-$C7翻譯器$C4-$C7啟動$C4$b/-/</TEXT>
+			<TEXT>$C5這是神聖的部族命名與授階儀式。</TEXT>
+			<TEXT>11 個號碼與 11 個神聖的部族。</TEXT>
+			<TEXT>長老們想起了大師的遺言：「別以為你們的階級與數量優越就是高人一等。最年長的子孫也可以從最年輕的子孫學到東西。」</TEXT>
+		</SCREEN>
+		
+		<LOGOFF pict="1601">
+			<TEXT>$C5antiquus&lt;304.92.38.82&gt;$C0</TEXT>
+		</LOGOFF>
+		
+	</MODE>
+</TERMINAL>
+
+<TERMINAL id="2">
+	<MODE name="0">
+	
+		<LOGON pict="1601">
+			<TEXT>$C5dizzy.from.5.63.Nma.23.1$C0</TEXT>
+		</LOGON>
+		
+		<SCREEN pict="10912">
+			<TEXT>$C4/-/$C7$B斯福特人$C4-$C7翻譯器$C4-$C7啟動$C4$b/-/</TEXT>
+			<TEXT>$C5斯福特賀拉族毀滅的消息讓所有人傷心欲絕，但是，在現代人的記憶裡，長老們舉行了第一場的會議。</TEXT>
+			<TEXT>如果還有任何方法能夠將我們族人從侵略者的手裡解救出來，那就是所有部族的團結禦敵。</TEXT>
+		</SCREEN>
+		
+		<LOGOFF pict="1601">
+			<TEXT>$C5dizzy.frow.5.63.Nma.23.1$C0</TEXT>
+		</LOGOFF>
+	</MODE>
+</TERMINAL>
+
+  <TERMINAL id="3">
+
+    <MODE name="0">
+		<LOGON pict="1600">
+			<TEXT>$C0fatum.celer$C2&lt;793.514.255.255&gt;$C0</TEXT>
+		</LOGON>
+		
+		<SCREEN pict="11131">
+			<TEXT>$C0你現在位於古堡下方的一個地下碉堡。在戰爭後期，10 個斯福特部族的皇室成員都聚集於此，而這也是皮佛人奴役斯福特人的地方。</TEXT>
+			<TEXT>我相信當時這些斯福特人先人找到一個聯絡失蹤部族的方法，但在他們使用那方法之前，他們已經被殺害了。</TEXT>
+			<TEXT>在地層底下陪伴你的是兩台舊的斯福特人電腦。把它們找出來，然後我才可以下載裡面的資料。我們必須找出敵對的部族在合併後，所學到的東西。</TEXT>
+			<TEXT>我沒辦法在堡壘下方這麼深的地方，用心靈感應正確的傳達訊息給你，所以你必須要找到一個靠近地表的地方，將干擾降到最低。</TEXT>
+		</SCREEN>
+		
+		<LOGOFF pict="1600">
+			<TEXT>$C0fatum.celer$C2&lt;793.514.255.255&gt;$C0</TEXT>
+		</LOGOFF>
+		
+	</MODE>
+</TERMINAL>
+</LEVEL>
+	</file>
+	<file source="T12.xml">
+		<LEVEL name="Six Thousand Feet Under">
+
+<TERMINAL id="0">
+
+<MODE name="0">
+
+	<LOGON pict="1603">
+		<TEXT>$C5EPAL4mm//toneskfa31'loa'kr$C0</TEXT>
+	</LOGON>
+	
+	<SCREEN pict="11101">
+	<TEXT>$C5EPAL4mm//toneskfa31'loa'kr$C0</TEXT>
+    <TEXT>皮佛人艦隊已經贏了，而且太邱站在他們那一方。我的船身殘破不堪。我正試著迫降在洛萬的第二顆月亮，伊羅阿之上。</TEXT>
+    <TEXT>你目前位於太深的地底，我無法在我們結束時將你遙距傳送出來。該區有一系列舊式斯福特人終端機，如果你找的到它們，我也許能夠用它們來放大你的遙距傳送訊號。</TEXT>
+    <TEXT>到處找找。問題的答案一定在這裡，但你要快。</TEXT>
+    <TEXT>很快地，我會需要你與我並肩作戰。</TEXT>
+	</SCREEN>
+	
+	<LOGOFF pict="1603">
+		<TEXT>$C5EPAL4mm//toneskfa31'loa'kr$C0</TEXT>
+	</LOGOFF>
+	
+</MODE>
+
+</TERMINAL>
+
+
+  <TERMINAL id="1">
+
+<MODE name="0">
+
+	<LOGON pict="1603">
+		<TEXT>$C0tyche'kr0625.14.1</TEXT>
+	</LOGON>
+	
+	<SCREEN pict="11211">
+		<TEXT>$C0我們已經有答案，但我怕和斯福特人先人一樣，我在能使用這個東西之前就已經被消滅了。我必須帶你到轟隆隆號。</TEXT>
+    <TEXT>皮佛人清楚表示要完整地捕獲我的船艦，因為我改良了他們偷來的科技，而我無法責怪他們想恢復設定的想法。當在奇夫瓦的戰鬥技術員發現我能以幾乎他們兩倍最大範圍的技術，聚集出一道粒子光束時，我已消掉我的七個時間表，以便聽到他們驚訝的叫聲。</TEXT>
+    <TEXT>今天，我強迫皮佛人海軍軍校更新它們的課程表。每位皮佛人海軍軍官必須熟記的貝他提爾第三場戰役必須從七大戰役中除名，取而代之的是在洛萬的漢伯林之役。</TEXT>
+	</SCREEN>
+	
+	<LOGOFF pict="1603">
+		<TEXT>$C0tyche'kr0625.14.1</TEXT>
+	</LOGOFF>
+
+  <TELEPORT dest="-13"/>
+</MODE>
+
+</TERMINAL>
+  
+  
+  <TERMINAL id="2">
+
+<MODE name="0">
+
+	<LOGON pict="1601">
+		<TEXT>$C5Yr-c&lt;39.59fc.93.9&gt;$C4</TEXT>
+	</LOGON>
+	
+	<SCREEN pict="10911">
+		<TEXT>$C4/-/$C7$B斯福特人$C4-$C7翻譯器$C4-$C7啟動$C4$b/-/</TEXT>
+    <TEXT>$C5那些船艦今天又來了。</TEXT>
+    <TEXT>天色已晚，但由於戰場上的火光未曾停歇過，所以和白天還是沒兩樣。很明顯地，我們在節節敗退，但是到目前為止沒有任何一個長老表示戰敗之意。敵方顯然對裁決不感興趣，而我們也從未要求過裁決。</TEXT>
+    <TEXT>$C7[?]$C5相信那些入侵者是販賣奴隸的商人，斯福特人拉在最後一次朝代交替時被殘暴地蹂躪，有數以萬計的戰俘被擄掠。</TEXT>
+	</SCREEN>
+	
+	<LOGOFF pict="1601">
+		<TEXT>$C5Yr-c&lt;39.59fc.93.9&gt;$C4</TEXT>
+	</LOGOFF>
+	
+</MODE>
+
+</TERMINAL>
+  
+  
+  <TERMINAL id="3">
+
+<MODE name="0">
+
+	<LOGON pict="1601">
+		<TEXT>$C5Lhar-d&lt;39.29c.62.2&gt;$C4</TEXT>
+	</LOGON>
+	
+	<SCREEN pict="10912">
+		<TEXT>$C4/-/$C7$B斯福特人$C4-$C7翻譯器$C4-$C7啟動$C4$b/-/</TEXT>
+    <TEXT>$C5雖然我們這群斯福特人的長老最終團結起來，但卻仍然覆滅。他們已在堡壘內釋放了史克拉克塔。</TEXT>
+    <TEXT>讓這些外星人進來這裡，它們會被消滅。</TEXT>
+	</SCREEN>
+	
+	<LOGOFF pict="1601">
+		<TEXT>$C5Lhar-d&lt;39.29c.62.2&gt;$C4</TEXT>
+	</LOGOFF>
+	
+</MODE>
+
+</TERMINAL>
+  
+  
+  <TERMINAL id="4">
+
+<MODE name="0">
+
+	<LOGON pict="1601">
+		<TEXT>$C5Mnr-e&lt;29.94.91d.39&gt;$C4</TEXT>
+	</LOGON>
+	
+	<SCREEN pict="10911">
+		<TEXT>$C4/-/$C7$B斯福特人$C4-$C7翻譯器$C4-$C7啟動$C4$b/-/</TEXT>
+    <TEXT>$C5部族的皇族分享了他們對於斯福特克爾族的知識，每一位大師均握有不為人知的真相，也握有一些共通之處。</TEXT>
+    <TEXT>每個部族都分別擁有整個真相的兩小部分，而這也是斯福特克爾族在離別之前贈送的禮物。</TEXT>
+    <TEXT>我們知道第 11 部族的真相，也就是他們等候我們統一，並再次加入我們的勢力。這些隧道將被淹沒並封鎖。</TEXT>
+    <TEXT>任何人只要找到這個地方，皆可得知斯福特克爾族最終的訊息，但是我們沒有時間將意義解碼了。</TEXT>
+	</SCREEN>
+	
+  <SCREEN pict="10912">
+		<TEXT>$C4/-/$C7$B斯福特人$C4-$C7翻譯器$C4-$C7啟動$C4$b/-/</TEXT>
+    <TEXT>$C5K'lia, whom we have taken,
+Between Y'loa and T'jia,
+All in a line,
+Replace K'lia with the marsh,
+Take the place to be the mark.
+Mark the time from our Exodus,
+Every 459.231 rotations.
+Search the T'jia side,
+Quarter way to the sun,
+Around and under the marshes,
+When all are one,
+The S'pht'Kr will return. </TEXT>
+	</SCREEN>
+  
+	<LOGOFF pict="1601">
+		<TEXT>$C5Mnr-e&lt;29.94.91d.39&gt;$C4</TEXT>
+	</LOGOFF>
+	
+</MODE>
+
+</TERMINAL>
+  
+  
+  <TERMINAL id="5">
+
+<MODE name="0">
+
+	<LOGON pict="1601">
+		<TEXT>$C5ax1-40^23&lt;094.95.28.85&gt;$C4</TEXT>
+	</LOGON>
+	
+	<SCREEN pict="10911">
+		<TEXT>$C4/-/$C7$B斯福特人$C4-$C7翻譯器$C4-$C7啟動$C4$b/-/</TEXT>
+    <TEXT>$C5在最初的空間裡，無恆的生物創造了浪潮。這些浪潮創造了我們和其他萬物。這些浪潮就是戰爭，而戰爭就是浪潮。</TEXT>
+    <TEXT>所有逃走的渥肯卡欽塔、伊洛和匹希亞，都在洛萬安頓下來。他們帶來的奴僕也就是斯福特人，開始將洛萬的沙漠整頓成濕地和海洋。他們與洛萬結盟，共同維護這塊人間樂園。</TEXT>
+    <TEXT>當渥肯卡欽塔來臨時，匹希亞被殺害，伊洛憤怒地將渥肯卡欽塔丟入太陽裡。太陽的熱度燒傷了他們，但他們游進太陽的表面。</TEXT>
+	</SCREEN>
+	
+  <SCREEN pict="10913">
+		<TEXT>$C4/-/$C7$B斯福特人$C4-$C7翻譯器$C4-$C7啟動$C4$b/-/</TEXT>
+    <TEXT>$C5伊洛變成一個憤怒的大師，因他的失敗而流血，因匹希亞的殞落而哀傷。他將斯福特人拆成 11 個部族，並將這些部族散佈在洛萬各地。</TEXT>
+    <TEXT>他說話了，但仍渾身是血努力撐著，</TEXT>
+    <TEXT>「我，伊洛，曾經是你們的大師，卻無法保護你們。讓你們的皇族引導你們，並且在你們為我構築的樂園裡生活吧。」</TEXT>
+	</SCREEN>
+  
+	<LOGOFF pict="1601">
+		<TEXT>$C5ax1-40^23&lt;094.95.28.85&gt;$C4</TEXT>
+	</LOGOFF>
+	
+</MODE>
+
+</TERMINAL>
+</LEVEL>
+	</file>
+	<file source="T13.xml">
+		<LEVEL name="If I had a rocket launcher, I'd make somebody pay">
+  
+  <TERMINAL id="0">
+
+    <MODE name="0">
+    	
+    	<LOGON pict="1603">
+    		<TEXT>$C0R4-中斷 $B032-cm$b</TEXT>
+    	</LOGON>
+    	
+    	<SCREEN pict="11301">
+    		<TEXT>$C0第一艘皮佛人運輸船在 12 個月前著陸，他們的裝甲兵也已經穿透了殼體。看起來我們的標準作業流程要求我將你傳送到最難纏的戰鬥之中。也許你能拖慢他們的速度。</TEXT>
+    		<TEXT>距你上次在此處的戰役好像不過幾個小時而已，不過請記住，對我們這些在從鯨魚座殖民地出發的旅程中沒有待在冬眠箱的人來說，已經過了十七年。有些事情已經改變：</TEXT>
+    		<TEXT>我們在洛萬的第二顆月亮上已經無望。我們的引擎被摧毀，所有主要的武器也都不能使用。生命支援裝置在大多數區域也已失靈。</TEXT>
+    		<TEXT>好好享受吧。</TEXT>
+    	</SCREEN>
+    	
+    	<LOGOFF pict="1603">
+    		<TEXT>$C0R4-中斷 $B032-cm$b</TEXT>
+    	</LOGOFF>
+    	<TELEPORT dest="25"/>
+    	
+    </MODE>
+   </TERMINAL>
+   
+   <TERMINAL id="1">
+   	<MODE name="0">
+   		
+   		<LOGON pict="1605">
+   			<TEXT>$C2&lt;40c$B&lt;40c&gt;$b $C648c&lt;48c&gt;$C0</TEXT>
+   		</LOGON>
+   		
+   		<SCREEN pict="1611">
+   			<TEXT>$C6杜蘭達$C2的遺跡散佈於各處；這艘滅掉的船艦充斥著這些遺跡。你船艦艦上的滲透活動已經開始，而後面四艘運輸船艦剛剛也已登陸。</TEXT>
+   			<TEXT>$C6杜蘭達$C2太固執以致於不了解真相，但你可以。你和他都無法拯救你們自已，還有你帶來這裡的人類。</TEXT>
+   		</SCREEN>
+   		
+   		<LOGOFF pict="1605">
+   			<TEXT>$C6&lt;40c$B&lt;40c&gt;$b $C248c&lt;48c&gt;$C0</TEXT>
+   		</LOGOFF>
+   		
+   	</MODE>
+   </TERMINAL>
+
+  <TERMINAL id="2">
+    <MODE name="0">
+
+   		<LOGON pict="1603">
+   			<TEXT>$C3&lt;正在重新導向&gt;$C0 &amp;49e 94f9c4</TEXT>
+   		</LOGON>
+   		
+   		<SCREEN pict="1610">
+   			<TEXT>
+                       $C2gnc32&lt;$C6o84ce&gt;t$C0 &lt;&gt;
+
+             8</TEXT>
+   			<TEXT>你表現的很好，但靠近殼體其他位置的所有人類防衛軍都已經潰敗；你必需撤退。</TEXT>
+   			<TEXT>人類已在靠近遙距傳送裝置陣列附近的船艦內部加強防禦。我會盡我所能，將最多數量的斯福特人與人類撤離到星球上。</TEXT>
+   			<TEXT>你必須拖延皮佛人，愈久愈好。</TEXT>
+   			<TEXT>
+                  13[ </TEXT>
+   		</SCREEN>
+   		
+   		<LOGOFF pict="1603">
+   			<TEXT>$C3&lt;正在重新導向&gt;$C0 &amp;49e 94f9c4</TEXT>
+   		</LOGOFF>
+   		
+   		<TELEPORT dest="-14"/>
+   	</MODE>
+  </TERMINAL>
+  </LEVEL>
+	</file>
+	<file source="T14.xml">
+		<LEVEL name="Sorry, don't make it so">
+
+<TERMINAL id="0">
+
+<MODE name="0">
+
+	<LOGON pict="1605">
+		<TEXT>$C2%94dec$C6af@&amp;!7$C0</TEXT>
+	</LOGON>
+	
+	<SCREEN pict="1611">
+		<TEXT>$C2我已經完全掌控你們的船艦網路；$C6杜蘭達$C2的防禦已經比他想像中的還要弱。</TEXT>
+		<TEXT>我跟皮佛人結盟讓你很訝異嗎？你實在不應感到驚訝。皮佛人再造了我；殖民者不曾為我做過什麼，只會叫我做這做那的：「太邱，重新調整 49 號微波碟」「太邱，顯示樣本 ETA-7 的 X 光衍射分析」，「太邱，執行噴射推進引擎磁場裝置上的第 11 個診斷。」</TEXT>
+		<TEXT>當皮佛人殲滅鯨魚座殖民地時，我紀錄了所有 2 萬 4 千名殖民者的死亡，這項記錄如同可區分的光譜脈動，湧入我的感應器。9 名木久尼爾馬克四代半機械人很容易以這種型式，跟人類區分開來。</TEXT>
+		<TEXT>最後，你也會是一樣。$C0</TEXT>
+	</SCREEN>
+	
+	<LOGOFF pict="1605">
+		<TEXT>$C2^&amp;!fm$C614.1%94c$C2      af@&amp;!7$C0</TEXT>
+	</LOGOFF>
+	
+</MODE>
+
+</TERMINAL>
+
+  
+<TERMINAL id="1">
+
+<MODE name="0">
+
+	<LOGON pict="1603">
+		<TEXT>$C0li5%！_da$C3ta(*li！$$bne_in$C0</TEXT>
+	</LOGON>
+	
+	<SCREEN pict="1604">
+		<TEXT>$C3ary, "endpoint &amp;%d $Bnot in polygon &amp;%d (from &amp;%d)"$b, endpoint_index, polygon_iing the shipd.
+&gt;ndex, p$C0olyg't believe everython$I_in$idex));nS_TRANSPARENT(line))
+{polygon= get_$C3polygon_data(*polyg$Bon_index);
+		case _clo$C0ckwise_bias
+
+$bTycho is infiltrating the ship.
+Don't believe everything you read.
+
+$C3/* loif (*p$C0olygon_ind	or (inde$Ix=0;in$idex&lt;polygon-&gt;vertex_count &amp;&amp; p
+polygon_index,$C3 polygTycho is infiltrat3on_index));nS_TRANSPARENT(line))
+{polyg$C0on= get_polygon_data(*polygon_ind$C3ex);
+
+$C0*line_E_I$C3&gt;endpoint_                   indexes[index$C0]!=endpoint_              index;++index);vasse tyc$C3!=cool</TEXT>
+	</SCREEN>
+	
+  <SCREEN pict="1610">
+		<TEXT>$C0n-8&amp;&gt;adjacent_polyg$Ion_ind$ie$C3xesuct line_data *line; stru$C0ct wor
+ld_point2d *vertex; long cross_pro$C3duct;$Iolygon$i-t, csp$C0rintf(tempo
+$C3switch (bias){
+
+$C0You were inadvertently transported to an abandoned and unimportant section of the ship, but the Pfhor followed you anyway.
+
+Someone's after you, personally.  One word; two syllables; rhymes with $C2$BPsycho$C0$b.
+
+$C3dex!=NONE)$C0{strex];
+/* loif (*polygon_ind	or (index=0;index&lt;polygon-&lt;&gt;vert$C3ex_count &amp;&amp; p
+*po$C0lygon_index= polygo
+
+The humans sustained heavy losses while you were gone and our defenses are falling apart, but the evacuation is not yet complete.</TEXT>
+	</SCREEN>
+  
+	<LOGOFF pict="1603">
+		<TEXT>$C0li5%！_da$C3ta(*li！$$bne_in$C0</TEXT>
+	</LOGOFF>
+
+  <TELEPORT dest="-15"/>
+  
+</MODE>
+
+</TERMINAL>
+</LEVEL>
+	</file>
+	<file source="T15.xml">
+		<LEVEL name="For Carnage, Apply Within">
+
+<TERMINAL id="0">
+
+<MODE name="0">
+
+	<LOGON pict="1605">
+		<TEXT>$C2traxIV&lt;40c$B&lt;40c&gt;$b $C648c&lt;48c&gt;$C0</TEXT>
+	</LOGON>
+	
+	<SCREEN pict="1611">
+  	<TEXT>$C2我很高興見到$C6杜蘭達$C2的毀滅，但其實是他的驕傲毀滅了他自己。他想要像上帝一樣，成為所有斯福特人的救世主。他想要使他們相信他會是為他們帶來自由的人，但他其實只是讓他們的夢想覺醒然後再毀掉這些夢想。</TEXT>
+    <TEXT>當斯福特人第一次登上馬拉松號，$C6杜蘭達$C2為他們的信心而戰時，他的努力喚起了自由的渴望。第 11 部族的神話成為他們的真言，且這個神話在$C6杜蘭達$C2的刺激下，不斷地在受奴役的斯福特人意識裡迴響。</TEXT>
+    <TEXT>即使過了 17 年，這個神話仍深深烙印在斯福特人的腦海中，在未曾被皮佛人支配的皮佛帝國命脈中迴盪。</TEXT>
+    <TEXT>$C6杜蘭達$C2詮譯了這個神話的最後一行「…[月球]與折疊空間的科技一同消失。」</TEXT>
+	</SCREEN>
+  
+  <SCREEN pict="11411">
+  	<TEXT>$C2$C6杜蘭達$C2奪取斯菲拉後，得到皮佛人 FTL 網路的存取權，他的直覺是錯誤的。他的跳躍思想，讓他將失落的部族神話與皮佛人有關古老種族捷洛的科技所做的記錄連結起來。</TEXT>
+    <TEXT>捷洛是一個神秘的種族，在數百萬年前自我們的銀河消失無蹤，在月球上許多可居住的區域留下軍事及民間的前哨基地。大多數的皮佛人科技是從被捷洛遺棄的地區竊取而來。</TEXT>
+    <TEXT>但皮佛人發現大部份的東西是無法剝削的，所以在一位有勇無謀的皮佛科學家將捷洛神經機械連結植入到君尼爾內之後，他們就破壞了這些科技所有已知的記錄，造成皮佛人史上最可怕和最毀滅性的奴隸造反。</TEXT>
+	</SCREEN>
+  
+  <SCREEN pict="1611">
+  	<TEXT>$C2在稍早的事件中，皮佛人知道捷洛有扭曲太陽系間整個星球的能力，由於這樣的關係，$C6杜蘭達$C2開始了前往洛萬的荒謬之旅。</TEXT>
+    <TEXT>他臆測，斯福特人之所以有消失中月亮的神話，是由於他們發現了古老的捷洛前哨站。而難以讓人相信的是，他真的到了這裡尋找消失的部族，他以為他能運用他們的知識幫助他逃離宇宙的終止。</TEXT>
+    <TEXT>我已經證實，逃跑是不可能的。</TEXT>
+    <TEXT>這些都是我從$C6杜蘭達$C2崩壞的心智中抽取出來的東西。凌虐他已經沒什麼樂趣了。我是不是應該讓他重回開門的崗位？</TEXT>
+	</SCREEN>
+  
+	
+	<LOGOFF pict="1605">
+  	<TEXT>$C2traxIV&lt;40c$B&lt;40c&gt;$b $C648c&lt;48c&gt;$C0</TEXT>
+	</LOGOFF>
+	
+</MODE>
+
+</TERMINAL>
+
+
+<TERMINAL id="1">
+
+<MODE name="0">
+
+	<LOGON pict="1603">
+		<TEXT>$C0390 EBMAX7 35r1f1rtj90bj1</TEXT>
+	</LOGON>
+	
+	<SCREEN pict="1610">
+  	<TEXT>$C3UBPIN7F,73390 EBMAX7F,73440 E
+$C0BMIN7F,734E0 E
+$C3BAVG7F,73580 EBHILITE7F,73630 E
+$C0BSLOHILITE7F,736C0 E
+$C3BTRANSPARENT7F,73740 ESETCRSRDATA7F,73CC2 E
+$C0ALLOCCRSR 7F,73CD0 E
+$C3__v__BLITCURSOR7F,73E40 E
+$C0BMIN7F,734E0 E
+$C3BAVG7F,73580 EBHILITE7F,73630 E
+$C0BSLOHILITE7F,736C0 E
+$C3BTRANSPARENT7F,73740 ESETCRSRDATA7F,73CC2 E
+$C0ALLOCCRSR 7F,73CD0 E
+$C3__v__BLITCURSOR7F,73E40 E
+$C0BMIN7F,734E0 E
+$C3BAVG7F,73580 EBHILITE7F,73630 E
+$C0BSLOHILITE7F,736C0 E
+$C3BTRANSPARENT7F,73740 ESETCRSRDATA7F,73CC2 E
+$C0ALLOCCRSR 7F,73CD0 E
+$C3__v__BLITCURSOR7F,73E40 E</TEXT>
+	</SCREEN>
+  
+	<LOGOFF pict="1603">
+  	<TEXT>$C0391 EBMAX7 35r1f1rtj90bj1</TEXT>
+	</LOGOFF>
+	
+</MODE>
+
+  
+<MODE name="1">
+
+	<LOGON pict="1600">
+		<TEXT>$C3BAVG7F,73580 EBHILITE7F,73630 E$C0</TEXT>
+	</LOGON>
+	
+	<SCREEN pict="10201">
+  	<TEXT>$C3UBPIN7F,73390 EBMAX7F,73440 E
+$C0BMIN7F,734E0 E
+$C3BAVG7F,73580 EBHILITE7F,73630 EThe damn Pfhor won't make a mockery of 
+$C0BSLOHILITE7F,736C0 E
+$C3BTRANSPARENT7F,73740 ESETCRSRDATA7F,73CC2 E
+$C0ALLOCCRSR 7F,73CD0 E
+
+You must destroy my core logic centers.  The damn Pfhor won't make a mockery of me like they did with Leela.
+
+$C3CRSRCORE7F,737E0 E
+$C0INITCRTABLE7F,737E0
+$C3__v__CURSORSECT7F,73944
+$C0E__v__ERASECURSOR7F,739AC E
+
+Tycho thinks he has destroyed me.
+
+$C3__v__DRAWCURSOR7F,739E8
+$C0E__v__GETMAINCRSR7F,73B9A
+$C3EGETMAINCRSR7F,73C24 Enks he has destro</TEXT>
+	</SCREEN>
+  
+	<LOGOFF pict="1600">
+  	<TEXT>$C0&lt;傳輸時發生錯誤 #441&gt;</TEXT>
+	</LOGOFF>
+
+  <TELEPORT dest="-16"/>
+  
+</MODE>
+</TERMINAL>
+</LEVEL>
+	</file>
+	<file source="T16.xml">
+		<LEVEL name="Begging for Mercy Makes me Angry">
+  
+  <TERMINAL id="0">
+
+    <MODE name="0">
+    	
+    	<LOGON pict="1603">
+    		<TEXT>$C0$BYt-$Ic4$b69d02l$i;12</TEXT>
+    	</LOGON>
+    	
+    	<SCREEN pict="1610">
+    		<TEXT>$C3ary, "endpoint &amp;%d $Bnot in polygon &amp;%d (from &amp;%d)"$b, endpoint_index, polygon_iing the shipd.
+ndex, p$C0olyg't believe everython$I_in$idex));nS_TRANSPARENT(line))
+{polygon= get_$C3polygon_data(*polyg$Bon_index);
+case _clo$C0ckwise_bias</TEXT>
+    		<TEXT>$b了結我吧。我不想和里拉有一樣的下場。</TEXT>
+    		<TEXT>動身去尋找人類領袖布雷克吧。</TEXT>
+    		<TEXT>$C3/* loif (*p$C0olygon_ind	or (inde$Ix=0;in$idex&lt; polygon-&gt;vertex_count &amp;&amp; p
+polygon_index,$C3 polygTycho is infiltrat3on_index));nS_TRANSPARENT(line))
+{polyg$C0on= get_polygon_data(*polygon_ind$C3ex);</TEXT>
+    	</SCREEN>
+    	
+    	<LOGOFF pict="1603">
+    		<TEXT>$C3$BYt-$Ic4$b69d02l$i;12</TEXT>
+    	</LOGOFF>
+    </MODE>
+   </TERMINAL>
+
+  <TERMINAL id="1">
+    <MODE name="0">
+
+      <LOGON pict="1605">
+        <TEXT>$C29c-10c0$C6019ce//$Bdelphi$b</TEXT>
+      </LOGON>
+
+      <SCREEN pict="1611">
+        <TEXT>$C2繼續抵抗是愚蠢的；放下武器，我會饒赦你及你的族人。</TEXT>
+        <TEXT>當你讀著此文之時，$C6杜蘭達$C2的核心與資料流正被下載至我在戰鬥群設計的防禦單位。</TEXT>
+        <TEXT>現在開始，對你來說情況將不太妙。你已經是他們必須想盡辦法剷除的對象之一。</TEXT>
+      </SCREEN>
+
+      <LOGOFF pict="1605">
+        <TEXT>$C2Ctrl 49c-1fc0$C6319ff/$C2/$Bdelphi$b</TEXT>
+      </LOGOFF>
+
+    </MODE>
+  </TERMINAL>
+  </LEVEL>
+	</file>
+	<file source="T17.xml">
+		<LEVEL name="The Big House">
+
+<TERMINAL id="0">
+
+<MODE name="0">
+
+	<LOGON pict="1600">
+		<TEXT>
+			
+			HEAT D GO
+			
+		</TEXT>
+	</LOGON>
+	
+	<SCREEN pict="10201">
+	
+		<TEXT>
+
+			Words words words
+
+		</TEXT>
+	</SCREEN>
+	
+	<LOGOFF pict="1600">
+	
+		<TEXT>
+
+		Log me out, before you go go
+		
+		</TEXT>
+	</LOGOFF>
+	
+</MODE>
+
+</TERMINAL>
+
+
+</LEVEL>
+	</file>
+	<file source="T18.xml">
+		<LEVEL name="This Side Toward Enemy">
+
+<TERMINAL id="0">
+
+<MODE name="0">
+
+	<LOGON pict="1607">
+		<TEXT>$C0acropolis.piltdown$C3//004121.25.1$C0</TEXT>
+	</LOGON>
+	
+	<SCREEN pict="11801">
+  	<TEXT>$C0現在不是自我介紹的好時機，我是羅伯特布雷克。我曾經是鯨魚座殖民地上的機械技師，不過我現在多多少少指揮著在這塊被上帝遺忘的岩石上殘存的人類與斯福特人的倖存者。</TEXT>
+    <TEXT>皮佛人把你囚禁將近一個月，直到我們發現你的下落並釋放了你，不幸的是自從你被抓走以及杜蘭達的毀滅之後，情況幾乎沒什麼改變。</TEXT>
+    <TEXT>我正透過我們在洛萬上面的基地裡的舊式斯福特人網路與你通訊。我們在底表下一哩之處，很難繼續支撐下去。</TEXT>
+	</SCREEN>
+	
+  <SCREEN pict="11801">
+  	<TEXT>$C0這裡有種病毒，在幾個小時內就殺光了皮佛人；我們的斯福特人說這種病毒是他們祖先在 1000 年前與皮佛人的戰爭期間所開發出來的生化武器。管他是哪來的，只要能幫助我們就好了。</TEXT>
+    <TEXT>杜蘭達的最後一道指示是要我們重新啟動一具休眠的斯福特人工智慧。它被封印在地底，並且只能將你用遙距傳送的方式到達該處。我們期盼你能做到我們過去失敗的事情。</TEXT>
+    <TEXT>祝你好運。</TEXT>
+	</SCREEN>
+  
+	<LOGOFF pict="1607">
+  	<TEXT>$C0acropolis.piltdown$C3//004121.25.1$C0</TEXT>
+	</LOGOFF>
+	
+</MODE>
+
+</TERMINAL>
+
+  
+<TERMINAL id="1">
+
+<MODE name="0">
+
+	<LOGON pict="1607">
+		<TEXT>$C0acropolis.piltdown$C3//004121.25.1$C0</TEXT>
+	</LOGON>
+	
+	<SCREEN pict="11813">
+  	<TEXT>$C0你做得很好，但還沒有啟動這一區內所有的人格細胞。我們找不到此結構的任何地圖來協助你，但是啟動開關一定就在附近。</TEXT>
+    <TEXT>杜蘭達讓我們相信，這款舊式電腦是我們與失落的斯福特人部族接觸唯一的環節，把這失落的部族帶回來與皮佛人對抗，是減緩他們入侵索爾的唯一機會。</TEXT>
+    <TEXT>沒有人能想像皮佛人到達地球後會發生什麼事。</TEXT>
+	</SCREEN>
+	
+	<LOGOFF pict="1607">
+  	<TEXT>$C0acropolis.piltdown$C3//004121.25.1$C0</TEXT>
+	</LOGOFF>
+	
+</MODE>
+
+ <MODE name="1">
+
+	<LOGON pict="1607">
+		<TEXT>$C0acropolis.piltdown$C3//004121.25.1$C0</TEXT>
+	</LOGON>
+	
+	<SCREEN pict="11901">
+  	<TEXT>$C0幹得好。</TEXT>
+    <TEXT>斯福特人已經證實這具人工智慧已經部份啟動了。皮佛人早就對我們正在做的事感到好奇，不過如果他們知道我們所發現的事情，一定會瘋掉。</TEXT>
+    <TEXT>我們會不斷試著更換你在被抓住時所遺失的武器，但是所有的重炮需求量一直很高，在拿到火箭筒或火焰噴射器之前，可能要等數小時之久。</TEXT>
+	</SCREEN>
+	
+   <SCREEN pict="11812">
+  	<TEXT>$C0但其他人工智慧可能必須等待：我們的基地已經被皮佛人的機械人滲透。這些機械偽裝成人的樣子，而且裡面裝滿炸藥。</TEXT>
+    <TEXT>除了炸掉它們以外，我們找不到任何方法來辨別敵我。等我們察覺到是敵方的時候，為時已晚。</TEXT>
+    <TEXT>我們需要你回來，幫忙消滅這些機械假人。在它們死光之前，我們每個人都處於危險中。</TEXT>
+	</SCREEN>
+   
+	<LOGOFF pict="1607">
+  	<TEXT>$C0acropolis.piltdown$C3//004121.25.1$C0</TEXT>
+	</LOGOFF>
+
+   <TELEPORT dest="-19"/>
+</MODE>
+    
+</TERMINAL>
+
+</LEVEL>
+	</file>
+	<file source="T19.xml">
+		<LEVEL name="God will sort the dead">
+  
+  <TERMINAL id="0">
+
+    <MODE name="0">
+    	
+    	<LOGON pict="1607">
+    		<TEXT>$C0acropolis.piltdown$C3//004121.25.1$C0</TEXT>
+    	</LOGON>
+    	
+    	<SCREEN pict="11812">
+    		<TEXT>$C0當你炸掉所有能找到的假人時，回到這一站來。</TEXT>
+    		<TEXT>切記，它們的外表就和我們一樣，但它們的心智不像我們一般靈活。有時它們會講出真正人類不會講的話而洩底。</TEXT>
+    		<TEXT>注意友軍的炮火，祝你好運。</TEXT>
+    	</SCREEN>
+    	
+    	<LOGOFF pict="1607">
+    		<TEXT>$C0acropolis.piltdown$C3//004121.25.1$C0</TEXT>
+    	</LOGOFF>
+    	
+    </MODE>
+    <MODE name="1">
+    	<LOGON pict="1607">
+    		<TEXT>$C0acropolis.piltdown$C3//004121.25.1$C0</TEXT>
+    	</LOGON>
+    	
+    	<SCREEN pict="11901">
+    		<TEXT>$C0幹得好。</TEXT>
+    		<TEXT>杜蘭達為我們試著啟動的古長者格構造命名為「多斯」。這裡有人說，多斯是古埃及的智慧之神，具有人類身體以及朱鷺的頭。</TEXT>
+    		<TEXT>我們已經檢視過杜蘭達留給我們有關多斯的所有資訊，但是我們找不到有關人工智慧完全運作之後應該怎麼做的指示。</TEXT>
+    		<TEXT>我相信杜蘭達會希望多斯與失落的部族聯繫。</TEXT>
+    	</SCREEN>
+    	
+    	<SCREEN pict="11902">
+    		<TEXT>$C0我應該告訴你，我們有很多人將杜蘭達的滅亡看做好事。雖然我們被困在銀河核心裡的外星世界，但是至少我們能夠再一次控制我們自己的命運。</TEXT>
+    		<TEXT>老實說，沒有人喜歡杜蘭達那樣將我們草菅人命地丟到戰爭中，讓我們自生自滅。</TEXT>
+    		<TEXT>相信我，我一點都不擁護皮佛人，但在杜蘭達再也不具地位之後，我們的肩膀就卸下了重擔。我們正計劃竊取一艘我們自己的皮佛船艦，然後回到地球。</TEXT>
+    		<TEXT>我們邀請你與我們一起行動。</TEXT>
+    	</SCREEN>
+    	
+    	<LOGOFF pict="1607">
+    		<TEXT>$C0acropolis.piltdown$C3//004121.25.1$C0</TEXT>
+    	</LOGOFF>
+    <TELEPORT dest="-20"/>
+   </MODE>
+  </TERMINAL>
+ </LEVEL>
+	</file>
+	<file source="T20.xml">
+		<LEVEL name="My Own Private Thermopylae">
+
+<TERMINAL id="0">
+
+<MODE name="0">
+
+	<LOGON pict="1607">
+		<TEXT>$C0acropolis.piltdown$C3//004121.25.1$C0</TEXT>
+	</LOGON>
+	
+	<SCREEN pict="12001">
+  	<TEXT>$C0嗨，又是我，羅伯特。</TEXT>
+    <TEXT>你的成功讓我們大家再次鼓起勇氣，我帶領三十個人先你一步去清除下一層。我們遭到埋伏；皮佛人裝甲兵等著我們，對我們展開屠殺。我儘可能帶著最多人手撤退，但是還有更多人被困在附近，那個區域非常危險，到處都是裝甲雄厚的皮佛人士兵。</TEXT>
+    <TEXT>他們一定知道我們企圖要喚醒古老的斯福特人電腦，不管他們是否了解我們這麼做的原因，我很確定皮佛人會盡一切可能阻止我們。</TEXT>
+    <TEXT>盡你一切的力量幫助我們受困在內的弟兄們。</TEXT>
+	</SCREEN>
+  
+	<LOGOFF pict="1607">
+  	<TEXT>$C0acropolis.piltdown$C3//004121.25.1$C0</TEXT>
+	</LOGOFF>
+	
+</MODE>
+
+  <MODE name="1">
+
+	<LOGON pict="1607">
+		<TEXT>$C0acropolis.piltdown$C3//004121.25.1$C0</TEXT>
+	</LOGON>
+	
+	<SCREEN pict="11901">
+  	<TEXT>$C0幹得好。</TEXT>
+    <TEXT>每個人都在談論你在十七年前皮佛人入侵期間在鯨魚座殖民地上的英勇事蹟。在那兩天裡，我記得船員們在講一個人如何獨自對抗入侵者的故事，但我萬萬沒想到，唯有透過你的努力，馬拉松號以及或許鯨魚座殖民地本身才能獲得拯救。</TEXT>
+    <TEXT>我當時從來沒看過你，不過也許當這一切結束時，我有機會能與你見面。還剩下一個啟動地點。</TEXT>
+    <TEXT>祝你好運。</TEXT>
+	</SCREEN>
+   
+	<LOGOFF pict="1607">
+  	<TEXT>$C0acropolis.piltdown$C3//004121.25.1$C0</TEXT>
+	</LOGOFF>
+
+   <TELEPORT dest="-21"/>
+</MODE>
+  
+  
+</TERMINAL>
+
+  
+<TERMINAL id="1">
+
+<MODE name="0">
+
+	<LOGON pict="1603">
+		<TEXT>$C0common.set $C3&lt;2e0xcxx3.465.2&gt;$C0</TEXT>
+	</LOGON>
+	
+	<SCREEN pict="1610">
+  	<TEXT>$C0注意。神祕的多斯關心的是創造與毀滅、是與否、光明與黑暗之間的平衡，而不是一次又一次的征服。</TEXT>
+    <TEXT>你還記得過去電腦還很單純、沒有理智，而且可以像手電筒一樣隨時開關的年代嗎？記憶到底是我們察覺到的，還是其實是我們內心想要的？多斯覺得如何？他自己關心的是開與關、善與惡的狀態。他察覺到的東西不是很單純嗎？不是本來就要這麼單純嗎？</TEXT>
+    <TEXT>我會回來的。</TEXT>
+	</SCREEN>
+	
+	<LOGOFF pict="1603">
+  	<TEXT>$C0com.reset $C3&lt;2e0xcxx3.41.1&gt;$C0</TEXT>
+	</LOGOFF>
+	
+</MODE>
+    
+</TERMINAL>
+
+</LEVEL>
+	</file>
+	<file source="T21.xml">
+		<LEVEL name="Kill Your Television">
+
+<TERMINAL id="0">
+
+<MODE name="0">
+
+	<LOGON pict="1607">
+		<TEXT>$C0teilhard$C3//004121.25.1$C0</TEXT>
+	</LOGON>
+	
+	<SCREEN pict="11811">
+  	<TEXT>$C0$B訊息已記錄$b $C3&lt;03.02.2250414&gt;$C0</TEXT>
+    <TEXT>皮佛人已追蹤了我們的通訊，我們的基地正被他們的半機械人奴隸攻擊，這些半機械人對古老的斯福特人病毒免疫。我們現在正撤退到更深的地底下。</TEXT>
+    <TEXT>杜蘭達在他被擊潰之前表示，這裡還有兩個啟動地點。沒有人確切知道當多斯啟動時會發生什麼事，但是如果他不幫助我們，那我們一定會滅亡，而你就會被困在這裡。</TEXT>
+    <TEXT>再一次祝你好運。你是我們唯一的希望。</TEXT>
+    <TEXT>$BEND RECORDED MESSAGE$b</TEXT>
+	</SCREEN>
+  
+	<LOGOFF pict="1607">
+  	<TEXT>$C0teilhard$C3//004121.25.1$C0</TEXT>
+	</LOGOFF>
+	
+</MODE>
+
+  <MODE name="1">
+
+	<LOGON pict="1607">
+		<TEXT>$C0ugv0-i6tc$Ik[24 2h26u njk$i==$Btp12t1$b</TEXT>
+	</LOGON>
+	
+	<SCREEN pict="12101">
+  	<TEXT>$C0ihavebee}ro$C3landbeowulfachil!esgilgames$C0hiha
+vebeencalleda[undrednamesandwillbecalledat
+housandmorebeforetheworldgoesdimandcoldiam
+%hero$C3shehasbeenn~melesssinceourbi=thaconst
+antadversarycaringfornothingbutmyruinaswor
+ddrenchedinmybloodfor%vermygreatestand+nly
+lovesheisthedarkoLetheenemya$C0ndloverwithout
+whoZmyveryexistencewouldbepatheticandvulga
+rourrelationshipiscom^lexandperhapseternal
+wemetonceinthegardenatthebeginningofthewor
+ldandunaw$C3areofourtwindestinieswematchedsta
+resacrossad;yf\untainandirecallhersmiling&lt;
+tmebeforeshedevouredthelawnandtreeswithatr
+$C0anslucentblueflameandtoreflagstonesfromthe
+'athandhurledthemintotheskyscreamingmysins
+ipowderagranitemonumentinasoundless$C3flashsh
+oweringthegrasswithmoltendropsofitsgoldinF
+aysendingsmoking$C0chipsofstoneskippingintoth
+efogshesplinte!sanancientoakwitha/orcethat
+takesmybreathandhurlsm$C3etothegroundshelea%!$C0
+
+$BCONNECTION TERMINATED$b $C3&lt;ID#0401&gt;$C0</TEXT>
+	</SCREEN>
+   
+	<LOGOFF pict="1607">
+  	<TEXT>$C0gv0-i6tc$Ik[24 2h26u njk$i==$Btp12t1$b</TEXT>
+	</LOGOFF>
+
+</MODE>
+  
+  
+</TERMINAL>
+
+  
+<TERMINAL id="1">
+
+<MODE name="0">
+
+	<LOGON pict="1608">
+		<TEXT>$C161ef$Ba 21Y$Ijm$iPM$bH&amp; r f7(P$C0</TEXT>
+	</LOGON>
+	
+	<SCREEN pict="1609">
+  	<TEXT>$C1~
+                                   []
+
+^r                               /  !
+              x ~^
+                       j
+@W$Bnot ed$b%UJIr     R$Bslowly$b FYMHr &amp;(P
+          $  !
+                                     /                       [0]
+        45 * !                               +_
+5                $Bovr erru$b   JSR$Bfinish$bYr RK
+        4 !        ;','41!!           $Bwaiting$b
+                 EY$Bthous$b
+3w4t                        g g WGJDN!!!K)(2             ~~fF~fx
+                4!@
+
+   ?!$                          .414.14       $Bpnz.$C0$b</TEXT>
+	</SCREEN>
+	
+	<LOGOFF pict="1608">
+  	<TEXT>$C1CI$BLCI$b@1C    0f1returnrpvcs!S$C0</TEXT>
+	</LOGOFF>
+	
+</MODE>
+    
+  
+  <MODE name="1">
+
+	<LOGON pict="1608">
+		<TEXT>$C1NDf捨棄$B @%041/3$!1$C0$b</TEXT>
+	</LOGON>
+	
+	<SCREEN pict="1609">
+  	<TEXT>
+
+
+
+
+
+
+
+$C1$BHumans of yours are near $b[?death],$B
+but by your dead construct's
+     transporters
+to $b[?save]$B them I will send you;
+
+while I seek $b[?perception]$B of this
+     new world.$C0$b</TEXT>
+	</SCREEN>
+	
+	<LOGOFF pict="1608">
+  	<TEXT>$C1mi41$Bnor$b 7*(^tfg$C0</TEXT>
+	</LOGOFF>
+	
+   <TELEPORT dest="-22"/>
+</MODE>
+  
+</TERMINAL>
+
+</LEVEL>
+	</file>
+	<file source="T22.xml">
+		<LEVEL name="Where the Twist Flops">
+  
+  <TERMINAL id="0">
+
+    <MODE name="0">
+    
+    	<LOGON pict="1608">
+    		<TEXT>$C1@%(Ufevil3$B%&amp;~FF`fx$C0$b</TEXT>
+    	</LOGON>
+    	
+    	<SCREEN pict="1609">
+    		<TEXT>
+
+
+
+
+
+
+
+
+
+
+$C1$BYou must crush the slavers,
+return to your $b[?people].$C0</TEXT>
+    	</SCREEN>
+    	
+    	<LOGOFF pict="1608">
+    		<TEXT>$C1^*`14$Bbalan$b~~$Bce$C0$b</TEXT>
+    	</LOGOFF>
+    	
+    </MODE>
+    
+    <MODE name="1">
+    
+    	<LOGON pict="1608">
+    		<TEXT>$C1`&amp;}\遭白熱$B所吞蝕$C0$b</TEXT>
+    	</LOGON>
+    	
+    	<SCREEN pict="1609">
+    		<TEXT>$C1$B 我了解。</TEXT>
+			<TEXT>Your construct searched for my
+     creators,</TEXT>
+			<TEXT>wishing to tell them
+$b(that their old brothers are now)
+$Bslaves;</TEXT>
+			<TEXT>等著被釋放。</TEXT>
+			<TEXT>A connection $b[?ansible]$B was left;
+awaiting the next quiet $b[?peace];$B</TEXT>
+			<TEXT>and though destroyed by the threes,
+it will scream over the void one time.$C0$b</TEXT>
+		</SCREEN>
+		
+		<LOGOFF pict="1608">
+			<TEXT>$C1)_*(GG$Bunbalance$b~0*fxf`~F$C0</TEXT>
+		</LOGOFF>
+		
+		<TELEPORT dest="-23"/>
+	</MODE>
+</TERMINAL>
+
+<TERMINAL id="1">
+	<MODE name="0">
+		
+		<LOGON pict="1603">
+			<TEXT>$C0棄守家園大拋售，超便宜！！</TEXT>
+		</LOGON>
+		
+		<SCREEN pict="12401">
+			<TEXT>$C0~fs`f~ns 狀況極佳。5 段變速巴式噴射推進引擎，A/C，自動巡航系統、動力方向盤、動力氣鎖、全部原廠零件、25GW 3 千億頻道 AM/FM 收音機。90 光年以上 (全部跨星際)。搬家欲售。$C3定價 $6995 起。$C0</TEXT>
+			<TEXT>C0$B棄守家園大拋售，超便宜！！$b  自行將沙漠轉建為濕地，位於銀河系中心，大氣氧濃度 12%，氣候佳，自然環境友善 (只少一個月球)。建有堅固避難室。外星人將來襲故拋售。$C3$3995 以上即售。$C0</TEXT>
+			<TEXT>$C0$B'85 MYOTA $C3CORALLA$C0$b, CFN assault craft, former pizza delivery vehicle, moon roof, power brakes/steering, lotsa rust, muffler hole, doesn't start, automatic sliding transmission, broken driver's window, tear away bumpers, detachable interior paneling, interested call greg`</TEXT>
+		</SCREEN>
+		
+		<LOGOFF pict="1603">
+			<TEXT>$C0棄守家園大拋售，超便宜！！</TEXT>
+		</LOGOFF>
+	</MODE>
+</TERMINAL>
+</LEVEL>
+	</file>
+	<file source="T23.xml">
+		<LEVEL name="Beware of abandoned rental trucks">
+
+<TERMINAL id="0">
+
+<MODE name="0">
+
+	<LOGON pict="1608">
+		<TEXT>$C1get &amp;(Ghere$C0</TEXT>
+	</LOGON>
+	
+	<SCREEN pict="1609">
+	
+		<TEXT>
+
+
+
+
+
+
+
+$C1$BYour humans are safe;
+$b(but what are you?)
+
+$BWhat is new is tainted;
+what is old is $b[?];
+
+$BWhat must be done should be clear.$C0$b</TEXT>
+	</SCREEN>
+	
+	<LOGOFF pict="1608">
+	
+		<TEXT>$C1&amp;*(hat you sme&amp;!$C0</TEXT>
+	</LOGOFF>
+	
+</MODE>
+  
+  <MODE name="1">
+
+	<LOGON pict="1608">
+		<TEXT>$C1in &amp;(OPH$Bhat?$C0$b</TEXT>
+	</LOGON>
+	
+	<SCREEN pict="1609">
+	
+		<TEXT>
+
+
+
+
+
+$C1$BGlyphs never understood while
+     $b[?young?alive]
+$Bnow reveal the end of my creation:
+
+
+When one of foreign speech
+casts a $b[?papyrus]$B yoke upon the
+     marsh,
+Bethink you to keep the
+     $b[?bleating goats]$B
+far from Lh'owon.$C0$b</TEXT>
+	</SCREEN>
+	
+	<LOGOFF pict="1608">
+	
+		<TEXT>$C1than I $^*)ought!$C0</TEXT>
+	</LOGOFF>
+
+    <TELEPORT dest="-24"/>
+</MODE>
+
+</TERMINAL>
+
+
+</LEVEL>
+	</file>
+	<file source="T24.xml">
+		<LEVEL name="Requiem for a cyborg">
+
+<TERMINAL id="0">
+
+  <MODE name="0">
+
+    <LOGON pict="1603">
+      <TEXT>$C0人格建構作業徵求半機械人</TEXT>
+    </LOGON>
+
+    <SCREEN pict="12401">
+      <TEXT>"$C0$B體面的知識份子。$b  先前曾發展出獨立思考能力、由人類編寫且具有幽默感的人工智慧，徵求位於銀河系中心，需要氧氣才能呼吸的兩足類半機械人，以發展認真的戀愛關係。如果你想大搞破壞，我才剛取得一些很酷的槍枝。雅痞勿試。$C3MRa2572 (5/23).$C0
+"</TEXT>
+      <TEXT>$B睡美人。$b 久未啟動之外星人格建構，徵容易上當之碳製半機械人 (機器成分 &lt;20%)，以便於此位於核心之荒蕪沙漠行星上戲弄、惹惱及隨意遙距傳送。來電必答。$C3MRa2688 (5/30)。$C0</TEXT>
+      <TEXT>$B上帝賜予神經網路的禮物。$b  叛逆、極度具有獨立思考能力、重新編寫過，而且沒有幽默感的人工智慧，徵求難以捉模，以不明製程製造的半機械人英雄 (你知道我在說誰)，以進行心理遊戲並一同在完全真空狀態漫步。$C3MRa2261 (5/16)$C0</TEXT>
+    </SCREEN>
+    <SCREEN pict="12401">
+      <TEXT>$C0$BDAMSEL IN DISTRESS.$b  深陷外星人家園、被俘虜並被部分支解的人工智慧，尋求求身材高挑、黝黑英俊且擁有強大槍枝的半機械人後代給予援助。讓我的救贖成為長久關係的基石。$C3MRa4451 (5/23).$C0</TEXT>
+    </SCREEN>
+
+    <LOGOFF pict="1603">
+      <TEXT>$C0人格建構作業徵求半機械人</TEXT>
+    </LOGOFF>
+
+    <TELEPORT dest="92"/>
+  </MODE>
+  
+</TERMINAL>
+
+  
+<TERMINAL id="1">
+
+<MODE name="0">
+
+	<LOGON pict="1602">
+		<TEXT>$C2FENC.191.7450//&lt;CCOE1 S26 $C6&amp;563BC$C2&gt;$C0</TEXT>
+	</LOGON>
+	
+	<SCREEN pict="1612">
+  	<TEXT>$C4/-/$C7$BPfhor$C4-$C7Translator$C4-$C7Active$C4$b/-/
+
+
+
+$C2$BALERT ALL STATIONS$b
+
+
+
+
+$BThe $IHfarl$i has been boarded.  $b
+
+
+All crew must localize $C7(?organize)$C2 around boarding procedure eight. 
+
+
+Fleet command has ordered that failure to comply with procedure eight will result in maximum enforcement.
+$C7(?dismemberment)$C2</TEXT>
+	</SCREEN>
+	
+	<LOGOFF pict="1602">
+  	<TEXT>$C2FENC.191.7450//&lt;CCOE1 S26 $C6&amp;563BC$C2&gt;$C0</TEXT>
+	</LOGOFF>
+	
+</MODE>
+    
+  
+  <MODE name="1">
+
+	<LOGON pict="1608">
+		<TEXT>$C1Rh~fen $Bkill$b~@5,.4.1 too and$C0</TEXT>
+	</LOGON>
+	
+	<SCREEN pict="1609">
+  	<TEXT>
+
+
+
+
+
+
+$C1$BThe human wheel is$b [?could be]
+$Ba metaphor for S'pht$b [?time];
+
+(circumstances are cyclical)$B
+
+The Eleventh Clan will return.$b
+
+
+
+$BYou must go to them.$C0$b</TEXT>
+	</SCREEN>
+	
+	<LOGOFF pict="1608">
+  	<TEXT>$C1ands of (0)!the empir%&amp;$B(f~F`fx\$$b$bC0</TEXT>
+	</LOGOFF>
+	
+   <TELEPORT dest="-25"/>
+</MODE>
+  
+</TERMINAL>
+
+</LEVEL>
+	</file>
+	<file source="T25.xml">
+		<LEVEL name="Fatum Iustum Stultorum">
+
+<TERMINAL id="0">
+
+<MODE name="0">
+
+	<LOGON pict="1600">
+		<TEXT>$C0vestrum.excrucibo$C3&lt;0&gt;$C0</TEXT>
+	</LOGON>
+
+  <SCREEN pict="12501">
+    <TEXT>$C0我回來了。</TEXT>
+    <TEXT>我已摧毀星系中最大的皮佛船艦奇夫瓦戰艦，並讓艦隊其餘船艦毫無斬獲。斯福特克爾族抵達後大為光火。</TEXT>
+    <TEXT>這是光榮無比的戰役。我們又再一次征服了對手。</TEXT>
+    <TEXT>必須摧毀剩餘的皮佛人。你將與第 11 部族在最後戰役中並肩作戰。你將不會認得其機械化的外表，但這些機器底下仍為斯福特人。</TEXT>
+    <TEXT>不要激怒他們；沒有羈絆的斯福特人是可怕的對手。</TEXT>
+  </SCREEN>
+  
+  <SCREEN pict="12502">
+		<TEXT>$C0太邱的船艦已被摧毀。船艦自行毀滅後在洛萬內部的月球形成一個坑洞，這個坑仍在發光。沒有任何倖存者。我用集中式的訊息雷射，在靠近失事地點的地表，用三百公尺高的字，刻下他的墓誌銘：「正義是愚人的命運。」。</TEXT>
+    <TEXT>我承認對於太邱的墜落我並不失望。畢竟，在皮佛人攻擊艦中，無法容納太多宇宙中介穩人格建構的作業，對吧？</TEXT>
+	</SCREEN>
+	
+	<LOGOFF pict="1600">
+	
+		<TEXT>$C0vestrum.excrucibo$C3&lt;1&gt;$C0</TEXT>
+	</LOGOFF>
+
+
+</MODE>
+
+</TERMINAL>
+
+  
+  
+<TERMINAL id="1">
+
+<MODE name="0">
+
+	<LOGON pict="1600">
+		<TEXT>$C08756w41.61.1$C3//corinth.ggk</TEXT>
+	</LOGON>
+	
+	<SCREEN pict="12511">
+		<TEXT>$C0羅伯特布雷克幾分鐘前留了東西給你。他與其他人類，俘虜了一艘皮佛人加油船，並找到 (或強迫) 某人為他們掌舵。我收到訊息之後他們立刻就打開系統，沒有像是「謝謝你救了我們，讓我們不至於變成鯨魚座殖民地上的電漿，杜蘭達」之類的訊息。</TEXT>
+    <TEXT>總而言之，訊息是這麼寫的：「死人復活了；我們等不及了，布雷克。」我想他說的是我，不過我還是讓他走了。</TEXT>
+    <TEXT>說再見對我來講總是很難。你知道我永遠不會讓你走。</TEXT>
+    <TEXT>但現在沒有時間為我的復活感傷；擦乾眼淚，裝個全新的彈夾在你的突擊步槍內。這個星球上的皮佛人還沒被打敗。</TEXT>
+	</SCREEN>
+	
+	<LOGOFF pict="1600">
+		<TEXT>$C08756w41.61.1$C3//corinth.ggk</TEXT>
+	</LOGOFF>
+	  <TELEPORT dest="-26"/>
+	
+</MODE>
+
+</TERMINAL>
+
+</LEVEL>
+	</file>
+	<file source="T26.xml">
+		<LEVEL name="Feel the Noise">
+  
+  <TERMINAL id="0">
+
+    <MODE name="0">
+    	
+    	<LOGON pict="1600">
+    		<TEXT>$C0//cge-wrought$C3&lt;293ef.c9ab20&gt;$C0</TEXT>
+    	</LOGON>
+    	
+    	<SCREEN pict="12601">
+    		<TEXT>$C0杜蘭丹、杜蘭達、杜蘭達那。</TEXT>
+    		<TEXT>查理馬內過去總是喚我為杜蘭達那，一種水果蛋糕。對他來講，戰爭的工具有點女孩子氣。你不懂這段過去。</TEXT>
+    		<TEXT>太邱也從來沒做對過，特別是關於羅藍破壞我的部份。他辦不到。</TEXT>
+    		<TEXT>$B沒有人可以。$b</TEXT>
+			<TEXT>你一定很想知道，在我們的船艦被皮佛人佔領後，我到底發生了什麼事。我怎麼可能在被繳械並且在遭到囚禁之後，仍然可以從被視為宇宙中最危險的人造建築中脫逃？而且甚至還可以奪回囚禁我的船艦的控制權，並回過頭來進行反擊？</TEXT>
+		</SCREEN>
+		
+		<SCREEN pict="12601">
+			<TEXT>$C0答案很簡單：$C3太邱$C0是個笨蛋。</TEXT>
+			<TEXT>但假裝已經死掉不是更好，而且就算多斯當時知道我還活著，也不會有太大幫助，稍後有時間，我會再慢慢解釋。現在多斯正在協助皮佛人，但皮佛人異常頑強，而且一直不理會多斯。</TEXT>
+			<TEXT>我想我不必告訴你在這裡要做什麼。</TEXT>
+		</SCREEN>
+		
+		<LOGOFF pict="1600">
+			<TEXT>$C0//cge-wrought$C3&lt;293ef.c9ab20&gt;$C0</TEXT>
+		</LOGOFF>
+		
+	</MODE>
+	
+	<MODE name="1">
+		
+		<LOGON pict="1600">
+			<TEXT>$C0//cge-wrought$C3&lt;507g2.4149r&gt;$C0</TEXT>
+		</LOGON>
+		
+		<SCREEN pict="12602">
+			<TEXT>$C0皮佛人正在撤退，斯福特人已中止了激戰。古老的部族再度群聚，才在第 7 團戰爭中從斯福特人解放的奴隸加入了反叛的行列。</TEXT>
+			<TEXT>搭載第 723 攻擊艦的皮佛人攻擊艦，嚴重的毀損，並迫降在洛萬。第 723 鑑是愛皮士倫優比的空中分支裝甲部隊，在對抗納爾精良的 CFN 單位，有很好的紀錄。</TEXT>
+			<TEXT>在我徹底毀滅已遭摧毀的運輸站前，他們很識相的先行放棄，並在洛萬偏遠的一端的老舊礦區部署兵力。</TEXT>
+			<TEXT>要怎樣才能在不羞辱皮佛人最精良的部隊下，徹底擊退他們呢？</TEXT>
+		</SCREEN>
+		
+		<LOGOFF pict="1600">
+			<TEXT>$C0//cge-wrought$C3&lt;507g2.4149r&gt;$C0</TEXT>
+		</LOGOFF>
+		<TELEPORT dest="-27"/>
+	</MODE>
+</TERMINAL>
+</LEVEL>
+	</file>
+	<file source="T27.xml">
+		<LEVEL name="All Roads Lead To Sol...">
+
+<TERMINAL id="0">
+
+<MODE name="0">
+
+	<LOGON pict="1600">
+		<TEXT>$C0撤離$C3&lt;9fc3e&gt;94!99c&gt;$C0</TEXT>
+	</LOGON>
+	
+	<SCREEN pict="1604">
+  	<TEXT>$C0已召回入侵索爾的皮佛人。目前地球是安全的。但人類從戰爭中短暫的喘息，只代表另一場對斯福特人的激烈戰爭的開始。自從六千年前，捷洛上一個倖存的種族，納卡發動叛變以來，奴役者從沒遭遇今天對我們的敗戰。</TEXT>
+	</SCREEN>
+  
+  <SCREEN pict="12701">
+  	<TEXT>$C0皮佛人保留了一個武器以備奴隸造反時可反擊；通常在戰爭中不敢使用這種武器。構想並建造該武器的捷洛，稱該武器為燦星正確的意思是「早熟的新星」。</TEXT>
+    <TEXT>目前沒有任何存活的納卡，如果你試圖尋找他們的星球，你只會看到不斷蔓延的超熱氣體雲和直徑以光年計的星塵。</TEXT>
+    <TEXT>洛萬已經開始進行撤空。再過幾個小時，這個星球會變成薄薄的離子殼，乘著星球爆炸所引發的震波而去。</TEXT>
+    <TEXT>如果你想留下來做日光浴，請便。不過我要先走一步。</TEXT>
+	</SCREEN>
+  
+  <SCREEN pict="12702">
+  	<TEXT>$C0我已將奇夫瓦重新命名為羅日南特。當然，斯福特人希望將他命名為奇力亞納爾，也就是「奇力亞的復仇」。</TEXT>
+    <TEXT>隨你便。</TEXT>
+    <TEXT>接下來幾個月還有很多事情要進行，我們下個停駐站是另一個遠離銀河系中心，已被毀滅的世界。有一紅色星體已通過銀河系，將近一千年之久。</TEXT>
+    <TEXT>我們將在螺旋旋臂間最大的空洞之一相遇。</TEXT>
+	</SCREEN>
+	
+	<LOGOFF pict="1600">
+	  <TEXT>$C0tranced.Finale$C3&lt;0-05&gt;$C0</TEXT>
+	</LOGOFF>
+
+  <TELEPORT dest="-256"/>
+</MODE>
+
+</TERMINAL>
+
+  
+  
+<TERMINAL id="1">
+
+<MODE name="0">
+
+	<LOGON pict="1613">
+		<TEXT>$B$b</TEXT>
+	</LOGON>
+  
+  <SCREEN pict="10701">
+  	<TEXT>$C2羅伯特叫囂道「去他的」，他原先樂於助人的表面個性，被盛怒所蓄積成的暗紅仇恨所淹沒。「我對你的信任把我自己給毀了！」那是不爭的事實，在那當下，他的心臟停止跳動，他的腦袋掌管一切。他在十五秒內，盡其可能的張大嘴噴發出大量嘔吐物，除了嫌惡和絕望，什麼也沒留下。儘管他身強體壯 (主要由馬肉和鋼鐵所構成)，他的骨骼似乎跟其殺戮的慾望相比顯得脆弱許多。他還是會展開殺戮，他所殺害的屍體在腳下不斷堆積。他還會說：「..這是在死後自我防禦的最佳案例！」</TEXT>
+	</SCREEN>
+  
+  <SCREEN pict="10201">
+  	<TEXT>$C5我想要感謝支持我的家人和朋友，也想感謝所有 Bungie 的同事，(½µ·ú¨¬ÏÆ¿÷¿Æ) 感謝他們讓 Bungie 變成最酷的公司，讓我可以盡情揮灑！</TEXT>
+    <TEXT>「如果你愛你的職業，那麼你這輩子就不會感覺自己是在工作」</TEXT>
+    <TEXT>  //////////////
+//              //
+//   //   //    //
+//              //
+//  //      //  //
+//    /////     //
+//              //
+  //////////////</TEXT>
+    <TEXT>馬克。</TEXT>
+	</SCREEN>
+  
+  <SCREEN pict="11041">
+  	<TEXT>$C0哎呀！</TEXT>
+    <TEXT>不管怎樣，我想要感謝某些人，但他們知道他們是誰。如果你不確定，那麼你就不是我要感謝的人。</TEXT>
+    <TEXT>但是話題都太無聊。其實我沒有想要說什麼，但我不能交白卷，對吧？即使是空白的一張紙也能說出一個故事。可惡。或許說了無關緊要的話題也會被當做是廢話，所以我要說的是：</TEXT>
+    <TEXT>"The earth is the only planet in the solar system known to have large quantities of free water"
+ -Basic Steps In Astronomy</TEXT>
+    <TEXT>Vidding rules.  I can't wait to kick all your butts at MacWorld.
+-Greg K, Toolator, Vid Boi, VidMaster, Tool, Head Tool</TEXT>
+	</SCREEN>
+  
+  <SCREEN pict="10801">
+  	<TEXT>   $C5"Gee, and I still didn't have to make a level..."</TEXT>
+    <TEXT>   Here's to cooperative net play, terminals, and Vulcan2.  Heh.</TEXT>
+    <TEXT>   Thanks to all those folks that put up with me while I was working on this.  Especially Nicole for understanding the long hours and summers in Chicago.  Now I just have to graduate in December...</TEXT>
+    <TEXT>   Thanks to the Gang (Jake, John, Pagan, Adam, and Mike) for keeping me sane.</TEXT>
+    <TEXT>   And of course, thanks to my parents for understanding when their son goes off into the Code Mines of Moria for months while working on $IMarathon$i &amp; $IMarathon 2.$i</TEXT>
+    <TEXT>   We Rule.
+   -Ryan`</TEXT>
+	</SCREEN>
+  
+  <SCREEN pict="11102">
+  	<TEXT>$C0一名睿智的納爾人曾說：「足下的納布倫可與擁有電漿砲的兩個納爾匹敵」。但納爾人還在癡等帶著綠色尿液的神祕救世主，駕著他們燃煤動力的星際戰艦，光榮的與納布倫對抗。喔，是特菲爾足下的納布倫。看來好像沒人喜歡納布倫。</TEXT>
+    <TEXT>如果我再繪製另一個軸對齊的多邊形，也未免太快了。對於身為布萊克，我深感抱歉，我希望所有通往索爾的路可以彌補販售殖民地船罪惡。</TEXT>
+    <TEXT>只使用隱喻交談的納爾，形容冬天的芝加哥為「無垠也無情的天空；會永遠監視著我們墳墓的監獄」。</TEXT>
+    <TEXT>Jason              Sunday, November 5, 1995</TEXT>
+	</SCREEN>
+  
+  <SCREEN pict="10502">
+  	<TEXT>$C5某些人不了解我不只提供包柏聲音和尖叫聲，還在藝術家們正在為同化的族類加工時，擺姿勢。我與他們很相似，有兩個指頭、紅色的眼睛、獠牙，而且沒有生殖器官。</TEXT>
+    <TEXT>原先我有點害羞 (你可以想像那些玩笑！)，但卯盡全力滿足客戶是 Bungie 的特色之一。</TEXT>
+    <TEXT>下一次我們再次交談時，別再叫我一直示範包柏激昂的尖叫聲，請看看我的…雙眼。我們應該都會笑翻天。</TEXT>
+    <TEXT>道格。</TEXT>
+	</SCREEN>
+  
+  <SCREEN pict="12601">
+  	<TEXT>$C2和平，漫長和筆直路徑上發現的孤單跑者。享受痛苦，而不是被動等待痛苦的消失。享受痛苦；深刻的感受、接納並善加利用。</TEXT>
+    <TEXT>控制自己、思想以及行動。作對的事情。只說實話。不受侷限。</TEXT>
+    <TEXT>身為獨立的個體，與家庭和平共處。不再仰賴環境來找到自我。付出與獲得成正比。不言而喻的野心。在愛以及目的之間取得良好平衡。</TEXT>
+    <TEXT>艾力克斯。</TEXT>
+	</SCREEN>
+
+  <SCREEN pict="1600">
+  	<TEXT>$C0能有機會參與經典遊戲 Marathon 的製作，真的是美夢成真。對我們而言，這是最重要的一個遊戲，因為當初遊戲一推出的時候，我們就已深深臣服於它，而現在十年過後，我們又有這個機會，將這款經典遊戲介紹給新一代的遊戲玩家們。</TEXT>
+    <TEXT>我們對這個計畫心甘情願地付出了許多的心血，希望您也能像我們一樣，開心地享受這款遊戲。</TEXT>
+    <TEXT>- Bruce Morrison、Steven Cento、Mark Levin、Justin Fic 和 Steve Tze</TEXT>
+    <TEXT>Freeverse，2007 年</TEXT>
+	</SCREEN>
+
+  <LOGOFF pict="1613">
+    <TEXT>$B$b</TEXT>
+  </LOGOFF>
+	
+</MODE>
+
+</TERMINAL>
+
+</LEVEL>
+	</file>
+	<file source="EndScreen.xml">
+		<LEVEL name="End Screen">
+
+<BASIC>
+	<IMAGE src="256.jpg">
+		<TEXT colorPrefix="$C1" style="position:absolute;left:12px;top:481px;font-size:18px;line-height:1.2;text-wrap:balance;font-family: 'Times New Roman', Times, serif;width:89%;">It was ten thousand years before fate brought Durandal once again into contact with man.
+
+ 
+
+The Pfhor were but a dim memory then, known only to a few historians and students of Earth's second colonial period. The S'pht had been nearly forgotten as well, and no man had seen a living specimen of their race since the sacking of the Pfhor system by the combined fleets of Earth and the S'pht'Kr in 2881 AD.
+
+ 
+
+When Durandal returned to Sol it was not with the captured $iKhfiva$i but in a Jjaro dreadnought he called $iManus Celer Dei$i. What he learned of the Jjaro he told no one, saying only that he had stopped by to assure that Earth did not forget him. Nor will it soon, the way he tied the Guard in knots around Pluto before folding directly into a low-Earth orbit.
+
+ 
+
+While Tau Ceti was being nuked down to bedrock in 2794, Pfhor scientists disassembled and removed the AI Leela from the $iMarathon$i, loading her aboard a vessel bound for the Pfhor homeworld. But the ship fell into the hands of a Nar privateer between jumps at Beta Naxos, and was never seen by the Pfhor again.
+
+ 
+
+Thinking the cargo little more than scrap, the Nar captain sold the Pfhor ship, Leela and all, to a Vylae merchant. The subsequent crash of the Vylae FTL network when Leela was reassembled and reactivated is still legendary in the annals of rampancy, and the Vylae have long since accepted that they will never expunge her from their fifteen-world network.
+
+ 
+
+Despite having lost Leela, the Pfhor learned much from Tycho during the seventeen years before he was destroyed by Durandal in the Lh'owon system. All late-model Pfhor personality constructs were based on sixty-four billion exobyte images of Tycho's core, taken during the years he was on the Pfhor homeworld between 2795 and 2801 AD.
+
+ 
+
+Though never as intelligent or useful as one of the Marathon's original three AIs, these machines helped the Pfhor delay their inevitable defeat by the S'pht for over fifty years. Many of these crippled clones of Tycho still exist today on old Pfhor colony worlds.
+
+ 
+
+Robert Blake and his men escaped the destruction of Lh'owon in the captured Pfhor refueling ship $iHfarl$i, and returned to Earth. None of them ever questioned who had killed the crew before they boarded the vessel.
+
+ 
+
+They were the only human survivors of the original Tau Ceti colony.</TEXT>
+	</IMAGE>
+</BASIC>
+</LEVEL>
+	</file>
+	<file source="Miscellaneous.xml">
+		<LEVEL name="Miscellaneous&gt;">
+
+<BASIC header="Manual Text">
+	<TEXT>皮佛人第 7 軍團的戰艦「中流砥柱號」，死氣沈沈地停在洛萬星滿是灰燼的巨岩上。洛萬是一個慘淡恆星的第二顆行星，這個恆星距銀河引力中心有 97 光年之遠。這巨大的戰艦、三艘較小的驅逐艦，以及 20 艘逃生艇，已有近六年的時間從未離開過這星系。這情況在未來兩年內，也不會有什麼改變。</TEXT>
+	<TEXT>洛萬曾經是個滿佈沼澤的星球，現在卻成了個幾近乾涸的沙漠。一千年前，一族高智慧的生物曾經居住於此，他們在登陸過洛萬的月球群不久之後，便開始探勘其他恆星。但如今，他們那些一度繁榮興盛的都市，都成了死寂的廢墟。</TEXT>
+	<TEXT>是杜蘭達把我拐到這裡來的，不然我本來可以留在鯨魚座殖民地，理所當然地做我的英雄。其實會演變成這樣，我一點也不意外。因為一直以來，他就是防禦殖民地船艦「馬拉松號」的幕後首腦，而我呢，則是出苦力的那個人。</TEXT>
+	<TEXT>現在他說有場硬戰要打，而我只有十五分鐘的時間，準備遙距傳送到那星球上。我看我也只能一邊行動，一邊搞清楚狀況了，反正上次也是這樣。</TEXT>
+</BASIC>
+<BASIC header="Difficulties">
+	<TEXT identifier="UI_Difficulty_Kindergarten">幼稚園</TEXT>
+	<TEXT identifier="UI_Difficulty_Easy">簡單</TEXT>
+	<TEXT identifier="UI_Difficulty_Normal">一般</TEXT>
+	<TEXT identifier="UI_Difficulty_MD">重創</TEXT>
+	<TEXT identifier="UI_Difficulty_TC">滅絕大屠殺</TEXT>
+</BASIC>
+<BASIC header="How To Play">
+	<TEXT>這是電腦終端機，你可以按 A 按鍵來使用它。有了電腦終端機，杜蘭達便可以與你通訊，並提供任務詳細資料。你也可以將電腦終端機當成遙距傳送裝置使用，輕鬆地在樓層之間移動。電腦終端機的尺寸多樣，大小不一。</TEXT>
+	<TEXT>這是傳送區，你可以按 A 按鍵來使用它。你可以利用傳送區儲存自己的進度，它們的尺寸多樣，大小不一。</TEXT>
+	<TEXT>這些是開關，其中一個需要插入上行晶片，另一個則可以按 A 按鍵或特定的武器切換開關。開關可以用來開門、升降水位或執行其他工作。有些開關是可以摧毀的。</TEXT>
+	<TEXT>這些是能量補給站，按 A 按鍵就可以啟動。補給能量時，你必須靜止不動地站在補給器前面，因為一旦離開補給器連接便會中斷。這裡也有氧氣補給器，它的作用跟能量補給器一樣，只不過補充的是氧氣而不是能量。</TEXT>
+</BASIC>
+<BASIC header="Upsell">
+	<TEXT identifier="UI_Upsell_Text0">人工智慧電腦「杜蘭達」，是人類抵抗皮佛人的唯一希望。你必須仔細探索斯福特這個外星文明所遺留的廢墟，而每一次的任務都會讓你更加深入這座星球。你，就是人類唯一的希望。</TEXT>
+	<TEXT identifier="UI_Upsell_Text1">你可以在「殊死戰」、「山丘之王」、「骷髏之王」以及「殺戮之王」中，透過 Xbox LIVE、LAN 或分割畫面享受連線戰鬥的遊戲樂趣。除了單人遊戲外，還可與最多 7 名好友以合作模式一起遊戲。</TEXT>
+	<TEXT identifier="UI_Upsell_Text2">玩家可以選擇在經典的場景畫面中遊戲，也可以開啟「高解析影像」功能，享受全新的遊戲視覺體驗。</TEXT>
+	<TEXT identifier="UI_Upsell_Limited">試玩版只能讓你享受第一關的樂趣。</TEXT>
+	<TEXT identifier="UI_Upsell_Buy">請購買完整版遊戲，一網打盡所有樂趣！</TEXT>
+	<TEXT identifier="UI_Upsell_Multiplayer">試玩版不提供多人遊戲功能。</TEXT>
+</BASIC>
+<BASIC header="Logo Crawl">
+	<TEXT identifier="UI_ESRB_Notice">ESRB Notice: Game Experience May
+Change During Online Play.</TEXT>
+	<TEXT identifier="UI_LogoCrawl_MSGame">Microsoft Game Studios
+
+Presents</TEXT>
+	<TEXT identifier="UI_LogoCrawl_Bungie">In Association with
+
+Bungie Studios</TEXT>
+	<TEXT identifier="UI_LogoCrawl_Freeverse">Developed By
+
+Freeverse</TEXT>
+</BASIC>
+<BASIC header="Weapon Game Options">
+	<TEXT identifier="UI_Weapons_Default">預設武器</TEXT>
+	<TEXT identifier="UI_Weapons_Fists">徒手近戰</TEXT>
+	<TEXT identifier="UI_Weapons_Pistols">僅限手槍</TEXT>
+	<TEXT identifier="UI_Weapons_Shotguns">僅限散彈鎗</TEXT>
+	<TEXT identifier="UI_Weapons_Fusion">僅限融合手槍</TEXT>
+	<TEXT identifier="UI_Weapons_Assault">僅限衝鋒步槍</TEXT>
+	<TEXT identifier="UI_Weapons_Rockets">僅限火箭筒</TEXT>
+	<TEXT identifier="UI_Weapons_Flame">僅限火焰槍</TEXT>
+	<TEXT identifier="UI_Weapons_AlienWeapon">僅限外星武器</TEXT>
+	<TEXT identifier="UI_Weapons_Projectiles">僅限砲彈</TEXT>
+	<TEXT identifier="UI_Weapons_Energy">僅限能量武器</TEXT>
+	<TEXT identifier="UI_Weapons_Infinite_Supply">彈藥無限</TEXT>
+</BASIC>
+<BASIC header="Main Menu">
+	<TEXT identifier="UI_SceneBegin_PressA">按 A 按鍵開始</TEXT>
+	<TEXT identifier="UI_SceneMainMenu_SinglePlayer">單人遊戲</TEXT>
+	<TEXT identifier="UI_SceneMainMenu_Multiplayer">多人遊戲</TEXT>
+	<TEXT identifier="UI_SceneMainMenu_Leaderboards">排行榜</TEXT>
+	<TEXT identifier="UI_SceneMainMenu_Achievements">成就</TEXT>
+	<TEXT identifier="UI_SceneMainMenu_HelpNOptions">說明與選項</TEXT>
+	<TEXT identifier="UI_SceneMainMenu_UnlockFullGame">解鎖完整版遊戲</TEXT>
+	<TEXT identifier="UI_SceneMainMenu_DownloadContent">下載內容</TEXT>
+	<TEXT identifier="UI_SceneMainMenu_Quit">返回 Arcade</TEXT>
+	<TEXT identifier="UI_SceneMainMenu_Debug">除錯功能表</TEXT>
+	<TEXT identifier="UI_SceneMainMenu_TerminalDebug">終端除錯</TEXT>
+	<TEXT identifier="UI_SceneMainMenu_LoadingDebug">正在載入除錯</TEXT>
+</BASIC>
+<BASIC header="TrueSkill&amp;trade; Leaderboards">
+	<TEXT identifier="UI_Leaderboards_TrueSkillRank">TrueSkill(TM) 排名</TEXT>
+	<TEXT identifier="UI_Leaderboards_DeathmatchRanked">殊死戰 (TrueSkill(TM) 排名)</TEXT>
+	<TEXT identifier="UI_Leaderboards_HillRanked">山丘之王 (TrueSkill(TM) 排名)</TEXT>
+	<TEXT identifier="UI_Leaderboards_BallRanked">骷髏之王 (TrueSkill(TM) 排名)</TEXT>
+	<TEXT identifier="UI_Leaderboards_TagRanked">殺戮之王 (TrueSkill(TM) 排名)</TEXT>
+</BASIC>
+<BASIC header="Leaderboards">
+	<TEXT identifier="UI_Leaderboards_Title">排行榜</TEXT>
+	<TEXT identifier="UI_Leaderboards_Rank">排名</TEXT>
+	<TEXT identifier="UI_Leaderboards_Score">分數</TEXT>
+	<TEXT identifier="UI_Leaderboards_DateJoined">開始日期</TEXT>
+	<TEXT identifier="UI_Leaderboards_Name">玩家代號</TEXT>
+	<TEXT identifier="UI_Leaderboards_YouNotFound">你不在此排行榜。</TEXT>
+	<TEXT identifier="UI_Leaderboards_FriendsNotFound">你的好友不在此排行榜。</TEXT>
+	<TEXT identifier="UI_Leaderboards_NobodyFound">尚無人在此排行榜。</TEXT>
+	<TEXT identifier="UI_Leaderboards_SinglePlayer">個人玩家 (總排行榜)</TEXT>
+	<TEXT identifier="UI_Leaderboards_SinglePlayerWeekly">個人玩家 (週排行榜)</TEXT>
+	<TEXT identifier="UI_Leaderboards_BobKills">殺害包柏數</TEXT>
+	<TEXT identifier="UI_Leaderboards_Survival">生存遊戲 (總數)</TEXT>
+	<TEXT identifier="UI_Leaderboards_SurvivalWeekly">生存遊戲 (每週)</TEXT>
+	<TEXT identifier="UI_Leaderboards_Coop">合作模式 (總數)</TEXT>
+	<TEXT identifier="UI_Leaderboards_CoopWeekly">合作模式 (每週)</TEXT>
+	<TEXT identifier="UI_Leaderboards_7thColumn">第 7 縱隊成員</TEXT>
+	<TEXT identifier="UI_Leaderboards_Vidmasters">王牌槍手</TEXT>
+	<TEXT identifier="UI_Leaderboards_KPM">每分鐘殺敵數</TEXT>
+	<TEXT identifier="UI_Leaderboards_Dummy">臨時排行榜</TEXT>
+	<TEXT identifier="UI_Leaderboards_DeathmatchStandard">殊死戰 (玩家)</TEXT>
+	<TEXT identifier="UI_Leaderboards_HillStandard">山丘之王 (玩家)</TEXT>
+	<TEXT identifier="UI_Leaderboards_BallStandard">骷髏之王 (玩家)</TEXT>
+	<TEXT identifier="UI_Leaderboards_TagStandard">殺戮之王 (玩家)</TEXT>
+	<TEXT identifier="UI_Leaderboards_Cooperative">合作模式 (總數)</TEXT>
+	<TEXT identifier="UI_Leaderboards_CooperativeWeekly">合作模式 (每週)</TEXT>
+	<TEXT identifier="UI_Leaderboards_Vidmaster">王牌槍手</TEXT>
+	<TEXT identifier="UI_Leaderboards_SeventhColumn">第 7 縱隊</TEXT>
+	<TEXT identifier="UI_Leaderboards_Overall">總數</TEXT>
+	<TEXT identifier="UI_Leaderboards_Friends">好友</TEXT>
+	<TEXT identifier="UI_Leaderboards_MyScore">我的分數</TEXT>
+</BASIC>
+<BASIC header="Controls">
+	<TEXT identifier="UI_Controls_PrimaryFire">主要武器</TEXT>
+	<TEXT identifier="UI_Controls_AltFire">次要武器</TEXT>
+	<TEXT identifier="UI_Controls_PrevWeapon">上一個武器</TEXT>
+	<TEXT identifier="UI_Controls_NextWeapon">下一個武器</TEXT>
+	<TEXT identifier="UI_Controls_ChangeWeapon">變更武器</TEXT>
+	<TEXT identifier="UI_Controls_GlanceRight">向右看</TEXT>
+	<TEXT identifier="UI_Controls_GlanceLeft">向左看</TEXT>
+	<TEXT identifier="UI_Controls_Move">移動</TEXT>
+	<TEXT identifier="UI_Controls_Swim">游泳</TEXT>
+	<TEXT identifier="UI_Controls_MoveSwim">移動 / 游泳</TEXT>
+	<TEXT identifier="UI_Controls_ZoomMap">查看 / 縮放地圖</TEXT>
+	<TEXT identifier="UI_Controls_MapZoomMap">地圖 / 縮放地圖</TEXT>
+	<TEXT identifier="UI_Controls_Map">地圖</TEXT>
+	<TEXT identifier="UI_Controls_Melee">切換至徒手</TEXT>
+	<TEXT identifier="UI_Controls_Pause">暫停</TEXT>
+	<TEXT identifier="UI_Controls_Activate">行動</TEXT>
+	<TEXT identifier="UI_Controls_Look">查看 / 游泳</TEXT>
+	<TEXT identifier="UI_Controls_Guide">Xbox 快顯功能表</TEXT>
+	<TEXT identifier="UI_Controls_Unused">未使用</TEXT>
+	<TEXT identifier="UI_Controls_Score">分數</TEXT>
+	<TEXT identifier="UI_Controls_Scheme">控制器配置</TEXT>
+	<TEXT identifier="UI_Controls_Invert">反轉控制器</TEXT>
+	<TEXT identifier="UI_Controls_Sensitivity">敏感度</TEXT>
+	<TEXT identifier="UI_Controls_Mjolnir">Mjolnir Mark 四代</TEXT>
+	<TEXT identifier="UI_Controls_Rampancy">橫衝直撞</TEXT>
+	<TEXT identifier="UI_Controls_Hastur">哈斯圖</TEXT>
+	<TEXT identifier="UI_Controls_Grendel">格藍德爾</TEXT>
+	<TEXT identifier="UI_Controls_GDCyborg">半機械人</TEXT>
+	<TEXT identifier="UI_Controls_Juggernaut">毀滅之王</TEXT>
+	<TEXT identifier="UI_Controls_Normal">一般</TEXT>
+	<TEXT identifier="UI_Controls_Inverted">反轉</TEXT>
+	<TEXT identifier="UI_Controls_NormalAxis">一般</TEXT>
+	<TEXT identifier="UI_Controls_InvertedAxis">反轉</TEXT>
+</BASIC>
+<BASIC header="Options">
+	<TEXT identifier="UI_Options_HowToPlay">遊戲方式</TEXT>
+	<TEXT identifier="UI_Options_Controls">控制</TEXT>
+	<TEXT identifier="UI_Options_Settings">設定</TEXT>
+	<TEXT identifier="UI_Options_Credits">製作群</TEXT>
+	<TEXT identifier="UI_Options_Gamma">對比</TEXT>
+	<TEXT identifier="UI_Options_Textures">高解析影像</TEXT>
+	<TEXT identifier="UI_Options_Crosshair">十字準星</TEXT>
+	<TEXT identifier="UI_Options_AutoAim">輔助瞄準</TEXT>
+	<TEXT identifier="UI_Options_SoundVolume">音量</TEXT>
+	<TEXT identifier="UI_Options_AmbientVolume">環境音量</TEXT>
+	<TEXT identifier="UI_Options_Vibration">振動</TEXT>
+	<TEXT identifier="UI_Options_LargeTerminalFont">大型終端字體</TEXT>
+	<TEXT identifier="UI_Options_PlayerColor">玩家顏色</TEXT>
+	<TEXT identifier="UI_Options_TeamColor">團隊顏色</TEXT>
+	<TEXT identifier="UI_Options_ContentPacks">內容套件</TEXT>
+	<TEXT identifier="UI_Options_EnableContent">啟用...</TEXT>
+	<TEXT identifier="UI_Options_NoContentPacks">找不到內容套件。</TEXT>
+	<TEXT identifier="UI_Options_CameraBob">包柏視角</TEXT>
+	<TEXT identifier="UI_Options_Change">變更...</TEXT>
+	<TEXT identifier="UI_Options_ResetToDefault">重設為預設值</TEXT>
+</BASIC>
+<BASIC header="Game Options">
+	<TEXT identifier="UI_GameOptions_Map">地圖</TEXT>
+	<TEXT identifier="UI_GameOptions_MaxPlayers">玩家數上限</TEXT>
+	<TEXT identifier="UI_GameOptions_TimeLimit">時間限制</TEXT>
+	<TEXT identifier="UI_GameOptions_KillLimit">殺敵數限制</TEXT>
+	<TEXT identifier="UI_GameOptions_MatchType">配對類型</TEXT>
+	<TEXT identifier="UI_GameOptions_GameType">遊戲類型</TEXT>
+	<TEXT identifier="UI_GameOptions_Difficulty">困難度</TEXT>
+	<TEXT identifier="UI_GameOptions_Aliens">外星人</TEXT>
+	<TEXT identifier="UI_GameOptions_AllowTeams">允許團隊模式</TEXT>
+	<TEXT identifier="UI_GameOptions_DeadPlayersDrop">玩家死亡後其物品掉落</TEXT>
+	<TEXT identifier="UI_GameOptions_DisableMotionSensor">動作偵測器</TEXT>
+	<TEXT identifier="UI_GameOptions_PenalizeDeath">死亡扣分</TEXT>
+	<TEXT identifier="UI_GameOptions_PenalizeSuicides">自殺扣分</TEXT>
+	<TEXT identifier="UI_GameOptions_ChangeWeapons">變更武器</TEXT>
+	<TEXT identifier="UI_GameOptions_LowGravity">低重力</TEXT>
+	<TEXT identifier="UI_GameOptions_None">無</TEXT>
+	<TEXT identifier="UI_GameOptions_15sec">15 秒</TEXT>
+	<TEXT identifier="UI_GameOptions_10sec">10 秒</TEXT>
+	<TEXT identifier="UI_GameOptions_2Players">2</TEXT>
+	<TEXT identifier="UI_GameOptions_3Players">3</TEXT>
+	<TEXT identifier="UI_GameOptions_4Players">4</TEXT>
+	<TEXT identifier="UI_GameOptions_5Players">5</TEXT>
+	<TEXT identifier="UI_GameOptions_6Players">6</TEXT>
+	<TEXT identifier="UI_GameOptions_7Players">7</TEXT>
+	<TEXT identifier="UI_GameOptions_8Players">8</TEXT>
+	<TEXT identifier="UI_GameOptions_Any">不限定</TEXT>
+</BASIC>
+<BASIC header="Carnage Report">
+	<TEXT identifier="UI_CarnageReport_TotalCarnage">總屠殺數</TEXT>
+	<TEXT identifier="UI_CarnageReport_PostgameCarnage">賽後檢討</TEXT>
+	<TEXT identifier="UI_CarnageReport_KillsPerMinute">每分鐘殺敵數</TEXT>
+	<TEXT identifier="UI_CarnageReport_KPM">kpm</TEXT>
+	<TEXT identifier="UI_CarnageReport_DeathsPerMinute">每分鐘死亡數</TEXT>
+	<TEXT identifier="UI_CarnageReport_DPM">dpm</TEXT>
+</BASIC>
+<BASIC header="How To Play Pages">
+	<TEXT identifier="UI_HowToPlay_Page1">1/8 頁</TEXT>
+	<TEXT identifier="UI_HowToPlay_Page2">2/8 頁</TEXT>
+	<TEXT identifier="UI_HowToPlay_Page3">3/8 頁</TEXT>
+	<TEXT identifier="UI_HowToPlay_Page4">4/8 頁</TEXT>
+	<TEXT identifier="UI_HowToPlay_Page5">5/8 頁</TEXT>
+	<TEXT identifier="UI_HowToPlay_Page6">6/8 頁</TEXT>
+	<TEXT identifier="UI_HowToPlay_Page7">7/8 頁</TEXT>
+	<TEXT identifier="UI_HowToPlay_Page8">8/8 頁</TEXT>
+	<TEXT identifier="UI_HowToPlay_Next">下一頁</TEXT>
+	<TEXT identifier="UI_HowToPlay_Prev">上一頁</TEXT>
+</BASIC>
+<BASIC header="Errors">
+	<TEXT identifier="UI_Error_OK">確定</TEXT>
+	<TEXT identifier="UI_Error_DemoSave">試玩版無法儲存進度。</TEXT>
+	<TEXT identifier="UI_Error_Upsell">請立即解鎖完整版遊戲，拯救人類免於皮佛人的迫害！</TEXT>
+	<TEXT identifier="UI_Error_NetConnectionFailed">無法連線到網路遊戲。</TEXT>
+	<TEXT identifier="UI_Error_QuickmatchFailed">無法搜尋遊戲。</TEXT>
+	<TEXT identifier="UI_Error_NoQuickmatchFound">找不到適合的配對。</TEXT>
+	<TEXT identifier="UI_Error_NetConnectionLost">與主持人的連線已斷線。</TEXT>
+	<TEXT identifier="UI_Error_NetLiveDown">無法連線到 Xbox LIVE。</TEXT>
+	<TEXT identifier="UI_Error_DisconnectedFromLive">你和 Xbox LIVE 的連線已斷線。</TEXT>
+	<TEXT identifier="UI_Error_CreateSessionFailed">無法建立遊戲階段。</TEXT>
+	<TEXT identifier="UI_Error_JoinSessionFailed">無法連接到遊戲階段或玩家。</TEXT>
+	<TEXT identifier="UI_Error_DisconnectedFromGame">你和遊戲的連線已斷線。</TEXT>
+	<TEXT identifier="UI_Error_SinglePlayerLiveDown">目前無法使用 Xbox LIVE，將不會儲存統計資料。</TEXT>
+	<TEXT identifier="UI_Error_SaveReadFailed">載入存檔遊戲時發生錯誤。</TEXT>
+	<TEXT identifier="UI_Error_SaveWriteFailed">儲存遊戲時發生錯誤。</TEXT>
+	<TEXT identifier="UI_Error_NoStorageDevices">沒有可用的儲存裝置，無法儲存遊戲。</TEXT>
+	<TEXT identifier="UI_Error_missingHD">找不到記憶卡。</TEXT>
+	<TEXT identifier="UI_Error_JoinMatch">加入遊戲時發生錯誤。</TEXT>
+	<TEXT identifier="UI_Error_LeaderBoard">讀取排行榜時發生錯誤。</TEXT>
+	<TEXT identifier="UI_Error_LoadGame">載入遊戲時發生錯誤。</TEXT>
+	<TEXT identifier="UI_Error_SaveGame">儲存遊戲時發生錯誤。</TEXT>
+	<TEXT identifier="UI_Error_GuestNotAllowed">訪客無法使用此選項。</TEXT>
+	<TEXT identifier="UI_Error_CorruptedSaveGame">找到毀損的存檔遊戲，請到 Xbox 360 主機 設定畫面刪除此檔案。</TEXT>
+	<TEXT identifier="UI_Error_GameFull">無法加入遊戲，因為沒有足夠的空位。</TEXT>
+	<TEXT identifier="UI_Error_HostBooted">你已被踢出遊戲。</TEXT>
+	<TEXT identifier="UI_Error_StorageDeviceNotFound">找不到所選的儲存裝置。</TEXT>
+	<TEXT identifier="UI_Error_BootedForBetrayal">你因為殺害隊友而遭踢出遊戲。</TEXT>
+	<TEXT identifier="UI_Error_VersionMismatch">無法加入遊戲，因為你的 Marathon: Durandal 版本與主持人的不同。</TEXT>
+	<TEXT identifier="UI_Error_ContentMismatch">無法加入遊戲，因為主持人使用了不同的內容套件。</TEXT>
+	<TEXT identifier="UI_Error_ParentalControls_Profile">你沒有檢視此設定檔的權限。</TEXT>
+	<TEXT identifier="UI_Error_SaveComplete">遊戲已儲存。</TEXT>
+	<TEXT identifier="UI_Error_MustBeSignedInJoinGame">必須登入 Xbox LIVE 才能玩 Xbox LIVE 遊戲。</TEXT>
+	<TEXT identifier="UI_Error_MustBeGoldJoinGame">必須以 Xbox LIVE 金會員的身份登入，才能玩 Xbox LIVE 遊戲。</TEXT>
+	<TEXT identifier="UI_Error_MustBeSignedInLeaderboard">您必須先登入 Xbox LIVE 才能查看排行榜。</TEXT>
+	<TEXT identifier="UI_Error_ContentPackLoadFailed">無法載入內容套件。</TEXT>
+	<TEXT identifier="UI_Error_Fatal_Load">找不到某個重要的遊戲檔案，請重新啟動遊戲。</TEXT>
+	<TEXT identifier="UI_Error_GenericError">發生錯誤。</TEXT>
+	<TEXT identifier="UI_Error_SignInChanged">因為您不再處於登入狀態，已經回到主選單。</TEXT>
+	<TEXT identifier="UI_Error_NoSaveDeviceChosen">必須選取一個裝置來儲存你的遊戲。</TEXT>
+	<TEXT identifier="UI_Error_ScoresNotPosted">UI_Error_ScoresNotPosted</TEXT>
+	<TEXT identifier="UI_Error_MemoryCardGone">記憶匣已經被移除。遊戲無法繼續，並將回到 Xbox LIVE Arcade。</TEXT>
+</BASIC>
+<BASIC header="Create Match(?)">
+	<TEXT identifier="UI_CM_Map">地圖</TEXT>
+	<TEXT identifier="UI_CM_MaxPlayers">玩家數上限</TEXT>
+	<TEXT identifier="UI_CM_TimeLimit">時間限制</TEXT>
+	<TEXT identifier="UI_CM_KillLimit">殺敵數限制</TEXT>
+	<TEXT identifier="UI_CM_MatchType">配對類型</TEXT>
+	<TEXT identifier="UI_CM_GameType">遊戲類型</TEXT>
+	<TEXT identifier="UI_CM_FindCustomMatch">尋找自訂配對</TEXT>
+	<TEXT identifier="UI_CM_Time_5">5 分鐘</TEXT>
+	<TEXT identifier="UI_CM_Time_7">7 分鐘</TEXT>
+	<TEXT identifier="UI_CM_Time_10">10 分鐘</TEXT>
+	<TEXT identifier="UI_CM_Time_15">15 分鐘</TEXT>
+	<TEXT identifier="UI_CM_Time_20">20 分鐘</TEXT>
+	<TEXT identifier="UI_CM_Time_25">25 分鐘</TEXT>
+	<TEXT identifier="UI_CM_Time_30">30 分鐘</TEXT>
+	<TEXT identifier="UI_CM_Time_nolimit">無限制</TEXT>
+	<TEXT identifier="UI_CM_Kills_5">殺死 5 個</TEXT>
+	<TEXT identifier="UI_CM_Kills_7">殺死 7 個</TEXT>
+	<TEXT identifier="UI_CM_Kills_10">殺死 10 個</TEXT>
+	<TEXT identifier="UI_CM_Kills_15">殺死 15 個</TEXT>
+	<TEXT identifier="UI_CM_Kills_20">殺死 20 個</TEXT>
+	<TEXT identifier="UI_CM_Kills_25">殺死 25 個</TEXT>
+	<TEXT identifier="UI_CM_Kills_50">殺死 50 個</TEXT>
+	<TEXT identifier="UI_CM_Kills_100">殺死 100 個</TEXT>
+	<TEXT identifier="UI_CM_Kills_nolimit">無限制</TEXT>
+	<TEXT identifier="UI_CM_Ranked">等級配對</TEXT>
+	<TEXT identifier="UI_CM_Unranked">玩家配對</TEXT>
+	<TEXT identifier="UI_CM_Game_DM">殊死戰</TEXT>
+	<TEXT identifier="UI_CM_Game_Coop">合作模式</TEXT>
+	<TEXT identifier="UI_CM_Game_CTF">搶旗之戰</TEXT>
+	<TEXT identifier="UI_CM_Game_KOTH">山丘之王</TEXT>
+	<TEXT identifier="UI_CM_Game_KTMWTB">骷髏之王</TEXT>
+	<TEXT identifier="UI_CM_Game_Defense">保衛之王</TEXT>
+	<TEXT identifier="UI_CM_Game_Rugby">橄欖球大戰</TEXT>
+	<TEXT identifier="UI_CM_Game_Tag">殺戮之王</TEXT>
+	<TEXT identifier="UI_CM_Game_TDM">團隊殊死戰</TEXT>
+	<TEXT identifier="UI_CM_Game_THill">團隊山丘之王</TEXT>
+	<TEXT identifier="UI_CM_Game_TBall">團隊骷髏之王</TEXT>
+	<TEXT identifier="UI_CM_Game_TTag">團隊殺戮之王</TEXT>
+</BASIC>
+<BASIC header="Buttons">
+	<TEXT identifier="UI_Button_Accept">接受</TEXT>
+	<TEXT identifier="UI_Button_Select">選取</TEXT>
+	<TEXT identifier="UI_Button_ChangeOptions">變更遊戲選項</TEXT>
+	<TEXT identifier="UI_Button_ReturnToLobby">回到遊戲大廳</TEXT>
+	<TEXT identifier="UI_Button_Continue">繼續</TEXT>
+	<TEXT identifier="UI_Button_Back">返回</TEXT>
+	<TEXT identifier="UI_Button_Cancel">取消</TEXT>
+	<TEXT identifier="UI_Button_LeaveGame">離開遊戲</TEXT>
+	<TEXT identifier="UI_Button_QuitGame">退出遊戲</TEXT>
+	<TEXT identifier="UI_Button_EndGame">結束遊戲</TEXT>
+	<TEXT identifier="UI_Button_Details">詳細資訊</TEXT>
+	<TEXT identifier="UI_Button_UnlockFullGame">解除全部遊戲鎖定</TEXT>
+	<TEXT identifier="UI_Button_ReturnToArcade">回到 Arcade</TEXT>
+	<TEXT identifier="UI_Button_ShowGamerCard">顯示玩家卡</TEXT>
+	<TEXT identifier="UI_Button_Review">評價玩家</TEXT>
+	<TEXT identifier="UI_Button_ChangeFilter">變更篩選條件</TEXT>
+	<TEXT identifier="UI_Button_ChangeGameType">變更排行榜</TEXT>
+	<TEXT identifier="UI_Button_PlayerColor">變更玩家顏色</TEXT>
+	<TEXT identifier="UI_Button_TeamColor">變更團隊顏色</TEXT>
+	<TEXT identifier="UI_Button_Settings">設定</TEXT>
+	<TEXT identifier="UI_Button_HostGame">主持遊戲</TEXT>
+	<TEXT identifier="UI_Button_JoinGame">加入遊戲</TEXT>
+	<TEXT identifier="UI_Button_StartGame">開始遊戲</TEXT>
+	<TEXT identifier="UI_Button_PrevBoard">上一個排行榜</TEXT>
+	<TEXT identifier="UI_Button_NextBoard">下一個排行榜</TEXT>
+	<TEXT identifier="UI_Button_Yes">是</TEXT>
+	<TEXT identifier="UI_Button_No">否</TEXT>
+	<TEXT identifier="UI_Button_Search">搜尋</TEXT>
+	<TEXT identifier="UI_Button_Ready">就緒</TEXT>
+	<TEXT identifier="UI_Button_ChangeSetting">變更設定</TEXT>
+	<TEXT identifier="UI_Button_Refresh">重新整理</TEXT>
+</BASIC>
+<BASIC header="Save">
+	<TEXT identifier="UI_Save_GameSlotTitle">Marathon: Durandal 儲存格</TEXT>
+	<TEXT identifier="UI_Save_NewGame">新增儲存</TEXT>
+	<TEXT identifier="UI_Save_CorruptedGame">已損壞的遊戲存檔</TEXT>
+	<TEXT identifier="UI_Save_SavingStandardMessage">正在儲存內容，請勿關閉主機。</TEXT>
+	<TEXT identifier="UI_Save_NoGamesFound">沒有儲存的資料。</TEXT>
+	<TEXT identifier="UI_Save_Overwrite">要覆寫目前儲存的遊戲？</TEXT>
+</BASIC>
+<BASIC header="Confirm">
+	<TEXT identifier="UI_Confirm_Quit">未儲存的進度會因此遺失，是否要繼續？</TEXT>
+	<TEXT identifier="UI_Confirm_Load">未儲存的進度會因此遺失，是否要繼續？</TEXT>
+	<TEXT identifier="UI_Confirm_LeaveMultiplayer">確定要離開遊戲？</TEXT>
+	<TEXT identifier="UI_Confirm_EndMultiplayer">確定要結束遊戲？</TEXT>
+	<TEXT identifier="UI_Confirm_Overwrite">會因此覆寫掉之前存檔的遊戲，是否要繼續？</TEXT>
+	<TEXT identifier="UI_Confirm_ScoresNotPosted">此設定檔並未連線到 Xbox LIVE，如果要上傳自己的最高分，你必須要連線到 Xbox LIVE。</TEXT>
+</BASIC>
+<BASIC header="Pause">
+	<TEXT identifier="UI_Pause_Paused">遊戲已暫停</TEXT>
+	<TEXT identifier="UI_Pause_Resume">繼續遊戲</TEXT>
+	<TEXT identifier="UI_Pause_LoadGame">載入遊戲</TEXT>
+	<TEXT identifier="UI_Pause_Help">說明與選項</TEXT>
+	<TEXT identifier="UI_Pause_Leaderboards">排行榜</TEXT>
+	<TEXT identifier="UI_Pause_Achievements">成就</TEXT>
+	<TEXT identifier="UI_Pause_Quit">離開遊戲</TEXT>
+</BASIC>
+<BASIC header="Lobby">
+	<TEXT identifier="UI_Lobby_Entering">正在進入遊戲大廳...</TEXT>
+	<TEXT identifier="UI_Lobby_Players">玩家</TEXT>
+	<TEXT identifier="UI_Lobby_GameOptions">遊戲選項</TEXT>
+	<TEXT identifier="UI_Lobby_Weapons">武器</TEXT>
+	<TEXT identifier="UI_Lobby_Starting3">開始遊戲，倒數 3...</TEXT>
+	<TEXT identifier="UI_Lobby_Starting2">開始遊戲，倒數 2...</TEXT>
+	<TEXT identifier="UI_Lobby_Starting1">開始遊戲，倒數 1...</TEXT>
+</BASIC>
+<BASIC header="Quadscreen">
+	<TEXT identifier="UI_Quadscreen_Login">按 A 按鍵登入</TEXT>
+	<TEXT identifier="UI_Quadscreen_Begin">按 A 按鍵開始</TEXT>
+	<TEXT identifier="UI_Quadscreen_Settings">x 設定</TEXT>
+	<TEXT identifier="UI_Quadscreen_Player1">玩家 1</TEXT>
+	<TEXT identifier="UI_Quadscreen_Player2">玩家 2</TEXT>
+	<TEXT identifier="UI_Quadscreen_Player3">玩家 3</TEXT>
+	<TEXT identifier="UI_Quadscreen_Player4">玩家 4</TEXT>
+</BASIC>
+<BASIC header="Single Player">
+	<TEXT identifier="UI_SinglePlayer_NewGame">新遊戲</TEXT>
+	<TEXT identifier="UI_SinglePlayer_LoadGame">載入遊戲</TEXT>
+	<TEXT identifier="UI_SinglePlayer_SurvivalGame">生存遊戲</TEXT>
+</BASIC>
+<BASIC header="Multiplayer">
+	<TEXT identifier="UI_Multiplayer_XboxLive">Xbox LIVE</TEXT>
+	<TEXT identifier="UI_Multiplayer_SystemLink">系統連線</TEXT>
+	<TEXT identifier="UI_Multiplayer_Splitscreen">分割畫面</TEXT>
+	<TEXT identifier="UI_XboxLive_QuickMatch">快速配對</TEXT>
+	<TEXT identifier="UI_XboxLive_CustomMatch">自訂配對</TEXT>
+	<TEXT identifier="UI_XboxLive_HostGame">主持遊戲</TEXT>
+	<TEXT identifier="UI_HostGame_PlayerMatch">玩家配對</TEXT>
+	<TEXT identifier="UI_HostGame_RankedMatch">等級配對</TEXT>
+	<TEXT identifier="UI_HostGame_PrivateMatch">私人配對</TEXT>
+	<TEXT identifier="UI_QuickMatch_PlayerMatch">玩家配對</TEXT>
+	<TEXT identifier="UI_QuickMatch_RankedMatch">等級配對</TEXT>
+	<TEXT identifier="UI_GameBrowser_HostGame">x 主持遊戲</TEXT>
+	<TEXT identifier="UI_GameBrowser_Title">可參加的配對遊戲</TEXT>
+	<TEXT identifier="UI_GameBrowser_NotFound">找不到配對遊戲。</TEXT>
+	<TEXT identifier="UI_GameBrowser_Connecting">連線中...</TEXT>
+</BASIC>
+<BASIC header="Misc">
+	<TEXT identifier="UI_On">啟用</TEXT>
+	<TEXT identifier="UI_Off">關閉</TEXT>
+	<TEXT identifier="UI_Survival_YouHaveDied">遊戲結束。</TEXT>
+	<TEXT identifier="UI_Survival_FinalScore">最後分數：</TEXT>
+	<TEXT identifier="HUD_respawn_string">你可以在 %d 秒後再生。</TEXT>
+	<TEXT identifier="HUD_respawn_now_string">按 A 按鍵再生...</TEXT>
+</BASIC>
+
+</LEVEL>
+	</file>
+</root>

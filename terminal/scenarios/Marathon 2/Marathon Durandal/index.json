@@ -1,0 +1,246 @@
+{
+    "name":"Marathon: Durandal",
+    "type":"MDXBLA",
+    "languages":
+    {
+        "English":
+        {
+            "location path":"Terminals/English.xml"
+        },
+        "French":
+        {
+            "location path":"Terminals/French.xml"
+        },
+        "German":
+        {
+            "location path":"Terminals/German.xml"
+        },
+        "Italian":
+        {
+            "location path":"Terminals/Italian.xml"
+        },
+        "Japanese":
+        {
+            "location path":"Terminals/Japanese.xml"
+        },
+        "Korean":
+        {
+            "location path":"Terminals/Korean.xml"
+        },
+        "Portuguese":
+        {
+            "location path":"Terminals/Portuguese.xml"
+        },
+        "Spanish":
+        {
+            "location path":"Terminals/Spanish.xml"
+        },
+        "Traditional Chinese":
+        {
+            "location path":"Terminals/TraditionalChinese.xml"
+        }
+
+    },
+    "image path":"Pictures/",
+    "translated strings filename":"strings.xml",
+    "level filenames":
+    [
+        "T00.xml",
+        "T01.xml",
+        "T02.xml",
+        "T03.xml",
+        "T04.xml",
+        "T05.xml",
+        "T06.xml",
+        "T07.xml",
+        "T08.xml",
+        "T09.xml",
+        "T10.xml",
+        "T11.xml",
+        "T12.xml",
+        "T13.xml",
+        "T14.xml",
+        "T15.xml",
+        "T16.xml",
+        "T17.xml",
+        "T18.xml",
+        "T19.xml",
+        "T20.xml",
+        "T21.xml",
+        "T22.xml",
+        "T23.xml",
+        "T24.xml",
+        "T25.xml",
+        "T26.xml",
+        "T27.xml",
+        "EndScreen.xml",
+        "Miscellaneous.xml"
+    ],
+    "translated level names lookup keys":
+    [
+        "Levels_00",
+        "Levels_01",
+        "Levels_02",
+        "Levels_03",
+        "Levels_04",
+        "Levels_05",
+        "Levels_06",
+        "Levels_07",
+        "Levels_08",
+        "Levels_09",
+        "Levels_10",
+        "Levels_11",
+        "Levels_12",
+        "Levels_13",
+        "Levels_14",
+        "Levels_15",
+        "Levels_16",
+        "Levels_17",
+        "Levels_18",
+        "Levels_19",
+        "Levels_20",
+        "Levels_21",
+        "Levels_22",
+        "Levels_23",
+        "Levels_24",
+        "Levels_25",
+        "Levels_26",
+        "Levels_27",
+        "End Screen",
+        "Miscellaneous"
+    ],
+    "levels that aren't really levels":
+    [
+        28,
+        29
+    ],
+    "chapter screens":
+    {"0":"0.jpg",
+    "3":"3.jpg",
+    "6":"6.jpg",
+    "9":"9.jpg",
+    "13":"13.jpg",
+    "17":"17.jpg",
+    "18":"18.jpg",
+    "22":"22.jpg",
+    "25":"25.jpg"},
+    "chapter names":
+    {
+        "0":"Lh'owon",
+        "3":"Volunteers",
+        "6":"Garrison",
+        "9":"Citadel",
+        "13":"Durandal",
+        "17":"Captured",
+        "18":"Blake",
+        "22":"Simulacrums",
+        "25":"S'pht'Kr"
+    },
+    "clut 130":
+    [
+        [0, 65535,0],
+        [0,5140,0],
+        [0,0,0],
+        [0,65535,0],
+        [0,12596,0],
+        [0,5100,0],
+        [9216,24320,41728],
+        [65535,0,0],
+        [45056,0,24064],
+        [65535,65535,0],
+        [60000,60000,60000],
+        [62976,22528,0],
+        [3072,0,65535],
+        [0,65535,0],
+        [65535,65535,65535],
+        [0,5140,0],
+        [10000,0,0],
+        [65535,0,0],
+        [0,65535,0],
+        [65535,65535,65535],
+        [65535,0,0],
+        [0,40000,0],
+        [0,45232,51657],
+        [65535,59367,0],
+        [45000,0,0],
+        [3084,0,65535]
+    ],
+    "image dimensions":
+    {
+        "11002.png":[307,266],
+        "1608.png":[144,99],
+        "10321.png":[307,266],
+        "10901.png":[300,197],
+        "11411.png":[307,266],
+        "11001.png":[307,266],
+        "1609.png":[280,266],
+        "10911.png":[307,266],
+        "10913.png":[307,266],
+        "10912.png":[307,266],
+        "10251.png":[307,266],
+        "11211.png":[307,266],
+        "10801.png":[306,266],
+        "9.jpg":[640,972],
+        "11101.png":[307,266],
+        "17.jpg":[957,480],
+        "11301.png":[307,266],
+        "11102.png":[306,266],
+        "13.jpg":[640,480],
+        "11041.png":[306,266],
+        "12602.png":[306,266],
+        "10001.png":[307,266],
+        "256.jpg":[640,1664],
+        "12401.png":[307,266],
+        "11901.png":[307,266],
+        "12601.png":[306,266],
+        "22.jpg":[928,480],
+        "10003.png":[280,266],
+        "10002.png":[280,266],
+        "10201.png":[307,266],
+        "11902.png":[307,266],
+        "10601.png":[307,266],
+        "10403.png":[307,266],
+        "10402.png":[307,266],
+        "18.jpg":[640,480],
+        "12001.png":[307,266],
+        "10602.png":[306,266],
+        "10011.png":[307,266],
+        "11131.png":[307,266],
+        "10401.png":[264,266],
+        "25.jpg":[811,480],
+        "1602.png":[88,71],
+        "12701.png":[306,266],
+        "10301.png":[307,266],
+        "1603.png":[150,127],
+        "12502.png":[307,266],
+        "10101.png":[280,266],
+        "1601.png":[125,61],
+        "12702.png":[306,266],
+        "10303.png":[307,266],
+        "11801.png":[307,266],
+        "12501.png":[306,266],
+        "10302.png":[307,266],
+        "1600.png":[182,119],
+        "6.jpg":[640,517],
+        "1610.png":[280,266],
+        "1604.png":[280,266],
+        "12511.png":[306,266],
+        "11811.png":[307,266],
+        "12101.png":[307,266],
+        "10501.png":[307,266],
+        "1605.png":[166,114],
+        "10111.png":[306,266],
+        "1611.png":[280,253],
+        "1607.png":[229,41],
+        "3.jpg":[960,480],
+        "1613.png":[200,81],
+        "10311.png":[267,256],
+        "10271.png":[307,266],
+        "11812.png":[306,266],
+        "10701.png":[306,266],
+        "10502.png":[306,266],
+        "11813.png":[307,266],
+        "1612.png":[307,266],
+        "0.jpg":[640,480]
+    }
+}

@@ -1,0 +1,16 @@
+{
+    "name":"Marathon",
+    "type":"M1",
+    "terminal path":"terminals.json",
+    "image path":"Pictures/",
+    "level names":
+    {
+        "0":"Arrival!",
+        "1":"Bigger Guns Nearby",
+        "2":"Blaspheme Quarantine"
+    },
+    "image dimensions":
+    {
+        "logo.png":[83,83]
+    }
+}

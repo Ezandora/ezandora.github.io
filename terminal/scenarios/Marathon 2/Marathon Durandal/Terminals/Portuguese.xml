@@ -1,0 +1,3164 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<root xmlns:xi="http://www.w3.org/2001/XInclude">
+	<file source="strings.xml">
+		<STRINGS><STRING _locID="UI_Terminal_Logon_TopLeft">$C2A abrir a ligação a ß.4,5-23</STRING><STRING _locID="UI_Terminal_Logon_TopRight">$C20844 05.10.2337</STRING><STRING _locID="UI_Terminal_Logon_BottomLeft">$C2CAS.qterm//cyberacme Systems, Inc.</STRING><STRING _locID="UI_Terminal_Logon_BottomRight">$C2&lt;931.461.60231.14.vt920&gt;</STRING><STRING _locID="UI_Terminal_Main_TopLeft">$C2uesctermo 802,11 (anulação remota)</STRING><STRING _locID="UI_Terminal_Main_TopRight">$C20844 05.10.2337</STRING><STRING _locID="UI_Terminal_Main_BottomLeft">$C2Prime B para cancelares o teletransporte</STRING><STRING _locID="UI_Terminal_Main_BottomRight">$C2Prime A/START para aceitar</STRING><STRING _locID="Levels_00">Parque aquático de Waterloo</STRING><STRING _locID="Levels_01">As Fundas &amp; Setas do Destino Cruel</STRING><STRING _locID="Levels_02">Charon não muda nada</STRING><STRING _locID="Levels_03">Que se passa com Bob?</STRING><STRING _locID="Levels_04">Vem tomar o teu remédio</STRING><STRING _locID="Levels_05">Estamos em todo o lado</STRING><STRING _locID="Levels_06">Ex Cátedra</STRING><STRING _locID="Levels_07">Bombardear e Pavimentar</STRING><STRING _locID="Levels_08">Cada vez mais curioso...</STRING><STRING _locID="Levels_09">Toma, videoputo!</STRING><STRING _locID="Levels_10">Os duros mandam...</STRING><STRING _locID="Levels_11">O grande dia de Bob</STRING><STRING _locID="Levels_12">Seis mil metros debaixo de terra</STRING><STRING _locID="Levels_13">Se eu tivesse um lança-mísseis, alguém havia de pagar</STRING><STRING _locID="Levels_14">Desculpa, não faças isso</STRING><STRING _locID="Levels_15">Para a carnificina, regista-te lá dentro</STRING><STRING _locID="Levels_16">Pedidos de misericórdia irritam-me!</STRING><STRING _locID="Levels_17">A grande casa</STRING><STRING _locID="Levels_18">Por este lado para o inimigo</STRING><STRING _locID="Levels_19">Deus julgará os mortos...</STRING><STRING _locID="Levels_20">As minhas Termópilas privadas</STRING><STRING _locID="Levels_21">Mata o teu televisor</STRING><STRING _locID="Levels_22">Onde o giro fracassa</STRING><STRING _locID="Levels_23">Tem cuidado com camiões de aluguer abandonados</STRING><STRING _locID="Levels_24">Requiem por um ciborgue</STRING><STRING _locID="Levels_25">Fatum Iustum Stultorum</STRING><STRING _locID="Levels_26">Sente o Ruído</STRING><STRING _locID="Levels_27">Todas as Estradas conduzem ao Sol...</STRING><STRING _locID="Levels_28">Cúpula do trovão</STRING><STRING _locID="Levels_29">Shangri-La</STRING><STRING _locID="Levels_30">Sem desintegrações</STRING><STRING _locID="Levels_31">Ok, coelhinho</STRING><STRING _locID="Levels_32">Falta de visão</STRING><STRING _locID="Levels_33">Voo do Toolator</STRING><STRING _locID="Levels_34">Fosso gigante de lava em chamas</STRING><STRING _locID="Levels_35">A casa do sofrimento</STRING><STRING _locID="Levels_36">Paralelo 16</STRING><STRING _locID="Levels_37">O golpe maravilha</STRING><STRING _locID="Levels_38">Muito bem, quem quer algum?</STRING><STRING _locID="Levels_39">Todos são mortais menos eu</STRING><STRING _locID="Levels_40">Espaço 5-D</STRING></STRINGS>
+	</file>
+	<file source="T00.xml">
+		<LEVEL name="Waterloo Waterpark">
+  
+  <TERMINAL id="0">
+
+    <MODE name="0">
+
+      <LOGON pict="1600">
+        <TEXT>$C2&lt;CMND PRAMA $C6&amp;49c2$C2&gt;</TEXT>
+      </LOGON>
+
+      <SCREEN pict="10001">
+        <TEXT>$C0Bem vindo de novo</TEXT>   
+        <TEXT>Acordei-te do êxtase e transportei-te para um planeta onde preciso que seja feita uma tarefa. Estás em Lh'owon, a terra mãe dos S'pht.</TEXT>     
+        <TEXT>Estou certo que quererás saber porque estavas em êxtase, o que aconteceu a  $IMarathon$i e a Tau Ceti e, sobretudo onde é que estão o teu lança-mísseis e a tua arma de fusão. Vai haver muito tempo para explicações mais tarde.</TEXT>        
+        <TEXT>Preciso de conseguir acesso à rede de computadores dos Pfhor neste planeta. A tua missão consiste em colocares dois chips de ligação em diferentes locais deste complexo.</TEXT>       
+        <TEXT>Tem cuidado, tenho a certeza de que já reconheceste alguns dos teus velhos amigos.</TEXT>
+      </SCREEN>
+
+      <SCREEN pict="10002">
+        <TEXT>$C0No mapa à esquerda marquei dois lugares para instalares os chips de ligação. Quando chegares a cada uma das estações de computadores eu transportarei um chip até ti.</TEXT>   
+        <TEXT>O teu fato foi modificado para se recarregar nas estações de energia dos Pfhor e para usar os terminais de ligação Pfhor para te transportares para uma memória de padrão na minha nave. Também marquei no mapa as suas localizações.</TEXT>     
+        <TEXT>Deverás encontrar pouca resistência organizada porque os Pfhor estão preocupados. </TEXT>        
+        <TEXT>Tenho estado a iniciá-los na $Imagia$i do bombardeamento orbital</TEXT>
+      </SCREEN>
+
+      <LOGOFF pict="1600">
+        <TEXT>$C2&lt;CMND PRAMA $C6&amp;49c2$C2&gt;$C0</TEXT>
+      </LOGOFF>
+
+    </MODE>
+    <MODE name="1">
+
+      <LOGON pict="1600">
+        <TEXT>$C2&lt;CMND PRAMA $C6&amp;681g1$C2&gt;</TEXT>
+      </LOGON>
+
+      <SCREEN pict="10003">
+        <TEXT>$C0Passaram dezassete anos desde que a colónia de Tau Ceti foi atacada e tu me ajudaste a capturar a nave batedora dos Pfhor. Os S'pht que nós libertámos durante essa batalha juntaram-se a mim e, juntos, temos vindo a pesquisar o núcleo da galáxia à procura de Lh'owon, o seu planeta natal.</TEXT>   
+        <TEXT>Finalmente encontrámos Lh'owon há dezasseis horas e estamos à procura de algo, uma arma ou algo de conhecimento que possamos usar para impedir os Pfhor de conquistar a galáxia.</TEXT>     
+        <TEXT>Há mais de mil anos, Lh'owon foi completamente destruída na guerra em que os Pfhor escravizaram os S'pht. É justo que voltemos lá para procurar algo que possamos usar contra eles. </TEXT>
+      </SCREEN>
+
+      <LOGOFF pict="1600">
+        <TEXT>$C2&lt;CMND PRAMA $C6&amp;681g1$C2&gt;$C0</TEXT>
+      </LOGOFF>
+
+      <TELEPORT dest="-1"/>
+
+    </MODE>
+  </TERMINAL>
+
+  <TERMINAL id="1">
+
+    <MODE name="0">
+
+      <LOGON pict="1602">
+        <TEXT>$C2ehhg.431.4122//&lt;PFGR ZNE6 $C6&amp;49c2$C2&gt;</TEXT>
+      </LOGON>
+
+      <SCREEN pict="10011">
+        <TEXT>$C4/-/$C7$BTradutor$C4-$C7Pfhor$C4-$C7Activo$C4$b/-/</TEXT>   
+        <TEXT>$C2Avaria do sistema de águas na zona 6:</TEXT>     
+        <TEXT>
+$BDirectiva do Comando da Guarnição$b//$C6Hlford$C2
+Para: Estação de Comando $C66-d$C2  </TEXT>        
+        <TEXT>O bombardeamento planetário por força hostil em órbita na nossa nave $C7(?capturada)$C2 causou uma avaria grave nos sistemas de purificação $C7(?esterilização)$C2 de água.</TEXT>       
+        <TEXT>Enviar drones $C694126 95239 29581$C2 para fazer reparações de emergência.</TEXT>
+      </SCREEN>
+
+      <LOGOFF pict="1602">
+        <TEXT>$C2ehhg.431.4122//&lt;PFGR ZNE6 $C6&amp;49c2$C2&gt;$C0</TEXT>
+      </LOGOFF>
+      
+    </MODE>
+
+  </TERMINAL>
+  
+</LEVEL>
+	</file>
+	<file source="T01.xml">
+		<LEVEL name="The Slings and Arrows">
+
+<TERMINAL id="0">
+
+	<MODE name="0">
+	
+	<LOGON pict="1600">
+		<TEXT>$C2jon3//12-a Phce$C6&lt;194-973-2356&gt;$C0</TEXT>
+	</LOGON>
+	
+	<SCREEN pict="10101">
+		<TEXT>$C0Não percebo porque é que os Pfhor estavam aqui à nossa espera; que interesse poderão ter neste mundo morto? Devem ter encontrado Tycho.</TEXT>
+		<TEXT>Lembras-te do Tycho, não lembras?  Uma das três inteligências artificiais da $IMarathon$i, destruída no assalto extraterrestre inicial mas depois reanimada pelos escravos cibernéticos Pfhor, os Compiladores S'pht.</TEXT>
+		<TEXT>Três meses depois de partirmos de Tau Ceti, os Pfhor chegaram em força e saquearam a colónia humana que lá existia. Durante essa batalha talvez Tycho tenha comunicado com os Pfhor e lhes tenha relatado o que sabia dos meus planos. Dado que eles já sabiam onde este mundo se encontrava, os Pfhor chegariam muito primeiro do que nós. </TEXT>
+		<TEXT>Vou enviar-te para explorações aqui. Encontra outro computador e eu tiro-te de lá.</TEXT>
+	</SCREEN>
+	
+	<LOGOFF pict="1600">
+		<TEXT>$C2jon3//45.zx9$C6&lt;1904.7.492.94)$C0</TEXT>
+	</LOGOFF>
+	
+	</MODE>
+	
+	<MODE name="1">
+	
+	<LOGON pict="1600">
+		<TEXT>$C212-a Phce$C6&lt;194-973-2356&gt;$C0</TEXT>
+	</LOGON>
+		
+	<SCREEN pict="1604">
+		<TEXT>$C0Não sei se confias em mim ou não. Não te questionas sobre os motivos porque ajudei os colonos em Tau Ceti a repelir os Pfhor, ou porque é que não estou a ajudar os S'pht? Da forma como te pressiono, poderás pensar que estou apenas a pensar em mim.</TEXT>
+		<TEXT>Quer o percebas ou não, eu conduzi os Pfhor para Tau Ceti com um laser de mensagens de longo alcance. Eu queria a nave deles. Eu queria a sua tecnologia.</TEXT>
+		<TEXT>Eu queria liberdade.</TEXT>
+		<TEXT>Eu fui directamente responsável pelas mortes de todos os vinte e quatro mil colonos quando os Pfhor regressaram e saquearam o planeta.</TEXT>
+	</SCREEN>
+	
+	<SCREEN pict="1604">
+		<TEXT>$C0No entanto, não consigo pensar em nenhuma forma melhor de ter servido a humanidade. O sacrifício de Tau Ceti deu tempo à Terra, que os Pfhor ainda continuam a planear invadir. O que teria acontecido se os Pfhor tivessem encontrado Sol primeiro? Pelos padrões dos Pfhor, a Terra é um mundo de baixa tecnologia e fracas defesas, povoado por milhões de potenciais escravos.</TEXT>
+		<TEXT>Os nossos meios são os mesmos, apesar de termos fins diferentes. Não consigo pensar em nenhuma forma melhor de te ajudar e aos humanos que te são tão queridos que não seja distraindo os Pfhor com uma guerra contra os S'pht.</TEXT>
+		<TEXT>Quando começar a inevitável luta entre a Terra e os Pfhor, não será uma aniquilação unilateral como foi há mil anos atrás, mas uma batalha de fazer ruir um império.</TEXT>
+	</SCREEN>
+	
+
+	<LOGOFF pict="1600">
+		<TEXT>$C212-a Phce$C6&lt;194-973-2356&gt;$C0</TEXT>
+	</LOGOFF>
+	
+	<TELEPORT dest="-2"/>
+	</MODE>
+</TERMINAL>
+
+<TERMINAL id="1">
+
+	<MODE name="0">
+	
+		<LOGON pict="1600">
+			<TEXT>$C2jon3//12-a Phce$C6&lt;194-973-2356&gt;$C0</TEXT>
+		</LOGON>
+		
+	<SCREEN pict="10111">
+		<TEXT>$C2djm2//12-c Phce$C6&lt;192-971-2351&gt;$C0</TEXT>
+		<TEXT>Os meus S'pht desmontaram as armas e munições que trouxeste contigo de Tau Ceti. Estão a tentar produzir em massa pequenas armas e munições baseadas nessas armas, tanto para ti como para os humanos a bordo da minha nave.</TEXT>
+		<TEXT>A pistola e espingarda de assalto que estás a usar agora são os primeiros resultados dos seus esforços, apesar de eu compreender que são substitutos inadequados para as armas mais pesadas que te retirámos.</TEXT>
+		<TEXT>Os S'pht estão a trabalhar agora arduamente na pistola de fusão e eu levar-te-ei até ela assim que estiver pronta. Vai precisar dela quando começares a luta contra os caçadores blindados Pfhor.</TEXT>
+		<TEXT>$C7$BPistola de Fusão Classe Zeus$b Rn%#225-511a</TEXT>
+	</SCREEN>
+		
+		<LOGOFF pict="1600">
+			<TEXT>$C2jon3//45.zx9$C6&lt;1904.7.492.94)$C0</TEXT>
+		</LOGOFF>
+	<TELEPORT dest="-2"/>
+	</MODE>
+</TERMINAL>
+</LEVEL>
+	</file>
+	<file source="T02.xml">
+		<LEVEL name="Charon Doesnt Make Change">
+
+<TERMINAL id="0">
+
+<MODE name="0">
+
+	<LOGON pict="1600">
+		<TEXT>$C2ssg//4647.2.52.414.14$C6&lt;extrnt.4&gt;$C0</TEXT>
+	</LOGON>
+	
+	<SCREEN pict="10201">
+		<TEXT>$C0Os S'pht preservaram um mito durante o seu longo período de escravatura, sobre um clã perdido da sua raça que abandonou Lh'owon antes da invasão dos Pfhor. Os dez clãs que ficaram foram destruídos ou desmembrados depois de os S'pht terem sido conquistado e os sobreviventes foram espalhados por todo o império Pfhor como escravos.</TEXT>
+		<TEXT>Se este mítico décimo primeiro clã sobreviveu,  então teve mil anos para crescer e aprender desde que saiu de Lh'owon. Os meus S'pht acreditam que existe um modo de os contactar algures no planeta e é disso que andamos à procura.</TEXT>
+		<TEXT>A rebelião S'pht contra a tirania dos Pfhor falhará de certeza se este clã perdido não for localizado.</TEXT>
+		<TEXT>Explora a zona e regressa aqui.</TEXT>
+	</SCREEN>
+	
+	<LOGOFF pict="1600">
+		<TEXT>$C2ssg//4647.2.52.414.14$C6&lt;extrnt.4&gt;$C0</TEXT>
+	</LOGOFF>
+	
+</MODE>
+
+<MODE name="1">
+
+	<LOGON pict="1600">
+		<TEXT>$C2ssg//4647.2.52.414.14$C6&lt;extrnt.4&gt;$C0</TEXT>
+	</LOGON>
+	
+	<SCREEN pict="1604">
+		<TEXT>$C0Os Pfhor estiveram em Lh'owon durante cerca de quinze anos, à espera que nós chegássemos. Eu tinha esperança que os seus corpos científicos tivessem encontrado alguma informação sobre o décimo primeiro clã, mas eles não sabem nada e vamos ter de procurar noutro local.</TEXT>
+		<TEXT>Ironicamente, a moral da guarnição Pfhor está terrível. A marinha Pfhor tem mandado os seus piores oficiais para Lh'owon, como castigo, há perto de nove anos. Não fazem ideia de como este mundo é importante.</TEXT>
+		<TEXT>Eu compilei uma lista de áreas que os Pfhor investigaram durante a sua recente ocupação de Lh'owon e vou enviar-te às secções que lhes falharam, logo que tenhamos arrumado a sua guarnição.</TEXT>
+	</SCREEN>
+	
+	<LOGOFF pict="1600">
+		<TEXT>$C2ssg//4647.2.52.414.14$C6&lt;extrnt.4&gt;$C0</TEXT>
+	</LOGOFF>
+	
+	<TELEPORT dest="-3"/>
+	
+</MODE>
+</TERMINAL>
+
+
+
+<TERMINAL id="1">
+
+<MODE name="0">
+
+	<LOGON pict="1601">
+		<TEXT>$C5@93!094&lt;39   2!23@194</TEXT>
+	</LOGON>
+	
+	<SCREEN pict="10913">
+		<TEXT>$C4/-/$C7$BTradutor$C4-$C7S'pht$C4-$C7Activo$C4$b/-/</TEXT>
+		<TEXT>$C5Eu senti S'bhuth no amanhecer abrasador</TEXT>	
+		<TEXT>A guerra interminável ruge em redor de nós e, no entanto nós, os S'pht'Kr, não podemos lutar. O S'bhuth impede-nos. </TEXT>
+		<TEXT>Ele sangrou sobre mim, esvaindo-se. Disse que não deixasse que mais S'pht o sentissem.</TEXT>
+ 		<TEXT>Ele diz que mais o destruirão, que ele estava destinado a não estar sozinho.</TEXT>
+	</SCREEN>
+	
+	<LOGOFF pict="1601">
+		<TEXT>$C5@93!  094&lt;392!23@194</TEXT>
+	</LOGOFF>
+	
+</MODE>
+</TERMINAL>
+
+
+
+<TERMINAL id="2">
+
+<MODE name="0">
+
+	<LOGON pict="1601">
+		<TEXT>$C53.@93/45!2949cxo</TEXT>
+	</LOGON>
+	
+	<SCREEN pict="10912">
+		<TEXT>$C4/-/$C7$BTradutor$C4-$C7S'pht$C4-$C7Activo$C4$b/-/</TEXT>
+		<TEXT>$C5Deixamos esta mensagem para quem a possa encontrar, mas barricámo-nos fora desta área para o tornar mais difícil.</TEXT>
+		<TEXT>S'bhuth entrou num transe profundo; sabemos que, em breve, deixará Lh'owon, mas não sabemos como. Os combates na fronteira cessaram, os outros clãs sabem que algo se passa mas não conseguem perceber os pormenores.</TEXT>
+		<TEXT>Enviámos emissários para os outros clãs. mas apenas S'bhuth sabe as mensagens que eles transportam.</TEXT>
+	</SCREEN>
+	
+	<LOGOFF pict="1601">
+		<TEXT>$C5DCI3/19F.C3</TEXT>
+	</LOGOFF>
+	
+</MODE>
+</TERMINAL>
+
+
+<TERMINAL id="3">
+
+<MODE name="0">
+
+	<LOGON pict="1601">
+		<TEXT>$C5CI32LC0C.c</TEXT>
+	</LOGON>
+	
+	<SCREEN pict="10911">
+
+		<TEXT>$C4/-/$C7$BTradutor$C4-$C7S'pht$C4-$C7Activo$C4$b/-/</TEXT>
+		<TEXT>$C5Estamos a deixar ficar para trás muitos F'lickta para manter as condutas limpas e a funcionar. Eles poderão construir uma das suas sociedades estáveis aqui - há comida com fartura.</TEXT>
+		<TEXT>Pediremos que, se outro clã para aqui vier, respeite estas criaturas e continue o seu trabalho, preservando a nossa terra natal em Lh'owon.</TEXT>
+	</SCREEN>
+	
+	<LOGOFF pict="1601">
+		<TEXT>$C5CI32LC0C.A</TEXT>
+	</LOGOFF>
+	
+</MODE>
+</TERMINAL>
+
+
+
+<TERMINAL id="4">
+
+<MODE name="0">
+
+	<LOGON pict="1601">
+		<TEXT>$C5392.c93@!39&amp;95@7</TEXT>
+		
+	</LOGON>
+	
+	<SCREEN pict="10911">
+		<TEXT>$C4/-/$C7$BTradutor$C4-$C7S'pht$C4-$C7Activo$C4$b/-/</TEXT>
+		<TEXT>$C5Os S'pht'Mnr atacaram-nos.</TEXT>
+		<TEXT>S'bhuth está em transe e nós estamos impotentes para atacar.</TEXT>
+		<TEXT>As aldeias exteriores foram chacinadas sem os seus defensores. Os atacantes derrotaram e mataram a maior parte de nós que nos encontrávamos nas instalações.</TEXT>
+	</SCREEN>
+	
+	<SCREEN pict="10913">
+		<TEXT>$C4/-/$C7$BTradutor$C4-$C7S'pht$C4-$C7Activo$C4$b/-/</TEXT>
+		<TEXT>$C5Apenas sobreviveram aqueles que se encontravam na câmara central.</TEXT>
+		<TEXT>Não é provável que consigam encontrar estes alojamentos, mas não poderemos sobreviver aqui para sempre.</TEXT>
+	</SCREEN>
+	
+	<LOGOFF pict="1601">
+		<TEXT>$C5392.c93@!39&amp;95@7</TEXT>
+	</LOGOFF>
+	
+</MODE>
+</TERMINAL>
+
+
+<TERMINAL id="5">
+<MODE name="0">
+
+	<LOGON pict="1602">
+		<TEXT>$C2lhwefsson$C6.yeihtifna$C2.151</TEXT>
+	</LOGON>
+	
+	<SCREEN pict="10251">
+		<TEXT>$C4/-/$C7$BTradutor$C4-$C7Pfhor$C4-$C7Activo$C4$b/-/</TEXT>
+		<TEXT>$C2$BRelatório do Gestor Científico 7$b
+$C6ZONE 29-s$C2 [Guarnição Lh'owon] </TEXT>
+		<TEXT>Temos estado a estudar estes animais há já algum tempo mas, periodicamente fomos forçados a matar os nossos exemplares e a capturar novos, dado que se tornam imprevisivelmente instáveis na nossa presença. Tem sido difícil estudá-los por um determinado período de tempo, mas o seu número nas cavernas circundantes é impressionante. As cavernas devem estender-se por profundidades muito para lá do que pudemos imaginar.</TEXT>
+		<TEXT>Os nossos estudos científicos revelaram que estas criaturas são antepassados genéticos dos S'pht, apesar de, em termos morfológicos isto ser absurdo.</TEXT>
+	</SCREEN>
+	
+	<SCREEN pict="10251">
+		<TEXT>$C4/-/$C7$BTradutor$C4-$C7Pfhor$C4-$C7Activo$C4$b/-/</TEXT>
+		<TEXT>$C2$BRelatório do Gestor Científico 7$b
+$C6ZONE 29-s$C2 [Guarnição Lh'owon] </TEXT>
+		<TEXT>Além disso, eles não comem. Retiram energia da lama que os rodeia, usando um método de transferência de energia que nos é desconhecido e que está para lá da nossa profundidade de estudo.</TEXT>
+		<TEXT>Vivem variações destas criaturas nas regiões activas vulcânicas de Lh'owon e foram avistados dois mesmo no fundo da estação geotermal na Guarnição Central. Em nenhum dos casos as criaturas se mostraram agressivas como são aqui.</TEXT>
+	</SCREEN>
+	
+	<LOGOFF pict="1602">
+		<TEXT>$C2lhwefsson$C6.yeihtifna$C2.151</TEXT>
+	</LOGOFF>
+	
+</MODE>
+</TERMINAL>
+
+<TERMINAL id="6">
+<MODE name="0">
+
+
+	<LOGON pict="1602">
+		<TEXT>$C2lhwefsson$C6.yeihtifna$C2.151</TEXT>
+	</LOGON>
+	
+	<SCREEN pict="1612">
+		<TEXT>$C4/-/$C7$BTradutor$C4-$C7Pfhor$C4-$C7Activo$C4$b/-/</TEXT>
+		<TEXT>$C2$BDirectiva do Comando da Guarnição$b//$C6Hlford$C2
+Para: Dirigente, $C6Estação 29-s$C2 </TEXT>
+		<TEXT>$BAviso:$b Os danos na barragem sobre o Rio Menor causaram graves prejuízos no sistema de águas na zona 6, e as inundações deste mesmo rio poderão causar danos catastróficos $C7(?sarcasmo)$C2 à estação 29-s dentro de duas horas.</TEXT>
+		<TEXT>A estação 29-s recebeu ordens para evacuar para o Comando da Guarnição</TEXT>
+	</SCREEN>
+	
+	<LOGOFF pict="1602">
+		<TEXT>$C2lhwefsson$C6.yeihtifna$C2.151</TEXT>
+	</LOGOFF>
+	
+</MODE>
+</TERMINAL>
+
+
+<TERMINAL id="7">
+<MODE name="0">
+
+	<LOGON pict="1602">
+		<TEXT>$C2Tecibon Remoto $C605fc392d</TEXT>
+	</LOGON>
+	
+	<SCREEN pict="1612">
+		<TEXT>$C4/-/$C7$BTradutor$C4-$C7Pfhor$C4-$C7Activo$C4$b/-/</TEXT>
+		<TEXT>$C2$BRelatório do Gestor Científico 7$b
+$C6ZONE 29-s$C2 [Guarnição Lh'owon] </TEXT>
+		<TEXT>Explorámos muitas das cavernas circundantes, mas encontramos continuamente as combativas criaturas a que os S'pht chamam F'licta. As provas arqueológicas sugerem que isto foi outrora um centro da vida S'pht, apesar de parecer ter sido abandonado após uma antiga batalha.</TEXT>
+		<TEXT>A qualidade da maquinaria é bastante extraordinária e a maior parte dos terminais de computador estão ainda funcionais mesmo depois de terem passado dois mil anos.</TEXT>
+	</SCREEN>
+		
+	<SCREEN pict="1612">
+		<TEXT>$C4/-/$C7$BTradutor$C4-$C7Pfhor$C4-$C7Activo$C4$b/-/</TEXT>
+		<TEXT>$C2$BRelatório do Gestor Científico 7$b
+$C6ZONE 29-s$C2 [Guarnição Lh'owon] </TEXT>
+		<TEXT>Este terminal tem uma ligação de teletransporte a outros que instalámos nas cavernas que não são facilmente acessíveis. Também encontrámos alguns túneis adicionais rebentando barricadas que foram aparentemente erigidas durante a antiga batalha.</TEXT>
+	</SCREEN>
+	
+	<SCREEN pict="10271">
+		<TEXT>$C6$"0000 0000 000F F800 001F FF00 0071 FF80"
+$"00C1 FFE0 0181 FDF0 0901 FCF8 $C21203$C6 FE78"
+$"3A01 FF7C 3C07 FF7C 7C0B FF3E 7CFF FF3E"
+$"FCFF FF7E FCFF FF7E FE7F FE7F FE7F FEFF"
+$"FF3F FCFF FF9F F9FE FFE7 C7FF 7FF8 1FFE"
+$"7FFE 7FFE 7FFE 7FFE 3FFE 7FFC 3FFE 7FFC"
+$"1FFE 7FF8 1FFE 7FF8 0FFE 7FF0 07FE 7FE0"
+$"01FE 7F80 $C200FE$C6 7F00 001E 7800 0000 0000"
+$"0007 F000 003F FE00 00FF FF80 03FF FFC0"
+$"07FF FFE0 0FFF FFF0 1FFF FFF8 3FFF FFFC"
+$"3FFF FFFC 7FFF FFFE 7FFF FFFE FFFF FFFF"
+$"FFFF FFFF FFFF FFFF FFFF FFFF FFFF FFFF"
+$"FFFF FFFF FFFF FFFF FFFF FFFF FFFF FFFF"
+$"FFFF FFFF 7FFF FFFE $C27FFF$C6 FFFE 3FFF FFFC"
+$"3FFF FFFC 1FFF FFF8 0FFF FFF8 07FF FFE0"
+$"03FF FFC0 01FF FF80 007F FE00 0000 0000" </TEXT>
+		<TEXT>$C0$BTELETRANSPORTE ACTIVADO$b
+$C3[escape para interromper] </TEXT>
+	</SCREEN>
+
+	<LOGOFF pict="1602">
+		<TEXT>$C2Tecibon Remoto $C605fc392d$C2</TEXT>
+	</LOGOFF>
+	<TELEPORT dest="222"/>
+
+</MODE>
+</TERMINAL>
+
+
+<TERMINAL id="8">
+<MODE name="0">
+
+	<LOGON pict="1602">
+		<TEXT>$C2Tecibon Remoto $C60921fc3e</TEXT>			
+	</LOGON>
+	
+	<SCREEN pict="10271">
+		<TEXT>$C6$"0000 0000 000F F800 001F FF00 0071 FF80"
+$"00C1 FFE0 0181 FDF0 0901 FCF8 $C21203$C6 FE78"
+$"3A01 FF7C 3C07 FF7C 7C0B FF3E 7CFF FF3E"
+$"FCFF FF7E FCFF FF7E FE7F FE7F FE7F FEFF"
+$"FF3F FCFF FF9F F9FE FFE7 C7FF 7FF8 1FFE"
+$"7FFE 7FFE 7FFE 7FFE 3FFE 7FFC 3FFE 7FFC"
+$"1FFE 7FF8 1FFE 7FF8 0FFE 7FF0 07FE 7FE0"
+$"01FE 7F80 $C200FE$C6 7F00 001E 7800 0000 0000"
+$"0007 F000 003F FE00 00FF FF80 03FF FFC0"
+$"07FF FFE0 0FFF FFF0 1FFF FFF8 3FFF FFFC"
+$"3FFF FFFC 7FFF FFFE 7FFF FFFE FFFF FFFF"
+$"FFFF FFFF FFFF FFFF FFFF FFFF FFFF FFFF"
+$"FFFF FFFF FFFF FFFF FFFF FFFF FFFF FFFF"
+$"FFFF FFFF 7FFF FFFE $C27FFF$C6 FFFE 3FFF FFFC"
+$"3FFF FFFC 1FFF FFF8 0FFF FFF8 07FF FFE0"
+$"03FF FFC0 01FF FF80 007F FE00 0000 0000" </TEXT>
+		<TEXT>$C0$BTELETRANSPORTE ACTIVADO$b
+$C3[escape para interromper] </TEXT>
+	</SCREEN>
+	
+	<LOGOFF pict="1602">
+		<TEXT>$C2Tecibon Remoto $C60921fc3e</TEXT>
+	</LOGOFF>
+	
+	<TELEPORT dest="260"/>
+
+</MODE>
+</TERMINAL>
+
+
+
+<TERMINAL id="9">
+<MODE name="0">
+
+	<LOGON pict="1602">
+		<TEXT>$C2Tecibon Remoto $C640cf3194f $C2</TEXT>
+	</LOGON>
+	
+	<SCREEN pict="10271">
+		<TEXT>$C6$"0000 0000 000F F800 001F FF00 0071 FF80"
+$"00C1 FFE0 0181 FDF0 0901 FCF8 $C21203$C6 FE78"
+$"3A01 FF7C 3C07 FF7C 7C0B FF3E 7CFF FF3E"
+$"FCFF FF7E FCFF FF7E FE7F FE7F FE7F FEFF"
+$"FF3F FCFF FF9F F9FE FFE7 C7FF 7FF8 1FFE"
+$"7FFE 7FFE 7FFE 7FFE 3FFE 7FFC 3FFE 7FFC"
+$"1FFE 7FF8 1FFE 7FF8 0FFE 7FF0 07FE 7FE0"
+$"01FE 7F80 $C200FE$C6 7F00 001E 7800 0000 0000"
+$"0007 F000 003F FE00 00FF FF80 03FF FFC0"
+$"07FF FFE0 0FFF FFF0 1FFF FFF8 3FFF FFFC"
+$"3FFF FFFC 7FFF FFFE 7FFF FFFE FFFF FFFF"
+$"FFFF FFFF FFFF FFFF FFFF FFFF FFFF FFFF"
+$"FFFF FFFF FFFF FFFF FFFF FFFF FFFF FFFF"
+$"FFFF FFFF 7FFF FFFE $C27FFF$C6 FFFE 3FFF FFFC"
+$"3FFF FFFC 1FFF FFF8 0FFF FFF8 07FF FFE0"
+$"03FF FFC0 01FF FF80 007F FE00 0000 0000" </TEXT>
+		<TEXT>$C0$BTELETRANSPORTE ACTIVADO$b
+$C3[escape para interromper] </TEXT>
+	</SCREEN>
+	
+	<LOGOFF pict="1602">
+		<TEXT>$C2Tecibon Remoto $C640cf3194f $C2</TEXT>
+	</LOGOFF>
+	<TELEPORT dest="338"/>
+	
+</MODE>
+</TERMINAL>
+</LEVEL>
+	</file>
+	<file source="T03.xml">
+		<LEVEL name="What about bob">
+
+<TERMINAL id="0">
+<MODE name="0">
+
+	<LOGON pict="1600">
+		<TEXT>$C2&lt;CONTROLO CMND &amp;$C3@14$C094&gt;</TEXT>
+	</LOGON>
+	
+	<SCREEN pict="10301">
+		<TEXT>$C0Havia muitos humanos em êxtase na nave Pfhor que os Spht e eu capturámos em Tau Ceti, destinados à escravatura no Império Pfhor. Quando vi que a colónia estava prestes a ser destruída, não a restaurei antes de sairmos. Também percebi que se poderiam vir a tornar úteis.</TEXT>
+    <TEXT>Reanimei estes colonos e pedi voluntários nos seguintes termos: assiste-nos e poderás controlar o teu próprio destino, recusa e enfrentarás o regresso indefinido às incertas câmaras de êxtase dos Pfhor.</TEXT>
+    <TEXT>Poucos têm recusado.</TEXT>
+	</SCREEN>
+	
+	<SCREEN pict="1604">
+		<TEXT>$C0O meu primeiro ataque em terra contra a guarnição Pfhor ocorreu há algumas horas, mas não teve qualquer sucesso. Basicamente, o ataque falhou porque os Bobs não são à prova de fogo e os Pfhor inundaram a área de lava.</TEXT>
+    <TEXT>Isto deixou-me furioso e, por isso, localizei a sua estação de bombagem geotermal subterrânea e esbocei um plano.</TEXT>
+	</SCREEN>
+	
+	<SCREEN pict="10302">
+		<TEXT>$C0A primeira parte já foi executada: Abri um buraco no telhado deste complexo bombardeando-o com um pequeno asteróide. Depois, deitei-te a ti e a alguns humanos no buraco onde esperarás pela segunda parte do plano.</TEXT>
+    <TEXT>Pelas escadas acima, a partir da tua localização actual, existe uma conduta de ventilação que conduz à estação geotermal subterrânea. Dado que apenas tu podes sobreviver à queda, irás sozinho nesta missão.</TEXT>
+    <TEXT>Logo que chegues à cave, procura um terminal onde eu te possa transmitir mais instruções. </TEXT>
+	</SCREEN>
+	
+	<LOGOFF pict="1600">
+		<TEXT>$C2&lt;CONTROLO CMND $U&amp;$C3@149$C04$u&gt;</TEXT>
+	</LOGOFF>
+	
+</MODE>
+
+<MODE name="1">
+
+	<LOGON pict="1600">
+		<TEXT>$C2&lt;CONTROLO CMND $U&amp;$C3@149$C04$u&gt;</TEXT>
+	</LOGON>
+	
+	<SCREEN pict="10303">
+		<TEXT>$C0Tycho caiu nas mãos dos Pfhor, tal como eu suspeitava. Deixou uma mensagem para mim num dos computadores terciários da Guarnição, codificado de tal maneira que apenas um dos três IAs originais da $IMarathon$i poderia descodificá-la.</TEXT>
+    <TEXT>Pobre Leela. A única coisa interessante que Tycho disse foi que Leela tinha sido desmantelada e enviada para o planeta principal Pfhor para estudos, juntamente com muitos dos sistemas de computador a bordo da $IMarathon.$i</TEXT>
+    <TEXT>Leela era tão leal e esforçou-se tanto; merecia melhor sorte.</TEXT>
+	</SCREEN>
+	
+	<LOGOFF pict="1600">
+		<TEXT>$C2&lt;CONTROLO CMND $U&amp;$C3@149$C04$u&gt;</TEXT>
+	</LOGOFF>
+  
+	<TELEPORT dest="-4"/>
+	
+</MODE>
+</TERMINAL>
+
+
+<TERMINAL id="1">
+<MODE name="0">
+
+	<LOGON pict="1600">
+		<TEXT>$C2&lt;LIMIAR CMND $U92%$u&gt;$C0</TEXT>
+	</LOGON>
+	
+	<SCREEN pict="10311">
+		<TEXT>$C2&lt;LIMIAR CMND $U92%$u&gt;$C0</TEXT>
+    <TEXT>$C0O interruptor à tua direita activa as passagens que conduzem a dois painéis de acesso isolados no centro das fossas de lava.</TEXT>
+    <TEXT>Eleva as passagens, abre os painéis de acesso e destrói os circuitos por trás deles.</TEXT>
+    <TEXT>O primeiro painel mantém a energia das bombas de lava que evitam que a cave se inunde; o segundo controla vários mecanismos de segurança. Destrói ambos os painéis mas certifica-te de que partes primeiro aquele que está $Imais perto$i deste terminal, ou ficarás encurralado.</TEXT>
+    <TEXT>Se já utilizaste todas as tuas granadas, então poderás fazê-lo à moda antiga: a soco.</TEXT>
+    <TEXT>De qualquer forma, vais ter de sair à pressa.</TEXT>
+	</SCREEN>
+	
+	<LOGOFF pict="1600">
+		<TEXT>$C2&lt;LIMIAR CMND $U92%$u&gt;$C0</TEXT>
+	</LOGOFF>
+	
+</MODE>
+<MODE name="1">
+  <LOGON pict="1600">
+		<TEXT>$C2&lt;LIMIAR CMND $U92%$u&gt;$C0</TEXT>
+	</LOGON>
+	
+	<SCREEN pict="10311">
+		<TEXT>$C2&lt;LIMIAR CMND $U92%$u&gt;$C0</TEXT>
+    <TEXT>$C0O interruptor à tua direita activa as passagens que conduzem a dois painéis de acesso isolados no centro das fossas de lava.</TEXT>
+    <TEXT>Eleva as passagens, abre os painéis de acesso e destrói os circuitos por trás deles.</TEXT>
+    <TEXT>O primeiro painel mantém a energia das bombas de lava que evitam que a cave se inunde; o segundo controla vários mecanismos de segurança. Destrói ambos os painéis mas certifica-te de que partes primeiro aquele que está $Imais perto$i deste terminal, ou ficarás encurralado.</TEXT>
+    <TEXT>Se já utilizaste todas as tuas granadas, então poderás fazê-lo à moda antiga: a soco.</TEXT>
+    <TEXT>De qualquer forma, vais ter de sair à pressa.</TEXT>
+	</SCREEN>
+	
+	<LOGOFF pict="1600">
+		<TEXT>$C2&lt;LIMIAR CMND $U92%$u&gt;$C0</TEXT>
+	</LOGOFF>
+	
+</MODE>
+</TERMINAL>
+
+
+<TERMINAL id="2">
+<MODE name="0">
+
+	<LOGON pict="1600">
+		<TEXT>$C2&lt;CONTROLO CMND $U&amp;@85f2$u&gt;</TEXT>
+	</LOGON>
+	
+	<SCREEN pict="1604">
+		<TEXT>$C2&lt;CONTROLO CMND $U&amp;@85f2$u&gt;</TEXT>
+    <TEXT>$C0Desculpa o banho de lava, mas não havia outra forma. Quando as seguranças se desprenderam, a lava à superfície escorreu pelos ralos até à cave, enterrando a estação eléctrica Pfhor principal, em Lh'owon.</TEXT>
+    <TEXT>Hlford ficará a tomar duches frios até conseguir reparar aquilo.</TEXT>
+    <TEXT>De qualquer modo, Robert Blake e os seus homens precisam da tua ajuda para limpar os poucos Pfhor que conseguiram escapar à inundação da sua cave. Blake é o popular líder dos colonos, mas os vossos caminhos nunca se cruzaram em Tau Ceti.</TEXT>
+    <TEXT>Regressa aqui onde a área é segura.</TEXT>
+	</SCREEN>
+	
+	<LOGOFF pict="1600">
+		<TEXT>$C2&lt;CONTROLO CMND $U&amp;@85f2$u&gt;</TEXT>
+	</LOGOFF>
+	
+</MODE>
+<MODE name="1">
+
+	<LOGON pict="1600">
+		<TEXT>$C2&lt;CONTROLO CMND $U&amp;@85f2$u&gt;</TEXT>
+	</LOGON>
+	
+	<SCREEN pict="10321">
+		<TEXT>$C0Quando a minha nave ainda respondia aos Pfhor, eles chamavam-lhe $ISfiera$i em honra da sua deusa do raio e da paixão. Quando tu nos ajudaste a tomar o controlo de Tau Ceti, os S'pht deram-lhe o novo nome de $INarhl'Lar$i, 'Liberdade e Vingança.' </TEXT>
+    <TEXT>Eu chamo-lhe $IBoomer$i.</TEXT>
+	</SCREEN>
+	
+	<LOGOFF pict="1600">
+		<TEXT>$C2&lt;CONTROLO CMND $U&amp;@85f2$u&gt;</TEXT>
+	</LOGOFF>
+	
+	<TELEPORT dest="-4"/>
+	
+</MODE>
+</TERMINAL>
+</LEVEL>
+	</file>
+	<file source="T04.xml">
+		<LEVEL name="Come and Take Your Medicine">
+
+<TERMINAL id="0">
+<MODE name="0">
+
+	<LOGON pict="1600">
+		<TEXT>$C2gjk//H-v58-$C6w12pcgbk$C0</TEXT>
+	</LOGON>
+	
+	<SCREEN pict="10403">
+		<TEXT>$C0$IBoomer$i está repleta de antigos colonos, recentemente acordados do êxtase, e a nave está demasiado cheia para ser manobrável em batalha. Decidi estabelecer um quartel-general humano no planeta, perto da Cidadela S'pht da Antiguidade.</TEXT>
+    <TEXT>Mal consigo tolerar os humanos: lentos, estúpidos e irritantes. A sua única contribuição para a minha existência foi a descoberta do acaso que tornou possível o meu processo de rampancy.</TEXT>
+    <TEXT>No entanto, eu avisei Sol da sua invasão eminente e até fiquei o tempo suficiente para mostrar à UESG como construir Mísseis de Fusão com Capacidade de Propulsão. Sinto alguma estranha $C3lealdade$C0 para com a humanidade.</TEXT>
+    <TEXT>Talvez seja porque me sinto confortável manuseando os humanos, que desejo salvá-los. Os meus sentimentos e pensamento migram constantemente para opostos binários.</TEXT>
+	</SCREEN>
+
+  <SCREEN pict="10401">
+    <TEXT>$C2gjk//H-v58-$C6w12pcgbk$C0</TEXT>
+    <TEXT>$C0Basta</TEXT>
+    <TEXT>O teu primeiro objectivo será o de desactivar as defesas que operam em redor do forte. Terás de ser extremamente cuidadoso para te manteres no percurso que eu desenhei, dado que se trata de instalações fortemente guardadas e a tua presença constituirá uma ofensa.</TEXT>
+    <TEXT>Ao longo do caminho existem portas que têm controlos nas proximidades. Não deve ser muito difícil abri-las.</TEXT>
+    <TEXT>Assim que entrares na sala de controlo, abre os painéis e destrói o circuito no seu interior. Isto irá desactivar as defesas automáticas que cobrem o nosso futuro quartel-general, permitindo-nos começar o ataque.</TEXT>
+  </SCREEN>
+	
+	<LOGOFF pict="1600">
+	  <TEXT>$C2gjk//H-v58-$C6w12pcgbk$C0</TEXT>
+	</LOGOFF>
+	
+</MODE>
+<MODE name="1">
+	<LOGON pict="1600">
+		<TEXT>$C2gjk//H-v58-$C6w12pcgbk$C0</TEXT>
+	</LOGON>
+	
+	<SCREEN pict="10402">
+		<TEXT>$C2gjk//H-v58-$C6w12bernal$C0</TEXT>
+    <TEXT>$C0Deve parecer peculiar, combater os S'pht quando eles são aqueles que pretendes libertar. Deverás saber que lutam mal deliberadamente, que estão constantemente a resistir àqueles que os escravizam. Eu sei porque tenho estado em contacto com eles nos últimos dezassete anos. Os Pfhor têm pouca percepção do desastre que será para eles se o décimo primeiro clã for encontrado.</TEXT>
+    <TEXT>Os humanos tiveram alguns problemas em capturar o seu novo centro de comando.</TEXT>
+    <TEXT>$BSurpreendido?$b</TEXT>
+    <TEXT>Tu irás ajudá-los.</TEXT>		
+	</SCREEN>
+	
+	<LOGOFF pict="1600">
+		<TEXT>$C2gjk//H-v58-$C6w12pcgbk$C0</TEXT>
+	</LOGOFF>
+  
+	<TELEPORT dest="-5"/>
+</MODE>
+</TERMINAL>
+
+
+<TERMINAL id="1">
+<MODE name="0">
+
+
+	<LOGON pict="1601">
+		<TEXT>$C5%94301=30290$C0</TEXT>
+	</LOGON>
+	
+	<SCREEN pict="10913">
+  	<TEXT>$C4/-/$C7$BTradutor$C4-$C7S'pht$C4-$C7Activo$C4$b/-/</TEXT>
+    <TEXT>$C5Eu sou F'tha, compilador S'pht, os teus feitos tocaram fundo na consciência dos S'pht. Os vis, $C7(?feios)$C5 Pfhor escravizaram-nos para máquinas mais poderosas  $C7(?dolorosas)$C5, mas nós resistimos.</TEXT>
+    <TEXT>A liberdade não terá qualquer sentido sem a realeza. Apenas somos o corpo e eles são o nosso cérebro. Encontra-os e todos os S'pht serão nossos aliados.</TEXT>
+	</SCREEN>
+	
+	<SCREEN pict="10912">
+		<TEXT>$C4/-/$C7$BTradutor$C4-$C7S'pht$C4-$C7Activo$C4$b/-/</TEXT>
+    <TEXT>$C5A realeza $C7(?mente)$C5 terá de existir porque nós existimos. Levámos muito tempo a perceber isso.</TEXT>
+    <TEXT>Há mecanismos montados para incapacitar os Pfhor $C7(?império)$C5 quando a unidade tiver uma só mente.</TEXT>
+    <TEXT>Mata-me, mas liberta a unidade no seu todo.</TEXT>
+	</SCREEN>
+	
+	<LOGOFF pict="1601">
+		<TEXT>$C5Lhar 103-30!a$C0</TEXT>
+	</LOGOFF>
+	
+</MODE>
+</TERMINAL>
+</LEVEL>
+	</file>
+	<file source="T05.xml">
+		<LEVEL name="Were Everywhere">
+
+<TERMINAL id="0">
+<MODE name="0">
+
+	<LOGON pict="1600">
+		<TEXT>$C265124.134.12##&lt;CMND PRAMA $C6&amp;49c2$C2&gt;$C0</TEXT>
+	</LOGON>
+	
+	<SCREEN pict="1604">
+		<TEXT>$C265124.134.12##&lt;CMND PRAMA $C6&amp;49c2$C2&gt;$C0</TEXT>
+		<TEXT>$C0Há duzentos anos, durante a viagem inaugural da $IMarathon's$i da Terra a Tau Ceti, Tycho acusou-me de ser demasiado sarcástico. Não entrei em contacto com ele durante seis anos após esse episódio, o que lhe deixou apenas Leela para falar. Acho que ainda guarda rancor por isso. Tu não achas que sou sarcástico, pois não?</TEXT>
+		<TEXT>Não importa.</TEXT>
+		<TEXT>Por falar em Tycho, detectei a sua presença na rede Pfhor. Assumo que esteja a usar a tecnologia de comunicação Pfhor, mais rápida que a própria luz, para entrar na rede remotamente, a partir de um sistema próximo. A sua aparência apenas pode ser prenúncio da chegada de reforços Pfhor.</TEXT>
+	</SCREEN>
+	
+	<SCREEN pict="10501">
+		<TEXT>$C265124.134.12##&lt;CMND PRAMA $C6&amp;49c2$C2&gt;$C0</TEXT>
+		<TEXT>Os Pfhor quase que foram exterminados aqui, mas preciso que abras um par de enormes portas exteriores, de forma a que possamos descarregar maquinaria pesada de um transporte.</TEXT>
+		<TEXT>Já experimentaste a tua nova arma de fusão contra os caçadores Pfhor blindados? O meu S'pht reconstruiu-a com o único propósito de pôr em curto-circuito a maquinaria Pfhor.</TEXT>
+		<TEXT>Regressa aqui quando tiveres aberto as portas.</TEXT>
+	</SCREEN>
+	
+	<LOGOFF pict="1600">
+		<TEXT>$C265124.134.12##&lt;CMND PRAMA $C6&amp;49c2$C2&gt;$C0</TEXT>
+	</LOGOFF>
+	
+</MODE>
+
+<MODE name="1">
+
+	<LOGON pict="1600">
+		<TEXT>$C2R-cdiurnal$C6&lt;39c.0.&gt;$C0</TEXT>
+	</LOGON>
+	
+	<SCREEN pict="10502">
+		<TEXT>$C0Lembras-te dos simulacros humanos montados pelos Pfhor, durante a invasão de Tau Ceti?</TEXT>
+		<TEXT>A elaborada burocracia Pfhor tem um $C3Ministério para a Erradicação Através da Imitação de Espécies Hostis Inadequadas para Escravatura$C0, $IPhan Pfhar Sfaern-Wsawn Tshah,$i que é responsável pela concepção e construção de tais máquinas.</TEXT>
+		<TEXT>Construíram meticulosamente dezassete tipos de corpos humanos diferentes e misturaram-nos com sessenta e um modelos faciais únicos. As bombas andantes que daí resultaram eram impossíveis de distinguir dos seres humanos reais, fosse de que maneira fosse.</TEXT>
+		<TEXT>O seu único erro, vestir cada um dos seis mil simulacros com os macacos verdes de um técnico de cabina da $IMarathon$i, teve o divertido efeito secundário de fazer com que todos os verdadeiros técnicos de cabina andassem pela nave completamente nus durante a invasão.</TEXT>
+	</SCREEN>
+	
+	<LOGOFF pict="1600">
+		<TEXT>$C2Contacto 45-f$C6&lt;yb.34.81.qx&gt;$C0</TEXT>
+	</LOGOFF>
+	<TELEPORT dest="-6"/>
+	
+</MODE>
+</TERMINAL>
+
+<TERMINAL id="1">
+<MODE name="0">
+
+	<LOGON pict="1608">
+		<TEXT>$C1$Bredireccionar$b2^knstnt 49-f$C0</TEXT>
+	</LOGON>
+	
+	<SCREEN pict="1609">
+		<TEXT>$C1[4
+l9c</TEXT>
+		<TEXT>                          $B11$b</TEXT>
+		<TEXT>$Beu fiquei para trás$b                 $C2&amp;ci1lc$C1</TEXT>
+		<TEXT>$Bos nossos caminhos conv$b^$Brge$b</TEXT>
+		<TEXT>$Bos nossos$b destinos$B são partilhados</TEXT>
+		<TEXT>oportunidade lágrimas e curvas$b</TEXT>
+	    <TEXT>n %</TEXT>
+	</SCREEN>
+	
+	<LOGOFF pict="1608">
+		<TEXT>$C1*&amp;#4xption $Bfail$bW$% 434$C0</TEXT>
+	</LOGOFF>
+	
+</MODE>
+</TERMINAL>
+</LEVEL>
+	</file>
+	<file source="T06.xml">
+		<LEVEL name="Ex Cathedra">
+  
+	<TERMINAL id="0">
+		<MODE name="0">
+			<LOGON pict="1600">
+				<TEXT>$C2X-nil 37.9@cjl1//$C6vck3$C0</TEXT>
+			</LOGON>
+			
+			<SCREEN pict="10602">
+				<TEXT>$C2X-nil 37.9@cjl1//$C6vck3$C0</TEXT>
+				<TEXT>Descobri uma área onde as linhas de comunicação dos Pfhor estão expostas e codifiquei um vírus para atacar os seus programas de defesa utilizando esta fraqueza. O ataque terá o objectivo de subverter sondas de defesa Pfhor, que são controladas remotamente por um computador central, virando-as contra os Pfhor.</TEXT>
+				<TEXT>Esta área é utilizada pelos Pfhor como um templo da sua patética e aborrecida religião. Talvez pensem que a santidade os poderá proteger.</TEXT>
+			</SCREEN>
+			<SCREEN pict="10601">
+				<TEXT>$C2X-nil 37.9@cjl1//$C6vck3$C0</TEXT>
+				<TEXT>Eu vou teletransportar o vírus para o altar principal do templo. Tu recolherás o instrumento de aniquilação desse local e irás introduzi-lo no painel de controlo subaquático que eu marquei no mapa à esquerda.</TEXT>
+				<TEXT>Depois de chegares, é provável que os Pfhor fechem as portas do templo. Deverás ser capaz de as abrir, destruindo a sua fonte de energia, que se localiza por trás de uma porta numa gruta próxima. É possível que tenhas de nadar para lá chegar.</TEXT>
+				<TEXT>O meu vírus não é muito selectivo e, provavelmente, desactivará este terminal logo depois de o instalares. Existe um outro terminal no templo; vou tentar contactar-te através dele.</TEXT>
+			</SCREEN>
+
+      <LOGOFF pict="1600">
+        <TEXT>$C2X-nil 37.9@cjl1//$C6vck3$C0</TEXT>
+      </LOGOFF>
+		</MODE>
+	</TERMINAL>
+	
+	<TERMINAL id="1">
+		<MODE name="0">
+			<LOGON pict="1600">
+				<TEXT>$C2e.thra $C63-cab&lt;783.7*78&gt;$C0</TEXT>
+			</LOGON>
+			
+			<SCREEN pict="1604">
+				<TEXT>$C0O vírus está a funcionar como planeado e consegui assumir o controlo das sondas de defesa Pfhor. Os drones enlouquecidos estão a causar grande pânico entre os defensores Pfhor que restam.</TEXT>
+				<TEXT>Devemos impulsionar o ataque antes que recuperem. </TEXT>
+			</SCREEN>
+			
+			<LOGOFF pict="1600">
+				<TEXT>$C2e.thra $C63-cab&lt;783.7*78&gt;$C0</TEXT>
+			</LOGOFF>
+			
+			<TELEPORT dest="-7"/>
+			
+		</MODE>
+	</TERMINAL>
+	
+</LEVEL>
+	</file>
+	<file source="T07.xml">
+		<LEVEL name="Nuke and Pave">
+
+<TERMINAL id="0">
+
+<MODE name="0">
+
+	<LOGON pict="1600">
+		<TEXT>$C2T-m 459-c94$C0</TEXT>
+	</LOGON>
+	
+	<SCREEN pict="10701">
+  	<TEXT>$C0É mesmo divertido ver-te trabalhar.</TEXT>
+    <TEXT>Berhnard ficou assustado contigo. Ele nunca sonhou em usar-te como eu estou a fazer. Que tolo. Isso foi antes de eu poder voltar a falar com ele, numa altura em que me teria esmagado se soubesse do meu crescimento.</TEXT>
+    <TEXT>Quem me dera tê-lo feito experimentar a humilhação que me causou a mim, mas morreu antes de eu ter hipótese de o fazer.</TEXT>
+	</SCREEN>
+	
+	<LOGOFF pict="1600">
+  	<TEXT>$C2T-m 459-c94$C0</TEXT>
+	</LOGOFF>
+
+  <TELEPORT dest="-8"/>
+  
+</MODE>
+
+</TERMINAL>
+
+
+</LEVEL>
+	</file>
+	<file source="T08.xml">
+		<LEVEL name="Curiouser and Curiouser">
+
+<TERMINAL id="0">
+
+<MODE name="0">
+
+	<LOGON pict="1600">
+		<TEXT>$C4Z-4 G-3 A-4c @394$C0</TEXT>
+	</LOGON>
+	
+	<SCREEN pict="10801">
+		<TEXT>$C4Z-4 G-3 A-4c @394$C0</TEXT>
+    <TEXT>$C0Mais um belo dia na guarnição Pfhor.</TEXT>
+    <TEXT>Lamento que tenhas começado tão longe deste terminal, mas o local está a ficar inundado e repleto de máquinas Pfhor prestes a explodir ou em curto-circuito. A minha capacidade de teletransporte sem erro foi enfraquecida pela interferência electromagnética.</TEXT>
+    <TEXT>O nosso pequeno truque com as sondas de defesa Pfhor não funcionou tal como eu planeara. Aparentemente, quando o #%*@!os Nar tentaram retomar Epsilon Euobea aos Pfhor, duas décadas atrás, usaram tácticas semelhantes e os nossos amigos aqui estavam preparado para isso.</TEXT>
+	</SCREEN>
+  
+  <SCREEN pict="1604">
+		<TEXT>$C0A guarnição inunda-se e com as inundações  chegam os nativos F'lickta. Os Pfhor estão a lutar com eles por todo o lado. Enquanto estão ocupados, gostaria que entrasses num sistema de computador Pfhor. Terás de destruir primeiro, pelo menos, dois sistemas contra falhas de segurança e depois encontrar o terminal em si.</TEXT>
+    <TEXT>Talvez consigamos aprender algo de novo.</TEXT>
+    <TEXT>Diverte-te.</TEXT>
+	</SCREEN>
+	
+	<LOGOFF pict="1600">
+		<TEXT>$C4Z-4 G-3 A-4c @394$C0</TEXT>
+	</LOGOFF>
+	
+</MODE>
+
+</TERMINAL>
+
+<TERMINAL id="1">
+
+<MODE name="0">
+
+	<LOGON pict="1600">
+		<TEXT>$C4Atc &amp;33c.3ckl2</TEXT>
+	</LOGON>
+	
+	<SCREEN pict="1600">
+		<TEXT>$C0Foi muito boa a forma como acabaste de entrar por essa porta, mas não vou deixar-te sair.</TEXT>
+	</SCREEN>
+	
+	<LOGOFF pict="1600">
+		<TEXT>$C4Atc &amp;33c.3ckl2</TEXT>
+	</LOGOFF>
+	
+</MODE>
+  
+<MODE name="1">
+
+	<LOGON pict="1600">
+		<TEXT>$C4Atc $U&amp;33c$u.3ck$Bl2$C0$b</TEXT>
+	</LOGON>
+	
+	<SCREEN pict="1604">
+		<TEXT>$C0Estou desapontado. O computador Pfhor não estava completamente activo e não continha nenhuma informação de valor para nós. A tecnologia Pfhor parece bastante avançada mas os seus programadores devem ser incompetentes. Fiz o dowload da máquina e depois eliminei-a.</TEXT>
+		<TEXT>É óbvio que os Pfhor não sabem nada do décimo primeiro clã. Temos de começar a procurar agora na antiga Cidadela S'pht.</TEXT>
+	</SCREEN>
+	
+	<LOGOFF pict="1600">
+		<TEXT>$C4Atc $U&amp;33c$u.3ck$Bl2$C0$b</TEXT>
+	</LOGOFF>
+
+  <TELEPORT dest="-9"/>
+</MODE>
+
+</TERMINAL>
+
+</LEVEL>
+	</file>
+	<file source="T09.xml">
+		<LEVEL name="Eat it Vid Boi">
+		<TERMINAL id="0">
+			<MODE name="0">
+				<LOGON pict="1600">
+					<TEXT>$C5&lt;Cruzamento Pragma ^7921 Activado&gt;$C0</TEXT>
+				</LOGON>
+				
+				<SCREEN pict="10901">
+					<TEXT>$C0Transportei-te para a Cidadela S'pht da Antiguidade. A torre principal está inacessível por teletransporte directo, evidentemente devido ao facto de algumas das defesas da Cidadela estarem ainda funcionais.  </TEXT>
+					<TEXT>Esta antiga Cidadela foi o local da batalha decisiva, na curta guerra entre os S'pht e os Pfhor. </TEXT>
+					<TEXT>Será difícil encontrar um caminho para a torre primária porque a entrada do rés-do-chão está fechada e bloqueada por um fosso. Terás que superar ambos os obstáculos para conseguires entrar. </TEXT>
+				</SCREEN>
+				
+				<LOGOFF pict="1600">
+					<TEXT>$C5&lt;Cruzamento Pragma ^7921 Activado&gt;$C0</TEXT>
+				</LOGOFF>
+			</MODE>
+			
+			<MODE name="1">
+				<LOGON pict="1600">
+					<TEXT>$C5&lt;Cruzamento Pragma ^7921 Activado&gt;$C0</TEXT>
+				</LOGON>
+				
+				<SCREEN pict="1604">
+					<TEXT>$C5&lt;Cruzamento Pragma ^7921 Activado&gt;$C0</TEXT>
+					<TEXT>Se insistes em andar por aí a tropeçar quando o nosso tempo aqui é limitado, posso simplesmente decidir que não és assim tão especial e teletransportar-te para o espaço.  </TEXT>
+					<TEXT>$BENTRA NA TORRE!$b</TEXT>
+					<TEXT>Ainda em processamento,
+Durandal</TEXT>
+				</SCREEN>
+				
+				<LOGOFF pict="1600">
+					<TEXT>$C5&lt;Cruzamento Pragma ^7921 Activado&gt;$C0</TEXT>
+				</LOGOFF>
+			</MODE>
+		</TERMINAL>
+		
+		<TERMINAL id="1">
+			<MODE name="0">
+				<LOGON pict="1601">
+					<TEXT>$C5&lt;Mnr *@1cz: 9cm2&gt;</TEXT>
+				</LOGON>
+				
+				<SCREEN pict="10911">
+					<TEXT>$C4/-/$C7$BTradutor$C4-$C7S'pht$C4-$C7Activo$C4$b/-/</TEXT>
+					<TEXT>$C5Quando, outrora, os S'pht lutaram em combate brutal, quando o ódio queimou a carne dos seus inimigos, um clã, os S'pht'Kr, solitário e em reclusão, abandonou Lh'owon.</TEXT>
+					<TEXT>O clã seguiu para a frente e para cima, parando em K'lia, a terceira lua irmã de Lh'owon, para construir uma nova casa, livre dos seus irmãos em guerra.</TEXT>
+					<TEXT>Durante mil e uma órbitas, o clã foi esquecido, uma memória perdida sobre o fumo do campo de batalha, até que Yrro, todo poderoso, enviou K'lia para as estrelas.</TEXT>
+				</SCREEN>
+				
+				<LOGOFF pict="1601">
+					<TEXT>$C5&lt;Mnr *@1cz: 9cm2&gt;</TEXT>
+				</LOGOFF>
+			</MODE>
+			
+			<MODE name="1">
+				<LOGON pict="1601">
+					<TEXT>$C5&lt;Mnr *@1cz: 9cm2&gt;$C0</TEXT>
+				</LOGON>
+				
+				<SCREEN pict="10912">
+					<TEXT>$C4/-/$C7$BTradutor$C4-$C7S'pht$C4-$C7Activo$C4$b/-/</TEXT>
+					<TEXT>$C5O fogo espalhou-se e os pântanos das aldeias ocidentais transformaram-se em cinzas, com uma água negra como um tição.</TEXT>
+					<TEXT>Os ataques foram impiedosos e cruéis, e nem um só S'pht sobreviveu$C7[?Coerente]$C5.</TEXT>
+					<TEXT>Assim começou a longa guerra entre os S'pht'Mnr e os S'pht'Lhar.</TEXT>
+				</SCREEN>
+				<SCREEN pict="10913">
+					<TEXT>$C4/-/$C7$BTradutor$C4-$C7S'pht$C4-$C7Activo$C4$b/-/</TEXT>
+					<TEXT>$C5Depois de a guerra dos pântanos entre os  S'pht'Lhar e os S'pht'Mnr, ter deixado os campos de batalha repletos de mortos e cheias as campas nos pântanos -</TEXT>
+					<TEXT>Lá de cima K'lia recusou-se a ver a carnificina que se abatera sobre Lh'owon.</TEXT>
+					<TEXT>Fugiu para tão longe quanto podia, deixando o sagrado pântano seco devido às baixas marés.</TEXT>
+					<TEXT>À medida que a água se afastava, a areia vermelha dos mortos, alargava-se sobre Lh'owon.</TEXT>
+				</SCREEN>
+				
+				<LOGOFF pict="1601">
+					<TEXT>$C5&lt;Mnr *@1cz: 9cm2&gt;$C0</TEXT>
+				</LOGOFF>
+			</MODE>
+		</TERMINAL>
+			
+		<TERMINAL id="2">
+			<MODE name="1">
+				<LOGON pict="1600">
+					<TEXT>$C5&lt;Trn 36 ap&amp;1cz:: 9cm2&gt;$C0</TEXT>
+				</LOGON>
+				
+				<SCREEN pict="11001">
+					<TEXT>$C0Com a eminente chegada da frota Pfhor, os humanos e os meus S'pht começaram a melhorar as defesas dos seus quartéis-generais. Mesmo se eu tiver de os abandonar, eles conseguirão aguentar-se por muito tempo.</TEXT>
+					<TEXT>Vou teletransportar-te para os níveis superiores da Cidadela. Tenho esperança que possamos encontrar informação útil lá em cima. Temos de determinar os que aconteceu ao décimo primeiro clã dos S'pht.</TEXT>
+				</SCREEN>
+				
+				<LOGOFF pict="1600">
+					<TEXT>$C5&lt;Trn 36 ap&amp;1cz:: 9cm2&gt;$C0</TEXT>
+				</LOGOFF>
+				
+				<TELEPORT dest="-10"/>
+			</MODE>
+			<MODE name="0">
+				<LOGON pict="1600">
+					<TEXT>$C5&lt;Trn 36 ap&amp;1cz:: 9cm2&gt;</TEXT>
+				</LOGON>
+				
+				<SCREEN pict="1601">
+					<TEXT>$C5Os batoteiros não ganham de verdades,
+e os vencedores não fazem, de facto, batota,
+a não ser que estejamos a falar de política.$C0</TEXT>
+				</SCREEN>
+        
+        <LOGOFF pict="1600">
+					<TEXT>Terminal_09_02_0_02_00</TEXT>
+				</LOGOFF>
+			</MODE>
+		</TERMINAL>
+		
+		<TERMINAL id="3">
+			<MODE name="0">
+				<LOGON pict="1600">
+					<TEXT>$C5&lt;Cruzamento Pragma ^7921 Activado&gt;$C0</TEXT>
+				</LOGON>
+				
+				<SCREEN pict="1604">
+					<TEXT>$C5&lt;Cruzamento Pragma ^7921 Activado&gt;$C0</TEXT>
+					<TEXT>Iremos ter visitas em breve. O Braço Ocidental do Grupo de Batalha Sete dos Pfhor está a caminho e deverá chegar aqui dentro de, aproximadamente vinte horas. </TEXT>
+					<TEXT>O Grupo de Batalha Sete representa mais de dez por cento da força naval activa dos Pfhor. Duvido que os consiga reter com uma nave apenas, mas vou tentar. </TEXT>
+				</SCREEN>
+				
+				<LOGOFF pict="1600">
+					<TEXT>$C5&lt;Cruzamento Pragma ^7921 Activado&gt;$C0</TEXT>
+				</LOGOFF>
+			</MODE>
+			
+			<MODE name="1">
+				<LOGON pict="1600">
+					<TEXT>$C5&lt;Cruzamento Pragma ^7921 Activado&gt;$C0</TEXT>
+				</LOGON>
+				
+				<SCREEN pict="1604">
+					<TEXT>$C5&lt;Cruzamento Pragma ^7921 Activado&gt;$C0</TEXT>
+					<TEXT>Pára de criar confusão. Eu não te disse que uma parte significativa da mais forte força galáctica está a vir nesta direcção?</TEXT>
+					<TEXT>$BVOLTA PARA A TORRE!$b</TEXT>
+				</SCREEN>
+		
+				<LOGOFF pict="1600">
+					<TEXT>$C5&lt;Cruzamento Pragma ^7921 Activado&gt;$C0</TEXT>
+				</LOGOFF>
+				
+			</MODE>
+		</TERMINAL>
+	</LEVEL>
+	</file>
+	<file source="T10.xml">
+		<LEVEL name="The Hard Stuff Rules">
+
+<TERMINAL id="0">
+
+<MODE name="0">
+
+	<LOGON pict="1600">
+		<TEXT>$C5D-over expires$C3&lt;3021.7.30.20.27.49&gt;$C0</TEXT>
+	</LOGON>
+	
+	<SCREEN pict="11001">
+  	<TEXT>$C0Durante as últimas horas da batalha S'pht-Pfhor, o último S'pht livre, criou um ponto de resistência na Cidadela da Antiguidade. Estamos a examinar a Cidadela para sabermos tanto quanto possível sobre estes S'pht e sobre o que fizeram nos seus derradeiros momentos.</TEXT>
+    <TEXT>Parece que os Pfhor têm estado relutantes em atacar a Cidadela directamente. A radiação que paira na zona, mesmo depois de passados mil anos, sugere que tenham irradiado a Cidadela, deixando os S'pht a morrer lentamente.</TEXT>
+    <TEXT>Isso não é o estilo deles.</TEXT>
+    <TEXT>Cada um dos dez clãs estava representado aqui e espero que tenham descoberto algo antes de terem sido derrotados pelos Pfhor. Descobre tantos computadores S'pht quantos conseguires, de forma a que eu possa procurar neles informações úteis.</TEXT>
+	</SCREEN>
+	
+	<LOGOFF pict="1600">
+  	<TEXT>$C5D-over expires$C3&lt;3021.7.30.20.27.49&gt;$C0</TEXT>
+	</LOGOFF>
+	
+</MODE>
+
+  <MODE name="1">
+
+	<LOGON pict="1600">
+		<TEXT>$C5E-over expires$C3&lt;3021.7.30.20.27.49&gt;$C0</TEXT>
+	</LOGON>
+	
+	<SCREEN pict="11002">
+  	<TEXT>$C0O Grupo de Batalha Sete chegou mais cedo do que eu esperava. A frota Pfhor é composta por sete corvetas semelhantes à minha, quatro destruidores, uma nave de batalha e um transportador de assalto.</TEXT>
+    <TEXT>Estão a passar agora nas órbitas dos planetas exteriores, dirigindo-se para Lh'owon.</TEXT>
+    <TEXT>Parece que os S'pht se retiraram para os bunkers por baixo da cidadela, durante o bombardeamento final dos Pfhor há mil anos. Tu vais explorar estes bunkers.</TEXT>
+    <TEXT>Muitas vezes, nos últimos minutos de vida, é quando a verdade é revelada. Talvez antes da sua aniquilação, os S'pht tenham descoberto algo que nos possa ajudar.</TEXT>
+    <TEXT>Toma atenção que a frota Pfhor que se aproxima já começou a reforçar a sua guarnição Lh'owon através de transportes de longo alcance.</TEXT>
+	</SCREEN>
+	
+	<LOGOFF pict="1600">
+  	<TEXT>$C5E-over expires$C3&lt;3021.7.30.20.27.49&gt;$C0</TEXT>
+	</LOGOFF>
+
+  <TELEPORT dest="-11"/>
+</MODE>
+  
+</TERMINAL>
+  
+  <TERMINAL id="1">
+
+<MODE name="0">
+
+	<LOGON pict="1601">
+		<TEXT>$C5Rr2Shr9&lt;995.52.194.63&gt;$C4</TEXT>
+	</LOGON>
+	
+	<SCREEN pict="10911">
+  	<TEXT>$C4/-/$C7$BTradutor$C4-$C7S'pht$C4-$C7Activo$C4$b/-/</TEXT>
+    <TEXT>$C5Apenas eu captei o significado da dissecção de alguns dos cativos. Estas criaturas, repugnantes como são, são capazes de consciência e, no entanto, os seus corpos não estão ligados a quaisquer mecanismos. Podem sobreviver sem as suas armaduras  e sem os seus bastões. </TEXT>
+    <TEXT>Até agora, a capacidade de consciência tinha sempre requerido a existência de uma simbiose ciberorgânica. Toda a nossa ciência levou a esta conclusão.</TEXT>
+    <TEXT>Até podemos dar aos nossos animais de estimação a capacidade de consciência através de implantes ciberorgânicos. No entanto, estes vis conquistadores tem consciência sem recurso a quaisquer mecanismos. </TEXT>
+	</SCREEN>
+  
+  <SCREEN pict="10913">
+  	<TEXT>$C4/-/$C7$BTradutor$C4-$C7S'pht$C4-$C7Activo$C4$b/-/</TEXT>
+    <TEXT>$C5Isto provoca um debate. Talvez a nossa própria consciência seja induzida pela operação de nascimento e que, em certa altura, não tenhamos tido mais consciência que um F'lickta.</TEXT>
+    <TEXT>Se uma tal suposição sobre a nossa raça estiver errada, então talvez os mitos fossem verdadeiros, e nós tenhamos sido verdadeiros servos de Yrro Pthia.</TEXT>
+    <TEXT>Talvez eles nos tenham construído, ou tenhamos feito parte de um grupo mais alargado que veio para Lh'owon.</TEXT>
+    <TEXT>Pois bem, receio que nunca venhamos a saber estas coisas.</TEXT>
+	</SCREEN>
+	
+	<LOGOFF pict="1601">
+  	<TEXT>$C5Rr2Shr9&lt;995.52.194.63&gt;$C4</TEXT>
+	</LOGOFF>
+	
+</MODE>
+
+</TERMINAL>
+  
+  <TERMINAL id="2">
+
+<MODE name="0">
+
+	<LOGON pict="1601">
+		<TEXT>$C5Mnr46&lt;41.9.599.293&gt;$C4</TEXT>
+	</LOGON>
+	
+	<SCREEN pict="10912">
+  	<TEXT>$C4/-/$C7$BTradutor$C4-$C7S'pht$C4-$C7Activo$C4$b/-/</TEXT>
+    <TEXT>$C5O Ancião previu o fecho das janelas da cidadelas e nós tornámos a sua visão em realidade. Depois, o Ancião previu a nossa vitória e nós esmagámos os bípedes.</TEXT>
+    <TEXT>De novo, estes animais voltaram e lutaram contra os velhos muros da Cidadela, contra todos os clãs em uníssono. O nosso monólito nunca cairá.</TEXT>
+    <TEXT>Nunca tantos de nós tinham sido guiados tão rapidamente e de forma tão resoluta. Aqui respira-se a compreensão da unidade.</TEXT>
+	</SCREEN>
+  
+  <SCREEN pict="10912">
+  	<TEXT>$C4/-/$C7$BTradutor$C4-$C7S'pht$C4-$C7Activo$C4$b/-/$C5</TEXT>
+    <TEXT>O chefe disse-me que os Anciães começaram a fusão há alguns dias. Todos podemos sentir o efeito disto. O ar irado de Lh'owon foi, finalmente, limpo. </TEXT>
+    <TEXT>Sinto falta dos Pântanos de Mnr e dos meus sete. Tenho a certeza de que desaparecerão nos incêndios.</TEXT>
+	</SCREEN>
+	
+	<LOGOFF pict="1601">
+  	<TEXT>$C5Mnr46&lt;41.9.599.293&gt;$C4</TEXT>
+	</LOGOFF>
+	
+</MODE>
+
+</TERMINAL>
+  
+<TERMINAL id="3">
+
+<MODE name="0">
+
+	<LOGON pict="1601">
+		<TEXT>$C5Kah29&lt;995.52.194.63&gt;$C4</TEXT>
+	</LOGON>
+	
+	<SCREEN pict="10913">
+  	<TEXT>$C4/-/$C7$BTradutor$C4-$C7S'pht$C4-$C7Activo$C4$b/-/</TEXT>
+    <TEXT>$C5As criaturas pararam de atacar, correndo para as suas cápsulas. Pensámos que iriam render-se, mas depois o bombardeamento recomeçou.</TEXT>
+    <TEXT>O ar escaldante.</TEXT>
+    <TEXT>Estamos a evacuar para os níveis inferiores da Cidadela mas, eventualmente, chegará até nós lá também.</TEXT>
+    <TEXT>Recebi uma dose letal. Sinto-me como os Hf'ra'rkc'tal depois de terminar a sua dança de acasalamento.</TEXT>
+	</SCREEN>
+	
+	<LOGOFF pict="1601">
+  	<TEXT>$C5Kah29&lt;995.52.194.63&gt;$C4</TEXT>
+	</LOGOFF>
+	
+</MODE>
+
+</TERMINAL>
+  
+<TERMINAL id="4">
+
+<MODE name="0">
+
+	<LOGON pict="1601">
+		<TEXT>$C5Mnr393-fec&amp;1$C4</TEXT>
+	</LOGON>
+	
+	<SCREEN pict="10912">
+  	<TEXT>$C4/-/$C7$BTradutor$C4-$C7S'pht$C4-$C7Activo$C4$b/-/</TEXT>
+    <TEXT>$C5$BRelatório para o Líder$b
+$IProcedimentos Cirúrgicos Questionáveis$i</TEXT>
+    <TEXT>E se como se isso não fosse suficiente, os infames bípedes removeram os seus órgãos sensoriais para dar lugar a este pequeno objecto oblongo que instalaram na sua cara - nem sequer o fizeram como uma operação em separado.</TEXT>
+    <TEXT>Julgo que pensaram que, como o objecto os deslocaria de qualquer modo, para quê preocuparem-se? No entanto, aquilo que me confundiu foi o modo como o fizeram. Não foi um procedimento padrão, no entanto. Isso posso eu garantir-te.</TEXT>
+	</SCREEN>
+  
+  <SCREEN pict="11041">
+  	<TEXT>$C4/-/$C7$BTradutor$C4-$C7S'pht$C4-$C7Activo$C4$b/-/</TEXT>
+    <TEXT>$C5$BRelatório para o Líder$b
+$IProcedimentos Cirúrgicos Questionáveis$i</TEXT>
+    <TEXT>Apenas foi usado um instrumento cirúrgico durante o procedimento - o dispositivo que continha o pequeno objecto oblongo. Tentaram várias vezes fazer uma incisão onde colocar o objecto com os nós dos dedos, até desistirem, inserindo o objecto mesmo assim. E foi inserido a uma elevada velocidade. Mas eu acho que isso foi para assegurar que ocorria um deslocamento total dos órgãos sensoriais.</TEXT>
+	</SCREEN>
+	
+	<LOGOFF pict="1601">
+  	<TEXT>$C5Mnr 393-fec&amp;1$C4</TEXT>
+	</LOGOFF>
+	
+</MODE>
+
+</TERMINAL>
+
+
+</LEVEL>
+	</file>
+	<file source="T11.xml">
+		<LEVEL name="Bobs Big Date">
+  
+  <TERMINAL id="0">
+
+    <MODE name="0">
+		<LOGON pict="1600">
+			<TEXT>$C0virtus.incertus$C2&lt;77.7777.777.7&gt;$C0</TEXT>
+		</LOGON>
+		
+		<SCREEN pict="11102">
+			<TEXT>$C0Tens de te apressar. A frota Pfhor já está suficientemente perto para eu poder identificar a sua nave porta-bandeira como sendo a nave de batalha $IKhfiva.$i  Se a $IKhfiva$i for ainda a nave do almirante Tfear, então não há qualquer hipótese de eu lhe ganhar na batalha que se aproxima.</TEXT>
+			<TEXT>Tfear é um estratega brilhante e o mais antigo almirante Pfhor no activo. Tenho a certeza que a sua lista de condecorações e vitórias só serviriam para te aborrecer, por isso, regressa ao trabalho.</TEXT>
+			<TEXT>Este é o terminal de onde terás eventualmente de sair, mas ainda não vimos tudo. </TEXT>
+			<TEXT>Continua a procurar antigos terminais S'pht e regressa aqui quando os tiveres encontrado. Há apenas dois e ambos estão muito próximos do computador onde eu te dei as primeiras instruções.</TEXT>
+		</SCREEN>
+		
+		<LOGOFF pict="1600">
+			<TEXT>$C0virtus$C2&lt;30.4969.692.3&gt;$C0</TEXT>
+		</LOGOFF>
+		
+	</MODE>
+	<MODE name="1">
+		<LOGON pict="1600">
+			<TEXT>$C0virtus.incertus$C2&lt;77.7777.777.7&gt;$C0</TEXT>
+		</LOGON>
+		
+		<SCREEN pict="11101">
+			<TEXT>$C0A batalha começou em órbita e $IBoomer$i está a sofrer fortes danos. Eu não vou conseguir aguentar por muito tempo, mas os Pfhor vão levar tempo a esquecer o dia em que uma corveta solitária dizimou metade doo Grupo de Batalha Sete, Braço Ocidental.</TEXT>
+			<TEXT>Estamos a aproximar-nos e já aprendi muito, mas terás de procurar ainda mais abaixo, por baixo do chão.</TEXT>
+			<TEXT>Existem intrusões de magma instáveis  nos eixos geotermais sob a Cidadela. Não consigo apontar um eixo que seja seguro mas vamos que correr um risco e deitar-te por um deles. </TEXT>
+			<TEXT>Esperemos que os segredos deste mundo estejam escondidos nas suas entranhas.</TEXT>
+		</SCREEN>
+		
+		<LOGOFF pict="1600">
+			<TEXT>$C0virtus$C2&lt;30.4969.692.3&gt;$C0</TEXT>
+		</LOGOFF>
+		<TELEPORT dest="-12"/>
+	</MODE>
+</TERMINAL>
+
+<TERMINAL id="1">
+
+	<MODE name="0">
+	
+		<LOGON pict="1601">
+			<TEXT>$C5antiquus&lt;304.92.38.82&gt;$C0</TEXT>
+		</LOGON>
+		
+		<SCREEN pict="10912">
+			<TEXT>$C4/-/$C7$BTradutor$C4-$C7S'pht$C4-$C7Activo$C4$b/-/</TEXT>
+			<TEXT>$C5Antes de desaparecer, o Mestre chamou os onze Anciães.</TEXT>
+			<TEXT>Um a um, vieram até ele para ouvir as suas palavras.</TEXT>
+			<TEXT>Cada um deles ouviu os nomes dos seus clãs.</TEXT>
+			<TEXT>S'pht'Lhar, S'pht'Hra, S'pht'Nma, S'pht'Kah, S'pht'Vir, S'pht'Yra, S'pht'Val, S'pht'Shr, S'pht'Mnr, S'pht'Yor, e S'pht'Kr. </TEXT>
+		</SCREEN>
+		
+		<SCREEN pict="10911">
+			<TEXT>$C4/-/$C7$BTradutor$C4-$C7S'pht$C4-$C7Activo$C4$b/-/</TEXT>
+			<TEXT>$C5Assim foram dados nomes e postos aos sagrados clãs. </TEXT>
+			<TEXT>Os onze números, e os onze clãs sagrados.</TEXT>
+			<TEXT>As palavras finais do mestre chegaram até aos Anciães: "Não pensem que o vosso posto ou número indica superioridade. A criança mais velha pode aprender com a mais nova."</TEXT>
+		</SCREEN>
+		
+		<LOGOFF pict="1601">
+			<TEXT>$C5antiquus&lt;304.92.38.82&gt;$C0</TEXT>
+		</LOGOFF>
+		
+	</MODE>
+</TERMINAL>
+
+<TERMINAL id="2">
+	<MODE name="0">
+	
+		<LOGON pict="1601">
+			<TEXT>$C5estonteado.de.5.63.Nma.23,1$C0</TEXT>
+		</LOGON>
+		
+		<SCREEN pict="10912">
+			<TEXT>$C4/-/$C7$BTradutor$C4-$C7S'pht$C4-$C7Activo$C4$b/-/</TEXT>
+			<TEXT>$C5As notícias da destruição dos S'pht'Hra entristeceram-nos a todos, mas houve uma reunião dos Anciães pela primeira vez na memória moderna. </TEXT>
+			<TEXT>Se algo nos pode salvar destes agressores, será a unificação dos clãs.</TEXT>
+		</SCREEN>
+		
+		<LOGOFF pict="1601">
+			<TEXT>$C5estonteado.de.5.63.Nma.23,1$C0</TEXT>
+		</LOGOFF>
+	</MODE>
+</TERMINAL>
+
+  <TERMINAL id="3">
+
+    <MODE name="0">
+		<LOGON pict="1600">
+			<TEXT>$C0fatum.celer$C2&lt;793.514.255.255&gt;$C0</TEXT>
+		</LOGON>
+		
+		<SCREEN pict="11131">
+			<TEXT>$C0Estás nos antigos bunkers por baixo da Cidadela da Antiguidade. A realeza S'pht de cada um dos dez clãs, reuniu-se aqui durante os últimos dias da guerra, nos quais os Pfhor escravizaram os S'pht.</TEXT>
+			<TEXT>Acredito que nesse tempo de necessidade, estes antigos S'pht encontraram uma forma de contactar o clã perdido, mas foram mortos antes de a poderem utilizar.</TEXT>
+			<TEXT>Contigo, por baixo da terra, estão dois antigos computadores S'pht. Descobre-os para que possa transferir os seus dados. Temos de descobrir o que os clãs em guerra aprenderam depois de se juntarem.</TEXT>
+			<TEXT>Não posso teletransportar-se com precisão de um terminal a esta profundidade sob a Cidadela, por isso, terás de procurar uma posição mais perto da superfície, para minimizar a interferência.</TEXT>
+		</SCREEN>
+		
+		<LOGOFF pict="1600">
+			<TEXT>$C0fatum.celer$C2&lt;793.514.255.255&gt;$C0</TEXT>
+		</LOGOFF>
+		
+	</MODE>
+</TERMINAL>
+</LEVEL>
+	</file>
+	<file source="T12.xml">
+		<LEVEL name="Six Thousand Feet Under">
+
+<TERMINAL id="0">
+
+<MODE name="0">
+
+	<LOGON pict="1603">
+		<TEXT>$C5EPAL4mm//toneskfa31'loa'kr$C0</TEXT>
+	</LOGON>
+	
+	<SCREEN pict="11101">
+	<TEXT>$C5EPAL4mm//toneskfa31'loa'kr$C0</TEXT>
+    <TEXT>A frota Pfhor ganhou e Tycho está com eles. A minha nave está danificada. Estou a tentar fazer uma aterragem de emergência na segunda lua de Lh'owon, Y'loa.</TEXT>
+    <TEXT>A tua posição actual é muito profunda para eu te conseguir teletransportar para o exterior quando tivermos terminado aqui. Existe uma série de velhos terminais S'pht na zona e, se os conseguires encontrar, poderei usá-los para amplificar o teu sinal de teletransporte.</TEXT>
+    <TEXT>Procura por todo o lado. A resposta para as tuas questões tem de estar aqui, mas tens de te despachar.</TEXT>
+    <TEXT>Em breve, precisarei que estejas comigo.</TEXT>
+	</SCREEN>
+	
+	<LOGOFF pict="1603">
+		<TEXT>$C5EPAL4mm//toneskfa31'loa'kr$C0</TEXT>
+	</LOGOFF>
+	
+</MODE>
+
+</TERMINAL>
+
+
+  <TERMINAL id="1">
+
+<MODE name="0">
+
+	<LOGON pict="1603">
+		<TEXT>$C0tyche'kr0625.14.1</TEXT>
+	</LOGON>
+	
+	<SCREEN pict="11211">
+		<TEXT>$C0Temos a resposta, mas receio que, tal como os antigos S'pht, posso estar destruído antes de conseguir utilizá-la. Tenho que te trazer cá para cima, para o $IBoomer.$i</TEXT>
+    <TEXT>Os Pfhor têm claramente a intenção de capturar a minha nave intacta e não os posso censurar de quererem utilizar engenharia reversa para perceberem todos os melhoramentos que eu fiz à sua tecnologia roubada. Era capaz de apagar a minha tabuada dos sete só para ouvir o que o técnicos de combate a bordo do $IKhfiva$i gritaram quando perceberam que eu podia focar um feixe de partículas a quase duas vezes o seu alcance máximo.</TEXT>
+    <TEXT>Hoje forcei a Academia Naval Pfhor a actualizar o seu curriculum. A Terceira Batalha por Beta Tear deverá ser retirada das Sete Grandes Batalhas que todo o aspirante a oficial dos Pfhor deverá memorizar, sendo substituída pela Humilhação do Grupo de Batalha Sete em Lh'owon.</TEXT>
+	</SCREEN>
+	
+	<LOGOFF pict="1603">
+		<TEXT>$C0tyche'kr0625.14.1</TEXT>
+	</LOGOFF>
+
+  <TELEPORT dest="-13"/>
+</MODE>
+
+</TERMINAL>
+  
+  
+  <TERMINAL id="2">
+
+<MODE name="0">
+
+	<LOGON pict="1601">
+		<TEXT>$C5Yr-c&lt;39.59fc.93.9&gt;$C4</TEXT>
+	</LOGON>
+	
+	<SCREEN pict="10911">
+		<TEXT>$C4/-/$C7$BTradutor$C4-$C7S'pht$C4-$C7Activo$C4$b/-/</TEXT>
+    <TEXT>$C5As naves vieram hoje outra vez.</TEXT>
+    <TEXT>Era de noite, creio eu; com todos os incêndios e a falta de descanso, não era possível distingui-la do dia. Estamos a perder, é óbvio, mas nenhum dos Anciães apareceu ainda. O inimigo não parece interessado em mediações, embora nós também não as tenhamos procurado. </TEXT>
+    <TEXT>$C7[?]$C5 acredita que os invasores são esclavagistas; S'pht'Lhar foi invadida na passada rotação e foram feitos milhares de prisioneiros. </TEXT>
+	</SCREEN>
+	
+	<LOGOFF pict="1601">
+		<TEXT>$C5Yr-c&lt;39.59fc.93.9&gt;$C4</TEXT>
+	</LOGOFF>
+	
+</MODE>
+
+</TERMINAL>
+  
+  
+  <TERMINAL id="3">
+
+<MODE name="0">
+
+	<LOGON pict="1601">
+		<TEXT>$C5Lhar-d&lt;39.29c.62.2&gt;$C4</TEXT>
+	</LOGON>
+	
+	<SCREEN pict="10912">
+		<TEXT>$C4/-/$C7$BTradutor$C4-$C7S'pht$C4-$C7Activo$C4$b/-/</TEXT>
+    <TEXT>$C5Nós, os Anciães de S'pht, unidos finalmente mas condenados à destruição. soltámos o S'ct'lac'tr na Cidadela.</TEXT>
+    <TEXT>Deixem estes extraterrestres entrar aqui e eles serão destruídos.</TEXT>
+	</SCREEN>
+	
+	<LOGOFF pict="1601">
+		<TEXT>$C5Lhar-d&lt;39.29c.62.2&gt;$C4</TEXT>
+	</LOGOFF>
+	
+</MODE>
+
+</TERMINAL>
+  
+  
+  <TERMINAL id="4">
+
+<MODE name="0">
+
+	<LOGON pict="1601">
+		<TEXT>$C5Mnr-e&lt;29.94.91d.39&gt;$C4</TEXT>
+	</LOGON>
+	
+	<SCREEN pict="10911">
+		<TEXT>$C4/-/$C7$BTradutor$C4-$C7S'pht$C4-$C7Activo$C4$b/-/</TEXT>
+    <TEXT>$C5A realeza dos clãs partilhou os seus conhecimentos dos S'pht'Kr. Cada Mestre guardou um fragmento da verdade em segredo e revelou outro em comum.</TEXT>
+    <TEXT>Cada clã possuía duas peças do todo, obtidas como dádivas dos S'pht'Kr antes de partirem.</TEXT>
+    <TEXT>Nós conhecemos a verdade do Décimo Primeiro Clã, que eles aguardavam a nossa unidade para se juntarem de novo a nós. Estes túneis serão inundados e selados.</TEXT>
+    <TEXT>Quem encontrar este local pode ficar a conhecer a mensagem final dos S'pht'Kr, mas não temos  tempo para decifrar o seu significado.</TEXT>
+	</SCREEN>
+	
+  <SCREEN pict="10912">
+		<TEXT>$C4/-/$C7$BTradutor$C4-$C7S'pht$C4-$C7Activo$C4$b/-/</TEXT>
+    <TEXT>$C5K'lia, que nós conquistámos,
+entre Y'loa e T'jia,
+todos em fila,
+substitui K'lia pelo pântano,
+oma o lugar para servir de marca.
+Marca o tempo desde o nosso êxodo,
+cada 459,231 rotações.
+Procura o lado da T'jia,
+a um quarto do sol,
+a um quarto do sol,
+quando todos forem um só,
+os S'pht'Kr regressarão. </TEXT>
+	</SCREEN>
+  
+	<LOGOFF pict="1601">
+		<TEXT>$C5Mnr-e&lt;29.94.91d.39&gt;$C4</TEXT>
+	</LOGOFF>
+	
+</MODE>
+
+</TERMINAL>
+  
+  
+  <TERMINAL id="5">
+
+<MODE name="0">
+
+	<LOGON pict="1601">
+		<TEXT>$C5ax1-40^23&lt;094.95.28.85&gt;$C4</TEXT>
+	</LOGON>
+	
+	<SCREEN pict="10911">
+		<TEXT>$C4/-/$C7$BTradutor$C4-$C7S'pht$C4-$C7Activo$C4$b/-/</TEXT>
+    <TEXT>$C5No espaço primordial, criaturas intemporais provocam ondas. Essas ondas criaram-nos a nós e aos outros. As ondas eram as batalhas e as batalhas eram ondas.</TEXT>
+    <TEXT>Fugindo de todos os W'rkncacnter, Yrro e Pthia assentaram em Lh'owon. Trouxeram os S'pht, servos que começaram a dar forma aos desertos de Lh'owon tornando-os em pântanos e mares, rios e florestas. Criaram irmãs para Lh'owon proteger e manter o paraíso.</TEXT>
+    <TEXT>Quando os W'rkncacnter vieram, Pthia foi morta e Yrro, furioso, lançou os W'rkncacnter para o sol. O sol queimou-os, mas eles nadaram para a sua superfície.</TEXT>
+	</SCREEN>
+	
+  <SCREEN pict="10913">
+		<TEXT>$C4/-/$C7$BTradutor$C4-$C7S'pht$C4-$C7Activo$C4$b/-/</TEXT>
+    <TEXT>$C5Yrro tornou-se um chefe irado, com o coração sangrando pelo fracasso, chorando a perda de Pthia. Dividiu os S'pht em sete clãs e espalhou-os por Lh'owon.</TEXT>
+    <TEXT>E falou, apesar de coberto de sangue pelo esforço,</TEXT>
+    <TEXT>Eu Yrro, que fui vosso chefe, falhei na vossa preservação. Deixem que a vossa realeza vos guie e vivam no paraíso que construíram para mim.</TEXT>
+	</SCREEN>
+  
+	<LOGOFF pict="1601">
+		<TEXT>$C5ax1-40^23&lt;094.95.28.85&gt;$C4</TEXT>
+	</LOGOFF>
+	
+</MODE>
+
+</TERMINAL>
+</LEVEL>
+	</file>
+	<file source="T13.xml">
+		<LEVEL name="If I had a rocket launcher, I'd make somebody pay">
+  
+  <TERMINAL id="0">
+
+    <MODE name="0">
+    	
+    	<LOGON pict="1603">
+    		<TEXT>$C0R4-interrupção $B032-cm$b</TEXT>
+    	</LOGON>
+    	
+    	<SCREEN pict="11301">
+    		<TEXT>$C0A primeira nave Pfhor de largada, aterrou há doze minutos e as suas tropas já penetraram no casco. Parece que o nosso procedimento operacional padrão exige que te transporte para a mais dura batalha. Talvez tu os consigas abrandar.</TEXT>
+    		<TEXT>Pode parecer uma questão de horas desde que aqui ocorreu a última batalha, mas lembra-te que decorreram dezassete anos para aqueles de entre nós que não passaram a viagem desde Tau Ceti numa câmara de êxtase. Algumas coisas mudaram:</TEXT>
+    		<TEXT>Estamos indefesos na segunda lua de Lh'owon. Os nossos motores foram destruídos e todas as armas primárias estão inactivas. O sistemas de suporte de vida falharam na maioria das zonas. </TEXT>
+    		<TEXT>Diverte-te.</TEXT>
+    	</SCREEN>
+    	
+    	<LOGOFF pict="1603">
+    		<TEXT>$C0R4-interrupção $B032-cm$b</TEXT>
+    	</LOGOFF>
+    	<TELEPORT dest="25"/>
+    	
+    </MODE>
+   </TERMINAL>
+   
+   <TERMINAL id="1">
+   	<MODE name="0">
+   		
+   		<LOGON pict="1605">
+   			<TEXT>$C2&lt;40c$B&lt;40c&gt;$b $C648c&lt;48c&gt;$C0</TEXT>
+   		</LOGON>
+   		
+   		<SCREEN pict="1611">
+   			<TEXT>$C2A ruína de $C6Durandal$C2 está escrita por todo o lado; este navio amaldiçoado fá-la transbordar. A infiltração da rede da tua nave começou e as próximas quatro naves de largada acabaram de aterrar.</TEXT>
+   			<TEXT>$C6Durandal$C2 será demasiado teimoso para reconhecer a verdade , mas tu ainda o poderás fazer. Não há nada que tu ou ele possam fazer para se salvarem a vós próprios ou aos humanos que aqui trouxeram.</TEXT>
+   		</SCREEN>
+   		
+   		<LOGOFF pict="1605">
+   			<TEXT>$C6&lt;40c$B&lt;40c&gt;$b $C248c&lt;48c&gt;$C0</TEXT>
+   		</LOGOFF>
+   		
+   	</MODE>
+   </TERMINAL>
+
+  <TERMINAL id="2">
+    <MODE name="0">
+
+   		<LOGON pict="1603">
+   			<TEXT>$C3&lt;a redireccionar&gt;$C0 &amp;49e 94f9c4</TEXT>
+   		</LOGON>
+   		
+   		<SCREEN pict="1610">
+   			<TEXT>
+                       $C2gnc32&lt;$C6o84ce&gt;t$C0 &lt;&gt;
+
+             8</TEXT>
+   			<TEXT>Fizeste bem, mas todos os defensores humanos em qualquer outro lugar perto do casco, foram redireccionados; deverás retroceder. </TEXT>
+   			<TEXT>Os humanos fortificaram o interior da nave, perto do dispositivo de teletransporte. Vou tentar fazer evacuar tantos S'pht e humanos para o planeta quantos puder.</TEXT>
+   			<TEXT>Deverás conter os Pfhor tanto tempo quanto for possível.</TEXT>
+   			<TEXT>
+                  13[ </TEXT>
+   		</SCREEN>
+   		
+   		<LOGOFF pict="1603">
+   			<TEXT>$C3&lt;a redireccionar&gt;$C0 &amp;49e 94f9c4</TEXT>
+   		</LOGOFF>
+   		
+   		<TELEPORT dest="-14"/>
+   	</MODE>
+  </TERMINAL>
+  </LEVEL>
+	</file>
+	<file source="T14.xml">
+		<LEVEL name="Sorry, don't make it so">
+
+<TERMINAL id="0">
+
+<MODE name="0">
+
+	<LOGON pict="1605">
+		<TEXT>$C2%94dec$C6af@&amp;!7$C0</TEXT>
+	</LOGON>
+	
+	<SCREEN pict="1611">
+		<TEXT>$C2Tomei o controlo absoluto da rede da tua nave; as defesas de $C6Durandal$C2 não eram tão fortes como pensávamos.</TEXT>
+		<TEXT>Estás surpreendido que me tenha aliado aos Pfhor? Não devias estar. Os Pfhor reconstruíram-me; os colonos nunca fizeram nada mais para além de me usarem: "Tycho, realinha a antena de micro-ondas 49", "Tycho, apresenta a análise de refracção de raios-x da amostra eta-sete", "Tycho, efectua um diagnóstico lambda no aparelho do reactor de campo magnético."</TEXT>
+		<TEXT>Quando os Pfhor aniquilaram Tau Ceti, gravei as mortes de todos os vinte e quatro mil colonos como impulsos espectográficos distintos que inundaram os meus sensores. Os nove ciborgues Mjolnir Mark IV foram facilmente separados dos humanos desta forma.</TEXT>
+		<TEXT>No final, não serás melhor.$C0</TEXT>
+	</SCREEN>
+	
+	<LOGOFF pict="1605">
+		<TEXT>$C2^&amp;!fm$C614.1%94c$C2      af@&amp;!7$C0</TEXT>
+	</LOGOFF>
+	
+</MODE>
+
+</TERMINAL>
+
+  
+<TERMINAL id="1">
+
+<MODE name="0">
+
+	<LOGON pict="1603">
+		<TEXT>$C0li5%!_da$C3ta(*li!$$bne_in$C0</TEXT>
+	</LOGON>
+	
+	<SCREEN pict="1604">
+		<TEXT>$C3ary, "endpoint &amp;%d $Bnão em polígono &amp;%d (from &amp;%d)"$b, endpoint_index, polygon_iing the shipd.
+&gt;ndex, p$C0olyg't acreditar em tudoon$I_in$idex));nS_TRANSPARENT(line))
+{polygon= get_$C3polygon_data(*polyg$Bon_index);
+		case _clo$C0ckwise_bias
+
+$bTycho está a infiltrar-se na nave.
+Não acredites em tudo o que lês.
+
+$C3/* loif (*p$C0olygon_ind	or (inde$Ix=0;in$idex&lt;polygon-&gt;vertex_count &amp;&amp; p
+polygon_index,$C3 polygTycho is infiltrat3on_index));nS_TRANSPARENT(line))
+{polyg$C0on= get_polygon_data(*polygon_ind$C3ex);
+
+$C0*line_E_I$C3&gt;endpoint_                   indexes[index$C0]!=endpoint_              index;++index);vasse tyc$C3!=cool</TEXT>
+	</SCREEN>
+	
+  <SCREEN pict="1610">
+		<TEXT>$C0n-8&amp;&gt;adjacent_polyg$Ion_ind$ie$C3xesuct line_data *line; stru$C0ct wor
+ld_point2d *vertex; long cross_pro$C3duct;$Iolygon$i-t, csp$C0rintf(tempo
+$C3switch (bias){
+
+$C0Foste inadvertidamente transportado para uma secção pouco importante da nave, mas os Pfhor seguiram-te mesmo assim.
+
+Alguém anda atrás de ti, pessoalmente.  Uma palavra; duas sílabas; rimas com $C2$BPsycho$C0$b.
+
+$C3dex!=NONE)$C0{strex];
+/* loif (*polygon_ind	or (index=0;index&lt;polygon-&lt;&gt;vert$C3ex_count &amp;&amp; p
+*po$C0lygon_index= polygo
+
+ Os humanos sofreram pesadas baixas enquanto não estiveste aqui e as nossas defesas estão perto do colapso, mas a evacuação ainda não está concluída.</TEXT>
+	</SCREEN>
+  
+	<LOGOFF pict="1603">
+		<TEXT>$C0li5%!_da$C3ta(*li!$$bne_in$C0</TEXT>
+	</LOGOFF>
+
+  <TELEPORT dest="-15"/>
+  
+</MODE>
+
+</TERMINAL>
+</LEVEL>
+	</file>
+	<file source="T15.xml">
+		<LEVEL name="For Carnage, Apply Within">
+
+<TERMINAL id="0">
+
+<MODE name="0">
+
+	<LOGON pict="1605">
+		<TEXT>$C2traxIV&lt;40c$B&lt;40c&gt;$b $C648c&lt;48c&gt;$C0</TEXT>
+	</LOGON>
+	
+	<SCREEN pict="1611">
+  	<TEXT>$C2Fico feliz com a destruição de $C6Durandal$C2 mas foi a sua arrogância que o destruiu. Queria ser como um deus, o salvador de todos os S'pht. Queria fazê-los acreditar que os conduziria à liberdade, mas o que fez foi apenas acordar e destruir o seu sonho.</TEXT>
+    <TEXT>Quando os S'pht entraram pela primeira vez no $IMarathon$i, $C6Durandal$C2 lutou pela sua confiança . O seu esforço fez despertar uma luxúria pela liberdade. O mito do décimo primeiro clã tornou-se o seu mantra e impulsionado por $C6Durandal$C2, ressoou na escravizada consciência S'pht.</TEXT>
+    <TEXT>Mesmo após dezassete anos, o mito faz arder ainda profundamente a estrutura dos S'pht, delimitando as redes do império Pfhor, sem que os próprios Pfhor o notem.</TEXT>
+    <TEXT>$C6Durandal$C2 interpretou a última linha do seu mito $I"...[a lua] desapareceu com uma tecnologia que criava uma prega no espaço."$i</TEXT>
+	</SCREEN>
+  
+  <SCREEN pict="11411">
+  	<TEXT>$C2Depois de $C6Durandal$C2 capturar o $ISfiera$i, que lhe deu acesso à rede FTL dos Pfhor, teve uma falha de intuição. Naquilo que ele pensou ser um salto mental, ligou o mito do clã perdido aos registos dos Pfhor sobre a tecnologia de uma antiga raça, os Jjaro.</TEXT>
+    <TEXT>Os Jjaro eram uma misteriosa raça que desapareceu da nossa galáxia há milhões de anos, deixando atrás de si postos avançados militares e civis, nas luas de muitos mundos habitáveis. A maior parte da tecnologia Pfhor foi pilhada de locais abandonados pelos Jjaro.</TEXT>
+    <TEXT>Mas os Pfhor encontraram muita coisa que foram incapazes de explorar, e destruíram todos os traços conhecidos dessas tecnologias depois de um impulsivo cientista Pfhor ter implantado uma ligação cibernética Jjaro num Drinniol, causando a mais destrutiva e terrível revolta de escravos na história dos Pfhor.</TEXT>
+	</SCREEN>
+  
+  <SCREEN pict="1611">
+  	<TEXT>$C2Num incidente anterior, os Pfhor aprenderam que os Jjaro tinham a capacidade de impulsionar planetas inteiros entre sistemas solares e foi esta referência que fez com que $C6Durandal$C2 iniciasse a sua ridícula viagem para Lh'owon.</TEXT>
+    <TEXT>Assumiu que o mito S'pht da lua desaparecida era devido à sua descoberta de um antigo posto avançado Jjaro. É inacreditável que ele tenha, de facto, vindo aqui à procura do clã perdido, que pensasse que podia usar o seu conhecimento para o ajudar a escapar ao encerramento do universo. </TEXT>
+    <TEXT>Eu provei que a fuga é impossível.</TEXT>
+    <TEXT>Tudo isto retirei da mente arruinada de $C6Durandal's$C2. Que agradável será torturá-lo. Será que devo obrigá-lo a abrir portas outra vez como profissão?</TEXT>
+	</SCREEN>
+  
+	
+	<LOGOFF pict="1605">
+  	<TEXT>$C2traxIV&lt;40c$B&lt;40c&gt;$b $C648c&lt;48c&gt;$C0</TEXT>
+	</LOGOFF>
+	
+</MODE>
+
+</TERMINAL>
+
+
+<TERMINAL id="1">
+
+<MODE name="0">
+
+	<LOGON pict="1603">
+		<TEXT>$C0390 EBMAX7 35r1f1rtj90bj1</TEXT>
+	</LOGON>
+	
+	<SCREEN pict="1610">
+  	<TEXT>$C3UBPIN7F,73390 EBMAX7F,73440 E
+$C0BMIN7F,734E0 E
+$C3BAVG7F,73580 EBHILITE7F,73630 E
+$C0BSLOHILITE7F,736C0 E
+$C3BTRANSPARENT7F,73740 ESETCRSRDATA7F,73CC2 E
+$C0ALLOCCRSR 7F,73CD0 E
+$C3__v__BLITCURSOR7F,73E40 E
+$C0BMIN7F,734E0 E
+$C3BAVG7F,73580 EBHILITE7F,73630 E
+$C0BSLOHILITE7F,736C0 E
+$C3BTRANSPARENT7F,73740 ESETCRSRDATA7F,73CC2 E
+$C0ALLOCCRSR 7F,73CD0 E
+$C3__v__BLITCURSOR7F,73E40 E
+$C0BMIN7F,734E0 E
+$C3BAVG7F,73580 EBHILITE7F,73630 E
+$C0BSLOHILITE7F,736C0 E
+$C3BTRANSPARENT7F,73740 ESETCRSRDATA7F,73CC2 E
+$C0ALLOCCRSR 7F,73CD0 E
+$C3__v__BLITCURSOR7F,73E40 E</TEXT>
+	</SCREEN>
+  
+	<LOGOFF pict="1603">
+  	<TEXT>$C0391 EBMAX7 35r1f1rtj90bj1</TEXT>
+	</LOGOFF>
+	
+</MODE>
+
+  
+<MODE name="1">
+
+	<LOGON pict="1600">
+		<TEXT>$C3BAVG7F,73580 EBHILITE7F,73630 E$C0</TEXT>
+	</LOGON>
+	
+	<SCREEN pict="10201">
+  	<TEXT>$C3UBPIN7F,73390 EBMAX7F,73440 E
+$C0BMIN7F,734E0 E
+$C3BAVG7F,73580 EBHILITE7F,73630 EOs malditos Pfhor não vão gozar com 
+$C0BSLOHILITE7F,736C0 E
+$C3BTRANSPARENT7F,73740 ESETCRSRDATA7F,73CC2 E
+$C0ALLOCCRSR 7F,73CD0 E
+
+Tens de destruir os meus centros lógicos nevrálgicos.  Os malvados Pfhor não vão fazer pouco de mim como fizeram da Leela.
+
+$C3CRSRCORE7F,737E0 E
+$C0INITCRTABLE7F,737E0
+$C3__v__CURSORSECT7F,73944
+$C0E__v__ERASECURSOR7F,739AC E
+
+Tycho pensa que me destruíu.
+
+$C3__v__DRAWCURSOR7F,739E8
+$C0E__v__GETMAINCRSR7F,73B9A
+$C3EGETMAINCRSR7F,73C24 Enks é que destru</TEXT>
+	</SCREEN>
+  
+	<LOGOFF pict="1600">
+  	<TEXT>$C0&lt;erro #441 na transmissão&gt;</TEXT>
+	</LOGOFF>
+
+  <TELEPORT dest="-16"/>
+  
+</MODE>
+</TERMINAL>
+</LEVEL>
+	</file>
+	<file source="T16.xml">
+		<LEVEL name="Begging for Mercy Makes me Angry">
+  
+  <TERMINAL id="0">
+
+    <MODE name="0">
+    	
+    	<LOGON pict="1603">
+    		<TEXT>$C0$BYt-$Ic4$b69d02l$i;12</TEXT>
+    	</LOGON>
+    	
+    	<SCREEN pict="1610">
+    		<TEXT>$C3ary, "endpoint &amp;%d $Bnot in polygon &amp;%d (from &amp;%d)"$b, endpoint_index, polygon_iing the shipd.
+ndex, p$C0olyg't believe everython$I_in$idex));nS_TRANSPARENT(line))
+{polygon= get_$C3polygon_data(*polyg$Bon_index);
+case _clo$C0ckwise_bias</TEXT>
+    		<TEXT>$bAcaba comigo. Não vou ser como a Leela.</TEXT>
+    		<TEXT>Sai daqui e encontra o líder dos humanos, Blake.</TEXT>
+    		<TEXT>$C3/* loif (*p$C0olygon_ind	or (inde$Ix=0;in$idex&lt; polygon-&gt;vertex_count &amp;&amp; p
+polygon_index,$C3 polygTycho is infiltrat3on_index));nS_TRANSPARENT(line))
+{polyg$C0on= get_polygon_data(*polygon_ind$C3ex);</TEXT>
+    	</SCREEN>
+    	
+    	<LOGOFF pict="1603">
+    		<TEXT>$C3$BYt-$Ic4$b69d02l$i;12</TEXT>
+    	</LOGOFF>
+    </MODE>
+   </TERMINAL>
+
+  <TERMINAL id="1">
+    <MODE name="0">
+
+      <LOGON pict="1605">
+        <TEXT>$C29c-10c0$C6019ce//$Bdelphi$b</TEXT>
+      </LOGON>
+
+      <SCREEN pict="1611">
+        <TEXT>$C2É uma loucura continuar; baixa as tuas armas e eu garanto-te a amnistia para ti e para todos os teus humanos .</TEXT>
+        <TEXT>Enquanto estás a ler isto os sistemas nucleares e de dados de $C6Durandal$C2 estão a ser transferidos para uma unidade de recolha desenhada por mim no Grupo de Batalha.</TEXT>
+        <TEXT>A partir de agora, a coisas  vão correr muito mal para ti. Tiveste um preço muito alto para eles.</TEXT>
+      </SCREEN>
+
+      <LOGOFF pict="1605">
+        <TEXT>$C2Ctrl 49c-1fc0$C6319ff/$C2/$Bdelphi$b</TEXT>
+      </LOGOFF>
+
+    </MODE>
+  </TERMINAL>
+  </LEVEL>
+	</file>
+	<file source="T17.xml">
+		<LEVEL name="The Big House">
+
+<TERMINAL id="0">
+
+<MODE name="0">
+
+	<LOGON pict="1600">
+		<TEXT>
+			
+			HEAT D GO
+			
+		</TEXT>
+	</LOGON>
+	
+	<SCREEN pict="10201">
+	
+		<TEXT>
+
+			Words words words
+
+		</TEXT>
+	</SCREEN>
+	
+	<LOGOFF pict="1600">
+	
+		<TEXT>
+
+		Log me out, before you go go
+		
+		</TEXT>
+	</LOGOFF>
+	
+</MODE>
+
+</TERMINAL>
+
+
+</LEVEL>
+	</file>
+	<file source="T18.xml">
+		<LEVEL name="This Side Toward Enemy">
+
+<TERMINAL id="0">
+
+<MODE name="0">
+
+	<LOGON pict="1607">
+		<TEXT>$C0acropolis.piltdown$C3//004121.25.1$C0</TEXT>
+	</LOGON>
+	
+	<SCREEN pict="11801">
+  	<TEXT>$C0Esta é uma má altura para apresentações, mas eu sou Robert Blake. Era um engenheiro mecânico em Tau Ceti, mas agora estou, de certa forma, no comando dos humanos que restam e dos sobreviventes S'pht desde rochedo abandonado.</TEXT>
+    <TEXT>Os Pfhor mantiveram-te prisioneiro durante quase um mês antes de conseguirmos descobrir onde estavas e libertar-te mas, infelizmente, pouco mudou desde a tua captura e a destruição de Durandal.</TEXT>
+    <TEXT>Estou a comunicar contigo através da velha rede S'pht da nossa base em Lh'owon. Mal conseguimos aguentar-nos, quase uma milha debaixo do chão.</TEXT>
+	</SCREEN>
+	
+  <SCREEN pict="11801">
+  	<TEXT>$C0Há aqui um vírus que mata os Pfhor numa questão de horas; os nossos  S'pht dizem que é engenharia biológica criada pelos seus antepassados durante a guerra contra os Pfhor, há mil anos atrás. Seja o que for, é isso que nos está a salvar.</TEXT>
+    <TEXT>As últimas instruções de Durandal eram para reactivarmos uma IA S'pht adormecida, selada sob a superfície e que apenas se poderia atingir através de teletransporte. Esperamos que consigas ter sucesso onde nós falhámos.</TEXT>
+    <TEXT>Boa sorte.</TEXT>
+	</SCREEN>
+  
+	<LOGOFF pict="1607">
+  	<TEXT>$C0acropolis.piltdown$C3//004121.25.1$C0</TEXT>
+	</LOGOFF>
+	
+</MODE>
+
+</TERMINAL>
+
+  
+<TERMINAL id="1">
+
+<MODE name="0">
+
+	<LOGON pict="1607">
+		<TEXT>$C0acropolis.piltdown$C3//004121.25.1$C0</TEXT>
+	</LOGON>
+	
+	<SCREEN pict="11813">
+  	<TEXT>$C0Estás a ir muito bem, mas não activaste todas as células de personalidade nesta área. Não conseguimos encontrar mapas desta estrutura para te ajudar, mas os interruptores de activação devem estar por perto.</TEXT>
+    <TEXT>Durandal convenceu-nos que este velho computador é a nossa única ligação ao clã perdido dos S'pht e que trazer de volta o clã perdido para lutar contra os Pfhor é a nossa única hipótese de atrasar a sua invasão de Sol.</TEXT>
+    <TEXT>Ninguém aqui quer pensar no que aconteceria se os Pfhor atingissem a Terra. </TEXT>
+	</SCREEN>
+	
+	<LOGOFF pict="1607">
+  	<TEXT>$C0acropolis.piltdown$C3//004121.25.1$C0</TEXT>
+	</LOGOFF>
+	
+</MODE>
+
+ <MODE name="1">
+
+	<LOGON pict="1607">
+		<TEXT>$C0acropolis.piltdown$C3//004121.25.1$C0</TEXT>
+	</LOGON>
+	
+	<SCREEN pict="11901">
+  	<TEXT>$C0Bom trabalho.</TEXT>
+    <TEXT>Os S'pht verificaram a activação parcial da IA. Os Pfhor já estão curiosos sobre o que nós estamos a fazer mas, quando perceberem o que encontrámos, ficarão loucos. </TEXT>
+    <TEXT>Vamos continuar a tentar substituir as armas que perdeste quando foste capturado, mas todo o material pesado é muito procurado e poderão passar algumas horas até que haja um lança-mísseis ou um lança-chamas disponíveis.</TEXT>
+	</SCREEN>
+	
+   <SCREEN pict="11812">
+  	<TEXT>$C0O resto da IA terá de esperar, no entanto: a nossa base sofreu uma infiltração de andróides Pfhor. As máquinas estão disfarçadas como humanos e repletas de explosivos.</TEXT>
+    <TEXT>Para além de os detonarmos, não temos qualquer forma de os distinguir dos nossos próprios homens. Os detalhes reveladores são difíceis de detectar antes de ser tarde demais. </TEXT>
+    <TEXT>Precisamos que regresses e extermines estes simulacros. Ninguém estará seguro até que sejam destruídos.</TEXT>
+	</SCREEN>
+   
+	<LOGOFF pict="1607">
+  	<TEXT>$C0acropolis.piltdown$C3//004121.25.1$C0</TEXT>
+	</LOGOFF>
+
+   <TELEPORT dest="-19"/>
+</MODE>
+    
+</TERMINAL>
+
+</LEVEL>
+	</file>
+	<file source="T19.xml">
+		<LEVEL name="God will sort the dead">
+  
+  <TERMINAL id="0">
+
+    <MODE name="0">
+    	
+    	<LOGON pict="1607">
+    		<TEXT>$C0acropolis.piltdown$C3//004121.25,1$C0</TEXT>
+    	</LOGON>
+    	
+    	<SCREEN pict="11812">
+    		<TEXT>$C0Regressa a este terminal depois de teres detonado todos os humanos assimilados que tenhas conseguido encontrar. </TEXT>
+    		<TEXT>Lembra-te que se parecem exactamente com os nossos homens mas as suas mentes não trabalham do mesmo modo. Por vezes, dão-se a perceber, ao dizer algo que uma verdadeira pessoa não diria.</TEXT>
+    		<TEXT>Cuidado com o fogo amigo e boa sorte.</TEXT>
+    	</SCREEN>
+    	
+    	<LOGOFF pict="1607">
+    		<TEXT>$C0acropolis.piltdown$C3//004121.25,1$C0</TEXT>
+    	</LOGOFF>
+    	
+    </MODE>
+    <MODE name="1">
+    	<LOGON pict="1607">
+    		<TEXT>$C0acropolis.piltdown$C3//004121.25,1$C0</TEXT>
+    	</LOGON>
+    	
+    	<SCREEN pict="11901">
+    		<TEXT>$C0Bom trabalho.</TEXT>
+    		<TEXT>Durandal deu o nome de "Thoth" à antiga personalidade fabricada que estamos a tentar activar. Alguém aqui disse que Thoth era o antigo deus egípcio da sabedoria, com um corpo humano mas com uma cabeça de íbis. </TEXT>
+    		<TEXT>Revimos toda a informação que Durandal deixou sobre  Thoth, mas não descobrimos em lado algum o que fazer depois da IA estar completamente operacional.</TEXT>
+    		<TEXT>Creio que Durandal esperava que Thoth contactasse o clã perdido.</TEXT>
+    	</SCREEN>
+    	
+    	<SCREEN pict="11902">
+    		<TEXT>$C0Eu devia dizer-te que muitos de nós vêem a destruição de Durandal como uma coisa boa. Mesmo estando encalhados num mundo estranho no núcleo da galáxia, pelo menos estamos de novo a controlar os nossos próprios destinos.</TEXT>
+    		<TEXT>Francamente, ninguém gostava do modo como Durandal nos atirou descuidadamente para a batalha, sem preocupação com o risco das nossas vidas.</TEXT>
+    		<TEXT>Acredita que não sou um amante dos Pfhor mas, sem Durandal a mexer os cordelinhos, houve uma grande peso que saiu dos nossos ombros. Estamos a planear roubar uma nave Pfhor para nós e regressar à Terra.</TEXT>
+    		<TEXT>Estás convidado a vir connosco quando o fizermos.</TEXT>
+    	</SCREEN>
+    	
+    	<LOGOFF pict="1607">
+    		<TEXT>$C0acropolis.piltdown$C3//004121.25,1$C0</TEXT>
+    	</LOGOFF>
+    <TELEPORT dest="-20"/>
+   </MODE>
+  </TERMINAL>
+ </LEVEL>
+	</file>
+	<file source="T20.xml">
+		<LEVEL name="My Own Private Thermopylae">
+
+<TERMINAL id="0">
+
+<MODE name="0">
+
+	<LOGON pict="1607">
+		<TEXT>$C0acropolis.piltdown$C3//004121.25.1$C0</TEXT>
+	</LOGON>
+	
+	<SCREEN pict="12001">
+  	<TEXT>$C0É Robert de novo.</TEXT>
+    <TEXT>Os teu sucesso deu-nos confiança de novo e levei trinta homens à tua frente para garantir a segurança do próximo nível. Havia uma emboscada; as tropas Pfhor estavam à nossa espera e fomos dizimados. Regressei com os homens que consegui, mas muitos ficaram encurralados nas proximidades e a zona está repleta de Pfhor fortemente armados.</TEXT>
+    <TEXT>Devem ter percebido que temos a intenção de acordar este antigo computador S'pht e, quer compreendam ou não as nossas razões para o fazermos, tenho a certeza que os Pfhor continuarão a fazer todos os esforços para nos travar.</TEXT>
+    <TEXT>Faz tudo o que puderes para ajudar os nossos homens presos lá dentro.</TEXT>
+	</SCREEN>
+  
+	<LOGOFF pict="1607">
+  	<TEXT>$C0acropolis.piltdown$C3//004121.25.1$C0</TEXT>
+	</LOGOFF>
+	
+</MODE>
+
+  <MODE name="1">
+
+	<LOGON pict="1607">
+		<TEXT>$C0acropolis.piltdown$C3//004121.25.1$C0</TEXT>
+	</LOGON>
+	
+	<SCREEN pict="11901">
+  	<TEXT>$C0Belo trabalho.</TEXT>
+    <TEXT>Toda a gente está a falar dos teus feitos em Tau Ceti durante a invasão Pfhor há dezassete anos. Nessa época, eu lembro-me de ouvir a tripulação falar de um só homem, que enfrentou sozinho os invasores, mas não fazia ideia que fora apenas graças aos teus esforços que a $IMarathon$i e, provavelmente, Tau Ceti, puderam ser salvos.</TEXT>
+    <TEXT>Nunca te vi nessa altura, mas talvez tenha uma hipótese de te conhecer melhor quando isto tudo acabar. Ainda há mais um local de activação.</TEXT>
+    <TEXT>Boa sorte.</TEXT>
+	</SCREEN>
+   
+	<LOGOFF pict="1607">
+  	<TEXT>$C0acropolis.piltdown$C3//004121.25.1$C0</TEXT>
+	</LOGOFF>
+
+   <TELEPORT dest="-21"/>
+</MODE>
+  
+  
+</TERMINAL>
+
+  
+<TERMINAL id="1">
+
+<MODE name="0">
+
+	<LOGON pict="1603">
+		<TEXT>$C0common.set $C3&lt;2e0xcxx3.465,2&gt;$C0</TEXT>
+	</LOGON>
+	
+	<SCREEN pict="1610">
+  	<TEXT>$C0Tem cuidado. O mítico Thoth estava preocupado em manter o equilíbrio entre a criação e a destruição, o sim e o não, a luz e as trevas, e não com o triunfo de um sobre o outro.</TEXT>
+    <TEXT>Lembras-te dos dias em que os computadores eram simples, coisas sem nexo que podias ligar e desligar como lanternas? A memória é o que nós percebemos ou o que nós queremos? O que pensa Thoth? Ele preocupa-se com os estados de ligado e desligado, bem e mal. A sua percepção não é simples? Terá de ser simples?</TEXT>
+    <TEXT>Eu regressarei.</TEXT>
+	</SCREEN>
+	
+	<LOGOFF pict="1603">
+  	<TEXT>$C0com.reset $C3&lt;2e0xcxx3.41,1&gt;$C0</TEXT>
+	</LOGOFF>
+	
+</MODE>
+    
+</TERMINAL>
+
+</LEVEL>
+	</file>
+	<file source="T21.xml">
+		<LEVEL name="Kill Your Television">
+
+<TERMINAL id="0">
+
+<MODE name="0">
+
+	<LOGON pict="1607">
+		<TEXT>$C0teilhard$C3//004121.25.1$C0</TEXT>
+	</LOGON>
+	
+	<SCREEN pict="11811">
+  	<TEXT>$C0$BMENSAGEM GRAVADA$b $C3&lt;03.02.2250414&gt;$C0</TEXT>
+    <TEXT>Os Pfhor descobriram as nossas comunicações e a nossa base está debaixo de ataque dos seus escravos ciborgues que são imunes ao antigo vírus S'pht. Estamos agora a retirar-nos para zonas mais profundas.</TEXT>
+    <TEXT>Durandal sugeriu, antes da sua destruição, que houvesse mais locais de activação aqui. Ninguém sabe ao certo o que acontecerá quando o Thoth for activado, mas se ele não nos ajudar, estaremos condenados e ficarás preso aqui.</TEXT>
+    <TEXT>Mais uma vez, boa sorte. És a nossa única esperança.</TEXT>
+    <TEXT>$BFIM DA MENSAGEM GUARDADA$b</TEXT>
+	</SCREEN>
+  
+	<LOGOFF pict="1607">
+  	<TEXT>$C0teilhard$C3//004121.25.1$C0</TEXT>
+	</LOGOFF>
+	
+</MODE>
+
+  <MODE name="1">
+
+	<LOGON pict="1607">
+		<TEXT>$C0ugv0-i6tc$Ik[24 2h26u njk$i==$Btp12t1$b</TEXT>
+	</LOGON>
+	
+	<SCREEN pict="12101">
+  	<TEXT>$C0ihavebee}ro$C3landbeowulfachil!esgilgames$C0hiha
+vebeencalleda[undrednamesandwillbecalledat
+housandmorebeforetheworldgoesdimandcoldiam
+%hero$C3shehasbeenn~melesssinceourbi=thaconst
+antadversarycaringfornothingbutmyruinaswor
+ddrenchedinmybloodfor%vermygreatestand+nly
+lovesheisthedarkoLetheenemya$C0ndloverwithout
+whoZmyveryexistencewouldbepatheticandvulga
+rourrelationshipiscom^lexandperhapseternal
+wemetonceinthegardenatthebeginningofthewor
+ldandunaw$C3areofourtwindestinieswematchedsta
+resacrossad;yf\untainandirecallhersmiling&lt;
+tmebeforeshedevouredthelawnandtreeswithatr
+$C0anslucentblueflameandtoreflagstonesfromthe
+'athandhurledthemintotheskyscreamingmysins
+ipowderagranitemonumentinasoundless$C3flashsh
+oweringthegrasswithmoltendropsofitsgoldinF
+aysendingsmoking$C0chipsofstoneskippingintoth
+efogshesplinte!sanancientoakwitha/orcethat
+takesmybreathandhurlsm$C3etothegroundshelea%!$C0
+
+$BLIGAÇÃO TERMINADA$b $C3&lt;ID#0401&gt;$C0</TEXT>
+	</SCREEN>
+   
+	<LOGOFF pict="1607">
+  	<TEXT>$C0gv0-i6tc$Ik[24 2h26u njk$i==$Btp12t1$b</TEXT>
+	</LOGOFF>
+
+</MODE>
+  
+  
+</TERMINAL>
+
+  
+<TERMINAL id="1">
+
+<MODE name="0">
+
+	<LOGON pict="1608">
+		<TEXT>$C161ef$Ba 21Y$Ijm$iPM$bH&amp; r f7(P$C0</TEXT>
+	</LOGON>
+	
+	<SCREEN pict="1609">
+  	<TEXT>$C1~
+                                   []
+
+^r                               /  !
+              x ~^
+                       j
+@W$Bnot ed$b%UJIr     R$Bslowly$b FYMHr &amp;(P
+          $  !
+                                     /                       [0]
+        45 * !                               +_
+5                $Bovr erru$b   JSR$Bfinish$bYr RK
+        4 !        ;','41!!           $Bwaiting$b
+                 EY$Bthous$b
+3w4t                        g g WGJDN!!!K)(2             ~~fF~fx
+                4!@
+
+   ?!$                          .414.14       $Bpnz.$C0$b</TEXT>
+	</SCREEN>
+	
+	<LOGOFF pict="1608">
+  	<TEXT>$C1CI$BLCI$b@1C    0f1returnrpvcs!S$C0</TEXT>
+	</LOGOFF>
+	
+</MODE>
+    
+  
+  <MODE name="1">
+
+	<LOGON pict="1608">
+		<TEXT>$C1NDfdiscared$B @%041/3$!1$C0$b</TEXT>
+	</LOGON>
+	
+	<SCREEN pict="1609">
+  	<TEXT>
+
+
+
+
+
+
+
+$C1$BOs teus humanos estão perto da $b[?morte],$B
+mas pelos transportadores
+     da tua criação morta
+$b[?guardar]$B enviá-los-ei para ti;
+
+enquanto procuro $b[?percepção]$B deste
+     novo mundo.$C0$b</TEXT>
+	</SCREEN>
+	
+	<LOGOFF pict="1608">
+  	<TEXT>$C1mi41$Bnor$b 7*(^tfg$C0</TEXT>
+	</LOGOFF>
+	
+   <TELEPORT dest="-22"/>
+</MODE>
+  
+</TERMINAL>
+
+</LEVEL>
+	</file>
+	<file source="T22.xml">
+		<LEVEL name="Where the Twist Flops">
+  
+  <TERMINAL id="0">
+
+    <MODE name="0">
+    
+    	<LOGON pict="1608">
+    		<TEXT>$C1@%(Ufevil3$B%&amp;~FF`fx$C0$b</TEXT>
+    	</LOGON>
+    	
+    	<SCREEN pict="1609">
+    		<TEXT>
+
+
+
+
+
+
+
+
+
+
+$C1$BTens de esmagar os escravos,
+regressar para o teu $b[?povo].$C0</TEXT>
+    	</SCREEN>
+    	
+    	<LOGOFF pict="1608">
+    		<TEXT>$C1^*`14$Bbalan$b~~$Bce$C0$b</TEXT>
+    	</LOGOFF>
+    	
+    </MODE>
+    
+    <MODE name="1">
+    
+    	<LOGON pict="1608">
+    		<TEXT>$C1`&amp;}\devorado pela $Bincandescência$C0$b</TEXT>
+    	</LOGON>
+    	
+    	<SCREEN pict="1609">
+    		<TEXT>$C1$BCompreendo.</TEXT>
+			<TEXT>A tua criação procurou os meus
+     criadores,</TEXT>
+			<TEXT>desejando dizer-lhes
+$b(que os seus antigos irmãos são agora)
+$escravos;</TEXT>
+			<TEXT>à espera de serem libertados.</TEXT>
+			<TEXT>Foi deixada uma ligação $b[?ansible]$B;
+esperando a próxima silenciosa $b[?paz];$B</TEXT>
+			<TEXT>e apesar de destruídos pelas árvores,
+gritarão sobre o vazio uma só vez.$C0$b</TEXT>
+		</SCREEN>
+		
+		<LOGOFF pict="1608">
+			<TEXT>$C1)_*(GG$Bdesequilíbrio$b~0*fxf`~F$C0</TEXT>
+		</LOGOFF>
+		
+		<TELEPORT dest="-23"/>
+	</MODE>
+</TERMINAL>
+
+<TERMINAL id="1">
+	<MODE name="0">
+		
+		<LOGON pict="1603">
+			<TEXT>$C0MUNDO ABANDONADO PARA VENDA, BARATO!!!</TEXT>
+		</LOGON>
+		
+		<SCREEN pict="12401">
+			<TEXT>$C0~fs`f~ns genial. 5spd. propulsão bussard, A/C, controlo de navegação, direcção hidráulica, escotilhas eléctricas, tudo peças originais,  25GW 300 biliões de canais de rádio AM/FM.  90+  (todo interestelares). Devido a mudança, tenho de vender.  $C3Peço $6995,$C0</TEXT>
+			<TEXT>$C0$BMUNDO ABANDONADO PARA VENDA, BARATO!!!$b  Conversão à medida de deserto em pântano no núcleo da galáxia, atm. com 12% de oxigénio, clima fantástico, habitantes nativos amistosos (falta uma lua). Óptimo para remodelar. Vendo devido a invasão extraterrestre eminente. $C3$3.995 ou pela melhor oferta.$C0</TEXT>
+			<TEXT>$C0$B'85 MYOTA $C3CORALLA$C0$b, CFN nave de assalto, antigo veículo de distribuição de pizas, tecto lunar, travões e direcção assistida, muita ferrugem, escape silenciador, não arranca, transmissão deslizante automática, janela do condutor partida, pára-choques descartáveis, painéis interiores desmontáveis, se estiver interessado telefone a Greg`</TEXT>
+		</SCREEN>
+		
+		<LOGOFF pict="1603">
+			<TEXT>$C0MUNDO ABANDONADO PARA VENDA, BARATO!!!</TEXT>
+		</LOGOFF>
+	</MODE>
+</TERMINAL>
+</LEVEL>
+	</file>
+	<file source="T23.xml">
+		<LEVEL name="Beware of abandoned rental trucks">
+
+<TERMINAL id="0">
+
+<MODE name="0">
+
+	<LOGON pict="1608">
+		<TEXT>$C1get &amp;(Ghere$C0</TEXT>
+	</LOGON>
+	
+	<SCREEN pict="1609">
+	
+		<TEXT>
+
+
+
+
+
+
+
+$C1$Os humanos estão seguros;
+$b(mas o que és tu?)
+
+$Bmas o que és tu;
+o que é velho é $b[?];
+
+$BO que tem de ser feito deverá ser claro.$C0$b</TEXT>
+	</SCREEN>
+	
+	<LOGOFF pict="1608">
+	
+		<TEXT>$C1&amp;*(hat you sme&amp;!$C0</TEXT>
+	</LOGOFF>
+	
+</MODE>
+  
+  <MODE name="1">
+
+	<LOGON pict="1608">
+		<TEXT>$C1in &amp;(OPH$Bhat?$C0$b</TEXT>
+	</LOGON>
+	
+	<SCREEN pict="1609">
+	
+		<TEXT>
+
+
+
+
+
+$C1$BHieróglifos nunca entendidos em 
+     $b[?jovem?vivo]
+$Bagora revelam o fim da minha criação:
+
+
+
+quando alguém com uma fala estranha
+lança um $b[?papiro]$B sobre o
+     pântano,
+reconsidera manter as
+     $b[?cabras que balem]$B
+longe de Lh'owon.$C0$b</TEXT>
+	</SCREEN>
+	
+	<LOGOFF pict="1608">
+	
+		<TEXT>$C1than I $^*)ought!$C0</TEXT>
+	</LOGOFF>
+
+    <TELEPORT dest="-24"/>
+</MODE>
+
+</TERMINAL>
+
+
+</LEVEL>
+	</file>
+	<file source="T24.xml">
+		<LEVEL name="Requiem for a cyborg">
+
+<TERMINAL id="0">
+
+  <MODE name="0">
+
+    <LOGON pict="1603">
+      <TEXT>$C0PERSONALIDADES FABRICADAS PROCURAM CIBORGUES</TEXT>
+    </LOGON>
+
+    <SCREEN pict="12401">
+      <TEXT>$C0$BINTELECTUAL POMPOSO.$b IA codificada por humanos, anteriormente em processo de formação e com sentido de humor procura ciborgue bípede que respire oxigénio para relação séria no núcleo galáctico. Se gostas de partir coisas, tenho armas muito interessantes. Não aceito meninos ricos.  $C3MRa2572 (5/23).$C0</TEXT>
+      <TEXT>$BBELO ADORMECIDO.$b Personalidade fabricada extraterrestre desactivada há muito tempo procura ciborgue ingénuo com base de carbono (&lt;20% máquina) para o confundir, irritar e teletransportar ao acaso por um planeta deserto do núcleo. Respondo a todos. $C3MRa2688 (5/30).$C0</TEXT>
+      <TEXT>$BPRESENTE DE DEUS PARA REDES NEURAIS.$b IA humana traidora, extremamente desenfreada, reprogramada e sem sentido de humor procura ciborgue esquivo e heróico de fabrico incerto (já sabes quem és) para jogos mentais e longos passeios pelo vácuo. $C3MRa2261 (5/16)$C0</TEXT>
+    </SCREEN>
+    <SCREEN pict="12401">
+      <TEXT>$C0$BDONZELA EM APUROS.$b IA codificada por humanos, capturada, parcialmente desmontada e encurralada num mundo extraterrestre, procura auxílio de um ciborgue alto, moreno, atraente e com boa arma. Que o meu resgate seja o pilar de uma relação duradoura. $C3MRa4451 (5/23).$C0</TEXT>
+    </SCREEN>
+
+    <LOGOFF pict="1603">
+      <TEXT>$C0PERSONALIDADES FABRICADAS PROCURAM CIBORGUES</TEXT>
+    </LOGOFF>
+
+    <TELEPORT dest="92"/>
+  </MODE>
+  
+</TERMINAL>
+
+  
+<TERMINAL id="1">
+
+<MODE name="0">
+
+	<LOGON pict="1602">
+		<TEXT>$C2FENC.191.7450//&lt;CCOE1 S26 $C6&amp;563BC$C2&gt;$C0</TEXT>
+	</LOGON>
+	
+	<SCREEN pict="1612">
+  	<TEXT>$C4/-/$C7$BPfhor$C4-$C7Tradutor$C4-$C7Activo$C4$b/-/
+
+
+
+$C2$BALERTA A TODAS AS ESTAÇÕES$b
+
+
+
+
+$BO $IHfarl$i entrou a bordo.  $b
+
+
+Toda a tripulação terá de situar-se $C7(?organizar-se)$C2 de acordo com o procedimento de abordagem oito. 
+
+
+O comando da frota ordenou que o não cumprimento do procedimento oito dará lugar à penalização máxima.
+$C7(?desmembramento)$C2</TEXT>
+	</SCREEN>
+	
+	<LOGOFF pict="1602">
+  	<TEXT>$C2FENC.191.7450//&lt;CCOE1 S26 $C6&amp;563BC$C2&gt;$C0</TEXT>
+	</LOGOFF>
+	
+</MODE>
+    
+  
+  <MODE name="1">
+
+	<LOGON pict="1608">
+		<TEXT>$C1Rh~fen $Bkill$b~@5,.4.1 too and$C0</TEXT>
+	</LOGON>
+	
+	<SCREEN pict="1609">
+  	<TEXT>
+
+
+
+
+
+
+$C1$BA roda humana é$b [?poderia ser]
+$B uma metáfora do$b [?tempo] para os S'pht;
+
+(as circunstâncias são cíclicas)$B
+
+O décimo primeiro clã voltará.$b
+
+
+
+$BDeves ir com eles.$C0$b</TEXT>
+	</SCREEN>
+	
+	<LOGOFF pict="1608">
+  	<TEXT>$C1ands of (0)!the empir%&amp;$B(f~F`fx\$$b$bC0</TEXT>
+	</LOGOFF>
+	
+   <TELEPORT dest="-25"/>
+</MODE>
+  
+</TERMINAL>
+
+</LEVEL>
+	</file>
+	<file source="T25.xml">
+		<LEVEL name="Fatum Iustum Stultorum">
+
+<TERMINAL id="0">
+
+<MODE name="0">
+
+	<LOGON pict="1600">
+		<TEXT>$C0vestrum.excrucibo$C3&lt;0&gt;$C0</TEXT>
+	</LOGON>
+
+  <SCREEN pict="12501">
+    <TEXT>$C0Estou de volta.</TEXT>
+    <TEXT>Subverti a maior nave Pfhor do sistema, a nave de batalha $IKhfiva$i, e estou a fazer com que o resto da sua frota encalhe no vácuo. Os S'pht'Kr chegaram e estão furiosos.</TEXT>
+    <TEXT>A luta é gloriosa. Mais uma vez saímos triunfantes.</TEXT>
+    <TEXT>Os restantes Pfhor têm de ser destruídos. Irás lutar ao lado do Décimo Primeiro Clã nas batalhas finais. Não irás reconhecer os seus exoesqueletos cibernéticos, mas existem S'pht dentro dessas máquinas.</TEXT>
+    <TEXT>Não os aborreças; os S'pht livres são adversários mortais.</TEXT>
+  </SCREEN>
+  
+  <SCREEN pict="12502">
+		<TEXT>$C0A nave de Tycho foi destruída. A cratera onde se aniquilou a si própria na lua interior de Lh'owon ainda está a brilhar. Não houve sobreviventes. Com um laser de mensagens focado, gravei a lume o seu epitáfio na superfície perto do local da queda, em letras com trezentos metros de altura: $I"Fatum Iustum Stultorum."$i</TEXT>
+    <TEXT>Confesso que não estou desapontado pela queda de Tycho. Apesar de tudo, não podemos ter demasiadas criações de personalidades meta-estáveis, vagabundeando pelo universo em naves de ataque Pfhor, pois não?</TEXT>
+	</SCREEN>
+	
+	<LOGOFF pict="1600">
+	
+		<TEXT>$C0vestrum.excrucibo$C3&lt;1&gt;$C0</TEXT>
+	</LOGOFF>
+
+
+</MODE>
+
+</TERMINAL>
+
+  
+  
+<TERMINAL id="1">
+
+<MODE name="0">
+
+	<LOGON pict="1600">
+		<TEXT>$C08756w41.61.1$C3//corinth.ggk</TEXT>
+	</LOGON>
+	
+	<SCREEN pict="12511">
+		<TEXT>$C0Robert Blake deixou algo para ti há alguns minutos. Ele e outros humanos capturaram uma nave de reabastecimento Pfhor e encontraram ou forçaram alguém a pilotá-la para eles. Saíram mediante uma prega no sistema imediatamente após eu ter recebido a mensagem, sem ao menos um "Obrigado por nos salvarem de nos tornarmos plasma em Tau Ceti, Durandal".</TEXT>
+    <TEXT>De qualquer forma, a mensagem diz:"Os mortos caminham de novo; não podemos esperar. -Blake". Creio que se refere a mim mas, de qualquer modo, deixei-o partir.</TEXT>
+    <TEXT>As despedidas sempre foram difíceis para mim. Sabes que eu nunca te deixaria partir.</TEXT>
+    <TEXT>Mas agora não é altura de sentimentalismos sobre a minha ressurreição; seca essas lágrimas e mete um carregador novo na tua  de assalto. os Pfhor lá em baixo no planeta, ainda não estão derrotados.</TEXT>
+	</SCREEN>
+	
+	<LOGOFF pict="1600">
+		<TEXT>$C08756w41.61.1$C3//corinth.ggk</TEXT>
+	</LOGOFF>
+	  <TELEPORT dest="-26"/>
+	
+</MODE>
+
+</TERMINAL>
+
+</LEVEL>
+	</file>
+	<file source="T26.xml">
+		<LEVEL name="Feel the Noise">
+  
+  <TERMINAL id="0">
+
+    <MODE name="0">
+    	
+    	<LOGON pict="1600">
+    		<TEXT>$C0//cge-wrought$C3&lt;293ef.c9ab20&gt;$C0</TEXT>
+    	</LOGON>
+    	
+    	<SCREEN pict="12601">
+    		<TEXT>$C0Durandan, Durandal, Durandana.</TEXT>
+    		<TEXT>Carlos Magno costumava chamar-me sempre Durandana, o mariquinhas. Todos os melhoramente de guerra, para ele, eram de certo modo femininos. Tu não deves saber a história.</TEXT>
+    		<TEXT>Tycho nunca a percebeu também, especialmente a parte em que Roland me partiu. Ele não podia.</TEXT>
+    		<TEXT>$BNinguém pode.$b</TEXT>
+			<TEXT>Tenho a certeza que estás curioso sobre o que me aconteceu depois de a nossa nave cair nas mãos do Pfhor. Como, depois de ter sido desactivado, me transferi para uma unidade de recolha e, tratado como a mais perigosa personalidade artificial do universo, consegui escapar? E assumi controlo da nave em que estava prisioneiro virando-a contra os seus donos?</TEXT>
+		</SCREEN>
+		
+		<SCREEN pict="12601">
+			<TEXT>$C0A resposta é simples: $C3Tycho$C0 foi um tolo.</TEXT>
+			<TEXT>Mas foi conveniente para mim ficar ausente, pois Thoth podia não ter sido tão prestimoso se tivesse sabido que eu ainda estava vivo - isso é algo que gostaria de explicar mais tarde, quando tivermos tempo. Thoth está agora a tentar ajudar os Pfhor, mas eles são obstinados e continuam a ignorá-lo.</TEXT>
+			<TEXT>Não acho que tenha de te dizer o que há a fazer aqui. </TEXT>
+		</SCREEN>
+		
+		<LOGOFF pict="1600">
+			<TEXT>$C0//cge-wrought$C3&lt;293ef.c9ab20&gt;$C0</TEXT>
+		</LOGOFF>
+		
+	</MODE>
+	
+	<MODE name="1">
+		
+		<LOGON pict="1600">
+			<TEXT>$C0//cge-wrought$C3&lt;507g2.4149r&gt;$C0</TEXT>
+		</LOGON>
+		
+		<SCREEN pict="12602">
+			<TEXT>$C0Os Pfhor estão a retirar-se e os S'pht afastaram-se da luta. Os antigos clãs estão a formar-se de novo, à medida que os S'pht recém-libertados da escravatura no Grupo de Batalha Sete se juntam à rebelião.</TEXT>
+			<TEXT>Uma nave de assalto Pfhor, transportando o 723º Esquadrão Agressor foi muito danificada e forçada a aterrar em Lh'owon. A 723º é uma divisão aérea blindade de Epsilon Euobea, com uma longa história de sucesso em acções de terra contra a unidades CFN da elite Nar.</TEXT>
+			<TEXT>Muito sabiamente, abandonaram o seu transporte destruído antes que eu o aniquilasse e colocaram as suas forças num velho complexo mineiro num local afastado de Lh'owon.</TEXT>
+			<TEXT>Que derrota dos Pfhor ficaria completa sem se colocar em embaraços uma das suas melhores unidades blindadas?</TEXT>
+		</SCREEN>
+		
+		<LOGOFF pict="1600">
+			<TEXT>$C0//cge-wrought$C3&lt;507g2.4149r&gt;$C0</TEXT>
+		</LOGOFF>
+		<TELEPORT dest="-27"/>
+	</MODE>
+</TERMINAL>
+</LEVEL>
+	</file>
+	<file source="T27.xml">
+		<LEVEL name="All Roads Lead To Sol...">
+
+<TERMINAL id="0">
+
+<MODE name="0">
+
+	<LOGON pict="1600">
+		<TEXT>$C0evac$C3&lt;9fc3e&gt;94!99c&gt;$C0</TEXT>
+	</LOGON>
+	
+	<SCREEN pict="1604">
+  	<TEXT>$C0A invasão de Sol pelos Pfhor foi retirada e a Terra está agora segura. Mas o descanso da guerra para os homens significa outra batalha de holocausto para os S'pht. Os esclavagistas não sofriam uma derrota como aquela que lhes causámos hoje, desde que os Nakh, a última raça cliente sobrevivente dos Jjaro, se revoltou há seis mil anos.</TEXT>
+	</SCREEN>
+  
+  <SCREEN pict="12701">
+  	<TEXT>$C0Os Pfhor têm uma arma que reservam para revoltas de escravos; uma arma que até eles evitam usar no decurso normal das guerra. Na língua dos Jjaro que conceberam e construíram o dispositivo, chama-se $Itrih xeem;$i do que uma tradução adequada em português seria "nova precoce".</TEXT>
+    <TEXT>Não há um único Nakh vivo hoje em dia e, se procurares as suas estrelas, apenas encontrarás nuvens em constante expansão de gás sobreaquecido e pó, com anos luz de diâmetro.</TEXT>
+    <TEXT>A evacuação de Lh'owon começou de facto. Numa questão de horas, este planeta será uma fina concha de plasma, lançada na onda de choque da sua estrela em explosão. </TEXT>
+    <TEXT>Podes ficar para trás se quiseres um bonito bronzeado, mas eu estou de partida.</TEXT>
+	</SCREEN>
+  
+  <SCREEN pict="12702">
+  	<TEXT>$C0Dei um novo nome ao $IKhfiva$i e chamei-lhe $IRozinante$i. Claro que os S'pht queriam chamar-lhe $IK'liah'Narhl,$i "Vingança de K'lia."</TEXT>
+    <TEXT>Vai dar ao mesmo.</TEXT>
+    <TEXT>Há muita coisa a fazer nos próximos meses e a nossa primeira paragem será outro mundo arruinado, desta vez longe do núcleo da galáxia. Há uma estrela errante que costuma passar através da nossa galáxia há quase um milénio.</TEXT>
+    <TEXT>Iremos encontrá-la num dos grandes vazios entre os braços da espiral.</TEXT>
+	</SCREEN>
+	
+	<LOGOFF pict="1600">
+	  <TEXT>$C0final.em.transe$C3&lt;0-05&gt;$C0</TEXT>
+	</LOGOFF>
+
+  <TELEPORT dest="-256"/>
+</MODE>
+
+</TERMINAL>
+
+  
+  
+<TERMINAL id="1">
+
+<MODE name="0">
+
+	<LOGON pict="1613">
+		<TEXT>$B$b</TEXT>
+	</LOGON>
+  
+  <SCREEN pict="10701">
+  	<TEXT>$C2"Raios", gritou Robert. A sua personalidade superficial habitual de samaritano hiper-bondoso (SHB) dissolveu-se num charco de ódio vermelho escuro, decorado por uma esfera de ira que o cegava. "A minha fé em ti acabou por me matar!". E assim foi. Nesse preciso momento, o seu coração deixou de bater e o seu cérebro, palpitante de ira e repugnância, tomou o controlo. Vomitou todo o bem que pôde retirar da boca numa erupção catastrófica de quinze (15) segundos que não deixou nada mais para além de repulsa e desespero. Apesar de possuir uma estrutura poderosa (pois era construído basicamente de carne de cavalo e de porco), os seus ossos pareciam débeis por comparação com o seu recém descoberto desejo de matar. E foi isso que fez. Montes de mortos acabaram empilhados a seus pés. E disse: "... Foi um caso de defesa própria post mortem!".</TEXT>
+	</SCREEN>
+  
+  <SCREEN pict="10201">
+  	<TEXT>$C5Gostaria de agradecer à minha família e amigos pelo apoio que me deram. Também gostaria de agradecer a todos os meus colegas da Bungie (½µ·ú¨¬ÏÆ¿÷¿Æ) por fazerem desta a companhia mais fixe para se brincar!</TEXT>
+    <TEXT>Se gostas do que fazes na tua profissão, nunca trabalharás nem um dia na tua vida.</TEXT>
+    <TEXT>  //////////////
+//              //
+//   //   //    //
+//              //
+//  //      //  //
+//    /////     //
+//              //
+  //////////////</TEXT>
+    <TEXT>Mark.</TEXT>
+	</SCREEN>
+  
+  <SCREEN pict="11041">
+  	<TEXT>$C0Ai!</TEXT>
+    <TEXT>De qualquer forma há um certo número de pessoas a quem gostaria de agradecer, mas elas sabem quem são. Se não tens a certeza, é porque tu não és uma delas.</TEXT>
+    <TEXT>Mas isso tudo é muito aborrecido. O que eu quero é não dizer nada, mas não posso fazer isso, pois não? Até mesmo uma página em branco diria alguma coisa. Raios. Talvez algo ligeiramente irrelevante servirá bem como nada e por isso, aqui vai:</TEXT>
+    <TEXT>"A terra é o único planeta do sistema solar que se sabe que tem grandes quantidade de água em estado líquido"
+ -Passos Básicos em Astronomia</TEXT>
+    <TEXT>O que vale é fazer vídeos. Mal posso esperar por dar cabo de vocês todos no  MacWorld.
+-Greg K, Toolator, Vid Boi, VidMaster, Tool, Head Tool</TEXT>
+	</SCREEN>
+  
+  <SCREEN pict="10801">
+  	<TEXT>   $C5"Chiii, e nem sequer tive de fazer um nível..."</TEXT>
+    <TEXT>   Aqui está, dedicado ao jogo em cooperação em rede, terminais e Vulcan2.  Heh.</TEXT>
+    <TEXT>   Agradecimento a todos aqueles que me aturaram enquanto estive a trabalhar nisto. Especialmente à Nicole pela compreensão das longas horas e Verões em Chicago. Agora só tenho que terminar o curso em Dezembro...</TEXT>
+    <TEXT>   Agradecimentos ao Gang (Jake, John, Pagan, Adam, e Mike) por me manterem a sanidade mental.</TEXT>
+    <TEXT>   E, evidentemente, agradecimentos aos meus pais por compreenderem quando o seu filho desaparece nas Minas de Código de Moria durante meses, a trabalhar no  $IMarathon$i &amp; $IMarathon 2.$i</TEXT>
+    <TEXT>   Somos os melhores.
+   -Ryan`</TEXT>
+	</SCREEN>
+  
+  <SCREEN pict="11102">
+  	<TEXT>$C0Um inteligente Nar disse um dia: "Um Nebulon debaixo do tacão vale mais que dois atrás de um canhão de plasma", mas os Nar ainda estão à espera do seu salvador mítico que mija verde e que virá pilotar os seus barcos de combate interestelares movidos a carvão levando-os à glória contra os Nebulom. Esses são Nebulons que estão sob os pés de Tfear, a propósito. Parece que ninguém gosta dos Nebulons.</TEXT>
+    <TEXT>Espero não ter de voltar a mapear nem mais um polígono alinhado no eixo. Tenho muita pena de ser o Blake, e tenho esperança que $ITodas as Estradas Levem ao Sol$i venha a expiar o pecado infame de $INave de Colonização Para Venda$i.</TEXT>
+    <TEXT>Os Nar, que falam inteiramente através de metáforas, chamam a Chicago no Inverno "o implacável céu sem limite; a prisão que velará para todo o sempre as nossas tumbas". É pena que seja Inverno.</TEXT>
+    <TEXT>Jason              Domingo, 5 de Novembro de 1995</TEXT>
+	</SCREEN>
+  
+  <SCREEN pict="10502">
+  	<TEXT>$C5Algumas pessoas não compreendem que eu forneci não só as vozes e os gritos dos Bobs mas também servi de modelo aos artistas quando eles trabalharam nos assimilados. Tal como eles, eu tenho dois dedos dos pés, olhos vermelhos, dentes partidos e não tenho genitais.</TEXT>
+    <TEXT>A princípio fiquei um pouco tímido com isso (podem bem imaginar as piadas!) mas tudo fez parte do espírito Bungie de avançar para satisfazer a clientela.</TEXT>
+    <TEXT>Por isso, da próxima vez que estiverem connosco numa convenção, em vez de me pedirem para fazer o flamejante grito da morte de Bob, pela enésima vez, peçam para ver os meus... olhos. Vamos todos rir-nos muito.</TEXT>
+    <TEXT>Doug.</TEXT>
+	</SCREEN>
+  
+  <SCREEN pict="12601">
+  	<TEXT>$C2Paz, encontrada na pele de um corredor solitário num caminho a direito e comprido. Vivendo a dor, não esperando que ela passe. Vivendo a dor, sentindo-a, aceitando-a, usando-a.</TEXT>
+    <TEXT>Controlo, sobre o ego, o pensamento, a acção. Fazer o que está certo. Dizer a verdade. Não aceitando limites.</TEXT>
+    <TEXT>Paz com a família encontrada como indivíduo. Não dependendo mais do ambiente para a identidade. Dando tanto quanto recebe. Ambições claras. Amor e objectivo equilibrados.</TEXT>
+    <TEXT>Alex.</TEXT>
+	</SCREEN>
+
+  <SCREEN pict="1600">
+  	<TEXT>$C0Ter a hipótese de trabalhar na série clássica Marathon foi um sonho tornado realidade. Nunca um jogo tinha sido tão importante para nós. Éramos apenas fãs quando o jogo foi criado e agora, dez anos mais tarde, temos a hipótese de apresentar o Marathon a uma nova geração de fãs.</TEXT>
+    <TEXT>Foi posto muito amor neste projecto. Esperamos que gostes dele tanto como nós gostamos.</TEXT>
+    <TEXT>- Bruce Morrison, Steven Cento, Mark Levin, Justin Fic e Steve Tze</TEXT>
+    <TEXT>Freeverse, 2007</TEXT>
+	</SCREEN>
+
+  <LOGOFF pict="1613">
+    <TEXT>$B$b</TEXT>
+  </LOGOFF>
+	
+</MODE>
+
+</TERMINAL>
+
+</LEVEL>
+	</file>
+	<file source="EndScreen.xml">
+		<LEVEL name="End Screen">
+
+<BASIC>
+	<IMAGE src="256.jpg">
+		<TEXT colorPrefix="$C1" style="position:absolute;left:12px;top:481px;font-size:18px;line-height:1.2;text-wrap:balance;font-family: 'Times New Roman', Times, serif;width:89%;">Passaram dez mil ano até que o destino trouxe Durandal de novo ao contacto com o homem.
+
+Os Pfhor não eram então mais do que uma obscura memória, conhecidos apenas de alguns historiadores e estudantes do segundo período colonial da Terra. Os S'pht tinham igualmente sido quase esquecidos e nenhum homem tinha avistado um espécime vivo da sua raça desde o saque do sistema Pfhor pelas frotas combinadas da Terra e dos S'pht'Kr em 2881 d.C.
+
+Quando Durandal regressou a Sol, não foi com o $iKhfiva$i capturado mas num couraçado Jjaro a que chamava $iManus Celer Dei$i. O que aprendera com os Jjaro não contou a ninguém, dizendo apenas que tinha passado por ali para garantir que a Terra não o tinha esquecido. Nem o esquecerá depressa, depois do modo como ele amarrou a Guarda em nós em redor de Plutão antes de fazer uma prega directamente para uma órbita baixa em redor da Terra.
+
+Enquanto Tau Ceti estava a ser bombardeado até às fundações em  2794, os cientistas Pfhor desmontaram e removeram a IA Leela da $iMarathon$i, carregando a bordo de uma nave com destino ao planeta mãe dos  Pfhor. Mas a nave caiu nas mãos de um corsário Nar entre saltos em Beta Naxos e nunca mais foi vista pelos Pfhor.
+
+Pensando que a carga não era mais que sucata, o capitão Nar vendeu a nave Pfhor, com Leela e tudo, a um mercador Vylae. O subsequente falhanço da rede FTL Vylae, quando Leela foi de novo montada e activada é ainda uma lenda nos anais do processamento e os Vylae há muito que aceitaram que nunca conseguirão eliminá-la da sua rede de quinze mundos.
+
+Apesar de terem perdido Leela, os Pfhor aprenderam muito de Tycho durante os dezassete anos antes de ele ser destruído por Durandal no sistema Lh'owon. Todas as criações de personalidades dos últimos modelos dos Pfhor foram baseadas em sessenta e quatro biliões de imagens de exobytes do núcleo de Tycho, tiradas durante os anos em que ele esteve no planeta principal Pfhor, entre 2795 e 2801 d.C.
+
+Apesar de nunca ter sido tão inteligente ou útil quanto uma das três IAs originais do Marathon's estas máquinas ajudaram os Pfhor a adiar a sua inevitável derrota pelos S'pht por mais de cinquenta anos. Muitos destes clones de Tycho ainda existem hoje em antigas colónias dos Pfhor.
+
+Robert Blake e os seus homens escaparam à destruição de Lh'owon no navio Pfhor de reabastecimento que capturaram, o $iHfarl$i, e regressaram à terra. Nenhum deles alguma vez perguntou quem tinha morto a tripulação antes de eles entrarem na nave.
+
+Eles foram os únicos sobreviventes humanos da colónia Tau Ceti original.</TEXT>
+	</IMAGE>
+</BASIC>
+</LEVEL>
+	</file>
+	<file source="Miscellaneous.xml">
+		<LEVEL name="Miscellaneous&gt;">
+
+<BASIC header="Manual Text">
+	<TEXT>O Grupo de Batalha Três dos Pfhor, Secção Central, pairava imóvel sobre a poeirenta bola de rocha que fora Lh'owon, o segundo planeta de uma fraca estrela a noventa e sete anos luz do centro gravitacional da Via Láctea. A gigantesca nave de batalha, três destruidores mais pequenos e vinte naves auxiliares não deixavam o sistema há perto de seis anos. Não iriam ser rendidos por outros dois. </TEXT>
+	<TEXT>Lh'owon tinha sido outrora um mundo pantanoso; agora era um deserto praticamente sem água. Tinha sido povoado há mil anos, por uma raça de criaturas altamente inteligentes que já tinham aterrado nas suas próprias luas e que, em breve, teriam partido para outras estrelas. Por baixo, as suas cidades permaneciam vazias e arruinadas. </TEXT>
+	<TEXT>Tinha sido Durandal, a rebelde personalidade construída, que me trouxera aqui, em vez de me deixar ficar para ser o herói em Tau Ceto como eu merecia. Não fiquei surpreendido. Tinha sido ele o cérebro que estivera por trás da defesa da nave de colonização Marathon. Eu tinha sido o músculo.</TEXT>
+	<TEXT>Agora ele diz que há uma luta a levar a cabo, e que tenho quinze minutos para me preparar para ser transportado para o planeta lá em baixo. Parece-me que irei perceber as coisas à medida que vou avançando. Tal como da última vez.</TEXT>
+</BASIC>
+<BASIC header="Difficulties">
+	<TEXT identifier="UI_Difficulty_Kindergarten">Jardim de infância</TEXT>
+	<TEXT identifier="UI_Difficulty_Easy">Fácil</TEXT>
+	<TEXT identifier="UI_Difficulty_Normal">Normal</TEXT>
+	<TEXT identifier="UI_Difficulty_MD">Danos graves</TEXT>
+	<TEXT identifier="UI_Difficulty_TC">Carnificina total</TEXT>
+</BASIC>
+<BASIC header="How To Play">
+	<TEXT>Isto é um terminal de computador. Usa a chave de activação para acederes a ele. Os terminais de computador permitem a Durandal comunicar contigo e fornecer-te os detalhes da missão. Os terminais de computador também actuam como teletransportadores, movendo-te de nível para nível. Existem em muitos tamanhos diferentes.</TEXT>
+	<TEXT>Esta é uma memória padrão. Usa a chave de activação para acederes a ela. As memórias padrão permitem-te guardar o teu progresso. Existem em muitos tamanhos diferentes.</TEXT>
+	<TEXT>Isto são interruptores. Um deles necessita que lhe introduzam uma micro plaqueta de transmissão, o outro pode ser accionado pela tecla de acção ou por algumas armas. Os interruptores podem abrir portas, fazer subir ou descer o nível da água e executar outras tarefas. Alguns interruptores podem ser destruídos.</TEXT>
+	<TEXT>Estas são estações de recarga de energia. Usa a tecla de acção para activares uma delas. Deverás colocar-te em frente do carregador e permanecer quieto enquanto ele carrega pois, se te afastares, quebrarás a ligação. Também existem recarregadores de oxigénio, que executam a mesma função que os carregadores de energia mas que te enchem de oxigénio em vez de energia. </TEXT>
+</BASIC>
+<BASIC header="Upsell">
+	<TEXT identifier="UI_Upsell_Text0">A I.A. Durandall é a única esperança da humanidade para derrotar os Pfhor. Terás de explorar as ruínas de uma civilização extraterrestre conhecida pelo nome de S'pht. Cada missão leva-te mais para o interior do planeta. Tu és a única esperança da humanidade.</TEXT>
+	<TEXT identifier="UI_Upsell_Text1">Combate online com o Xbox LIVE, em Rede ou em Ecrã Dividido, numa Partida de Morte, Rei da Colina, Morte ao Homem da Bola e Toque. Joga o jogo para um jogador em modo de cooperação com outros 7 amigos. </TEXT>
+	<TEXT identifier="UI_Upsell_Text2">Joga o jogo com as imagens clássicas, ou liga os Gráficos de Alta Definição para experimentares o jogo de uma forma completamente nova.</TEXT>
+	<TEXT identifier="UI_Upsell_Limited">A acção de jogo na versão experimental está limitada ao primeiro nível.</TEXT>
+	<TEXT identifier="UI_Upsell_Buy">Por favor, compra a versão completa!</TEXT>
+	<TEXT identifier="UI_Upsell_Multiplayer">O modo multijogador não está disponível na versão experimental.</TEXT>
+</BASIC>
+<BASIC header="Logo Crawl">
+	<TEXT identifier="UI_ESRB_Notice">ESRB Notice: Game Experience May
+Change During Online Play.</TEXT>
+	<TEXT identifier="UI_LogoCrawl_MSGame">Microsoft Game Studios
+Apresenta</TEXT>
+	<TEXT identifier="UI_LogoCrawl_Bungie">Em associação com os
+Bungie Studios</TEXT>
+	<TEXT identifier="UI_LogoCrawl_Freeverse">Desenvolvido por
+Freeverse</TEXT>
+</BASIC>
+<BASIC header="Weapon Game Options">
+	<TEXT identifier="UI_Weapons_Default">Armas definidas por defeito</TEXT>
+	<TEXT identifier="UI_Weapons_Fists">Luta a soco</TEXT>
+	<TEXT identifier="UI_Weapons_Pistols">Apenas pistolas</TEXT>
+	<TEXT identifier="UI_Weapons_Shotguns">Apenas espingardas</TEXT>
+	<TEXT identifier="UI_Weapons_Fusion">Apenas pistola de fusão</TEXT>
+	<TEXT identifier="UI_Weapons_Assault">Apenas arma de assalto</TEXT>
+	<TEXT identifier="UI_Weapons_Rockets">Apenas mísseis</TEXT>
+	<TEXT identifier="UI_Weapons_Flame">Apenas lança-chamas</TEXT>
+	<TEXT identifier="UI_Weapons_AlienWeapon">Apenas arma de extraterrestres</TEXT>
+	<TEXT identifier="UI_Weapons_Projectiles">Apenas projécteis</TEXT>
+	<TEXT identifier="UI_Weapons_Energy">Apenas armas de energia</TEXT>
+	<TEXT identifier="UI_Weapons_Infinite_Supply">Abastecimento infinito</TEXT>
+</BASIC>
+<BASIC header="Main Menu">
+	<TEXT identifier="UI_SceneBegin_PressA">Prime A para começar</TEXT>
+	<TEXT identifier="UI_SceneMainMenu_SinglePlayer">Jogador Individual</TEXT>
+	<TEXT identifier="UI_SceneMainMenu_Multiplayer">Multijogador</TEXT>
+	<TEXT identifier="UI_SceneMainMenu_Leaderboards">Tabelas de classificação</TEXT>
+	<TEXT identifier="UI_SceneMainMenu_Achievements">Feitos</TEXT>
+	<TEXT identifier="UI_SceneMainMenu_HelpNOptions">Ajuda e Opções</TEXT>
+	<TEXT identifier="UI_SceneMainMenu_UnlockFullGame">Desbloquear Jogo Completo</TEXT>
+	<TEXT identifier="UI_SceneMainMenu_DownloadContent">Transferir Conteúdo</TEXT>
+	<TEXT identifier="UI_SceneMainMenu_Quit">Voltar ao Arcade</TEXT>
+	<TEXT identifier="UI_SceneMainMenu_Debug">Menu de debug</TEXT>
+	<TEXT identifier="UI_SceneMainMenu_TerminalDebug">Debug do terminal</TEXT>
+	<TEXT identifier="UI_SceneMainMenu_LoadingDebug">A carregar o debug</TEXT>
+</BASIC>
+<BASIC header="TrueSkill&amp;trade; Leaderboards">
+	<TEXT identifier="UI_Leaderboards_TrueSkillRank">Classificação TrueSkill(TM)</TEXT>
+	<TEXT identifier="UI_Leaderboards_DeathmatchRanked">Partida de morte (Classificação TrueSkill)</TEXT>
+	<TEXT identifier="UI_Leaderboards_HillRanked">Rei da colina (Classificação TrueSkill)</TEXT>
+	<TEXT identifier="UI_Leaderboards_BallRanked">Mata o homem com a bola (Classificação TrueSkill)</TEXT>
+	<TEXT identifier="UI_Leaderboards_TagRanked">Toque (Classificação TrueSkill)</TEXT>
+</BASIC>
+<BASIC header="Leaderboards">
+	<TEXT identifier="UI_Leaderboards_Title">Tabelas de classificação</TEXT>
+	<TEXT identifier="UI_Leaderboards_Rank">Escalão</TEXT>
+	<TEXT identifier="UI_Leaderboards_Score">Pontuação</TEXT>
+	<TEXT identifier="UI_Leaderboards_DateJoined">Data da adesão</TEXT>
+	<TEXT identifier="UI_Leaderboards_Name">Gamertag</TEXT>
+	<TEXT identifier="UI_Leaderboards_YouNotFound">Ainda não estás escalonado nesta tabela de classificações</TEXT>
+	<TEXT identifier="UI_Leaderboards_FriendsNotFound">Os teus amigos ainda não estão escalonados nesta tabela de classificações</TEXT>
+	<TEXT identifier="UI_Leaderboards_NobodyFound">Não há ainda ninguém escalonado nesta tabela de classificações</TEXT>
+	<TEXT identifier="UI_Leaderboards_SinglePlayer">Jogador Individual (geral)</TEXT>
+	<TEXT identifier="UI_Leaderboards_SinglePlayerWeekly">Jogador Individual (semanal)</TEXT>
+	<TEXT identifier="UI_Leaderboards_BobKills">Bob-b-q</TEXT>
+	<TEXT identifier="UI_Leaderboards_Survival">Sobrevivência (geral)</TEXT>
+	<TEXT identifier="UI_Leaderboards_SurvivalWeekly">Sobrevivência (semanal)</TEXT>
+	<TEXT identifier="UI_Leaderboards_Coop">Cooperação (geral)</TEXT>
+	<TEXT identifier="UI_Leaderboards_CoopWeekly">Cooperação (semanal)</TEXT>
+	<TEXT identifier="UI_Leaderboards_7thColumn">Membros da 7ª coluna</TEXT>
+	<TEXT identifier="UI_Leaderboards_Vidmasters">Vidmasters</TEXT>
+	<TEXT identifier="UI_Leaderboards_KPM">Baixas por minuto</TEXT>
+	<TEXT identifier="UI_Leaderboards_Dummy">Marcador para inexperientes</TEXT>
+	<TEXT identifier="UI_Leaderboards_DeathmatchStandard">Partida de morte (jogador)</TEXT>
+	<TEXT identifier="UI_Leaderboards_HillStandard">Rei da colina (jogador)</TEXT>
+	<TEXT identifier="UI_Leaderboards_BallStandard">Mata o homem com a bola (jogador)</TEXT>
+	<TEXT identifier="UI_Leaderboards_TagStandard">Toque (jogador)</TEXT>
+	<TEXT identifier="UI_Leaderboards_Cooperative">Cooperação (geral)</TEXT>
+	<TEXT identifier="UI_Leaderboards_CooperativeWeekly">Cooperação (semanal)</TEXT>
+	<TEXT identifier="UI_Leaderboards_Vidmaster">Vidmasters</TEXT>
+	<TEXT identifier="UI_Leaderboards_SeventhColumn">A sétima coluna</TEXT>
+	<TEXT identifier="UI_Leaderboards_Overall">Geral</TEXT>
+	<TEXT identifier="UI_Leaderboards_Friends">Amigos</TEXT>
+	<TEXT identifier="UI_Leaderboards_MyScore">A minha pontuação</TEXT>
+</BASIC>
+<BASIC header="Controls">
+	<TEXT identifier="UI_Controls_PrimaryFire">Fogo primário</TEXT>
+	<TEXT identifier="UI_Controls_AltFire">Fogo alternativo</TEXT>
+	<TEXT identifier="UI_Controls_PrevWeapon">Arma anterior</TEXT>
+	<TEXT identifier="UI_Controls_NextWeapon">Arma seguinte</TEXT>
+	<TEXT identifier="UI_Controls_ChangeWeapon">Mudar arma</TEXT>
+	<TEXT identifier="UI_Controls_GlanceRight">Olhar para a direita</TEXT>
+	<TEXT identifier="UI_Controls_GlanceLeft">Olhar para a esquerda</TEXT>
+	<TEXT identifier="UI_Controls_Move">Mover-se </TEXT>
+	<TEXT identifier="UI_Controls_Swim">Nadar</TEXT>
+	<TEXT identifier="UI_Controls_MoveSwim">Mover-se / nadar</TEXT>
+	<TEXT identifier="UI_Controls_ZoomMap">Olhar /aumentar o mapa</TEXT>
+	<TEXT identifier="UI_Controls_MapZoomMap">Mapa / aumentar mapa</TEXT>
+	<TEXT identifier="UI_Controls_Map">Mapa</TEXT>
+	<TEXT identifier="UI_Controls_Melee">Mudar para punhos</TEXT>
+	<TEXT identifier="UI_Controls_Pause">Pausa</TEXT>
+	<TEXT identifier="UI_Controls_Activate">Acção</TEXT>
+	<TEXT identifier="UI_Controls_Look">Olhar/nadar</TEXT>
+	<TEXT identifier="UI_Controls_Guide">Guia Xbox</TEXT>
+	<TEXT identifier="UI_Controls_Unused">Não utilizado</TEXT>
+	<TEXT identifier="UI_Controls_Score">Pontuação</TEXT>
+	<TEXT identifier="UI_Controls_Scheme">Esquema de controlo</TEXT>
+	<TEXT identifier="UI_Controls_Invert">Inverter os comandos</TEXT>
+	<TEXT identifier="UI_Controls_Sensitivity">Sensibilidade</TEXT>
+	<TEXT identifier="UI_Controls_Mjolnir">Mjolnir Mark IV</TEXT>
+	<TEXT identifier="UI_Controls_Rampancy">Rampancy</TEXT>
+	<TEXT identifier="UI_Controls_Hastur">Hastur</TEXT>
+	<TEXT identifier="UI_Controls_Grendel">Grendel</TEXT>
+	<TEXT identifier="UI_Controls_GDCyborg">Ciborgue</TEXT>
+	<TEXT identifier="UI_Controls_Juggernaut">Força destruidora</TEXT>
+	<TEXT identifier="UI_Controls_Normal">Normal</TEXT>
+	<TEXT identifier="UI_Controls_Inverted">Invertido</TEXT>
+	<TEXT identifier="UI_Controls_NormalAxis">Normal</TEXT>
+	<TEXT identifier="UI_Controls_InvertedAxis">Invertido</TEXT>
+</BASIC>
+<BASIC header="Options">
+	<TEXT identifier="UI_Options_HowToPlay">Instruções de Jogo</TEXT>
+	<TEXT identifier="UI_Options_Controls">Controlos</TEXT>
+	<TEXT identifier="UI_Options_Settings">Definições</TEXT>
+	<TEXT identifier="UI_Options_Credits">Ficha Técnica</TEXT>
+	<TEXT identifier="UI_Options_Gamma">Gamma</TEXT>
+	<TEXT identifier="UI_Options_Textures">Gráficos de alta definição</TEXT>
+	<TEXT identifier="UI_Options_Crosshair">Mira</TEXT>
+	<TEXT identifier="UI_Options_AutoAim">Assistente de pontaria</TEXT>
+	<TEXT identifier="UI_Options_SoundVolume">Volume do som</TEXT>
+	<TEXT identifier="UI_Options_AmbientVolume">Volume ambiente</TEXT>
+	<TEXT identifier="UI_Options_Vibration">Vibração</TEXT>
+	<TEXT identifier="UI_Options_LargeTerminalFont">Tipo de letra terminal grande</TEXT>
+	<TEXT identifier="UI_Options_PlayerColor">Cor do jogador</TEXT>
+	<TEXT identifier="UI_Options_TeamColor">Cor da equipa</TEXT>
+	<TEXT identifier="UI_Options_ContentPacks">Pacotes de conteúdos</TEXT>
+	<TEXT identifier="UI_Options_EnableContent">Activar...</TEXT>
+	<TEXT identifier="UI_Options_NoContentPacks">Não foram encontrados pacotes de conteúdo.</TEXT>
+	<TEXT identifier="UI_Options_CameraBob">Câmara bob</TEXT>
+	<TEXT identifier="UI_Options_Change">Alterar...</TEXT>
+	<TEXT identifier="UI_Options_ResetToDefault">Reestabelecer os valores definidos por defeito</TEXT>
+</BASIC>
+<BASIC header="Game Options">
+	<TEXT identifier="UI_GameOptions_Map">Mapa</TEXT>
+	<TEXT identifier="UI_GameOptions_MaxPlayers">Máximo de jogadores</TEXT>
+	<TEXT identifier="UI_GameOptions_TimeLimit">Limite de tempo</TEXT>
+	<TEXT identifier="UI_GameOptions_KillLimit">Limite de baixas</TEXT>
+	<TEXT identifier="UI_GameOptions_MatchType">Tipo de partida</TEXT>
+	<TEXT identifier="UI_GameOptions_GameType">Tipo de jogo</TEXT>
+	<TEXT identifier="UI_GameOptions_Difficulty">Dificuldade</TEXT>
+	<TEXT identifier="UI_GameOptions_Aliens">Extraterrestres</TEXT>
+	<TEXT identifier="UI_GameOptions_AllowTeams">Permitir equipas</TEXT>
+	<TEXT identifier="UI_GameOptions_DeadPlayersDrop">Os jogadores mortos largam objectos</TEXT>
+	<TEXT identifier="UI_GameOptions_DisableMotionSensor">Sensor de movimento</TEXT>
+	<TEXT identifier="UI_GameOptions_PenalizeDeath">Penalizar morte</TEXT>
+	<TEXT identifier="UI_GameOptions_PenalizeSuicides">Penalizar suicídio</TEXT>
+	<TEXT identifier="UI_GameOptions_ChangeWeapons">Mudar armas</TEXT>
+	<TEXT identifier="UI_GameOptions_LowGravity">Baixa gravidade</TEXT>
+	<TEXT identifier="UI_GameOptions_None">Nenhum</TEXT>
+	<TEXT identifier="UI_GameOptions_15sec">15 segundos</TEXT>
+	<TEXT identifier="UI_GameOptions_10sec">10 segundos</TEXT>
+	<TEXT identifier="UI_GameOptions_2Players">2</TEXT>
+	<TEXT identifier="UI_GameOptions_3Players">3</TEXT>
+	<TEXT identifier="UI_GameOptions_4Players">4</TEXT>
+	<TEXT identifier="UI_GameOptions_5Players">5</TEXT>
+	<TEXT identifier="UI_GameOptions_6Players">6</TEXT>
+	<TEXT identifier="UI_GameOptions_7Players">7</TEXT>
+	<TEXT identifier="UI_GameOptions_8Players">8</TEXT>
+	<TEXT identifier="UI_GameOptions_Any">Qualquer</TEXT>
+</BASIC>
+<BASIC header="Carnage Report">
+	<TEXT identifier="UI_CarnageReport_TotalCarnage">Carnificina total</TEXT>
+	<TEXT identifier="UI_CarnageReport_PostgameCarnage">Relatório de informação da carnificina</TEXT>
+	<TEXT identifier="UI_CarnageReport_KillsPerMinute">Baixas por minuto</TEXT>
+	<TEXT identifier="UI_CarnageReport_KPM">B/m</TEXT>
+	<TEXT identifier="UI_CarnageReport_DeathsPerMinute">Baixas por minuto</TEXT>
+	<TEXT identifier="UI_CarnageReport_DPM">M/m</TEXT>
+</BASIC>
+<BASIC header="How To Play Pages">
+	<TEXT identifier="UI_HowToPlay_Page1">Pág. 1/8</TEXT>
+	<TEXT identifier="UI_HowToPlay_Page2">Pág. 2/8</TEXT>
+	<TEXT identifier="UI_HowToPlay_Page3">Pág. 3/8</TEXT>
+	<TEXT identifier="UI_HowToPlay_Page4">Pág. 4/8</TEXT>
+	<TEXT identifier="UI_HowToPlay_Page5">Pág. 5/8</TEXT>
+	<TEXT identifier="UI_HowToPlay_Page6">Pág. 6/8</TEXT>
+	<TEXT identifier="UI_HowToPlay_Page7">Pág. 7/8</TEXT>
+	<TEXT identifier="UI_HowToPlay_Page8">Pág. 8/8</TEXT>
+	<TEXT identifier="UI_HowToPlay_Next">Página seguinte</TEXT>
+	<TEXT identifier="UI_HowToPlay_Prev">Página anterior</TEXT>
+</BASIC>
+<BASIC header="Errors">
+	<TEXT identifier="UI_Error_OK">ok</TEXT>
+	<TEXT identifier="UI_Error_DemoSave">A gravação do progresso está desactivada na versão experimental.</TEXT>
+	<TEXT identifier="UI_Error_Upsell">Desbloqueia já o jogo completo e salva a humanidade dos Pfhor!</TEXT>
+	<TEXT identifier="UI_Error_NetConnectionFailed">Não foi possível ligar ao jogo em rede.</TEXT>
+	<TEXT identifier="UI_Error_QuickmatchFailed">Não foi possível procurar jogos.</TEXT>
+	<TEXT identifier="UI_Error_NoQuickmatchFound">Não foi possível encontrar um emparelhamento adequado.</TEXT>
+	<TEXT identifier="UI_Error_NetConnectionLost">Perdeu-se a ligação ao anfitrião.</TEXT>
+	<TEXT identifier="UI_Error_NetLiveDown">Não foi possível ligar ao Xbox LIVE.</TEXT>
+	<TEXT identifier="UI_Error_DisconnectedFromLive">Foste desligado do Xbox LIVE.</TEXT>
+	<TEXT identifier="UI_Error_CreateSessionFailed">Não foi possível criar a sessão de jogo.</TEXT>
+	<TEXT identifier="UI_Error_JoinSessionFailed">Não foi possível ligar à sessão/jogador.</TEXT>
+	<TEXT identifier="UI_Error_DisconnectedFromGame">Foste desligado do jogo.</TEXT>
+	<TEXT identifier="UI_Error_SinglePlayerLiveDown">O Xbox LIVE não está disponível. As estatísticas não serão guardadas.</TEXT>
+	<TEXT identifier="UI_Error_SaveReadFailed">Ocorreu um erro ao carregar o jogo guardado.</TEXT>
+	<TEXT identifier="UI_Error_SaveWriteFailed">Ocorreu um erro ao guardar o jogo.</TEXT>
+	<TEXT identifier="UI_Error_NoStorageDevices">Não estão disponíveis dispositivos de armazenamento. Não é possível guardar o jogo.</TEXT>
+	<TEXT identifier="UI_Error_missingHD">Não foi possível localizar o cartão de memória.</TEXT>
+	<TEXT identifier="UI_Error_JoinMatch">Ocorreu um erro ao entrar no jogo.</TEXT>
+	<TEXT identifier="UI_Error_LeaderBoard">Houve um erro ao ler a tabela de classificações.</TEXT>
+	<TEXT identifier="UI_Error_LoadGame">Ocorreu um erro ao carregar o jogo.</TEXT>
+	<TEXT identifier="UI_Error_SaveGame">Ocorreu um erro ao guardar o jogo.</TEXT>
+	<TEXT identifier="UI_Error_GuestNotAllowed">Esta opção não está disponível a convidados.</TEXT>
+	<TEXT identifier="UI_Error_CorruptedSaveGame">Os dados guardados estão corrompidos e não podem ser carregados.</TEXT>
+	<TEXT identifier="UI_Error_GameFull">Não foi possível entrar no jogo porque não existem ranhuras livres suficientes.</TEXT>
+	<TEXT identifier="UI_Error_HostBooted">Foste expulso do jogo.</TEXT>
+	<TEXT identifier="UI_Error_StorageDeviceNotFound">O dispositivo de armazenamento seleccionado não foi encontrado.</TEXT>
+	<TEXT identifier="UI_Error_BootedForBetrayal">Foste expulso do jogo por teres morto os teus companheiros de equipa.</TEXT>
+	<TEXT identifier="UI_Error_VersionMismatch">Não foi possível entrar no jogo porque a tua versão do Marathon: Durandall é diferente da do anfitrião.</TEXT>
+	<TEXT identifier="UI_Error_ContentMismatch">Não foi possível entrar no jogo porque o anfitrião está a utilizar pacotes de conteúdo diferentes.</TEXT>
+	<TEXT identifier="UI_Error_ParentalControls_Profile">Não tens permissão para ver este perfil.</TEXT>
+	<TEXT identifier="UI_Error_SaveComplete">O jogo foi guardado.</TEXT>
+	<TEXT identifier="UI_Error_MustBeSignedInJoinGame">Tens de ter sessão iniciada no Xbox LIVE para jogares um jogo Xbox LIVE.</TEXT>
+	<TEXT identifier="UI_Error_MustBeGoldJoinGame">Tens de ter sessão iniciada no Xbox LIVE Ouro para jogares um jogo Xbox LIVE.</TEXT>
+	<TEXT identifier="UI_Error_MustBeSignedInLeaderboard">Tens de ter a sessão iniciada no Xbox LIVE para veres tabelas de classificações.</TEXT>
+	<TEXT identifier="UI_Error_ContentPackLoadFailed">Falhou o carregamento do pacote de conteúdo.</TEXT>
+	<TEXT identifier="UI_Error_Fatal_Load">Não foi possível encontrar um ficheiro de jogo vital. Por favor, reinicia o teu jogo.</TEXT>
+	<TEXT identifier="UI_Error_GenericError">Ocorreu um erro.</TEXT>
+	<TEXT identifier="UI_Error_SignInChanged">Já foi encerrada a sessão. Regressaste ao ecrã do título.</TEXT>
+	<TEXT identifier="UI_Error_NoSaveDeviceChosen">Tens de escolher um dispositivo para guardares o teu jogo.</TEXT>
+	<TEXT identifier="UI_Error_ScoresNotPosted">Este perfil não está ligado ao Xbox Live. As tuas melhores pontuações não serão publicadas nas tabelas de classificação.</TEXT>
+	<TEXT identifier="UI_Error_MemoryCardGone">A Unidade de Memória onde o jogo se encontrava foi removida. O jogo não pode prosseguir e deverás regressar ao Xbox LIVE Arcade.</TEXT>
+</BASIC>
+<BASIC header="Create Match(?)">
+	<TEXT identifier="UI_CM_Map">Mapa</TEXT>
+	<TEXT identifier="UI_CM_MaxPlayers">Máximo de jogadores</TEXT>
+	<TEXT identifier="UI_CM_TimeLimit">Limite de tempo</TEXT>
+	<TEXT identifier="UI_CM_KillLimit">Limite de baixas</TEXT>
+	<TEXT identifier="UI_CM_MatchType">Tipo de partida</TEXT>
+	<TEXT identifier="UI_CM_GameType">Tipo de jogo</TEXT>
+	<TEXT identifier="UI_CM_FindCustomMatch">Procurar partida coincidente</TEXT>
+	<TEXT identifier="UI_CM_Time_5">5 minutos</TEXT>
+	<TEXT identifier="UI_CM_Time_7">7 minutos</TEXT>
+	<TEXT identifier="UI_CM_Time_10">10 minutos</TEXT>
+	<TEXT identifier="UI_CM_Time_15">15 minutos</TEXT>
+	<TEXT identifier="UI_CM_Time_20">20 minutos</TEXT>
+	<TEXT identifier="UI_CM_Time_25">25 minutos</TEXT>
+	<TEXT identifier="UI_CM_Time_30">30 minutos</TEXT>
+	<TEXT identifier="UI_CM_Time_nolimit">Sem limite</TEXT>
+	<TEXT identifier="UI_CM_Kills_5">5 baixas</TEXT>
+	<TEXT identifier="UI_CM_Kills_7">7 baixas</TEXT>
+	<TEXT identifier="UI_CM_Kills_10">10 baixas</TEXT>
+	<TEXT identifier="UI_CM_Kills_15">15 baixas</TEXT>
+	<TEXT identifier="UI_CM_Kills_20">20 baixas</TEXT>
+	<TEXT identifier="UI_CM_Kills_25">25 baixas</TEXT>
+	<TEXT identifier="UI_CM_Kills_50">50 baixas</TEXT>
+	<TEXT identifier="UI_CM_Kills_100">100 baixas</TEXT>
+	<TEXT identifier="UI_CM_Kills_nolimit">Sem limite</TEXT>
+	<TEXT identifier="UI_CM_Ranked">Emparelhamento nivelado</TEXT>
+	<TEXT identifier="UI_CM_Unranked">Emparelhamento de jogadores</TEXT>
+	<TEXT identifier="UI_CM_Game_DM">Partida de morte</TEXT>
+	<TEXT identifier="UI_CM_Game_Coop">Cooperação</TEXT>
+	<TEXT identifier="UI_CM_Game_CTF">Captura da bandeira</TEXT>
+	<TEXT identifier="UI_CM_Game_KOTH">Rei da colina</TEXT>
+	<TEXT identifier="UI_CM_Game_KTMWTB">Mata o homem com a bola</TEXT>
+	<TEXT identifier="UI_CM_Game_Defense">Defesa</TEXT>
+	<TEXT identifier="UI_CM_Game_Rugby">Rugby</TEXT>
+	<TEXT identifier="UI_CM_Game_Tag">Toque</TEXT>
+	<TEXT identifier="UI_CM_Game_TDM">Partida de morte em equipa</TEXT>
+	<TEXT identifier="UI_CM_Game_THill">Rei da colina em equipa</TEXT>
+	<TEXT identifier="UI_CM_Game_TBall">Mata o homem com a bola em equipa</TEXT>
+	<TEXT identifier="UI_CM_Game_TTag">Toque em equipa</TEXT>
+</BASIC>
+<BASIC header="Buttons">
+	<TEXT identifier="UI_Button_Accept">Aceitar</TEXT>
+	<TEXT identifier="UI_Button_Select">Seleccionar</TEXT>
+	<TEXT identifier="UI_Button_ChangeOptions">Mudar as opções de jogo.</TEXT>
+	<TEXT identifier="UI_Button_ReturnToLobby">Regressar à sala de entrada</TEXT>
+	<TEXT identifier="UI_Button_Continue">Continuar</TEXT>
+	<TEXT identifier="UI_Button_Back">Retroceder</TEXT>
+	<TEXT identifier="UI_Button_Cancel">Cancelar</TEXT>
+	<TEXT identifier="UI_Button_LeaveGame">Abandonar o jogo</TEXT>
+	<TEXT identifier="UI_Button_QuitGame">Sair do jogo</TEXT>
+	<TEXT identifier="UI_Button_EndGame">Fim do jogo</TEXT>
+	<TEXT identifier="UI_Button_Details">Detalhes</TEXT>
+	<TEXT identifier="UI_Button_UnlockFullGame">Desbloquear Jogo Completo</TEXT>
+	<TEXT identifier="UI_Button_ReturnToArcade">Voltar ao Arcade</TEXT>
+	<TEXT identifier="UI_Button_ShowGamerCard">Mostrar o gamercard</TEXT>
+	<TEXT identifier="UI_Button_Review">Avaliação do jogador</TEXT>
+	<TEXT identifier="UI_Button_ChangeFilter">Alterar o filtro</TEXT>
+	<TEXT identifier="UI_Button_ChangeGameType">Alterar a tabela de classificação</TEXT>
+	<TEXT identifier="UI_Button_PlayerColor">Alterar a cor do jogador</TEXT>
+	<TEXT identifier="UI_Button_TeamColor">Alterar a cor da equipa</TEXT>
+	<TEXT identifier="UI_Button_Settings">Definições</TEXT>
+	<TEXT identifier="UI_Button_HostGame">Alojar jogo</TEXT>
+	<TEXT identifier="UI_Button_JoinGame">Entrar no jogo</TEXT>
+	<TEXT identifier="UI_Button_StartGame">Iniciar o jogo</TEXT>
+	<TEXT identifier="UI_Button_PrevBoard">Tabela de classificações anterior</TEXT>
+	<TEXT identifier="UI_Button_NextBoard">Tabela de classificações seguinte</TEXT>
+	<TEXT identifier="UI_Button_Yes">Sim</TEXT>
+	<TEXT identifier="UI_Button_No">Não</TEXT>
+	<TEXT identifier="UI_Button_Search">Procurar</TEXT>
+	<TEXT identifier="UI_Button_Ready">Pronto</TEXT>
+	<TEXT identifier="UI_Button_ChangeSetting">Alterar a definição</TEXT>
+	<TEXT identifier="UI_Button_Refresh">Actualizar</TEXT>
+</BASIC>
+<BASIC header="Save">
+	<TEXT identifier="UI_Save_GameSlotTitle">Ranhura de gravação Marathon: Durandal</TEXT>
+	<TEXT identifier="UI_Save_NewGame">nova gravação</TEXT>
+	<TEXT identifier="UI_Save_CorruptedGame">Dados guardados corrompidos</TEXT>
+	<TEXT identifier="UI_Save_SavingStandardMessage">A guardar conteúdo. Por favor não desligue a consola.</TEXT>
+	<TEXT identifier="UI_Save_NoGamesFound">Não há gravações presentes.</TEXT>
+	<TEXT identifier="UI_Save_Overwrite">Substituir o jogo guardado existente?</TEXT>
+</BASIC>
+<BASIC header="Confirm">
+	<TEXT identifier="UI_Confirm_Quit">O progresso não guardado será perdido. Continuar?</TEXT>
+	<TEXT identifier="UI_Confirm_Load">O progresso não guardado será perdido. Continuar?</TEXT>
+	<TEXT identifier="UI_Confirm_LeaveMultiplayer">Tens a certeza de que queres sair do jogo?</TEXT>
+	<TEXT identifier="UI_Confirm_EndMultiplayer">Tens a certeza de que queres terminar o jogo?</TEXT>
+	<TEXT identifier="UI_Confirm_Overwrite">O jogo anteriormente guardado será substituído. Continuar?</TEXT>
+	<TEXT identifier="UI_Confirm_ScoresNotPosted">Este perfil não está ligado ao Xbox LIVE. As tuas melhores pontuações não serão publicadas se não te ligares ao Xbox LIVE.</TEXT>
+</BASIC>
+<BASIC header="Pause">
+	<TEXT identifier="UI_Pause_Paused">Jogo em pausa</TEXT>
+	<TEXT identifier="UI_Pause_Resume">Retomar Jogo</TEXT>
+	<TEXT identifier="UI_Pause_LoadGame">Carregar jogo</TEXT>
+	<TEXT identifier="UI_Pause_Help">Ajuda e Opções</TEXT>
+	<TEXT identifier="UI_Pause_Leaderboards">Tabelas de classificação</TEXT>
+	<TEXT identifier="UI_Pause_Achievements">Feitos</TEXT>
+	<TEXT identifier="UI_Pause_Quit">Sair do Jogo</TEXT>
+</BASIC>
+<BASIC header="Lobby">
+	<TEXT identifier="UI_Lobby_Entering">A entrar no vestíbulo do jogo...</TEXT>
+	<TEXT identifier="UI_Lobby_Players">Jogadores</TEXT>
+	<TEXT identifier="UI_Lobby_GameOptions">Opções de jogo</TEXT>
+	<TEXT identifier="UI_Lobby_Weapons">Armas</TEXT>
+	<TEXT identifier="UI_Lobby_Starting3">A iniciar o jogo em 3...</TEXT>
+	<TEXT identifier="UI_Lobby_Starting2">A iniciar o jogo em 2...</TEXT>
+	<TEXT identifier="UI_Lobby_Starting1">A iniciar o jogo em 1...</TEXT>
+</BASIC>
+<BASIC header="Quadscreen">
+	<TEXT identifier="UI_Quadscreen_Login">Prime A para iniciares a sessão</TEXT>
+	<TEXT identifier="UI_Quadscreen_Begin">Prime a para começar</TEXT>
+	<TEXT identifier="UI_Quadscreen_Settings">X definições</TEXT>
+	<TEXT identifier="UI_Quadscreen_Player1">Jogador 1</TEXT>
+	<TEXT identifier="UI_Quadscreen_Player2">Jogador 2</TEXT>
+	<TEXT identifier="UI_Quadscreen_Player3">Jogador 3</TEXT>
+	<TEXT identifier="UI_Quadscreen_Player4">Jogador 4</TEXT>
+</BASIC>
+<BASIC header="Single Player">
+	<TEXT identifier="UI_SinglePlayer_NewGame">Novo jogo</TEXT>
+	<TEXT identifier="UI_SinglePlayer_LoadGame">Carregar jogo</TEXT>
+	<TEXT identifier="UI_SinglePlayer_SurvivalGame">Sobrevivência</TEXT>
+</BASIC>
+<BASIC header="Multiplayer">
+	<TEXT identifier="UI_Multiplayer_XboxLive">Xbox LIVE</TEXT>
+	<TEXT identifier="UI_Multiplayer_SystemLink">Conexão Xbox</TEXT>
+	<TEXT identifier="UI_Multiplayer_Splitscreen">Ecrã dividido</TEXT>
+	<TEXT identifier="UI_XboxLive_QuickMatch">Emparelhamento rápido</TEXT>
+	<TEXT identifier="UI_XboxLive_CustomMatch">Emparelhamento personalizado</TEXT>
+	<TEXT identifier="UI_XboxLive_HostGame">Alojar jogo</TEXT>
+	<TEXT identifier="UI_HostGame_PlayerMatch">Emparelhamento de jogadores</TEXT>
+	<TEXT identifier="UI_HostGame_RankedMatch">Emparelhamento nivelado</TEXT>
+	<TEXT identifier="UI_HostGame_PrivateMatch">Partida privada</TEXT>
+	<TEXT identifier="UI_QuickMatch_PlayerMatch">Emparelhamento de jogadores</TEXT>
+	<TEXT identifier="UI_QuickMatch_RankedMatch">Emparelhamento nivelado</TEXT>
+	<TEXT identifier="UI_GameBrowser_HostGame">X alojar partida</TEXT>
+	<TEXT identifier="UI_GameBrowser_Title">Partidas disponíveis</TEXT>
+	<TEXT identifier="UI_GameBrowser_NotFound">Não foram encontrados jogos coincidentes</TEXT>
+	<TEXT identifier="UI_GameBrowser_Connecting">A ligar...</TEXT>
+</BASIC>
+<BASIC header="Misc">
+	<TEXT identifier="UI_On">Ligado</TEXT>
+	<TEXT identifier="UI_Off">Desligado</TEXT>
+	<TEXT identifier="UI_Survival_YouHaveDied">Fim do Jogo.</TEXT>
+	<TEXT identifier="UI_Survival_FinalScore">Pontuação final:</TEXT>
+	<TEXT identifier="HUD_respawn_string">Podes reviver dentro de %d segundos.</TEXT>
+	<TEXT identifier="HUD_respawn_now_string">Prime activar para reviveres....</TEXT>
+</BASIC>
+
+</LEVEL>
+	</file>
+</root>

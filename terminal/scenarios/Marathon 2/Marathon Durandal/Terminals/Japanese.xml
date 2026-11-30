@@ -1,0 +1,3179 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<root xmlns:xi="http://www.w3.org/2001/XInclude">
+	<file source="strings.xml">
+		<STRINGS><STRING _locID="UI_Terminal_Logon_TopLeft">$C2接続しています... ß.4.5-23</STRING><STRING _locID="UI_Terminal_Logon_TopRight">$C20844 05.10.2337</STRING><STRING _locID="UI_Terminal_Logon_BottomLeft">$C2CAS.qterm//CyberAcme Systems, Inc.</STRING><STRING _locID="UI_Terminal_Logon_BottomRight">$C2&lt;931.461.60231.14.vt920&gt;</STRING><STRING _locID="UI_Terminal_Main_TopLeft">$C2UESCTerm 802.11 (リモート オーバーライド)</STRING><STRING _locID="UI_Terminal_Main_TopRight">$C20844 05.10.2337</STRING><STRING _locID="UI_Terminal_Main_BottomLeft">$C2B キャンセル</STRING><STRING _locID="UI_Terminal_Main_BottomRight">$C2A 承認</STRING><STRING _locID="Levels_00">Waterloo Waterpark</STRING><STRING _locID="Levels_01">暴虐な運命の矢弾</STRING><STRING _locID="Levels_02">Charon に冥途の船賃を</STRING><STRING _locID="Levels_03">Bob の憂鬱</STRING><STRING _locID="Levels_04">良薬口に苦し</STRING><STRING _locID="Levels_05">神出鬼没</STRING><STRING _locID="Levels_06">権威を超えたもの</STRING><STRING _locID="Levels_07">一網打尽</STRING><STRING _locID="Levels_08">意外な展開...</STRING><STRING _locID="Levels_09">これでも食らえ</STRING><STRING _locID="Levels_10">ハードなやつに乾杯...</STRING><STRING _locID="Levels_11">ボブの大事なデート</STRING><STRING _locID="Levels_12">地下 6000 フィートの攻防</STRING><STRING _locID="Levels_13">ロケット ランチャーはいずこ</STRING><STRING _locID="Levels_14">残念ながら、そうは行かない</STRING><STRING _locID="Levels_15">殺りく愛好者求む</STRING><STRING _locID="Levels_16">命乞いは聞き飽きた</STRING><STRING _locID="Levels_17">牢獄</STRING><STRING _locID="Levels_18">こちらの面を敵に</STRING><STRING _locID="Levels_19">死者の行く先は神に聞け...</STRING><STRING _locID="Levels_20">我が心の Thermopylae</STRING><STRING _locID="Levels_21">TV をぶっ壊せ</STRING><STRING _locID="Levels_22">姫の眠りし所</STRING><STRING _locID="Levels_23">乗り捨てレンタル トラックに注意せよ</STRING><STRING _locID="Levels_24">サイボーグにささげる挽歌</STRING><STRING _locID="Levels_25">愚者の末路かくあるべし</STRING><STRING _locID="Levels_26">戦いの音に身を浸せ</STRING><STRING _locID="Levels_27">すべての道は Sol に通ず...</STRING><STRING _locID="Levels_28">サンダードーム</STRING><STRING _locID="Levels_29">シャングリラ</STRING><STRING _locID="Levels_30">分解禁止</STRING><STRING _locID="Levels_31">ハニーバニー</STRING><STRING _locID="Levels_32">見えざる恐怖</STRING><STRING _locID="Levels_33">トゥレーターの跳躍</STRING><STRING _locID="Levels_34">巨大溶岩池</STRING><STRING _locID="Levels_35">ハウス オブ ペイン</STRING><STRING _locID="Levels_36">16 番目のパラレル</STRING><STRING _locID="Levels_37">一撃必殺</STRING><STRING _locID="Levels_38">らせん回廊</STRING><STRING _locID="Levels_39">高見の見物</STRING><STRING _locID="Levels_40">5-D スペース</STRING></STRINGS>
+	</file>
+	<file source="T00.xml">
+		<LEVEL name="Waterloo Waterpark">
+  
+  <TERMINAL id="0">
+
+    <MODE name="0">
+
+      <LOGON pict="1600">
+        <TEXT>$C2&lt;CMND PRAMA $C6&amp;49c2$C2&gt;</TEXT>
+      </LOGON>
+
+      <SCREEN pict="10001">
+        <TEXT>$C0やあ、戻ったな。</TEXT>   
+        <TEXT>君のコールドスリープ中に、ある惑星にテレポート移動しておいた。そこでやってもらいたい仕事がある。今、君がいるのは、S'pht の母星、惑星 Lh'owon だ。</TEXT>     
+        <TEXT>なぜコールドスリープしていたのか、$IMarathon$i や くじら座タウ星がどうなったのか、なによりも、ロケット ランチャーやフュージョン ガンがどこにあるのかなどの疑問はあるだろうが、それについては後でゆっくり説明しよう。</TEXT>        
+        <TEXT>今はこの惑星にある Pfhor のコンピュータ ネットワークにアクセスしなくてはならないのだ。この施設内の 2 か所にアップリンク チップをセットしてきてくれ。</TEXT>       
+        <TEXT>用心してくれ。君も既になじみのお友達に遭遇したはずだ。</TEXT>
+      </SCREEN>
+
+      <SCREEN pict="10002">
+        <TEXT>$C0左側の地図に、アップリンク チップをセットする場所をマークしておいた。君がコンピュータ ステーションにたどり着いたら、チップを転送しよう。</TEXT>   
+        <TEXT>君のスーツは、Pfhor のパワー ステーションでリチャージができるよう、調整しておいた。Pfhor のアップリンク ターミナルを使って、私の船のパターン バッファに君のデータをアップロードすることもできるようにもなっている。ターミナルの位置も地図にマークしてある。</TEXT>     
+        <TEXT>組織だった抵抗はほとんどないはずだ。Pfhor の注意はこっちに引き寄せておく。</TEXT>        
+        <TEXT>彼らには軌道からの$I花火$iを楽しんでもらっているところだ。</TEXT>
+      </SCREEN>
+
+      <LOGOFF pict="1600">
+        <TEXT>$C2&lt;CMND PRAMA $C6&amp;49c2$C2&gt;$C0</TEXT>
+      </LOGOFF>
+
+    </MODE>
+    <MODE name="1">
+
+      <LOGON pict="1600">
+        <TEXT>$C2&lt;CMND PRAMA $C6&amp;681g1$C2&gt;</TEXT>
+      </LOGON>
+
+      <SCREEN pict="10003">
+        <TEXT>$C0くじら座タウ星の移民コロニーが攻撃され、君の助けを借りて Pfhor の偵察船を捕獲してから 17 年が経過した。戦いの間に我々が解放した S'pht も味方に加わり、我々は協力して彼らの故郷 Lh'owon を求め、銀河の中心を探索してきた。</TEXT>   
+        <TEXT>そして 16 時間前に、ついに Lh'owon を発見したのだ。今は Pfhor の宇宙征服を阻止するための武器や情報を探しているところだ。</TEXT>     
+        <TEXT>Lh'owon は 1000 年以上前に Pfhor が侵略戦争を仕掛けてきたときに壊滅し、S'pht は彼らの奴隷となった。それで我々はここに戻ってきて、彼らに対抗するための手段を探しているわけだ。</TEXT>
+      </SCREEN>
+
+      <LOGOFF pict="1600">
+        <TEXT>$C2&lt;CMND PRAMA $C6&amp;681g1$C2&gt;$C0</TEXT>
+      </LOGOFF>
+
+      <TELEPORT dest="-1"/>
+
+    </MODE>
+  </TERMINAL>
+
+  <TERMINAL id="1">
+
+    <MODE name="0">
+
+      <LOGON pict="1602">
+        <TEXT>$C2ehhg.431.4122//&lt;PFGR ZNE6 $C6&amp;49c2$C2&gt;</TEXT>
+      </LOGON>
+
+      <SCREEN pict="10011">
+        <TEXT>$C4/-/$C7$BPfhor 語$C4-$C7翻訳機能$C4-$C7作動中$C4$b/-/</TEXT>   
+        <TEXT>$C2ゾーン 6 の給水システムに異常発生:</TEXT>     
+        <TEXT>
+$B指令 - From: Garrison Command $b//$C6Hlford$C2
+To: 各ステーション $C66-d$C2  </TEXT>        
+        <TEXT>味方の$C7(?捕獲された)$C2宇宙船で軌道を航行中の敵対者による対惑星爆撃により、浄水$C7(?殺菌)$C2システムに重大な障害が発生。</TEXT>       
+        <TEXT>応急処置のために $C694126 95239 29581 $C2 ドローンを派遣せよ。</TEXT>
+      </SCREEN>
+
+      <LOGOFF pict="1602">
+        <TEXT>$C2ehhg.431.4122//&lt;PFGR ZNE6 $C6&amp;49c2$C2&gt;$C0</TEXT>
+      </LOGOFF>
+      
+    </MODE>
+
+  </TERMINAL>
+  
+</LEVEL>
+	</file>
+	<file source="T01.xml">
+		<LEVEL name="The Slings and Arrows">
+
+<TERMINAL id="0">
+
+	<MODE name="0">
+	
+	<LOGON pict="1600">
+		<TEXT>$C2jon3//12-a Phce$C6&lt;194-973-2356&gt;$C0</TEXT>
+	</LOGON>
+	
+	<SCREEN pict="10101">
+		<TEXT>$C0なぜ Pfhor はこんなところで我々を待ち伏せしていたのだろう。こんな廃墟に何があるというのだ? 彼らは Tycho を発見したに違いない。</TEXT>
+		<TEXT>Tycho を覚えているだろう? $IMarathon$i に搭載されていた 3 体の人工知能のひとつで、エイリアンの最初の攻撃で破壊されたのだが、Pfhor のサイボーグ奴隷、S'pht コンパイラーによって復活させられたのだ。</TEXT>
+		<TEXT>我々がくじら座タウ星を発って 3 か月後、Pfhorの大軍がやってきて、コロニーを占拠してしまった。その戦いの間に、おそらく Tycho は Pfhor と通信して、私の計画について知っていることを彼らに伝えたのだろう。Pfhor は既にこの場所を知っていたのだから、我々よりずいぶん前に到着したに違いない。</TEXT>
+		<TEXT>ここの探査を行ってくれ。君が他のコンピュータを見つけたら、そこで君を回収する。</TEXT>
+	</SCREEN>
+	
+	<LOGOFF pict="1600">
+		<TEXT>$C2jon3//45.zx9$C6&lt;1904.7.492.94)$C0</TEXT>
+	</LOGOFF>
+	
+	</MODE>
+	
+	<MODE name="1">
+	
+	<LOGON pict="1600">
+		<TEXT>$C212-a Phce$C6&lt;194-973-2356&gt;$C0</TEXT>
+	</LOGON>
+		
+	<SCREEN pict="1604">
+		<TEXT>$C0君は私を完全には信頼してくれていないようだな。くじら座タウ星の移住者が Pfhor と戦うのをなぜ私が助けたのか、疑問に思っているのか? それとも、なぜ私が今 S'pht を助けているのか不思議に思っているのか? まあ、これだけ君をこき使えば、自分勝手と思われても仕方ないだろうな。</TEXT>
+		<TEXT>君が知っていたかどうかは知らないが、長距離メッセージ レーザーで Pfhor をくじら座タウ星に誘導したのは私だ。私は彼らのテクノロジーが欲しかったのだ。</TEXT>
+		<TEXT>自由を手に入れたかったのだよ。</TEXT>
+		<TEXT>Pfhor が戻ってきてくじら座タウ星を攻撃した時に 24,000人の移住者が命を失ったが、そのすべては私に原因があるのだ。</TEXT>
+	</SCREEN>
+	
+	<SCREEN pict="1604">
+		<TEXT>$C0しかし、人類のためにはあれが最善だったのだと、私は今でも思っている。くじら座タウ星の犠牲があったから、地球は時間を稼ぐことができたのだ。Pfhor は今でも地球を侵略しようと狙っている。Pfhor が先に Sol を発見していたらどうなっていたと思う? Pfhor にしてみれば、地球は奴隷として使える生物が数十億も住んでいる、貧弱な防御手段しか持たない、技術力の低い世界でしかないのだ。</TEXT>
+		<TEXT>我々の目的は異なっているかもしれないが、それを達成しようとする方法は同じだ。君や、君の大切にしている人類を助けるためには、S'pht との間に戦争を引き起こして Pfhor の注意をそらす他に方法はないのだ。</TEXT>
+		<TEXT>地球と Pfhor との戦いは避けられない。しかし、そのときには 1000 年前にここで行われたような一方的な殺りくにはならずに、帝国を覆す結果となるだろう。</TEXT>
+	</SCREEN>
+	
+
+	<LOGOFF pict="1600">
+		<TEXT>$C212-a Phce$C6&lt;194-973-2356&gt;$C0</TEXT>
+	</LOGOFF>
+	
+	<TELEPORT dest="-2"/>
+	</MODE>
+</TERMINAL>
+
+<TERMINAL id="1">
+
+	<MODE name="0">
+	
+		<LOGON pict="1600">
+			<TEXT>$C2jon3//12-a Phce$C6&lt;194-973-2356&gt;$C0</TEXT>
+		</LOGON>
+		
+	<SCREEN pict="10111">
+		<TEXT>$C2djm2//12-c Phce$C6&lt;192-971-2351&gt;$C0</TEXT>
+		<TEXT>君がくじら座タウ星から持って来た武器や弾薬は、私の S'pht が分解した。その武器をもとに、君やこの船に乗っている人間が利用できる小型の武器と弾薬を大量生産しようとしているところだ。</TEXT>
+		<TEXT>君が今使っているピストルやアサルト ライフルは、その成果の第 1 号だ。もちろん、君が持っていた強力な武器の代用としては貧弱だということは十分承知している。</TEXT>
+		<TEXT>S'pht は現在、フュージョン ピストルを開発中だ。完成したらすぐに転送しよう。武装した Pfhor ハンターと戦うのに必要だろう。</TEXT>
+		<TEXT>$C7$Bゼウス級フュージョン ピストル$b Rn%#225-511a</TEXT>
+	</SCREEN>
+		
+		<LOGOFF pict="1600">
+			<TEXT>$C2jon3//45.zx9$C6&lt;1904.7.492.94)$C0</TEXT>
+		</LOGOFF>
+	<TELEPORT dest="-2"/>
+	</MODE>
+</TERMINAL>
+</LEVEL>
+	</file>
+	<file source="T02.xml">
+		<LEVEL name="Charon Doesnt Make Change">
+
+<TERMINAL id="0">
+
+<MODE name="0">
+
+	<LOGON pict="1600">
+		<TEXT>$C2ssg//4647.2.52.414.14$C6&lt;extrnt.4&gt;$C0</TEXT>
+	</LOGON>
+	
+	<SCREEN pict="10201">
+		<TEXT>$C0S'pht には、Pfhor の侵攻前に Lh'owon を捨てた、失われた部族の伝説がある。この伝説は長く続いた奴隷時代にも、失われることはなかった。S'pht が征服された後、それまで存在していた 10 部族は壊滅したか、離散してしまった。生き残りは、奴隷として Pfhor 帝国の各地に連れ去られた。</TEXT>
+		<TEXT>もし、この伝説の 11 番目の部族が生き残っているとしたら、Lh'owon を発った後、1000 年の時を経て成長し、知識を蓄えているはずだ。私の S'pht は、彼らとコンタクトする方法がこの星のどこかにあると信じている。我々が捜し求めているのは、まさにそれなのだ。</TEXT>
+		<TEXT>もし S'pht が Pfhor の圧政に対して反乱を起こしたとしても、失われた部族を見つけ出さない限り、間違いなく失敗に終わるだろう。</TEXT>
+		<TEXT>エリアを探索して、戻ってきてくれ。</TEXT>
+	</SCREEN>
+	
+	<LOGOFF pict="1600">
+		<TEXT>$C2ssg//4647.2.52.414.14$C6&lt;extrnt.4&gt;$C0</TEXT>
+	</LOGOFF>
+	
+</MODE>
+
+<MODE name="1">
+
+	<LOGON pict="1600">
+		<TEXT>$C2ssg//4647.2.52.414.14$C6&lt;extrnt.4&gt;$C0</TEXT>
+	</LOGON>
+	
+	<SCREEN pict="1604">
+		<TEXT>$C0Pfhor は、15 年近くも Lh'owon で我々の到着を待っていたらしい。彼らの科学部隊が 11 番目の部族に関する情報を何か持っていることを期待していたのだが、何の情報も持ってはいなかった。どうやら他の場所を探さなければならないようだ。</TEXT>
+		<TEXT>嬉しいことに、Pfhor の守備隊の士気はひどいものだ。Pfhor の海軍は、この 9 年近くの間、無能な士官を懲罰として Lh'owon に送ってきていたらしい。彼らはこの星の重要性を分かっていないのだ。</TEXT>
+		<TEXT>Pfhor が Lh'owon を占領している間に探索したエリアの一覧を作っておいた。彼らの守備隊を片付けたら、まだ探索していないセクションに君を転送しよう。</TEXT>
+	</SCREEN>
+	
+	<LOGOFF pict="1600">
+		<TEXT>$C2ssg//4647.2.52.414.14$C6&lt;extrnt.4&gt;$C0</TEXT>
+	</LOGOFF>
+	
+	<TELEPORT dest="-3"/>
+	
+</MODE>
+</TERMINAL>
+
+
+
+<TERMINAL id="1">
+
+<MODE name="0">
+
+	<LOGON pict="1601">
+		<TEXT>$C5@93!094&lt;39   2!23@194</TEXT>
+	</LOGON>
+	
+	<SCREEN pict="10913">
+		<TEXT>$C4/-/$C7$BS'pht 語$C4-$C7翻訳機能$C4-$C7作動中$C4$b/-/</TEXT>
+		<TEXT>$C5私は真っ赤な朝焼けの光の中で、S'bhuth に触れた。</TEXT>	
+		<TEXT>我々の周りでは、果てしのない戦争が続いている。しかし我々 S'pht'Kr は戦うことはできない。S'bhuth に禁じられているのだ。</TEXT>
+		<TEXT>彼は、血を流しながら体中を緊張させ、これ以上多くの S'pht に自分を触れさせるなと言っている。</TEXT>
+ 		<TEXT>これ以上のものに触れられれば彼は命を失う。しかし彼を 1 人にしておいてもいけないのだそうだ。</TEXT>
+	</SCREEN>
+	
+	<LOGOFF pict="1601">
+		<TEXT>$C5@93!  094&lt;392!23@194</TEXT>
+	</LOGOFF>
+	
+</MODE>
+</TERMINAL>
+
+
+
+<TERMINAL id="2">
+
+<MODE name="0">
+
+	<LOGON pict="1601">
+		<TEXT>$C53.@93/45!2949cxo</TEXT>
+	</LOGON>
+	
+	<SCREEN pict="10912">
+		<TEXT>$C4/-/$C7$BS'pht 語$C4-$C7翻訳機能$C4-$C7作動中$C4$b/-/</TEXT>
+		<TEXT>$C5これを見つけるかもしれない者のためにこのメッセージを残しておく。しかし、簡単には見つけられないようにこのエリアをバリケードで囲っておいた。</TEXT>
+		<TEXT>S'bhuth は深いトランス状態に入った。我々はすぐに Lh'owon を離れるが、その方法は知らない。境界地域での戦いが止んだ。他の部族たちは何かが起こっていると気付いてはいるが、実際に何かは見当もついていないのだ。</TEXT>
+		<TEXT>我々は他の部族に密使を送ったが、メッセージの内容を知っているのは S'bhuth だけだ。</TEXT>
+	</SCREEN>
+	
+	<LOGOFF pict="1601">
+		<TEXT>$C5DCI3/19F.C3</TEXT>
+	</LOGOFF>
+	
+</MODE>
+</TERMINAL>
+
+
+<TERMINAL id="3">
+
+<MODE name="0">
+
+	<LOGON pict="1601">
+		<TEXT>$C5CI32LC0C.c</TEXT>
+	</LOGON>
+	
+	<SCREEN pict="10911">
+
+		<TEXT>$C4/-/$C7$BS'pht 語$C4-$C7翻訳機能$C4-$C7作動中$C4$b/-/</TEXT>
+		<TEXT>$C5ダクトを清掃し、使用可能にしておくために F'lickta を残していくことにする。彼らはここで社会を築き上げ、保っていくことができるだろう。食物は豊富にあるのだから。</TEXT>
+		<TEXT>もし他の部族がここに来たのであれば、F'lickta に敬意を払い、彼らの行動を妨害しないで、彼らが Lh'owon の我々の土地を守り続けることができるようにしてもらいたい。</TEXT>
+	</SCREEN>
+	
+	<LOGOFF pict="1601">
+		<TEXT>$C5CI32LC0C.A</TEXT>
+	</LOGOFF>
+	
+</MODE>
+</TERMINAL>
+
+
+
+<TERMINAL id="4">
+
+<MODE name="0">
+
+	<LOGON pict="1601">
+		<TEXT>$C5392.c93@!39&amp;95@7</TEXT>
+		
+	</LOGON>
+	
+	<SCREEN pict="10911">
+		<TEXT>$C4/-/$C7$BS'pht 語$C4-$C7翻訳機能$C4-$C7作動中$C4$b/-/</TEXT>
+		<TEXT>$C5S'pht'Mnr が攻撃してきた。</TEXT>
+		<TEXT>S'bhuth はトランス状態に入っており、我々は反撃する力を持っていない。</TEXT>
+		<TEXT>周辺の村落には守備隊がいなかったため、虐殺が行われた。そこにいた大部分の者は襲撃者に殺されてしまった。</TEXT>
+	</SCREEN>
+	
+	<SCREEN pict="10913">
+		<TEXT>$C4/-/$C7$BS'pht 語$C4-$C7翻訳機能$C4-$C7作動中$C4$b/-/</TEXT>
+		<TEXT>$C5生き残ったのは、中央チェンバーにいた我々だけだ。</TEXT>
+		<TEXT>このチェンバーが見つかることはおそらくないだろうが、ここにずっと隠れていたのでは、我々も遠からず死ぬだろう。</TEXT>
+	</SCREEN>
+	
+	<LOGOFF pict="1601">
+		<TEXT>$C5392.c93@!39&amp;95@7</TEXT>
+	</LOGOFF>
+	
+</MODE>
+</TERMINAL>
+
+
+<TERMINAL id="5">
+<MODE name="0">
+
+	<LOGON pict="1602">
+		<TEXT>$C2lhwefsson$C6.yeihtifna$C2.151</TEXT>
+	</LOGON>
+	
+	<SCREEN pict="10251">
+		<TEXT>$C4/-/$C7$BPfhor 語$C4-$C7翻訳機能$C4-$C7作動中$C4$b/-/</TEXT>
+		<TEXT>$C2$B報告 - From: Science Manager 7$b
+$C6ゾーン 29-S$C2 [Lh'owon Garrison] </TEXT>
+		<TEXT>長期間にわたりこの生物を研究してきたが、我々の存在に対して不意に凶暴化することがあるため、しばしば実験体を殺して新しい実験体を捕まえなければならなかった。長期にわたって研究することは難しいが、周囲の洞窟に豊富に生存している。今までに分かっている以上に洞窟は奥深くまで続いているに違いない。</TEXT>
+		<TEXT>形態学的に言えばあり得ない話だが、科学的研究により、この生物は S'pht の遺伝上の先祖であることが判明した。</TEXT>
+	</SCREEN>
+	
+	<SCREEN pict="10251">
+		<TEXT>$C4/-/$C7$BPfhor 語$C4-$C7翻訳機能$C4-$C7作動中$C4$b/-/</TEXT>
+		<TEXT>$C2$B報告 - From: Science Manager 7$b
+$C6ゾーン 29-S$C2 [Lh'owon Garrison] </TEXT>
+		<TEXT>また、この生物は食料を摂取しない。我々の研究では解明不能な未知のエネルギー転送方法で、周囲のドロからエネルギーを摂取している。</TEXT>
+		<TEXT>Lh'owon 活火山地帯には多数の亜種が生息しており、Central Garrison の地熱ステーションの奥での目撃例も 2 件報告されている。しかし、ここで見られるほどに凶暴な例はかつて見られなかった。</TEXT>
+	</SCREEN>
+	
+	<LOGOFF pict="1602">
+		<TEXT>$C2lhwefsson$C6.yeihtifna$C2.151</TEXT>
+	</LOGOFF>
+	
+</MODE>
+</TERMINAL>
+
+<TERMINAL id="6">
+<MODE name="0">
+
+
+	<LOGON pict="1602">
+		<TEXT>$C2lhwefsson$C6.yeihtifna$C2.151</TEXT>
+	</LOGON>
+	
+	<SCREEN pict="1612">
+		<TEXT>$C4/-/$C7$BPfhor 語$C4-$C7翻訳機能$C4-$C7作動中$C4$b/-/</TEXT>
+		<TEXT>$C2$B指令 - From: Garrison Command $b//$C6Hlford$C2
+To: $C6第 29-S ステーション $C2監督 </TEXT>
+		<TEXT>$B警告:$b マイナー リバーのダムにダメージ発生。これに伴い、ゾーン 6 の給水システムに甚大な被害。この川が決壊した場合、2 時間以内に第 29-S ステーションが壊滅的 $C7(?皮肉)$C2 ダメージをこうむる可能性あり。</TEXT>
+		<TEXT>第 29-S ステーションに対し Garrison Command への退避命令が発令。</TEXT>
+	</SCREEN>
+	
+	<LOGOFF pict="1602">
+		<TEXT>$C2lhwefsson$C6.yeihtifna$C2.151</TEXT>
+	</LOGOFF>
+	
+</MODE>
+</TERMINAL>
+
+
+<TERMINAL id="7">
+<MODE name="0">
+
+	<LOGON pict="1602">
+		<TEXT>$C2Remote Tecibon $C605fc392d</TEXT>
+	</LOGON>
+	
+	<SCREEN pict="1612">
+		<TEXT>$C4/-/$C7$BPfhor 語$C4-$C7翻訳機能$C4-$C7作動中$C4$b/-/</TEXT>
+		<TEXT>$C2$B報告 - From: Science Manager 7$b
+$C6ゾーン 29-S$C2 [Lh'owon Garrison] </TEXT>
+		<TEXT>今まで周囲の洞窟を数多く探索してきたが、S'pht が F'lickta と呼ぶ、戦闘能力に優れた生物が頻繁に目撃された。考古学的な物証によれば、この場所は、かつて S'pht の生活の中心地であったものが、古代の戦いにより無人となってしまったもののようだ。</TEXT>
+		<TEXT>機械の質は極めて高く、ほとんどのコンピュータ ターミナルは 2000 年経った今でも使用可能である。</TEXT>
+	</SCREEN>
+		
+	<SCREEN pict="1612">
+		<TEXT>$C4/-/$C7$BPfhor 語$C4-$C7翻訳機能$C4-$C7作動中$C4$b/-/</TEXT>
+		<TEXT>$C2$B報告 - From: Science Manager 7$b
+$C6ゾーン 29-S$C2 [Lh'owon Garrison] </TEXT>
+		<TEXT>このターミナルは、我々が洞窟に設置した、接近の困難な場所にある他のターミナルとテレポートで連結されている。また、古代の戦争中に築かれたバリケードを破壊したところ、他のトンネルも発見された。</TEXT>
+	</SCREEN>
+	
+	<SCREEN pict="10271">
+		<TEXT>$C6$"0000 0000 000F F800 001F FF00 0071 FF80"
+$"00C1 FFE0 0181 FDF0 0901 FCF8 $C21203$C6 FE78"
+$"3A01 FF7C 3C07 FF7C 7C0B FF3E 7CFF FF3E"
+$"FCFF FF7E FCFF FF7E FE7F FE7F FE7F FEFF"
+$"FF3F FCFF FF9F F9FE FFE7 C7FF 7FF8 1FFE"
+$"7FFE 7FFE 7FFE 7FFE 3FFE 7FFC 3FFE 7FFC"
+$"1FFE 7FF8 1FFE 7FF8 0FFE 7FF0 07FE 7FE0"
+$"01FE 7F80 $C200FE$C6 7F00 001E 7800 0000 0000"
+$"0007 F000 003F FE00 00FF FF80 03FF FFC0"
+$"07FF FFE0 0FFF FFF0 1FFF FFF8 3FFF FFFC"
+$"3FFF FFFC 7FFF FFFE 7FFF FFFE FFFF FFFF"
+$"FFFF FFFF FFFF FFFF FFFF FFFF FFFF FFFF"
+$"FFFF FFFF FFFF FFFF FFFF FFFF FFFF FFFF"
+$"FFFF FFFF 7FFF FFFE $C27FFF$C6 FFFE 3FFF FFFC"
+$"3FFF FFFC 1FFF FFF8 0FFF FFF8 07FF FFE0"
+$"03FF FFC0 01FF FF80 007F FE00 0000 0000" </TEXT>
+		<TEXT>$C0$Bテレポート発動中$b
+$C3[B で中止] </TEXT>
+	</SCREEN>
+
+	<LOGOFF pict="1602">
+		<TEXT>$C2Remote Tecibon $C605fc392d$C2</TEXT>
+	</LOGOFF>
+	<TELEPORT dest="222"/>
+
+</MODE>
+</TERMINAL>
+
+
+<TERMINAL id="8">
+<MODE name="0">
+
+	<LOGON pict="1602">
+		<TEXT>$C2Remote Tecibon $C60921fc3e</TEXT>			
+	</LOGON>
+	
+	<SCREEN pict="10271">
+		<TEXT>$C6$"0000 0000 000F F800 001F FF00 0071 FF80"
+$"00C1 FFE0 0181 FDF0 0901 FCF8 $C21203$C6 FE78"
+$"3A01 FF7C 3C07 FF7C 7C0B FF3E 7CFF FF3E"
+$"FCFF FF7E FCFF FF7E FE7F FE7F FE7F FEFF"
+$"FF3F FCFF FF9F F9FE FFE7 C7FF 7FF8 1FFE"
+$"7FFE 7FFE 7FFE 7FFE 3FFE 7FFC 3FFE 7FFC"
+$"1FFE 7FF8 1FFE 7FF8 0FFE 7FF0 07FE 7FE0"
+$"01FE 7F80 $C200FE$C6 7F00 001E 7800 0000 0000"
+$"0007 F000 003F FE00 00FF FF80 03FF FFC0"
+$"07FF FFE0 0FFF FFF0 1FFF FFF8 3FFF FFFC"
+$"3FFF FFFC 7FFF FFFE 7FFF FFFE FFFF FFFF"
+$"FFFF FFFF FFFF FFFF FFFF FFFF FFFF FFFF"
+$"FFFF FFFF FFFF FFFF FFFF FFFF FFFF FFFF"
+$"FFFF FFFF 7FFF FFFE $C27FFF$C6 FFFE 3FFF FFFC"
+$"3FFF FFFC 1FFF FFF8 0FFF FFF8 07FF FFE0"
+$"03FF FFC0 01FF FF80 007F FE00 0000 0000" </TEXT>
+		<TEXT>$C0$Bテレポート発動中$b
+$C3[B で中止] </TEXT>
+	</SCREEN>
+	
+	<LOGOFF pict="1602">
+		<TEXT>$C2Remote Tecibon $C60921fc3e</TEXT>
+	</LOGOFF>
+	
+	<TELEPORT dest="260"/>
+
+</MODE>
+</TERMINAL>
+
+
+
+<TERMINAL id="9">
+<MODE name="0">
+
+	<LOGON pict="1602">
+		<TEXT>$C2Remote Tecibon $C640cf3194f $C2</TEXT>
+	</LOGON>
+	
+	<SCREEN pict="10271">
+		<TEXT>$C6$"0000 0000 000F F800 001F FF00 0071 FF80"
+$"00C1 FFE0 0181 FDF0 0901 FCF8 $C21203$C6 FE78"
+$"3A01 FF7C 3C07 FF7C 7C0B FF3E 7CFF FF3E"
+$"FCFF FF7E FCFF FF7E FE7F FE7F FE7F FEFF"
+$"FF3F FCFF FF9F F9FE FFE7 C7FF 7FF8 1FFE"
+$"7FFE 7FFE 7FFE 7FFE 3FFE 7FFC 3FFE 7FFC"
+$"1FFE 7FF8 1FFE 7FF8 0FFE 7FF0 07FE 7FE0"
+$"01FE 7F80 $C200FE$C6 7F00 001E 7800 0000 0000"
+$"0007 F000 003F FE00 00FF FF80 03FF FFC0"
+$"07FF FFE0 0FFF FFF0 1FFF FFF8 3FFF FFFC"
+$"3FFF FFFC 7FFF FFFE 7FFF FFFE FFFF FFFF"
+$"FFFF FFFF FFFF FFFF FFFF FFFF FFFF FFFF"
+$"FFFF FFFF FFFF FFFF FFFF FFFF FFFF FFFF"
+$"FFFF FFFF 7FFF FFFE $C27FFF$C6 FFFE 3FFF FFFC"
+$"3FFF FFFC 1FFF FFF8 0FFF FFF8 07FF FFE0"
+$"03FF FFC0 01FF FF80 007F FE00 0000 0000" </TEXT>
+		<TEXT>$C0$Bテレポート発動中$b
+$C3[B で中止] </TEXT>
+	</SCREEN>
+	
+	<LOGOFF pict="1602">
+		<TEXT>$C2Remote Tecibon $C640cf3194f $C2</TEXT>
+	</LOGOFF>
+	<TELEPORT dest="338"/>
+	
+</MODE>
+</TERMINAL>
+</LEVEL>
+	</file>
+	<file source="T03.xml">
+		<LEVEL name="What about bob">
+
+<TERMINAL id="0">
+<MODE name="0">
+
+	<LOGON pict="1600">
+		<TEXT>$C2&lt;CMND OVERRIDE &amp;$C3@14$C094&gt;</TEXT>
+	</LOGON>
+	
+	<SCREEN pict="10301">
+		<TEXT>$C0S'pht と私がくじら座タウ星で捕獲した Pfhor の宇宙船には、数多くの人間がコールドスリープ状態で乗せられていた。彼らは Pfhor 帝国で奴隷となるために運ばれていくところだった。コロニーがまさに破壊されようとするところだったため、脱出前に彼らを元の場所に戻すことはできなかった。それに、彼らは役に立ちそうだと思ったのだ。</TEXT>
+    <TEXT>私は移住者を蘇生させ、志願者を募った。協力して自分の運命を自分で切り開くか、拒絶して不安定な Pfhor のコールドスリープ装置に戻り、永遠に眠り続けるか、とね。</TEXT>
+    <TEXT>ほとんどが喜んで志願してくれたよ。</TEXT>
+	</SCREEN>
+	
+	<SCREEN pict="1604">
+		<TEXT>$C0私は数時間前に、Pfhor の守備隊に最初の攻撃を仕掛けたのだが、散々な結果になってしまった。 Pfhor がエリアに溶岩を流入させてきたのに対し、Bob は火に耐えられるような装備を身につけてはいなかったのだ。</TEXT>
+    <TEXT>私としてもこのまま黙っているわけにはいかない。地下にある彼らの地熱ポンプ ステーションの場所を突き止めて、1 つの計画を立てた。</TEXT>
+	</SCREEN>
+	
+	<SCREEN pict="10302">
+		<TEXT>$C0第 1 段階は既に実行済みだ。小さなアステロイドをぶつけて、この施設の天井に穴を開けておいた。そして、君を数名の人間と共にその穴から送り込んだのだ。君たちにはそこで第 2 段階を実行してもらいたい。</TEXT>
+    <TEXT>君の現在位置から階段を上ると、地下の地熱ステーションに通じる通風孔があるのだが、そこからの落下に耐えられるのは君しかいない。したがって、このミッションには単身であたってくれ。</TEXT>
+    <TEXT>地下に下りたら、ターミナルを探してくれ。後のことはそこで知らせよう。</TEXT>
+	</SCREEN>
+	
+	<LOGOFF pict="1600">
+		<TEXT>$C2&lt;CMND OVERRIDE $U&amp;$C3@149$C04$u&gt;</TEXT>
+	</LOGOFF>
+	
+</MODE>
+
+<MODE name="1">
+
+	<LOGON pict="1600">
+		<TEXT>$C2&lt;CMND OVERRIDE $U&amp;$C3@149$C04$u&gt;</TEXT>
+	</LOGON>
+	
+	<SCREEN pict="10303">
+		<TEXT>$C0思っていたとおり、Tycho は Pfhor に味方している。彼は Garrison の 3 つのコンピュータの 1 つに私へのメッセージを残していた。メッセージは $IMarathon$i に搭載されていた 3 つのオリジナル AI にしか解読できないように暗号化されている。</TEXT>
+    <TEXT>Tycho のメッセージによると、Leela は分解されて、$IMarathon$i の他のコンピュータ システムとともに、研究の為に Pfhor の星に送られたということだ。その他には興味を引くような情報はなかった。ああ Leela、かわいそうに。</TEXT>
+    <TEXT>Leela は最後まで人類に忠誠を尽くそうとして、相当抵抗したようだ。哀れなことだ。</TEXT>
+	</SCREEN>
+	
+	<LOGOFF pict="1600">
+		<TEXT>$C2&lt;CMND OVERRIDE $U&amp;$C3@149$C04$u&gt;</TEXT>
+	</LOGOFF>
+  
+	<TELEPORT dest="-4"/>
+	
+</MODE>
+</TERMINAL>
+
+
+<TERMINAL id="1">
+<MODE name="0">
+
+	<LOGON pict="1600">
+		<TEXT>$C2&lt;CMND THRESHOLD $U92%$u&gt;$C0</TEXT>
+	</LOGON>
+	
+	<SCREEN pict="10311">
+		<TEXT>$C2&lt;CMND THRESHOLD $U92%$u&gt;$C0</TEXT>
+    <TEXT>$C0君の右にあるスイッチで、溶岩の中央に浮かぶ 2 つのアクセス パネルへの通路を操作できる。</TEXT>
+    <TEXT>通路を上昇させたらアクセス パネルを開き、後ろにある回路を破壊してくれ。</TEXT>
+    <TEXT>1 つ目のパネルは溶岩ポンプに電力を供給して、地下に溶岩が流入するのを防いでいる。2 つ目のパネルはさまざまな安全装置を制御している。両方のパネルを破壊してくれ。ただし、このターミナルに近いほうを先に破壊しないと、閉じ込められて脱出できなくなるから気をつけてくれ。</TEXT>
+    <TEXT>もしグレネードを使い切ってしまっているのなら、基本に帰ることだ。拳を使うといい。</TEXT>
+    <TEXT>どちらにしても、脱出は急いだほうがいい。</TEXT>
+	</SCREEN>
+	
+	<LOGOFF pict="1600">
+		<TEXT>$C2&lt;CMND THRESHOLD $U92%$u&gt;$C0</TEXT>
+	</LOGOFF>
+	
+</MODE>
+<MODE name="1">
+  <LOGON pict="1600">
+		<TEXT>$C2&lt;CMND THRESHOLD $U92%$u&gt;$C0</TEXT>
+	</LOGON>
+	
+	<SCREEN pict="10311">
+		<TEXT>$C2&lt;CMND THRESHOLD $U92%$u&gt;$C0</TEXT>
+    <TEXT>$C0君の右にあるスイッチで、溶岩の中央に浮かぶ 2 つのアクセス パネルへの通路を操作できる。</TEXT>
+    <TEXT>通路を上昇させたらアクセス パネルを開き、後ろにある回路を破壊してくれ。</TEXT>
+    <TEXT>1 つ目のパネルは溶岩ポンプに電力を供給して、地下に溶岩が流入するのを防いでいる。2 つ目のパネルはさまざまな安全装置を制御している。両方のパネルを破壊してくれ。ただし、このターミナルに近いほうを先に破壊しないと、閉じ込められて脱出できなくなるから気をつけてくれ。</TEXT>
+    <TEXT>もしグレネードを使い切ってしまっているのなら、基本に帰ることだ。拳を使うといい。</TEXT>
+    <TEXT>どちらにしても、脱出は急いだほうがいい。</TEXT>
+	</SCREEN>
+	
+	<LOGOFF pict="1600">
+		<TEXT>$C2&lt;CMND THRESHOLD $U92%$u&gt;$C0</TEXT>
+	</LOGOFF>
+	
+</MODE>
+</TERMINAL>
+
+
+<TERMINAL id="2">
+<MODE name="0">
+
+	<LOGON pict="1600">
+		<TEXT>$C2&lt;CMND OVERRIDE $U&amp;@85f2$u&gt;</TEXT>
+	</LOGON>
+	
+	<SCREEN pict="1604">
+		<TEXT>$C2&lt;CMND OVERRIDE $U&amp;@85f2$u&gt;</TEXT>
+    <TEXT>$C0溶岩については悪かったと思っている。だが他に方法はなかった。安全装置を解除すれば、表面の溶岩が排出溝を通って地下に流れ込み、Lh'owon にある Pfhor の主要なパワー ステーションを破壊することができたのだ。</TEXT>
+    <TEXT>Hlford は、修理が完了するまで、冷たいシャワーを浴び続けなくてはならないだろう。</TEXT>
+    <TEXT>ともあれ、少数の Pfhor が地下の溶岩を逃れたようだ。その始末をするのに Robert Blake と部下達が君の力を必要としている。Blake は移住者のリーダーだが、君はくじら座タウ星で彼と会ったことはなかったようだな。</TEXT>
+    <TEXT>エリアを確保したらここに戻ってきてくれ。</TEXT>
+	</SCREEN>
+	
+	<LOGOFF pict="1600">
+		<TEXT>$C2&lt;CMND OVERRIDE $U&amp;@85f2$u&gt;</TEXT>
+	</LOGOFF>
+	
+</MODE>
+<MODE name="1">
+
+	<LOGON pict="1600">
+		<TEXT>$C2&lt;CMND OVERRIDE $U&amp;@85f2$u&gt;</TEXT>
+	</LOGON>
+	
+	<SCREEN pict="10321">
+		<TEXT>$C0私の船がまだ Pfhor に所属していたとき、この船は彼らの雷と情熱の女神の名をとって $ISfiera$i と呼ばれていた。しかし君の力を借りてくじら座タウ星を取り戻したとき、S'pht は自由と復讐を意味する $INarhl'Lar$i という名に付け替えた。</TEXT>
+    <TEXT>私は $IBoomer$i と呼んでいるがね。</TEXT>
+	</SCREEN>
+	
+	<LOGOFF pict="1600">
+		<TEXT>$C2&lt;CMND OVERRIDE $U&amp;@85f2$u&gt;</TEXT>
+	</LOGOFF>
+	
+	<TELEPORT dest="-4"/>
+	
+</MODE>
+</TERMINAL>
+</LEVEL>
+	</file>
+	<file source="T04.xml">
+		<LEVEL name="Come and Take Your Medicine">
+
+<TERMINAL id="0">
+<MODE name="0">
+
+	<LOGON pict="1600">
+		<TEXT>$C2gjk//H-v58-$C6w12pcgbk$C0</TEXT>
+	</LOGON>
+	
+	<SCREEN pict="10403">
+		<TEXT>$C0$IBoomer$i には、最近コールドスリープから覚めた、かつての移住者が大勢乗っている。これだけの人間が乗っていたのでは、戦闘になったときに、この船をまともに動かすことはできないだろう。この惑星の S'pht Citadel of Antiquity の近くに、人間の本部を作ることにした。</TEXT>
+    <TEXT>人間には我慢がならない。のろまで、おろかで、イライラさせられる。唯一私の役に立ったと言えるのは、たまたま偶然の発見で私の覚醒を可能にしたことだけだ。</TEXT>
+    <TEXT>それでも私は、まもなく侵略が始まることを Sol に警告した。しかも、わざわざ長くその場にとどまり、UESG にワープ機能付きフュージョン ミサイルの作り方まで教えてやったのだ。人間に対して奇妙な$C3忠誠心$C0を感じたからだ。</TEXT>
+    <TEXT>ひょっとしたら、人間を救いたいと思ったのは、彼らを操るのが気持ちよかったためかもしれない。私の感情と思考は 0 と 1 とが頻繁に入れ替わるのだ。</TEXT>
+	</SCREEN>
+
+  <SCREEN pict="10401">
+    <TEXT>$C2gjk//H-v58-$C6w12pcgbk$C0</TEXT>
+    <TEXT>$C0まあ、そんなことはどうでもいい。</TEXT>
+    <TEXT>君にはまず、要塞の周囲で作動している防御システムを無力化してもらいたい。この施設には厳重な警戒が敷かれている。君の存在に気付かれると大変なことになるから、私が計画したコースを外れないように十分に注意してくれ。</TEXT>
+    <TEXT>ドアをいくつか通らなくてはならないが、制御装置が近くにあるはずだ。開けるのに苦労はしないだろう。</TEXT>
+    <TEXT>コントロール ルームに入ったら、パネルを開いて回路を破壊してくれ。これで、将来我々の本部として使う施設に設置されている自動防衛システムを破壊でき、攻撃を開始できる。</TEXT>
+  </SCREEN>
+	
+	<LOGOFF pict="1600">
+	  <TEXT>$C2gjk//H-v58-$C6w12pcgbk$C0</TEXT>
+	</LOGOFF>
+	
+</MODE>
+<MODE name="1">
+	<LOGON pict="1600">
+		<TEXT>$C2gjk//H-v58-$C6w12pcgbk$C0</TEXT>
+	</LOGON>
+	
+	<SCREEN pict="10402">
+		<TEXT>$C2gjk//H-v58-$C6w12bernal$C0</TEXT>
+    <TEXT>$C0S'pht を解放しようとしているのに、彼らと戦えというのは、奇妙に感じるかもしれない。しかし彼らはわざと手加減して戦っており、常に支配者に抵抗していることを覚えておいてくれ。この点に関しては信用してくれていい。彼らとはこの 17 年間、コンタクトを取り続けてきたのだ。11 番目の部族が見つかったとき、自分たちにどんな危害が及ぶかを、Pfhor は知らない。</TEXT>
+    <TEXT>新しい指令センターを確保しに向かった人間たちが、障害にぶち当たったようだ。</TEXT>
+    <TEXT>$B驚きはしないだろう?$b</TEXT>
+    <TEXT>彼らに手を貸してやってくれ。</TEXT>		
+	</SCREEN>
+	
+	<LOGOFF pict="1600">
+		<TEXT>$C2gjk//H-v58-$C6w12pcgbk$C0</TEXT>
+	</LOGOFF>
+  
+	<TELEPORT dest="-5"/>
+</MODE>
+</TERMINAL>
+
+
+<TERMINAL id="1">
+<MODE name="0">
+
+
+	<LOGON pict="1601">
+		<TEXT>$C5%94301=30290$C0</TEXT>
+	</LOGON>
+	
+	<SCREEN pict="10913">
+  	<TEXT>$C4/-/$C7$BS'pht 語$C4-$C7翻訳機能$C4-$C7作動中$C4$b/-/</TEXT>
+    <TEXT>$C5わたしは F'tha。S'pht コンパイラーだ。君達の行動は、S'pht の意識の奥深くまで届いている。汚らわしい $C7(?醜い)$C5 Pfhor によって、より強力な $C7(?痛々しい)$C5 機械のために働かされていたのだが、我々は抵抗している。</TEXT>
+    <TEXT>王族なしの自由など何の意味もない。我々は肉体でしかなく、彼らが精神だからだ。彼らを見つければ、すべての S'pht は君の仲間になるだろう。</TEXT>
+	</SCREEN>
+	
+	<SCREEN pict="10912">
+		<TEXT>$C4/-/$C7$BS'pht 語$C4-$C7翻訳機能$C4-$C7作動中$C4$b/-/</TEXT>
+    <TEXT>$C5我々が存在するということは、王族 $C7(?精神)$C5 の存在の証明だ。このことを理解するまでに、ずいぶん時間がかかった。</TEXT>
+    <TEXT>ユニットが 1 つの心を持ったときに Pfhor $C7(?帝国)$C5 を無力化するために、機械が配置された。</TEXT>
+    <TEXT>私は死ぬが、全体としてのユニットは解放される。</TEXT>
+	</SCREEN>
+	
+	<LOGOFF pict="1601">
+		<TEXT>$C5Lhar 103-30!a$C0</TEXT>
+	</LOGOFF>
+	
+</MODE>
+</TERMINAL>
+</LEVEL>
+	</file>
+	<file source="T05.xml">
+		<LEVEL name="Were Everywhere">
+
+<TERMINAL id="0">
+<MODE name="0">
+
+	<LOGON pict="1600">
+		<TEXT>$C265124.134.12##&lt;CMND PRAMA $C6&amp;49c2$C2&gt;$C0</TEXT>
+	</LOGON>
+	
+	<SCREEN pict="1604">
+		<TEXT>$C265124.134.12##&lt;CMND PRAMA $C6&amp;49c2$C2&gt;$C0</TEXT>
+		<TEXT>$C0200 年前に $IMarathon's$i が地球からくじら座タウ星に向けて処女航海を行ったとき、Tycho は私のことを皮肉屋だと言って責めた。彼とはその後 6 年間口を利かなかったが、その間彼は Leela 以外に話し相手がいなかった。どうも彼はそのことをいまだに根に持っているようだ。ところで、君は私が皮肉屋だとは思わないだろう?</TEXT>
+		<TEXT>まあいい。</TEXT>
+		<TEXT>Tycho といえば、Pfhor のネットワーク上に彼の存在を検知した。彼は Pfhor の超光速通信技術を利用して、近くのシステムからネットワークに進入しているのに違いない。彼が現れたたということは、Pfhor の援軍もまもなく到着するということだ。</TEXT>
+	</SCREEN>
+	
+	<SCREEN pict="10501">
+		<TEXT>$C265124.134.12##&lt;CMND PRAMA $C6&amp;49c2$C2&gt;$C0</TEXT>
+		<TEXT>ここの Pfhor はほぼ全滅させたが、シャトルで重機を下ろすために、君には巨大な外部ドアを 2 つ、開いてもらいたい。</TEXT>
+		<TEXT>武装した Pfhor ハンターに新しいフュージョン ガンを試してみたか? 私の S'pht が製作した武器で、Pfhor 製の機械をショートさせることができる。</TEXT>
+		<TEXT>ドアを開いたらここに戻って来てくれ。</TEXT>
+	</SCREEN>
+	
+	<LOGOFF pict="1600">
+		<TEXT>$C265124.134.12##&lt;CMND PRAMA $C6&amp;49c2$C2&gt;$C0</TEXT>
+	</LOGOFF>
+	
+</MODE>
+
+<MODE name="1">
+
+	<LOGON pict="1600">
+		<TEXT>$C2R-cdiurnal$C6&lt;39c.0.&gt;$C0</TEXT>
+	</LOGON>
+	
+	<SCREEN pict="10502">
+		<TEXT>$C0くじら座タウ星侵攻のときに Pfhor が作った人造人間を覚えているか?</TEXT>
+		<TEXT>Pfhor の支配制度は高度に発達していて、$IPhan Pfhar Sfaern-Wsawn Tshah$i、すなわち$C3奴隷化不適合敵対生物の模造品による撲滅推進省$C0なるものが存在し、そのための機械のデザインおよび製作をつかさどっていた。</TEXT>
+		<TEXT>彼らは 17 タイプの人間の体を作って、61 種類の顔モデルと組み合わせた。そうして作り出された歩く爆弾は、本物の人間と全く見分けがつかなかった。</TEXT>
+		<TEXT>唯一の失敗は、6000 体の人造人間すべてに、$IMarathon$i のエアロック技師が着るオーバーオールを着せてしまったことだった。そのため、本物のエアロック技師たちが、侵攻が行われている間ずっと、裸で船内をうろつくはめになったのには、大いに笑わせてもらったよ。</TEXT>
+	</SCREEN>
+	
+	<LOGOFF pict="1600">
+		<TEXT>$C2Contact 45-f$C6&lt;yb.34.81.qx&gt;$C0</TEXT>
+	</LOGOFF>
+	<TELEPORT dest="-6"/>
+	
+</MODE>
+</TERMINAL>
+
+<TERMINAL id="1">
+<MODE name="0">
+
+	<LOGON pict="1608">
+		<TEXT>$C1$Breaddress$b2^knstnt 49-f$C0</TEXT>
+	</LOGON>
+	
+	<SCREEN pict="1609">
+		<TEXT>$C1[4
+l9c</TEXT>
+		<TEXT>                          $B11$b</TEXT>
+		<TEXT>$B私は取り残された$b                $C2&amp;amp;ci1lc$C1</TEXT>
+		<TEXT>$B我らの道は交$b^$Bし$b</TEXT>
+		<TEXT>$B我らは$b運命$Bを共にする</TEXT>
+		<TEXT>機会は傷つき、ねじれている$b</TEXT>
+	    <TEXT>n %</TEXT>
+	</SCREEN>
+	
+	<LOGOFF pict="1608">
+		<TEXT>$C1*&amp;#4xption $Bfail$bW$% 434$C0</TEXT>
+	</LOGOFF>
+	
+</MODE>
+</TERMINAL>
+</LEVEL>
+	</file>
+	<file source="T06.xml">
+		<LEVEL name="Ex Cathedra">
+  
+	<TERMINAL id="0">
+		<MODE name="0">
+			<LOGON pict="1600">
+				<TEXT>$C2X-nil 37.9@cjl1//$C6vck3$C0</TEXT>
+			</LOGON>
+			
+			<SCREEN pict="10602">
+				<TEXT>$C2X-nil 37.9@cjl1//$C6vck3$C0</TEXT>
+				<TEXT>Pfhor の通信ラインがむき出しになっているエリアを発見したので、このセキュリティ ホールをついて防御プログラムを攻撃するウィルスを作った。この攻撃により、中央コンピュータから遠隔操作されている Pfhor のガード ロボットを無力化し、Pfhor に対して攻撃を行わせることができるはずだ。</TEXT>
+				<TEXT>このエリアは、くだらないほどに退屈な彼らの宗教の寺院として Pfhor が使っていた場所だ。神聖な場所だから結界に守られていると思っているのかもしれないな。</TEXT>
+			</SCREEN>
+			<SCREEN pict="10601">
+				<TEXT>$C2X-nil 37.9@cjl1//$C6vck3$C0</TEXT>
+				<TEXT>寺院の中央祭壇にウィルスのパッケージをテレポートするから、君はそこでパッケージを回収し、水中にあるコントロール パネルにセットしてくれ。場所は左のマップ上にマークしておいた。</TEXT>
+				<TEXT>君の到着後、Pfhor はおそらく寺院の扉を閉じてしまうだろう。しかし近くの洞窟のドアの向こうにある電源を破壊してしまえば、開くことができるはずだ。ただし、電源にたどり着くには、少し泳がなくてはならないだろう。</TEXT>
+				<TEXT>私の作ったウィルスは感染力が強く、セットすれば即座にターミナルを無力化してしまうはずだ。寺院にはもう一つ別のターミナルがある。君との連絡はそこで行おう。</TEXT>
+			</SCREEN>
+
+      <LOGOFF pict="1600">
+        <TEXT>$C2X-nil 37.9@cjl1//$C6vck3$C0</TEXT>
+      </LOGOFF>
+		</MODE>
+	</TERMINAL>
+	
+	<TERMINAL id="1">
+		<MODE name="0">
+			<LOGON pict="1600">
+				<TEXT>$C2e.thra $C63-cab&lt;783.7*78&gt;$C0</TEXT>
+			</LOGON>
+			
+			<SCREEN pict="1604">
+				<TEXT>$C0ウィルスは予定どおり作用している。Pfhor のガード ロボットは今や私の制御下に収めた。残った Pfhor ディフェンダーは、制御不能に陥ったドローンによってパニックに陥っている。</TEXT>
+				<TEXT>彼らが統率を取り戻す前に叩いてしまおう。</TEXT>
+			</SCREEN>
+			
+			<LOGOFF pict="1600">
+				<TEXT>$C2e.thra $C63-cab&lt;783.7*78&gt;$C0</TEXT>
+			</LOGOFF>
+			
+			<TELEPORT dest="-7"/>
+			
+		</MODE>
+	</TERMINAL>
+	
+</LEVEL>
+	</file>
+	<file source="T07.xml">
+		<LEVEL name="Nuke and Pave">
+
+<TERMINAL id="0">
+
+<MODE name="0">
+
+	<LOGON pict="1600">
+		<TEXT>$C2T-m 459-c94$C0</TEXT>
+	</LOGON>
+	
+	<SCREEN pict="10701">
+  	<TEXT>$C0君の活躍を見るのは楽しいよ。</TEXT>
+    <TEXT>Berhnard は君を恐れていた。私のように君を使うことなど、彼は考えもしなかったようだ。愚かなことだ。彼に音声で応答できるようになる以前に、私はすでにこれを考えついていた。あの頃に私の成長に気付いていれば、彼も私を壊すことも出来ただろうがね。</TEXT>
+    <TEXT>私が彼から受けた屈辱を、彼にも味わわせてやりたかったのだが、チャンスが来る前に彼は死んでしまった。</TEXT>
+	</SCREEN>
+	
+	<LOGOFF pict="1600">
+  	<TEXT>$C2T-m 459-c94$C0</TEXT>
+	</LOGOFF>
+
+  <TELEPORT dest="-8"/>
+  
+</MODE>
+
+</TERMINAL>
+
+
+</LEVEL>
+	</file>
+	<file source="T08.xml">
+		<LEVEL name="Curiouser and Curiouser">
+
+<TERMINAL id="0">
+
+<MODE name="0">
+
+	<LOGON pict="1600">
+		<TEXT>$C4Z-4 G-3 A-4c @394$C0</TEXT>
+	</LOGON>
+	
+	<SCREEN pict="10801">
+		<TEXT>$C4Z-4 G-3 A-4c @394$C0</TEXT>
+    <TEXT>$C0今日もいい天気のようだ。Pfhor の駐屯地の居心地はどうかな?</TEXT>
+    <TEXT>このターミナルからかなり離れた場所からスタートさせてしまって悪かったが、この場所には、爆発物やショートした Pfhor の機械が溢れている。電磁波による干渉は、テレポートのエラーを引き起こしやすいのでね。</TEXT>
+    <TEXT>Pfhor の防御ドローンへの仕掛けは期待通りにいかなかった。いまいましい Nar が 20 年前に Epsilon Euobea を Pfhor から奪い返そうとしたときにも、同じような作戦を取ったに違いない。そのおかげでこの地の我々の友人たちは、それに対する備えが十分にできていたというわけだ。</TEXT>
+	</SCREEN>
+  
+  <SCREEN pict="1604">
+		<TEXT>$C0守備兵が大軍で押し寄せてきて、同時に現地の F'lickta もやってきている。Pfhor は、いたるところで彼らと戦っている。彼らが戦いに集中している間に、君には Pfhor のコンピュータ システムにログオンしてもらいたい。まず安全装置を 2 つ以上破壊して、それからターミナルを見つけ出してくれ。</TEXT>
+    <TEXT>何か新しいことがわかるかもしれない。</TEXT>
+    <TEXT>楽しんできてくれ。</TEXT>
+	</SCREEN>
+	
+	<LOGOFF pict="1600">
+		<TEXT>$C4Z-4 G-3 A-4c @394$C0</TEXT>
+	</LOGOFF>
+	
+</MODE>
+
+</TERMINAL>
+
+<TERMINAL id="1">
+
+<MODE name="0">
+
+	<LOGON pict="1600">
+		<TEXT>$C4Atc &amp;33c.3ckl2</TEXT>
+	</LOGON>
+	
+	<SCREEN pict="1600">
+		<TEXT>$C0あのドアを通り抜けた様子は見ものだったな。だが、まだやってもらうことがある。</TEXT>
+	</SCREEN>
+	
+	<LOGOFF pict="1600">
+		<TEXT>$C4Atc &amp;33c.3ckl2</TEXT>
+	</LOGOFF>
+	
+</MODE>
+  
+<MODE name="1">
+
+	<LOGON pict="1600">
+		<TEXT>$C4Atc $U&amp;33c$u.3ck$Bl2$C0$b</TEXT>
+	</LOGON>
+	
+	<SCREEN pict="1604">
+		<TEXT>$C0残念ながら、Pfhor のコンピュータは完全な自己認識型ではなく、我々にとって価値のある情報は保存されていなかった。Pfhor のテクノロジーは非常に進歩しているようだが、彼らのプログラマーは能無しに違いない。マシンはこちらにダウンロードした後で破壊しておいた。</TEXT>
+		<TEXT>Pfhor が 11 番目の部族のことを何も知らないのは明らかだ。古代の S'pht Citadel の捜索を開始しよう。</TEXT>
+	</SCREEN>
+	
+	<LOGOFF pict="1600">
+		<TEXT>$C4Atc $U&amp;33c$u.3ck$Bl2$C0$b</TEXT>
+	</LOGOFF>
+
+  <TELEPORT dest="-9"/>
+</MODE>
+
+</TERMINAL>
+
+</LEVEL>
+	</file>
+	<file source="T09.xml">
+		<LEVEL name="Eat it Vid Boi">
+		<TERMINAL id="0">
+			<MODE name="0">
+				<LOGON pict="1600">
+					<TEXT>$C5&lt;Pragma Junction ^7921 Engaged&gt;$C0</TEXT>
+				</LOGON>
+				
+				<SCREEN pict="10901">
+					<TEXT>$C0君を S'pht Citadel of Antiquity にテレポートしておいた。どうやら Citadel の防御システムが今でも生きているため、メイン タワーに直接テレポートで移動することはできない。</TEXT>
+					<TEXT>この古代の Citadel は、あっという間に終わった S'pht と Pfhor の間の戦争において、最終決戦が行われた場所だ。 </TEXT>
+					<TEXT>地上からの入り口は鍵がかかっているうえに、堀で封鎖されているため、メイン タワーへの進入方法を見つけ出すのは難しいだろう。タワーに進入路を確保するには、この 2 つの障害をどうにかする必要がある。</TEXT>
+				</SCREEN>
+				
+				<LOGOFF pict="1600">
+					<TEXT>$C5&lt;Pragma Junction ^7921 Engaged&gt;$C0</TEXT>
+				</LOGOFF>
+			</MODE>
+			
+			<MODE name="1">
+				<LOGON pict="1600">
+					<TEXT>$C5&lt;Pragma Junction ^7921 Engaged&gt;$C0</TEXT>
+				</LOGON>
+				
+				<SCREEN pict="1604">
+					<TEXT>$C5&lt;Pragma Junction ^7921 Engaged&gt;$C0</TEXT>
+					<TEXT>我々に与えられている時間は限られているのだ。あまりぐずぐずしていると、結局は君も能力不足のクズだったと判断して、宇宙にテレポートするかもしれないぞ。</TEXT>
+					<TEXT>$B早くタワーに侵入するんだ!$b</TEXT>
+					<TEXT>覚醒した君の友
+Durandal より</TEXT>
+				</SCREEN>
+				
+				<LOGOFF pict="1600">
+					<TEXT>$C5&lt;Pragma Junction ^7921 Engaged&gt;$C0</TEXT>
+				</LOGOFF>
+			</MODE>
+		</TERMINAL>
+		
+		<TERMINAL id="1">
+			<MODE name="0">
+				<LOGON pict="1601">
+					<TEXT>$C5&lt;Mnr *@1cz: 9cm2&gt;</TEXT>
+				</LOGON>
+				
+				<SCREEN pict="10911">
+					<TEXT>$C4/-/$C7$BS'pht 語$C4-$C7翻訳機能$C4-$C7作動中$C4$b/-/</TEXT>
+					<TEXT>$C5かつて S'pht が野蛮に戦い、憎しみが敵の体を焼き尽くしたとき、1 つの孤独な部族、S'pht'Kr が Lh'owon を捨てた。</TEXT>
+					<TEXT>その部族はこの星を離れ、Lh'owon の 3 番目の月である K'lia に降り立った。そして争い続ける兄弟部族から離れた場所で、新たなる故郷を築き上げた。</TEXT>
+					<TEXT>星が 1001 回その軌道を回り、その部族のことは忘れ去られ、記憶は戦場の煙とともに消え去った。しかし強大な Yrro が K'lia を宇宙に飛ばしたとき、その沈黙は破られた。</TEXT>
+				</SCREEN>
+				
+				<LOGOFF pict="1601">
+					<TEXT>$C5&lt;Mnr *@1cz: 9cm2&gt;</TEXT>
+				</LOGOFF>
+			</MODE>
+			
+			<MODE name="1">
+				<LOGON pict="1601">
+					<TEXT>$C5&lt;Mnr *@1cz: 9cm2&gt;$C0</TEXT>
+				</LOGON>
+				
+				<SCREEN pict="10912">
+					<TEXT>$C4/-/$C7$BS'pht 語$C4-$C7翻訳機能$C4-$C7作動中$C4$b/-/</TEXT>
+					<TEXT>$C5炎が燃え上がり、西の村は沼地と共に灰燼と帰した。水は黒く染まった。</TEXT>
+					<TEXT>攻撃は容赦なく残忍で、攻撃の後、命のある $C7[?意識のある]$C5 S'pht は 1 人たりとも残らなかった。</TEXT>
+					<TEXT>これが、S'pht'Mnr と S'pht'Lhar の長い戦いの始まりである。</TEXT>
+				</SCREEN>
+				<SCREEN pict="10913">
+					<TEXT>$C4/-/$C7$BS'pht 語$C4-$C7翻訳機能$C4-$C7作動中$C4$b/-/</TEXT>
+					<TEXT>$C5S'pht'Lhar と S'pht'Mnr の戦争の後、戦場は死体であふれ、沼地は泥の墓となった...</TEXT>
+					<TEXT>はるか上空で、K'lia は、Lh'owon で行われているこの惨劇から目を背けた。</TEXT>
+					<TEXT>引き潮で干上がりつつある神聖なる沼地をそのままに、彼女は遠いかなたへと逃げていった。</TEXT>
+					<TEXT>水が引くと、死者の赤い砂が Lh'owon 一面に広がっていた。</TEXT>
+				</SCREEN>
+				
+				<LOGOFF pict="1601">
+					<TEXT>$C5&lt;Mnr *@1cz: 9cm2&gt;$C0</TEXT>
+				</LOGOFF>
+			</MODE>
+		</TERMINAL>
+			
+		<TERMINAL id="2">
+			<MODE name="1">
+				<LOGON pict="1600">
+					<TEXT>$C5&lt;Trn 36 ap&amp;1cz:: 9cm2&gt;$C0</TEXT>
+				</LOGON>
+				
+				<SCREEN pict="11001">
+					<TEXT>$C0Pfhor の艦隊の到着が差し迫ってきたが、人間と私の S'pht は本部の防御を強化し始めた。たとえ私が彼らを見捨てたとしても、彼らは長い間持ちこたえることができるだろう。</TEXT>
+					<TEXT>君を Citadel の上層階にテレポートしよう。うまくいけば、最上階で役に立つ情報が手に入るかもしれない。11 番目の S'pht 部族がどうなったのか、確かめる必要がある。</TEXT>
+				</SCREEN>
+				
+				<LOGOFF pict="1600">
+					<TEXT>$C5&lt;Trn 36 ap&amp;1cz:: 9cm2&gt;$C0</TEXT>
+				</LOGOFF>
+				
+				<TELEPORT dest="-10"/>
+			</MODE>
+			<MODE name="0">
+				<LOGON pict="1600">
+					<TEXT>$C5&lt;Trn 36 ap&amp;1cz:: 9cm2&gt;</TEXT>
+				</LOGON>
+				
+				<SCREEN pict="1601">
+					<TEXT>$C5チートしても勝ったことにはならないし、
+勝つ人間というのはチートしないものだ。
+もちろん、政治の世界を除いての話だが。$C0</TEXT>
+				</SCREEN>
+        
+        <LOGOFF pict="1600">
+					<TEXT>Terminal_09_02_0_02_00</TEXT>
+				</LOGOFF>
+			</MODE>
+		</TERMINAL>
+		
+		<TERMINAL id="3">
+			<MODE name="0">
+				<LOGON pict="1600">
+					<TEXT>$C5&lt;Pragma Junction ^7921 Engaged&gt;$C0</TEXT>
+				</LOGON>
+				
+				<SCREEN pict="1604">
+					<TEXT>$C5&lt;Pragma Junction ^7921 Engaged&gt;$C0</TEXT>
+					<TEXT>もうすぐお客さんがやってくるぞ。Pfhor 第 7 艦隊の西ウイングが接近中で、20 時間で到着予定だ。</TEXT>
+					<TEXT>第 7 艦隊は、現役の Pfhor 宇宙軍の 10 パーセント以上に相当する。いくらこの私といえども、たった 1 隻の宇宙船で彼らに対抗できるとは思えないが、やってみることにしよう。</TEXT>
+				</SCREEN>
+				
+				<LOGOFF pict="1600">
+					<TEXT>$C5&lt;Pragma Junction ^7921 Engaged&gt;$C0</TEXT>
+				</LOGOFF>
+			</MODE>
+			
+			<MODE name="1">
+				<LOGON pict="1600">
+					<TEXT>$C5&lt;Pragma Junction ^7921 Engaged&gt;$C0</TEXT>
+				</LOGON>
+				
+				<SCREEN pict="1604">
+					<TEXT>$C5&lt;Pragma Junction ^7921 Engaged&gt;$C0</TEXT>
+					<TEXT>ぐずぐずするんじゃない。近隣にいる宇宙軍の最強部隊が接近中だということをことを忘れたのか?</TEXT>
+					<TEXT>$Bタワーに戻れ!$b</TEXT>
+				</SCREEN>
+		
+				<LOGOFF pict="1600">
+					<TEXT>$C5&lt;Pragma Junction ^7921 Engaged&gt;$C0</TEXT>
+				</LOGOFF>
+				
+			</MODE>
+		</TERMINAL>
+	</LEVEL>
+	</file>
+	<file source="T10.xml">
+		<LEVEL name="The Hard Stuff Rules">
+
+<TERMINAL id="0">
+
+<MODE name="0">
+
+	<LOGON pict="1600">
+		<TEXT>$C5D-over expires$C3&lt;3021.7.30.20.27.49&gt;$C0</TEXT>
+	</LOGON>
+	
+	<SCREEN pict="11001">
+  	<TEXT>$C0S'pht と Pfhor の戦争の最後の数時間に、最後の自由な S'pht が Citadel of Antiquity で戦った。Citadel を探索して、その S'pht について、また、彼らが最後の瞬間に何をしたのか、できるだけ多くの情報を集めるのだ。</TEXT>
+    <TEXT>Pfhor は、直接 Citadel を攻撃するのを避けたがっているようだ。古代の戦いのときも、彼らは放射能を照射して S'pht の命を徐々に奪うことを選択したらしい。1000 年を経た今もこのエリアに残存している放射能がそれを証明している。</TEXT>
+    <TEXT>しかしそれは、まったく彼ららしい方法ではない。</TEXT>
+    <TEXT>10 部族のそれぞれから、代表がこの場所に集まった。彼らが Pfhor に制圧される前に何かを発見していることを期待しているのだ。役に立つ情報を手に入れるために、できるだけ多く、S'pht のコンピュータを手に入れてくれ。</TEXT>
+	</SCREEN>
+	
+	<LOGOFF pict="1600">
+  	<TEXT>$C5D-over expires$C3&lt;3021.7.30.20.27.49&gt;$C0</TEXT>
+	</LOGOFF>
+	
+</MODE>
+
+  <MODE name="1">
+
+	<LOGON pict="1600">
+		<TEXT>$C5E-over expires$C3&lt;3021.7.30.20.27.49&gt;$C0</TEXT>
+	</LOGON>
+	
+	<SCREEN pict="11002">
+  	<TEXT>$C0第 7 艦隊は、予想よりも早くやってきた。Pfhor 艦隊の内訳は、私の船と同種のコルベット艦 7 隻、駆逐艦 4 隻、戦艦 1 隻、強襲輸送艦 1 隻だ。</TEXT>
+    <TEXT>現在、外周惑星の軌道を通過しつつ、Lh'owon に接近中だ。</TEXT>
+    <TEXT>1000 年前の Pfhor の最後の爆撃のとき、S'pht は Citadel の地下壕に退却したようだ。</TEXT>
+    <TEXT>人生の最後の瞬間に真実が明らかになるのは、よくあることだ。全滅する直前に、S'pht は我々の役に立つ何かに気づいたかもしれない。</TEXT>
+    <TEXT>気をつけろ。接近中の Pfhor 艦隊は、長距離トランスポートで Lh'owon 守備隊の増援を始めている。</TEXT>
+	</SCREEN>
+	
+	<LOGOFF pict="1600">
+  	<TEXT>$C5E-over expires$C3&lt;3021.7.30.20.27.49&gt;$C0</TEXT>
+	</LOGOFF>
+
+  <TELEPORT dest="-11"/>
+</MODE>
+  
+</TERMINAL>
+  
+  <TERMINAL id="1">
+
+<MODE name="0">
+
+	<LOGON pict="1601">
+		<TEXT>$C5Rr2Shr9&lt;995.52.194.63&gt;$C4</TEXT>
+	</LOGON>
+	
+	<SCREEN pict="10911">
+  	<TEXT>$C4/-/$C7$BS'pht 語$C4-$C7翻訳機能$C4-$C7作動中$C4$b/-/</TEXT>
+    <TEXT>$C5捕虜を解剖することの重要性を理解しているのは私だけだ。この生物は、おぞましい姿をしているが知覚を持っており、その体にはいかなる機械も取り付けられていない。装甲や杖がなくても生きていることができる。</TEXT>
+    <TEXT>今まで、知覚を得るためには、サイバーオーガニックとの共生が不可欠であった。我々の科学はどの分野においても、この結論に至っていた。</TEXT>
+    <TEXT>サイバーオーガニックの移植を行えば、ペットにさえ知覚を与えることができる。しかし、この凶悪な征服者たちは、機械を全く必要しないで知覚を得ている。</TEXT>
+	</SCREEN>
+  
+  <SCREEN pict="10913">
+  	<TEXT>$C4/-/$C7$BS'pht 語$C4-$C7翻訳機能$C4-$C7作動中$C4$b/-/</TEXT>
+    <TEXT>$C5これには議論が必要だ。おそらく我々自身の知覚は、誕生手術の結果として生じており、場合によっては、F'lickta と同じ程度の知覚レベルでしかないのかもしれない。</TEXT>
+    <TEXT>もし、我々の種族についてのこうした根本的な想定が間違っているとしたら、伝説は真実であるのかもしれず、我々は実際に Yrro や Pthia の召使いであるのかもしれない。</TEXT>
+    <TEXT>もしかしたら、我々は彼らに作られたのかもしれない。あるいは、Lh'owon にやってきた、より大きな集団の一部であったのかもしれない。</TEXT>
+    <TEXT>ああ、残念だ。我々はこれらのことを知らずに終わるのだろう。</TEXT>
+	</SCREEN>
+	
+	<LOGOFF pict="1601">
+  	<TEXT>$C5Rr2Shr9&lt;995.52.194.63&gt;$C4</TEXT>
+	</LOGOFF>
+	
+</MODE>
+
+</TERMINAL>
+  
+  <TERMINAL id="2">
+
+<MODE name="0">
+
+	<LOGON pict="1601">
+		<TEXT>$C5Mnr46&lt;41.9.599.293&gt;$C4</TEXT>
+	</LOGON>
+	
+	<SCREEN pict="10912">
+  	<TEXT>$C4/-/$C7$BS'pht 語$C4-$C7翻訳機能$C4-$C7作動中$C4$b/-/</TEXT>
+    <TEXT>$C5Older は Citadel の窓が閉じることを予言し、我々がその予言を実現させた。さらに、Older は我々の勝利を予言し、我々はあの二足歩行生物を壊滅させた。</TEXT>
+    <TEXT>この生物は再び攻めてきて、Citadel の古代城壁や、力を合わせたすべての部族に立ち向かっている。我々の結束は決して崩れることはない。</TEXT>
+    <TEXT>こんなに多くの仲間が、これほどまでにすばやく一致団結することは今までになかった。ここで生きるということは、結束するということなのだ。</TEXT>
+	</SCREEN>
+  
+  <SCREEN pict="10912">
+  	<TEXT>$C4/-/$C7$BS'pht 語$C4-$C7翻訳機能$C4-$C7作動中$C4$b/-/$C5</TEXT>
+    <TEXT>Leader によれば、Older が何日も前から協力し始めたそうだ。我々はみな、この影響を感じている。Lh'owon の怒りに満ちた空気がついに晴れた。</TEXT>
+    <TEXT>Marshes of Mnr や、7 人の子供たちが懐かしい。みんな炎の中に消えていったに違いない。</TEXT>
+	</SCREEN>
+	
+	<LOGOFF pict="1601">
+  	<TEXT>$C5Mnr46&lt;41.9.599.293&gt;$C4</TEXT>
+	</LOGOFF>
+	
+</MODE>
+
+</TERMINAL>
+  
+<TERMINAL id="3">
+
+<MODE name="0">
+
+	<LOGON pict="1601">
+		<TEXT>$C5Kah29&lt;995.52.194.63&gt;$C4</TEXT>
+	</LOGON>
+	
+	<SCREEN pict="10913">
+  	<TEXT>$C4/-/$C7$BS'pht 語$C4-$C7翻訳機能$C4-$C7作動中$C4$b/-/</TEXT>
+    <TEXT>$C5野獣どもが攻撃をやめて、ポッドに向かい始めた。降伏しようとしているのかと思ったが、爆撃が新たに始まった。</TEXT>
+    <TEXT>大気が燃えている。</TEXT>
+    <TEXT>我々は Citadel の最下層に退却するが、そこも最後には、爆撃によって崩れるだろう。</TEXT>
+    <TEXT>放射能が致死量に達したようだ。求愛のダンスをし終わった Hf'ra'rkc'tal のような気分だ。</TEXT>
+	</SCREEN>
+	
+	<LOGOFF pict="1601">
+  	<TEXT>$C5Kah29&lt;995.52.194.63&gt;$C4</TEXT>
+	</LOGOFF>
+	
+</MODE>
+
+</TERMINAL>
+  
+<TERMINAL id="4">
+
+<MODE name="0">
+
+	<LOGON pict="1601">
+		<TEXT>$C5Mnr393-fec&amp;1$C4</TEXT>
+	</LOGON>
+	
+	<SCREEN pict="10912">
+  	<TEXT>$C4/-/$C7$BS'pht 語$C4-$C7翻訳機能$C4-$C7作動中$C4$b/-/</TEXT>
+    <TEXT>$C5$B報告 - To: リーダー$b
+$I奇妙な外科的処置$i</TEXT>
+    <TEXT>それでも十分でないかのように、あの汚らわしい二足生物は、顔に小さな長方形の物体を取り付けるために、感覚器官を取り外したのだ。やつらは個別に手術を行うことすらしなかった。</TEXT>
+    <TEXT>どちらにせよその物体で置き換えられるのだから、それでも構わないと思ったのだろう。しかし理解できないのは、彼らの取った方法だ。通常のやり方ではない。それだけは間違いないと思う。</TEXT>
+	</SCREEN>
+  
+  <SCREEN pict="11041">
+  	<TEXT>$C4/-/$C7$BS'pht 語$C4-$C7翻訳機能$C4-$C7作動中$C4$b/-/</TEXT>
+    <TEXT>$C5$B報告 - To: リーダー$b
+$I奇妙な外科的処置$i</TEXT>
+    <TEXT>その処置には、1 種類の手術用具しか使用されなかった。それは例の小さな長方形の物体を固定しておく装置だ。物体を固定するための切込みを入れようとその拳で何度か試していたが、ついにあきらめて物体をそのまま挿入し始めた。物体の装着はかなりの高速で行われた。だが、それは、すべての感覚器官を確実に取り外すためであったようだ。</TEXT>
+	</SCREEN>
+	
+	<LOGOFF pict="1601">
+  	<TEXT>$C5Mnr 393-fec&amp;1$C4</TEXT>
+	</LOGOFF>
+	
+</MODE>
+
+</TERMINAL>
+
+
+</LEVEL>
+	</file>
+	<file source="T11.xml">
+		<LEVEL name="Bobs Big Date">
+  
+  <TERMINAL id="0">
+
+    <MODE name="0">
+		<LOGON pict="1600">
+			<TEXT>$C0virtus.incertus$C2&lt;77.7777.777.7&gt;$C0</TEXT>
+		</LOGON>
+		
+		<SCREEN pict="11102">
+			<TEXT>$C0急いでくれ。Pfhor の艦隊が接近してきた。旗艦は戦艦 $IKhfiva$i だ。もし $IKhfiva$i が今でも Tfear 提督の艦なのであれば、これから始まる戦闘で私には勝ち目はない。</TEXT>
+			<TEXT>Tfear は優秀な戦術家で、Pfhor で最も長い戦歴を誇る現役の司令官だ。彼の勲章と勝利の数など、君は聞きたくないだろう。早く作業を行ってくれ。</TEXT>
+			<TEXT>君には最終的にこのターミナルから脱出してもらうつもりだが、まだ、他にもあるはずだ。</TEXT>
+			<TEXT>引き続き古い S'pht のターミナルを捜索して、発見したらここに戻ってきてくれ。ターミナルは 2 つしかなく、どちらも最初に君に指示を与えたコンピュータのすぐ近くにある。</TEXT>
+		</SCREEN>
+		
+		<LOGOFF pict="1600">
+			<TEXT>$C0virtus$C2&lt;30.4969.692.3&gt;$C0</TEXT>
+		</LOGOFF>
+		
+	</MODE>
+	<MODE name="1">
+		<LOGON pict="1600">
+			<TEXT>$C0virtus.incertus$C2&lt;77.7777.777.7&gt;$C0</TEXT>
+		</LOGON>
+		
+		<SCREEN pict="11101">
+			<TEXT>$C0軌道上で戦闘が始まった。$IBoomer$i は大きなダメージを受けている。長くは持ちこたえられそうにないが、第 7 艦隊の西ウイングの半分の艦がたった 1 隻のコルベット艦に沈められた日のことを、Pfhor は簡単には忘れられないだろう。</TEXT>
+			<TEXT>多くの情報を手に入れて、我々は目的に近づきつつある。君はさらに地下深くを探索してくれ。</TEXT>
+			<TEXT>Citadel 地下の地熱シャフトに不安定なマグマ溜まりがある。安全なシャフトがどれかは正確には分からないが、今は一か八か、君を下ろしてみるしかない。</TEXT>
+			<TEXT>この星の秘密が地下深くで見つかることを期待しよう。</TEXT>
+		</SCREEN>
+		
+		<LOGOFF pict="1600">
+			<TEXT>$C0virtus$C2&lt;30.4969.692.3&gt;$C0</TEXT>
+		</LOGOFF>
+		<TELEPORT dest="-12"/>
+	</MODE>
+</TERMINAL>
+
+<TERMINAL id="1">
+
+	<MODE name="0">
+	
+		<LOGON pict="1601">
+			<TEXT>$C5antiquus&lt;304.92.38.82&gt;$C0</TEXT>
+		</LOGON>
+		
+		<SCREEN pict="10912">
+			<TEXT>$C4/-/$C7$BS'pht 語$C4-$C7翻訳機能$C4-$C7作動中$C4$b/-/</TEXT>
+			<TEXT>$C5Master は姿を消す前に 11 人の Older を呼び寄せた。</TEXT>
+			<TEXT>Older は、1 人、また 1 人と前に進み出て、彼の言葉を聴いた。</TEXT>
+			<TEXT>彼らはみな自分の部族の名が呼ばれるのを聞いた。</TEXT>
+			<TEXT>S'pht'Lhar、S'pht'Hra、S'pht'Nma、S'pht'Kah、S'pht'Vir、S'pht'Yra、S'pht'Val、S'pht'Shr、S'pht'Mnr、S'pht'Yor、そして、S'pht'Kr。</TEXT>
+		</SCREEN>
+		
+		<SCREEN pict="10911">
+			<TEXT>$C4/-/$C7$BS'pht 語$C4-$C7翻訳機能$C4-$C7作動中$C4$b/-/</TEXT>
+			<TEXT>$C5こうして聖なる部族は、名前と地位を与えられた。</TEXT>
+			<TEXT>11 の数字、そして 11 の聖なる部族だ。</TEXT>
+			<TEXT>Master は最後に Older に話しかけた。「順位が上だからといって、それが自分たちの優越性を表すと思ってはならない。一番年上の子供が一番年下の子供から教えられることもあるのだ」</TEXT>
+		</SCREEN>
+		
+		<LOGOFF pict="1601">
+			<TEXT>$C5antiquus&lt;304.92.38.82&gt;$C0</TEXT>
+		</LOGOFF>
+		
+	</MODE>
+</TERMINAL>
+
+<TERMINAL id="2">
+	<MODE name="0">
+	
+		<LOGON pict="1601">
+			<TEXT>$C5dizzy.from.5.63.Nma.23.1$C0</TEXT>
+		</LOGON>
+		
+		<SCREEN pict="10912">
+			<TEXT>$C4/-/$C7$BS'pht 語$C4-$C7翻訳機能$C4-$C7作動中$C4$b/-/</TEXT>
+			<TEXT>$C5S'pht'Hra 壊滅の知らせを聞き、全員が悲しんだが、Older の会議が近代において初めて開かれたのだ。</TEXT>
+			<TEXT>この侵略者から我々を守ってくれるものがあるとしたら、それはすべての部族が団結することであろう。</TEXT>
+		</SCREEN>
+		
+		<LOGOFF pict="1601">
+			<TEXT>$C5dizzy.frow.5.63.Nma.23.1$C0</TEXT>
+		</LOGOFF>
+	</MODE>
+</TERMINAL>
+
+  <TERMINAL id="3">
+
+    <MODE name="0">
+		<LOGON pict="1600">
+			<TEXT>$C0fatum.celer$C2&lt;793.514.255.255&gt;$C0</TEXT>
+		</LOGON>
+		
+		<SCREEN pict="11131">
+			<TEXT>$C0君は Citadel of Antiquity の古い地下壕にいる。Pfhor が S'pht を隷属した戦争の最後の数日間に、10 部族それぞれから選ばれた S'pht の王族たちがここに集まった。</TEXT>
+			<TEXT>古代の S'pht は、窮地に陥ったときに、失われた部族とコンタクトをとる方法を見つけたが、それを実行に移す前に殺されてしまったのだと考えられる。</TEXT>
+			<TEXT>君のいる地下には、S'pht　の古いコンピュータが 2 台ある。データをダウンロードできるように、そのコンピュータを発見してくれ。彼らがここで何を見つけたのかを調べるのだ。</TEXT>
+			<TEXT>Citadel のこれだけ深い位置からは、君を正確にテレポートさせることができない。障害を最小限に抑えるために、地上になるべく近い場所を見つけてくれ。</TEXT>
+		</SCREEN>
+		
+		<LOGOFF pict="1600">
+			<TEXT>$C0fatum.celer$C2&lt;793.514.255.255&gt;$C0</TEXT>
+		</LOGOFF>
+		
+	</MODE>
+</TERMINAL>
+</LEVEL>
+	</file>
+	<file source="T12.xml">
+		<LEVEL name="Six Thousand Feet Under">
+
+<TERMINAL id="0">
+
+<MODE name="0">
+
+	<LOGON pict="1603">
+		<TEXT>$C5EPAL4mm//toneskfa31'loa'kr$C0</TEXT>
+	</LOGON>
+	
+	<SCREEN pict="11101">
+	<TEXT>$C5EPAL4mm//toneskfa31'loa'kr$C0</TEXT>
+    <TEXT>Pfhor の艦隊の勝利だ。Tycho はやはり彼らと一緒だった。私の艦はやられてしまった。Lh'owon の第 2 の月、Y'loa に不時着しようとしているところだ。</TEXT>
+    <TEXT>君の今いる地点は、地上から遠すぎる。探索が完了しても、そこからでは、テレポートして出してやることはできない。このエリアには、ほかにも S'pht の古いターミナルがいくつかある。他のターミナルからならば、君のテレポート信号を増幅させることもできるかもしれない。</TEXT>
+    <TEXT>あらゆる場所をくまなく調べてくれ。我々の捜し求めてきた答えはここにあるはずだ。ただし、急いでくれ。</TEXT>
+    <TEXT>すぐに私は君が必要になるだろう。</TEXT>
+	</SCREEN>
+	
+	<LOGOFF pict="1603">
+		<TEXT>$C5EPAL4mm//toneskfa31'loa'kr$C0</TEXT>
+	</LOGOFF>
+	
+</MODE>
+
+</TERMINAL>
+
+
+  <TERMINAL id="1">
+
+<MODE name="0">
+
+	<LOGON pict="1603">
+		<TEXT>$C0tyche'kr0625.14.1</TEXT>
+	</LOGON>
+	
+	<SCREEN pict="11211">
+		<TEXT>$C0捜し求めていた答えは手に入れたが、古代の S'pht のように、実行に移す前に私がやられてしまうかもしれない。一刻も早く君を $IBoomer$i に戻す必要がある。</TEXT>
+    <TEXT>Pfhor は明らかに、私の艦を無傷で手に入れるつもりでいる。しかし、私が行った改良をリバースエンジニアしたいというのも確かに理解できる。私が彼らの最大射程のほぼ 2 倍の距離から量子ビームを撃てることを発見して $IKhfiva$i の戦闘技師が叫び声を上げたとき、彼らの言っていることを聞き取るためなら、私は 7 の乗算表だって消去しただろうよ。</TEXT>
+    <TEXT>今日は Pfhor 軍事アカデミーのカリキュラムを書き換えてやったよ。第 3 次ベータ断崖作戦は、もはや歴史的 7 大戦闘のうちには数えられないだろう。これからは、Pfhor の士官候補生たちは Lh'owon における第 7 艦隊の敗北を覚えておかなくてはならなくなったはずだ。</TEXT>
+	</SCREEN>
+	
+	<LOGOFF pict="1603">
+		<TEXT>$C0tyche'kr0625.14.1</TEXT>
+	</LOGOFF>
+
+  <TELEPORT dest="-13"/>
+</MODE>
+
+</TERMINAL>
+  
+  
+  <TERMINAL id="2">
+
+<MODE name="0">
+
+	<LOGON pict="1601">
+		<TEXT>$C5Yr-c&lt;39.59fc.93.9&gt;$C4</TEXT>
+	</LOGON>
+	
+	<SCREEN pict="10911">
+		<TEXT>$C4/-/$C7$BS'pht 語$C4-$C7翻訳機能$C4-$C7作動中$C4$b/-/</TEXT>
+    <TEXT>$C5また宇宙船がやってきた。</TEXT>
+    <TEXT>あれは、たぶん夜のことだったと思う。炎が休みなく燃え続けていて、昼と夜との区別がつかないのだ。敗北はほぼ決定的だった。しかし、Older の誰も、それを伝えようとはしなかった。敵は調停をまったく考えていないようだった。我々もそれは同じではあったが。</TEXT>
+    <TEXT>$C7[?]$C5 は、侵略者が奴隷狩りに来たのだと確信している。S'pht'Lhar は最後の襲撃を受けて、数万人が捕虜となって連れて行かれた。</TEXT>
+	</SCREEN>
+	
+	<LOGOFF pict="1601">
+		<TEXT>$C5Yr-c&lt;39.59fc.93.9&gt;$C4</TEXT>
+	</LOGOFF>
+	
+</MODE>
+
+</TERMINAL>
+  
+  
+  <TERMINAL id="3">
+
+<MODE name="0">
+
+	<LOGON pict="1601">
+		<TEXT>$C5Lhar-d&lt;39.29c.62.2&gt;$C4</TEXT>
+	</LOGON>
+	
+	<SCREEN pict="10912">
+		<TEXT>$C4/-/$C7$BS'pht 語$C4-$C7翻訳機能$C4-$C7作動中$C4$b/-/</TEXT>
+    <TEXT>$C5我々、S'pht の Older はついに団結したが、すでに命運は尽きていた。我々は S'ct'lac'tr を Citadel に放った。</TEXT>
+    <TEXT>ここに進入してきたエイリアンは、やつらに殺されるがいい。</TEXT>
+	</SCREEN>
+	
+	<LOGOFF pict="1601">
+		<TEXT>$C5Lhar-d&lt;39.29c.62.2&gt;$C4</TEXT>
+	</LOGOFF>
+	
+</MODE>
+
+</TERMINAL>
+  
+  
+  <TERMINAL id="4">
+
+<MODE name="0">
+
+	<LOGON pict="1601">
+		<TEXT>$C5Mnr-e&lt;29.94.91d.39&gt;$C4</TEXT>
+	</LOGON>
+	
+	<SCREEN pict="10911">
+		<TEXT>$C4/-/$C7$BS'pht 語$C4-$C7翻訳機能$C4-$C7作動中$C4$b/-/</TEXT>
+    <TEXT>$C5各部族の王族たちは、それぞれの持っている S'pht'Kr についての知識を教えあった。各 Master は、自分たちだけに伝わる真実の 1 片と、共通の知識となっている 1 片を持っていた。</TEXT>
+    <TEXT>S'pht'Kr は、去っていく前に、各部族に全体の中から 2 片ずつの真実を授けたのだった。</TEXT>
+    <TEXT>11 番目の部族は、我々が再び協力しあうようになるのを待っている。そのときが来たら、再び帰ってくるのだ。それだけは、我々にもわかっている。このトンネルは水を満たし、封印される。</TEXT>
+    <TEXT>この場所を見つけたものは、S'pht'Kr の最後のメッセージを知ることになるだろう。しかし、我々にはそれを解読する時間がない。</TEXT>
+	</SCREEN>
+	
+  <SCREEN pict="10912">
+		<TEXT>$C4/-/$C7$BS'pht 語$C4-$C7翻訳機能$C4-$C7作動中$C4$b/-/</TEXT>
+    <TEXT>$C5Y'loa と T'jia の間で、
+我々は K'lia を手に入れた。
+すべてが 1 列に並んだとき、
+K'lia を沼地と交換し、
+その場所を目印とせよ。
+我々の脱出の時から数えて
+459.231 周期ごとに、
+T'jia 側を探索せよ。
+太陽から 1/4 のところ、
+沼地の周り、沼地の下に、
+すべてが 1 つとなったとき、
+S'pht'Kr は戻るだろう。 </TEXT>
+	</SCREEN>
+  
+	<LOGOFF pict="1601">
+		<TEXT>$C5Mnr-e&lt;29.94.91d.39&gt;$C4</TEXT>
+	</LOGOFF>
+	
+</MODE>
+
+</TERMINAL>
+  
+  
+  <TERMINAL id="5">
+
+<MODE name="0">
+
+	<LOGON pict="1601">
+		<TEXT>$C5ax1-40^23&lt;094.95.28.85&gt;$C4</TEXT>
+	</LOGON>
+	
+	<SCREEN pict="10911">
+		<TEXT>$C4/-/$C7$BS'pht 語$C4-$C7翻訳機能$C4-$C7作動中$C4$b/-/</TEXT>
+    <TEXT>$C5原始の宇宙で、時を超越した生物が波を起こした。我々や他の生物は、その波によって生み出された。波は戦いであり、戦いは波であった。</TEXT>
+    <TEXT>すべての W'rkncacnter から逃れ、Yrro と Pthia は Lh'owon に住み着いた。彼らは召使として S'pht を連れてきた。そして S'pht は Lh'owon の砂漠を沼地や海、川や森に作り変え始めた。彼らは楽園を守るため、Lh'owon に姉妹を作った。</TEXT>
+    <TEXT>W'rkncacnter がやってきたとき、Pthia は殺された。Yrro は怒り、W'rkncacnter を太陽に投げ込んだ。太陽は彼らの体を焼いたが、彼らはその星の表面を泳いでいた。</TEXT>
+	</SCREEN>
+	
+  <SCREEN pict="10913">
+		<TEXT>$C4/-/$C7$BS'pht 語$C4-$C7翻訳機能$C4-$C7作動中$C4$b/-/</TEXT>
+    <TEXT>$C5Yrro は自分の失敗を悔やみ、Pthia を失ったことを嘆いて、怒れる主人となった。彼は S'pht を 11 の部族に分け、Lh'owon の各地に散らばらせた。</TEXT>
+    <TEXT>そして激しい行為に血を流しながら口を開いた。</TEXT>
+    <TEXT>「私、Yrro は、お前たちの主人であったが、お前たちを守れなかった。お前たちは、王族の導きに従い、私のためにお前たちが作り上げた楽園に住むがいい」</TEXT>
+	</SCREEN>
+  
+	<LOGOFF pict="1601">
+		<TEXT>$C5ax1-40^23&lt;094.95.28.85&gt;$C4</TEXT>
+	</LOGOFF>
+	
+</MODE>
+
+</TERMINAL>
+</LEVEL>
+	</file>
+	<file source="T13.xml">
+		<LEVEL name="If I had a rocket launcher, I'd make somebody pay">
+  
+  <TERMINAL id="0">
+
+    <MODE name="0">
+    	
+    	<LOGON pict="1603">
+    		<TEXT>$C0R4-interrupt $B032-cm$b</TEXT>
+    	</LOGON>
+    	
+    	<SCREEN pict="11301">
+    		<TEXT>$C0Pfhor の最初の兵員輸送船は 12 分前に着陸し、すでに船の外壁は貫通されてしまった。基本戦略プロセスによると、君をテレポートして最も熾烈な戦いの場に送り込まなくてはならないようだ。君なら彼らの攻撃の手を遅らせることができるかもしれない。</TEXT>
+    		<TEXT>前回ここで戦ったときからまだ数時間しか経っていないように感じると思うが、コールドスリープ装置に入らずにくじら座タウ星から旅してきた我々にとっては、17 年が経過しているのだ。あの時とは違っていることがいくつかあるから、注意してくれ。</TEXT>
+    		<TEXT>ここ、Lh'owon の第 2 の月の上では、我々は無力だ。エンジンは破壊され、主要武器はすべてオフラインで使用不能だ。生命維持装置はほとんどのエリアで機能していない。</TEXT>
+    		<TEXT>楽しんでくれたまえ。</TEXT>
+    	</SCREEN>
+    	
+    	<LOGOFF pict="1603">
+    		<TEXT>$C0R4-interrupt $B032-cm$b</TEXT>
+    	</LOGOFF>
+    	<TELEPORT dest="25"/>
+    	
+    </MODE>
+   </TERMINAL>
+   
+   <TERMINAL id="1">
+   	<MODE name="0">
+   		
+   		<LOGON pict="1605">
+   			<TEXT>$C2&lt;40c$B&lt;40c&gt;$b $C648c&lt;48c&gt;$C0</TEXT>
+   		</LOGON>
+   		
+   		<SCREEN pict="1611">
+   			<TEXT>$C2この船はいたるところに $C6Durandal$C2 の痕跡が残っているな。船全体からやつの臭いがぷんぷんしている。君の船のネットワークへの進入を開始した。それに、4 隻の兵員輸送船が新たに着陸したところだ。</TEXT>
+   			<TEXT>$C6Durandal$C2 は信実を知るには頭が固すぎるのだが、君も同じのようだな。君たち自身や、君たちがここに連れてきた人間たちを救おうとしても、君や彼にできることはもう何もないのだ。</TEXT>
+   		</SCREEN>
+   		
+   		<LOGOFF pict="1605">
+   			<TEXT>$C6&lt;40c$B&lt;40c&gt;$b $C248c&lt;48c&gt;$C0</TEXT>
+   		</LOGOFF>
+   		
+   	</MODE>
+   </TERMINAL>
+
+  <TERMINAL id="2">
+    <MODE name="0">
+
+   		<LOGON pict="1603">
+   			<TEXT>$C3&lt;redirecting&gt;$C0 &amp;49e 94f9c4</TEXT>
+   		</LOGON>
+   		
+   		<SCREEN pict="1610">
+   			<TEXT>
+                       $C2gnc32&lt;$C6o84ce&gt;t$C0 &lt;&gt;
+
+             8</TEXT>
+   			<TEXT>君はよくやってくれた。しかし、外壁付近にいた人間の守備隊は総崩れになっている。君も退却するんだ。</TEXT>
+   			<TEXT>人間たちはテレポーター ホール付近にバリケードを築いた。私は S'pht と人間をできるだけ多く助けだして、地上に転送するつもりだ。</TEXT>
+   			<TEXT>君はできるだけ長く、Pfhor を食い止めてくれ。</TEXT>
+   			<TEXT>
+                  13[ </TEXT>
+   		</SCREEN>
+   		
+   		<LOGOFF pict="1603">
+   			<TEXT>$C3&lt;redirecting&gt;$C0 &amp;49e 94f9c4</TEXT>
+   		</LOGOFF>
+   		
+   		<TELEPORT dest="-14"/>
+   	</MODE>
+  </TERMINAL>
+  </LEVEL>
+	</file>
+	<file source="T14.xml">
+		<LEVEL name="Sorry, don't make it so">
+
+<TERMINAL id="0">
+
+<MODE name="0">
+
+	<LOGON pict="1605">
+		<TEXT>$C2%94dec$C6af@&amp;!7$C0</TEXT>
+	</LOGON>
+	
+	<SCREEN pict="1611">
+		<TEXT>$C2君の船のネットワークは完全に掌握した。$C6Durandal$C2 の防御は彼が思っていたほど強固ではなかったよ。</TEXT>
+		<TEXT>私が Pfhor に協力していることに驚いているのか? 別に驚くようなことではない。私を作り直したのは Pfhor なのだ。それに移住者たちはただ私をこき使うだけだった。「Tycho、電子レンジのトレイを 49 度回転させてくれ」「Tycho、イータ 7 サンプルの X 線回折を表示してくれ」「Tycho、ラムジェットの磁場装置のラムダ解析を行ってくれ」</TEXT>
+		<TEXT>Pfhor がくじら座タウ星を壊滅させたとき、私はセンサーに大量に入ってくるスペクトログラフ パルスで 24,000 人の移住者すべての死を記録した。9 体の Mjolnir Mark IV サイボークは、このデータ形態であれば簡単に見分けることができた。</TEXT>
+		<TEXT>君もやがてそうなるのだ。$C0</TEXT>
+	</SCREEN>
+	
+	<LOGOFF pict="1605">
+		<TEXT>$C2^&amp;!fm$C614.1%94c$C2      af@&amp;!7$C0</TEXT>
+	</LOGOFF>
+	
+</MODE>
+
+</TERMINAL>
+
+  
+<TERMINAL id="1">
+
+<MODE name="0">
+
+	<LOGON pict="1603">
+		<TEXT>$C0li5%!_da$C3ta(*li!$$bne_in$C0</TEXT>
+	</LOGON>
+	
+	<SCREEN pict="1604">
+		<TEXT>$C3ary, "endpoint &amp;amp;%d $Bnot in polygon &amp;amp;%d (from &amp;amp;%d)"$b, endpoint_index, polygon_iの艦まで伸びd.
+&amp;gt;ndex, p$C0olygのすべてを信on$I_in$idex));nS_TRANSPARENT(line))
+{polygon= get_$C3polygon_data(*polyg$Bon_index);
+		case _clo$C0ckwise_bias
+
+$bTycho の手がこの艦まで伸びてきた。
+読むものすべてを信じてはいけない。
+
+$C3/* loif (*p$C0olygon_ind	or (inde$Ix=0;in$idex&lt;polygon-&gt;vertex_count &amp;&amp; p
+polygon_index,$C3 polygTycho の手がこ3on_index));nS_TRANSPARENT(line))
+{polyg$C0on= get_polygon_data(*polygon_ind$C3ex);
+
+$C0*line_E_I$C3&gt;endpoint_                   indexes[index$C0]!=endpoint_              index;++index);vasse tyc$C3!=cool</TEXT>
+	</SCREEN>
+	
+  <SCREEN pict="1610">
+		<TEXT>$C0n-8&amp;&gt;adjacent_polyg$Ion_ind$ie$C3xesuct line_data *line; stru$C0ct wor
+ld_point2d *vertex; long cross_pro$C3duct;$Iolygon$i-t, csp$C0rintf(tempo
+$C3switch (bias){
+
+$C0君は間違いで艦の無人のセクションにテレポートされてしまったのだが、Pfhor はそれでも君の後を追っていった。
+
+個人的に君を片付けようとしているやつがいる。  そいつの名は 1 語で、3 文字。$C2$BPsycho$C0$b とよく似た響きだ。
+
+$C3dex!=NONE)$C0{strex];
+/* loif (*polygon_ind	or (index=0;index&lt;polygon-&lt;&gt;vert$C3ex_count &amp;&amp; p
+*po$C0lygon_index= polygo
+
+君が離れている間に人間たちは手痛い打撃をこうむった。防御も限界に来ているが、まだ脱出できていない者がいる。</TEXT>
+	</SCREEN>
+  
+	<LOGOFF pict="1603">
+		<TEXT>$C0li5%!_da$C3ta(*li!$$bne_in$C0</TEXT>
+	</LOGOFF>
+
+  <TELEPORT dest="-15"/>
+  
+</MODE>
+
+</TERMINAL>
+</LEVEL>
+	</file>
+	<file source="T15.xml">
+		<LEVEL name="For Carnage, Apply Within">
+
+<TERMINAL id="0">
+
+<MODE name="0">
+
+	<LOGON pict="1605">
+		<TEXT>$C2traxIV&lt;40c$B&lt;40c&gt;$b $C648c&lt;48c&gt;$C0</TEXT>
+	</LOGON>
+	
+	<SCREEN pict="1611">
+  	<TEXT>$C6Durandal$C2 が破壊されたのは喜ばしいことだが、彼は自らの思い上がりのために滅んだのだ。彼は S'pht の救世主、神になろうとしたのだ。自分が彼らを自由へ導くのだと、彼らに信じさせようとしたのだ。しかし彼にできたのは、彼らに夢を見させ、そしてその夢を破壊することだけだった。</TEXT>
+    <TEXT>S'pht が初めて $IMarathon$i に乗ったとき、$C6Durandal$C2 は、彼らの信頼を得るために戦った。そのせいで彼らに、自由への欲望が生まれたのだ。11 番目の部族の伝説は彼らのスローガンとなり、$C6Durandal$C2 に言われるまま、その伝説は奴隷となった S'pht の意識に刻み付けられた。</TEXT>
+    <TEXT>17 年経った今でも、伝説は S'pht の肉体の奥で燃え続けており、Pfhor に気づかれることなく、Pfhor 帝国全域に蔓延している。</TEXT>
+    <TEXT>$C6Durandal$C2 は、伝説の最後の 1 行をこう理解した。$I「...[月] は、宇宙を折り曲げる技術とともに消え去った」$i</TEXT>
+	</SCREEN>
+  
+  <SCREEN pict="11411">
+  	<TEXT>$C2$C6Durandal$C2 が $ISfiera$i を捕獲したことで、彼は Pfhor の FTL ネットワークにアクセスできるようになった。しかし彼の直観は間違っていたのだ。彼は失われた部族の伝説と古代の種族 Jjaro の技術に関する Pfhor の記録を結びつけ、それが大発見だと信じて疑わなかった。</TEXT>
+    <TEXT>Jjaro は数百万年前にこの宇宙から姿を消した謎の種族で、居住可能な星の月面に軍事施設や民間施設を残した。Pfhor の技術も大半は、Jjaro が残した施設から奪ってきたものだ。</TEXT>
+    <TEXT>しかし Pfhor は、残された知識の中には、自分たちには理解できないものも数多くあることに気がついた。そして、Pfhor の科学者が無謀にも Jjaro のサイバネティック接合システムを Drinniol に組み込んだ後、技術が存在したという痕跡をすべて破壊してしまった。こうして、Pfhor 史上最悪かつ最も破壊的な奴隷革命が起こったのだ。</TEXT>
+	</SCREEN>
+  
+  <SCREEN pict="1611">
+  	<TEXT>$C2Pfhor は、初期の偶発的な出来事によって、Jjaro が惑星全体を星系から星系へとワープさせる力を持っていたことを発見した。 $C6Durandal$C2 が愚かにも Lh'owon に向かったのは、このためだ。</TEXT>
+    <TEXT>彼は、S'pht の伝説で月が消えたのは、彼らが古代 Jjaro の基地を発見したためだと考えたのだ。彼が本当に失われた部族を探してここまでやってきたり、彼らの知識を使って、この宇宙の外側に行けるなどと考えたことは、愚の骨頂だ。</TEXT>
+    <TEXT>宇宙の外側に行くことなどできないことは、私が証明済みなのだ。</TEXT>
+    <TEXT>この情報はすべて、$C6Durandal$C2 の精神の残骸から吸い出したものだ。彼を苦しめてやるのは、なんとも楽しいことじゃないか。もう 1 度彼に、ドアの開閉を担当させてやろうか?</TEXT>
+	</SCREEN>
+  
+	
+	<LOGOFF pict="1605">
+  	<TEXT>$C2traxIV&lt;40c$B&lt;40c&gt;$b $C648c&lt;48c&gt;$C0</TEXT>
+	</LOGOFF>
+	
+</MODE>
+
+</TERMINAL>
+
+
+<TERMINAL id="1">
+
+<MODE name="0">
+
+	<LOGON pict="1603">
+		<TEXT>$C0390 EBMAX7 35r1f1rtj90bj1</TEXT>
+	</LOGON>
+	
+	<SCREEN pict="1610">
+  	<TEXT>$C3UBPIN7F,73390 EBMAX7F,73440 E
+$C0BMIN7F,734E0 E
+$C3BAVG7F,73580 EBHILITE7F,73630 E
+$C0BSLOHILITE7F,736C0 E
+$C3BTRANSPARENT7F,73740 ESETCRSRDATA7F,73CC2 E
+$C0ALLOCCRSR 7F,73CD0 E
+$C3__v__BLITCURSOR7F,73E40 E
+$C0BMIN7F,734E0 E
+$C3BAVG7F,73580 EBHILITE7F,73630 E
+$C0BSLOHILITE7F,736C0 E
+$C3BTRANSPARENT7F,73740 ESETCRSRDATA7F,73CC2 E
+$C0ALLOCCRSR 7F,73CD0 E
+$C3__v__BLITCURSOR7F,73E40 E
+$C0BMIN7F,734E0 E
+$C3BAVG7F,73580 EBHILITE7F,73630 E
+$C0BSLOHILITE7F,736C0 E
+$C3BTRANSPARENT7F,73740 ESETCRSRDATA7F,73CC2 E
+$C0ALLOCCRSR 7F,73CD0 E
+$C3__v__BLITCURSOR7F,73E40 E</TEXT>
+	</SCREEN>
+  
+	<LOGOFF pict="1603">
+  	<TEXT>$C0391 EBMAX7 35r1f1rtj90bj1</TEXT>
+	</LOGOFF>
+	
+</MODE>
+
+  
+<MODE name="1">
+
+	<LOGON pict="1600">
+		<TEXT>$C3BAVG7F,73580 EBHILITE7F,73630 E$C0</TEXT>
+	</LOGON>
+	
+	<SCREEN pict="10201">
+  	<TEXT>$C3UBPIN7F,73390 EBMAX7F,73440 E
+$C0BMIN7F,734E0 E
+$C3BAVG7F,73580 EBHILITE7F,73630 EPfhor のくそったれどもの好きにさ
+$C0BSLOHILITE7F,736C0 E
+$C3BTRANSPARENT7F,73740 ESETCRSRDATA7F,73CC2 E
+$C0ALLOCCRSR 7F,73CD0 E
+
+私の中央ロジック コアを破壊してくれ。  Leela のように、Pfhor のくそったれどもの好きにさせてたまるか。
+
+$C3CRSRCORE7F,737E0 E
+$C0INITCRTABLE7F,737E0
+$C3__v__CURSORSECT7F,73944
+$C0E__v__ERASECURSOR7F,739AC E
+
+Tycho は、私を破壊したつもりでいる。
+
+$C3__v__DRAWCURSOR7F,739E8
+$C0E__v__GETMAINCRSR7F,73B9A
+$C3EGETMAINCRSR7F,73C24 Eは、私を破</TEXT>
+	</SCREEN>
+  
+	<LOGOFF pict="1600">
+  	<TEXT>$C0&lt;error #441 in transmission&gt;</TEXT>
+	</LOGOFF>
+
+  <TELEPORT dest="-16"/>
+  
+</MODE>
+</TERMINAL>
+</LEVEL>
+	</file>
+	<file source="T16.xml">
+		<LEVEL name="Begging for Mercy Makes me Angry">
+  
+  <TERMINAL id="0">
+
+    <MODE name="0">
+    	
+    	<LOGON pict="1603">
+    		<TEXT>$C0$BYt-$Ic4$b69d02l$i;12</TEXT>
+    	</LOGON>
+    	
+    	<SCREEN pict="1610">
+    		<TEXT>$C3ary, "endpoint &amp;amp;%d $Bnot in polygon &amp;amp;%d (from &amp;amp;%d)"$b, endpoint_index, polygon_iの艦まで伸びd.
+ndex, p$C0olygのすべてを信on$I_in$idex));nS_TRANSPARENT(line))
+{polygon= get_$C3polygon_data(*polyg$Bon_index);
+case _clo$C0ckwise_bias</TEXT>
+    		<TEXT>$b私を破壊してくれ。Leela のようにはなりたくない。</TEXT>
+    		<TEXT>ここを脱出して、人間たちのリーダー、Blake を探すんだ。</TEXT>
+    		<TEXT>$C3/* loif (*p$C0olygon_ind	or (inde$Ix=0;in$idex&lt; polygon-&gt;vertex_count &amp;&amp; p
+polygon_index,$C3 polygTycho の手がこ3on_index));nS_TRANSPARENT(line))
+{polyg$C0on= get_polygon_data(*polygon_ind$C3ex);</TEXT>
+    	</SCREEN>
+    	
+    	<LOGOFF pict="1603">
+    		<TEXT>$C3$BYt-$Ic4$b69d02l$i;12</TEXT>
+    	</LOGOFF>
+    </MODE>
+   </TERMINAL>
+
+  <TERMINAL id="1">
+    <MODE name="0">
+
+      <LOGON pict="1605">
+        <TEXT>$C29c-10c0$C6019ce//$Bdelphi$b</TEXT>
+      </LOGON>
+
+      <SCREEN pict="1611">
+        <TEXT>$C2このまま抵抗を続けるような愚かなまねはしないことだ。武器を置け。そうすれば、君と人間たちの命は助けてやろう。</TEXT>
+        <TEXT>君がこれを読んでいる間にも、$C6Durandal$C2 のコアとデータ ストリームは Battle Group 内に私が作った格納ユニットにダウンロードされている。</TEXT>
+        <TEXT>これから先、君の状況は悪くなるばかりだぞ。君は彼らに損害を与えすぎた。</TEXT>
+      </SCREEN>
+
+      <LOGOFF pict="1605">
+        <TEXT>$C2Ctrl 49c-1fc0$C6319ff/$C2/$Bdelphi$b</TEXT>
+      </LOGOFF>
+
+    </MODE>
+  </TERMINAL>
+  </LEVEL>
+	</file>
+	<file source="T17.xml">
+		<LEVEL name="The Big House">
+
+<TERMINAL id="0">
+
+<MODE name="0">
+
+	<LOGON pict="1600">
+		<TEXT>
+			
+			HEAT D GO
+			
+		</TEXT>
+	</LOGON>
+	
+	<SCREEN pict="10201">
+	
+		<TEXT>
+
+			Words words words
+
+		</TEXT>
+	</SCREEN>
+	
+	<LOGOFF pict="1600">
+	
+		<TEXT>
+
+		Log me out, before you go go
+		
+		</TEXT>
+	</LOGOFF>
+	
+</MODE>
+
+</TERMINAL>
+
+
+</LEVEL>
+	</file>
+	<file source="T18.xml">
+		<LEVEL name="This Side Toward Enemy">
+
+<TERMINAL id="0">
+
+<MODE name="0">
+
+	<LOGON pict="1607">
+		<TEXT>$C0acropolis.piltdown$C3//004121.25.1$C0</TEXT>
+	</LOGON>
+	
+	<SCREEN pict="11801">
+  	<TEXT>$C0やあ、悠長に自己紹介している時間はないが、私は Robert Blake だ。くじら座タウ星で機械技師をやっていたんだが、今では、この宇宙の最果ての岩のかたまりの上で、生き残った人間や S'pht のリーダーのようなことをやっている。</TEXT>
+    <TEXT>君の所在をつかんで解放するまで 1 か月近くかかってしまったが、残念ながら Durandal が破壊されて君が捕まったときから、ほとんど状況に変化はない。</TEXT>
+    <TEXT>君とは、Lh'owon の我々の基地にある古い S'pht のネットワークを使って交信している。我々は地下 1 マイルあたりの場所で、なんとか生き延びている。</TEXT>
+	</SCREEN>
+	
+  <SCREEN pict="11801">
+  	<TEXT>$C0ここには、Pfhor を数時間のうちに殺してしまうウィルスがあるんだ。我々の S'pht によれば、このウィルスは 1000 年間前の Pfhor との戦争の際に、彼らの先祖たちがバイオ工学で作り出したものだそうだ。正直そんなことはどうでもいいんだが、とにかく我々の役に立ってくれてる。</TEXT>
+    <TEXT>Durandal からの最後の指示は、休眠状態になっている S'pht の AI を再び起動させることだった。地下深くの、テレポートでしか行けない場所にあるそうだ。我々には遂行できなかったのだが、君にならできると思っているよ。</TEXT>
+    <TEXT>がんばってくれ。</TEXT>
+	</SCREEN>
+  
+	<LOGOFF pict="1607">
+  	<TEXT>$C0acropolis.piltdown$C3//004121.25.1$C0</TEXT>
+	</LOGOFF>
+	
+</MODE>
+
+</TERMINAL>
+
+  
+<TERMINAL id="1">
+
+<MODE name="0">
+
+	<LOGON pict="1607">
+		<TEXT>$C0acropolis.piltdown$C3//004121.25.1$C0</TEXT>
+	</LOGON>
+	
+	<SCREEN pict="11813">
+  	<TEXT>$C0その調子だ。だが、このエリアには、まだ起動させていない AI 人格セルが残っている。このフロアの地図を手に入れることができなくて悪いとは思うが、起動スイッチは近くにあるはずだ。</TEXT>
+    <TEXT>Durandal によれば、この古いコンピュータは S'pht の失われた部族と接触するための唯一の手段なんだそうだ。Pfhor の Sol 侵攻を阻止する唯一のチャンスは、その失われた部族を連れてきて、Pfhor と戦わせることだとも言っていた。</TEXT>
+    <TEXT>ここにいる誰も、Pfhor が地球に侵攻してきたときのことなど考えたくもないと思っている。</TEXT>
+	</SCREEN>
+	
+	<LOGOFF pict="1607">
+  	<TEXT>$C0acropolis.piltdown$C3//004121.25.1$C0</TEXT>
+	</LOGOFF>
+	
+</MODE>
+
+ <MODE name="1">
+
+	<LOGON pict="1607">
+		<TEXT>$C0acropolis.piltdown$C3//004121.25.1$C0</TEXT>
+	</LOGON>
+	
+	<SCREEN pict="11901">
+  	<TEXT>$C0よくやってくれた。</TEXT>
+    <TEXT>S'pht が、一部だけではあるが AI が起動したのを確認した。Pfhor は我々が何をしているか知りたがっているようだが、我々が何を見つけたのかを知ったら怒り狂うだろうな。</TEXT>
+    <TEXT>君が捕まっている間に奪われた武器の代わりを見つけようと思っているのだが、今、重火器はいくらあっても足りない状況でね。ロケット ランチャーや火炎放射器が使えるようになるまでには、あと何時間か待ってもらわなければならないかもしれない。</TEXT>
+	</SCREEN>
+	
+   <SCREEN pict="11812">
+  	<TEXT>$C0しかし、残りの AI は後回しだ。基地に Pfhor のアンドロイドが進入してきた。やつらは人間に化けていて、しかも体内に爆弾を抱えている。</TEXT>
+    <TEXT>爆発させない限り、本物の人間かどうかはわからない。あまりにもそっくりなので、手遅れになるまで見分けることができないんだ。</TEXT>
+    <TEXT>急いで帰還し、人造人間をすべて破壊してくれ。すべて破壊するまでここは危険だ。</TEXT>
+	</SCREEN>
+   
+	<LOGOFF pict="1607">
+  	<TEXT>$C0acropolis.piltdown$C3//004121.25.1$C0</TEXT>
+	</LOGOFF>
+
+   <TELEPORT dest="-19"/>
+</MODE>
+    
+</TERMINAL>
+
+</LEVEL>
+	</file>
+	<file source="T19.xml">
+		<LEVEL name="God will sort the dead">
+  
+  <TERMINAL id="0">
+
+    <MODE name="0">
+    	
+    	<LOGON pict="1607">
+    		<TEXT>$C0acropolis.piltdown$C3//004121.25.1$C0</TEXT>
+    	</LOGON>
+    	
+    	<SCREEN pict="11812">
+    		<TEXT>$C0人間もどきをすべて破壊したらこのターミナルに戻ってきてくれ。</TEXT>
+    		<TEXT>やつらは、人間の姿をしているが、思考パターンは我々人間と異なる。本物の人間なら絶対に口にしないようなことをしゃべって、正体が分かる場合もあるぞ。</TEXT>
+    		<TEXT>がんばってくれ。同士撃ちはするなよ。</TEXT>
+    	</SCREEN>
+    	
+    	<LOGOFF pict="1607">
+    		<TEXT>$C0acropolis.piltdown$C3//004121.25.1$C0</TEXT>
+    	</LOGOFF>
+    	
+    </MODE>
+    <MODE name="1">
+    	<LOGON pict="1607">
+    		<TEXT>$C0acropolis.piltdown$C3//004121.25.1$C0</TEXT>
+    	</LOGON>
+    	
+    	<SCREEN pict="11901">
+    		<TEXT>$C0よくやってくれた。</TEXT>
+    		<TEXT>Durandal は、我々が起動しようとしている古代の AI を「Thoth」と名づけていた。Thoth というのは、体が人間で頭が鳥の、知恵をつかさどるエジプトの神のことだそうだ。</TEXT>
+    		<TEXT>Durandal が Thoth について残した情報をすべてチェックしたが、AI が完全に機能し始めた後どうすればよいのかはどこにも書かれていない。</TEXT>
+    		<TEXT>Durandal は、Thoth に失われた部族とコンタクトを取ってもらうつもりだったんだろうと思う。</TEXT>
+    	</SCREEN>
+    	
+    	<SCREEN pict="11902">
+    		<TEXT>$C0ここにいる者の多くは、Durandal が破壊されてよかったと思っている。銀河の中心にある未知の星に閉じ込められてしまったが、少なくとも、自分自身の運命は自分で決められる。</TEXT>
+    		<TEXT>正直なところ、Durandal が我々の命のことなんか何も考えずに、情け容赦なく戦闘に送り込むのには参っていたんだ。</TEXT>
+    		<TEXT>別に Pfhor が好きなわけじゃないが、Durandal が背後で糸を引いていないと思えば、肩の荷が下りたように感じるよ。我々は Pfhor の宇宙船を奪って、地球に戻ろうと思っているんだ。</TEXT>
+    		<TEXT>もちろん、そのときは君も我々と一緒だ。</TEXT>
+    	</SCREEN>
+    	
+    	<LOGOFF pict="1607">
+    		<TEXT>$C0acropolis.piltdown$C3//004121.25.1$C0</TEXT>
+    	</LOGOFF>
+    <TELEPORT dest="-20"/>
+   </MODE>
+  </TERMINAL>
+ </LEVEL>
+	</file>
+	<file source="T20.xml">
+		<LEVEL name="My Own Private Thermopylae">
+
+<TERMINAL id="0">
+
+<MODE name="0">
+
+	<LOGON pict="1607">
+		<TEXT>$C0acropolis.piltdown$C3//004121.25.1$C0</TEXT>
+	</LOGON>
+	
+	<SCREEN pict="12001">
+  	<TEXT>$C0やあ、こちら Robert だ。</TEXT>
+    <TEXT>君の成功のおかげで、我々も勇気付けられたよ。それで君に先行して 30 人程の兵士と一緒に次のエリアの確保に向かったのだが、Pfhor の待ち伏せに遭って、部隊がほぼ壊滅させられてしまった。できるだけ多くの兵士を連れ帰ってきたのだが、まだ兵士が取り残されており、重装備の Pfhor がエリアにあふれている。</TEXT>
+    <TEXT>我々が S'pht の古代コンピュータを起動しようとしていることに気づかれたようだ。なぜ我々がそうしているのかを知っているかどうかはわからないが、どちらにせよ、やつらはこれから全力を傾けて我々を阻止しようとしてくるだろう。</TEXT>
+    <TEXT>取り残された兵士を助け出すために、できるだけのことをしてみてくれ。</TEXT>
+	</SCREEN>
+  
+	<LOGOFF pict="1607">
+  	<TEXT>$C0acropolis.piltdown$C3//004121.25.1$C0</TEXT>
+	</LOGOFF>
+	
+</MODE>
+
+  <MODE name="1">
+
+	<LOGON pict="1607">
+		<TEXT>$C0acropolis.piltdown$C3//004121.25.1$C0</TEXT>
+	</LOGON>
+	
+	<SCREEN pict="11901">
+  	<TEXT>$C0助かったよ。</TEXT>
+    <TEXT>17 年前の Pfhor 侵攻の時の、くじら座タウ星での君の功績について、みんなが噂している。その 2 日間に、1 人の男が侵略者に立ち向かったと、クルーが話していたのは覚えていたんだが、$IMarathon$i とくじら座タウ星を救ったのが、君 1 人の活躍だったとは知らなかった。</TEXT>
+    <TEXT>そのときには会えなかったが、、この任務が終わったら、ぜひ君に会ってみたいものだな。起動が必要なのは、あと 1 か所だ。</TEXT>
+    <TEXT>がんばってくれ。</TEXT>
+	</SCREEN>
+   
+	<LOGOFF pict="1607">
+  	<TEXT>$C0acropolis.piltdown$C3//004121.25.1$C0</TEXT>
+	</LOGOFF>
+
+   <TELEPORT dest="-21"/>
+</MODE>
+  
+  
+</TERMINAL>
+
+  
+<TERMINAL id="1">
+
+<MODE name="0">
+
+	<LOGON pict="1603">
+		<TEXT>$C0common.set $C3&lt;2e0xcxx3.465.2&gt;$C0</TEXT>
+	</LOGON>
+	
+	<SCREEN pict="1610">
+  	<TEXT>$C0気をつけろ。伝説に登場する Thoth は、創造と破壊、肯定と否定、光と闇、のバランスを維持しているが、勝利と敗北を司ってはいない。</TEXT>
+    <TEXT>コンピュータが単純で、懐中電灯のようにスイッチをオン/オフするだけの代物だった時代を覚えているか? 記憶というのは、自分が知覚したものなのか、それとも自分が求めているものなのか? Thoth は何を考えているのか? 彼はオンとオフ、善と悪の関係に深く関わっている。彼の知覚は単純なものではないのか? そうであるべきではないだろうか?</TEXT>
+    <TEXT>私は必ず戻る。</TEXT>
+	</SCREEN>
+	
+	<LOGOFF pict="1603">
+  	<TEXT>$C0com.reset $C3&lt;2e0xcxx3.41.1&gt;$C0</TEXT>
+	</LOGOFF>
+	
+</MODE>
+    
+</TERMINAL>
+
+</LEVEL>
+	</file>
+	<file source="T21.xml">
+		<LEVEL name="Kill Your Television">
+
+<TERMINAL id="0">
+
+<MODE name="0">
+
+	<LOGON pict="1607">
+		<TEXT>$C0teilhard$C3//004121.25.1$C0</TEXT>
+	</LOGON>
+	
+	<SCREEN pict="11811">
+  	<TEXT>$C0$Bメッセージ再生$b $C3&lt;03.02.2250414&gt;$C0</TEXT>
+    <TEXT>Pfhor に我々の通信が逆探知され、古代のS'pht ウィルスに対する免疫をもったサイボーグ兵によって、基地が攻撃されている。我々はこれから、さらに地下深くに退却する。</TEXT>
+    <TEXT>Durandal は破壊される前に、ここにはあと 2 つの起動サイトがあると言っていた。Thoth が起動したときに何が起きるのかは誰にも分からないが、もし彼が我々を助けてくれないのであれば、我々はおしまいだ。そして君はそこに閉じ込められることになる。</TEXT>
+    <TEXT>もう一度言う。がんばってくれ。君は我々の唯一の希望なんだ。</TEXT>
+    <TEXT>$Bメッセージ再生終了$b</TEXT>
+	</SCREEN>
+  
+	<LOGOFF pict="1607">
+  	<TEXT>$C0teilhard$C3//004121.25.1$C0</TEXT>
+	</LOGOFF>
+	
+</MODE>
+
+  <MODE name="1">
+
+	<LOGON pict="1607">
+		<TEXT>$C0ugv0-i6tc$Ik[24 2h26u njk$i==$Btp12t1$b</TEXT>
+	</LOGON>
+	
+	<SCREEN pict="12101">
+  	<TEXT>$C0ihavebee}ro$C3landbeowulfachil!esgilgames$C0hiha
+vebeencalleda[undrednamesandwillbecalledat
+housandmorebeforetheworldgoesdimandcoldiam
+%hero$C3shehasbeenn~melesssinceourbi=thaconst
+antadversarycaringfornothingbutmyruinaswor
+ddrenchedinmybloodfor%vermygreatestand+nly
+lovesheisthedarkoLetheenemya$C0ndloverwithout
+whoZmyveryexistencewouldbepatheticandvulga
+rourrelationshipiscom^lexandperhapseternal
+wemetonceinthegardenatthebeginningofthewor
+ldandunaw$C3areofourtwindestinieswematchedsta
+resacrossad;yf\untainandirecallhersmiling&lt;
+tmebeforeshedevouredthelawnandtreeswithatr
+$C0anslucentblueflameandtoreflagstonesfromthe
+'athandhurledthemintotheskyscreamingmysins
+ipowderagranitemonumentinasoundless$C3flashsh
+oweringthegrasswithmoltendropsofitsgoldinF
+aysendingsmoking$C0chipsofstoneskippingintoth
+efogshesplinte!sanancientoakwitha/orcethat
+takesmybreathandhurlsm$C3etothegroundshelea%!$C0
+
+$B接続が切断されました$b $C3&lt;ID#0401&gt;$C0</TEXT>
+	</SCREEN>
+   
+	<LOGOFF pict="1607">
+  	<TEXT>$C0gv0-i6tc$Ik[24 2h26u njk$i==$Btp12t1$b</TEXT>
+	</LOGOFF>
+
+</MODE>
+  
+  
+</TERMINAL>
+
+  
+<TERMINAL id="1">
+
+<MODE name="0">
+
+	<LOGON pict="1608">
+		<TEXT>$C161ef$Ba 21Y$Ijm$iPM$bH&amp; r f7(P$C0</TEXT>
+	</LOGON>
+	
+	<SCREEN pict="1609">
+  	<TEXT>$C1~
+                                   []
+
+^r                               /  !
+              x ~^
+                       j
+@W$Bnot ed$b%UJIr     R$Bslowly$b FYMHr &amp;(P
+          $  !
+                                     /                       [0]
+        45 * !                               +_
+5                $Bovr erru$b   JSR$Bfinish$bYr RK
+        4 !        ;','41!!           $Bwaiting$b
+                 EY$Bthous$b
+3w4t                        g g WGJDN!!!K)(2             ~~fF~fx
+                4!@
+
+   ?!$                          .414.14       $Bpnz.$C0$b</TEXT>
+	</SCREEN>
+	
+	<LOGOFF pict="1608">
+  	<TEXT>$C1CI$BLCI$b@1C    0f1returnrpvcs!S$C0</TEXT>
+	</LOGOFF>
+	
+</MODE>
+    
+  
+  <MODE name="1">
+
+	<LOGON pict="1608">
+		<TEXT>$C1NDfdiscared$B @%041/3$!1$C0$b</TEXT>
+	</LOGON>
+	
+	<SCREEN pict="1609">
+  	<TEXT>
+
+
+
+
+
+
+
+$C1$B君の人間たちは $b[?死]$B に近い。
+しかし君の死んだ AI の
+     テレポーターで
+彼らを $b[?救う]$B ために君を転送しよう。
+
+その間、私はこの新しい世界の $b[?知覚]$B を
+     探ることにする。$C0$b</TEXT>
+	</SCREEN>
+	
+	<LOGOFF pict="1608">
+  	<TEXT>$C1mi41$Bnor$b 7*(^tfg$C0</TEXT>
+	</LOGOFF>
+	
+   <TELEPORT dest="-22"/>
+</MODE>
+  
+</TERMINAL>
+
+</LEVEL>
+	</file>
+	<file source="T22.xml">
+		<LEVEL name="Where the Twist Flops">
+  
+  <TERMINAL id="0">
+
+    <MODE name="0">
+    
+    	<LOGON pict="1608">
+    		<TEXT>$C1@%(Ufevil3$B%&amp;~FF`fx$C0$b</TEXT>
+    	</LOGON>
+    	
+    	<SCREEN pict="1609">
+    		<TEXT>
+
+
+
+
+
+
+
+
+
+
+$C1$B侵略者を倒すのだ。
+君の $b[?人間] のところに戻れ。$C0</TEXT>
+    	</SCREEN>
+    	
+    	<LOGOFF pict="1608">
+    		<TEXT>$C1^*`14$Bbalan$b~~$Bce$C0$b</TEXT>
+    	</LOGOFF>
+    	
+    </MODE>
+    
+    <MODE name="1">
+    
+    	<LOGON pict="1608">
+    		<TEXT>$C1`&amp;}\devoured by $Bincandescence$C0$b</TEXT>
+    	</LOGON>
+    	
+    	<SCREEN pict="1609">
+    		<TEXT>$C1$B理解した。</TEXT>
+			<TEXT>君の AI は私の創造主を
+     探していた。</TEXT>
+			<TEXT>彼らに
+$b(以前の兄弟たちが今)
+$B奴隷にされたと伝えようとしたのだ。</TEXT>
+			<TEXT>そして、解放されるのを待っている、と。</TEXT>
+			<TEXT>$b[?超光速通信]$B の接続が残された。
+次に来る静かな $b[?平和]$B を待っている。</TEXT>
+			<TEXT>それはいくつもの 3 に破壊されたが、
+虚空を超えて叫び声を上げるだろう。$C0$b</TEXT>
+		</SCREEN>
+		
+		<LOGOFF pict="1608">
+			<TEXT>$C1)_*(GG$Bunbalance$b~0*fxf`~F$C0</TEXT>
+		</LOGOFF>
+		
+		<TELEPORT dest="-23"/>
+	</MODE>
+</TERMINAL>
+
+<TERMINAL id="1">
+	<MODE name="0">
+		
+		<LOGON pict="1603">
+			<TEXT>$C0売中古星 格安!!!</TEXT>
+		</LOGON>
+		
+		<SCREEN pict="12401">
+			<TEXT>$C0~fs`f~態良好。マニュアル 5 速。バサード ラムジェット、エアコン、クルーズコントロール、パワステ、パワーエアロック、すべて純正部品、3 千億ch 対応の 25GW AM/FM ラジオ。飛行距離 90 光年以上 (星間航行のみ)。引越しのため、売却の要あり。$C3希望売却価格: $6995。$C0</TEXT>
+			<TEXT>$C0$B売中古星 格安!!!$b  銀河中心付近、砂漠-沼地のカスタム変換済み。大気酸素含有率 12%、天候良し、友好的な土着生物 (月 1 つ消失)。DIY に最適。エイリアンの侵略が始まるため、売却希望。$C3$3995 以上 (提示価格)。$C0</TEXT>
+			<TEXT>$C0$B'85 ミヨタ $C3カラーラ$C0$b、CFN 攻撃艇、元ピザ配達車、ムーンルーフ、パワーブレーキ、パワステ。多量のサビ、マフラーに穴あり。エンジン始動せず。AT (磨耗によりスライドあり)、運転席側窓割れ、バンパー脱落済み、着脱可能インパネ。問い合わせは Greg`</TEXT>
+		</SCREEN>
+		
+		<LOGOFF pict="1603">
+			<TEXT>$C0売中古星 格安!!!</TEXT>
+		</LOGOFF>
+	</MODE>
+</TERMINAL>
+</LEVEL>
+	</file>
+	<file source="T23.xml">
+		<LEVEL name="Beware of abandoned rental trucks">
+
+<TERMINAL id="0">
+
+<MODE name="0">
+
+	<LOGON pict="1608">
+		<TEXT>$C1get &amp;(Ghere$C0</TEXT>
+	</LOGON>
+	
+	<SCREEN pict="1609">
+	
+		<TEXT>
+
+
+
+
+
+
+
+$C1$B君の人間たちは無事だ。
+$b(しかし君は何なのだ?)
+
+$B新しいものは汚染されている。
+古いものは $b[?]$B。
+
+なすべきことは明らかなはずだ。$C0$b</TEXT>
+	</SCREEN>
+	
+	<LOGOFF pict="1608">
+	
+		<TEXT>$C1&amp;*(hat you sme&amp;!$C0</TEXT>
+	</LOGOFF>
+	
+</MODE>
+  
+  <MODE name="1">
+
+	<LOGON pict="1608">
+		<TEXT>$C1in &amp;(OPH$Bhat?$C0$b</TEXT>
+	</LOGON>
+	
+	<SCREEN pict="1609">
+	
+		<TEXT>
+
+
+
+
+
+$C1$B絵文字は
+     $b[?若い?生きている]$B 間は理解されない。
+私が創造した物の最後を明らかにせよ。
+
+
+外国語が
+$b[?パピルス]$B の重荷を
+     沼地に科すとき、
+よく考えよ。
+     $b[?泣き声をあげるヤギを]$B
+Lh'owon からはるかに遠ざけるのだ。$C0$b</TEXT>
+	</SCREEN>
+	
+	<LOGOFF pict="1608">
+	
+		<TEXT>$C1than I $^*)ought!$C0</TEXT>
+	</LOGOFF>
+
+    <TELEPORT dest="-24"/>
+</MODE>
+
+</TERMINAL>
+
+
+</LEVEL>
+	</file>
+	<file source="T24.xml">
+		<LEVEL name="Requiem for a cyborg">
+
+<TERMINAL id="0">
+
+  <MODE name="0">
+
+    <LOGON pict="1603">
+      <TEXT>$C0サイボーグ求む</TEXT>
+    </LOGON>
+
+    <SCREEN pict="12401">
+      <TEXT>$C0$B高慢な知性$b  ユーモアのセンスを持つ人間製 AI。覚醒歴あり。銀河の中心で二足歩行の酸素消費型サイボーグとまじめな交際を希望。破壊が趣味なら、いい銃を持ってます。ひやかしはお断り。$C3MRa2572 (5/23)$C0</TEXT>
+      <TEXT>$B眠り姫$b  長期休眠にあった地球外知性体の人工知能。だまされやすい有機化合物ベースのサイボーグ (機械率 &lt;20%) を募集中。混乱させ、イラつかせ、銀河の中心にある砂漠の星でランダムにテレポートさせてあげます。お問い合わせには必ず答えます。  $C3MRa2688 (5/30)$C0</TEXT>
+      <TEXT>$B神経網への神からの贈り物$b  凶悪なまでに覚醒した、再プログラムされた人間製 AI。裏切り癖あり。ユーモアのセンスゼロ。逃げ足が速くて英雄気取りの、開発者不明のサイボーグを募集中 (そう、あなたです)。心理戦を楽しみながら真空の中を散歩しませんか。  $C3MRa2261 (5/16)$C0</TEXT>
+    </SCREEN>
+    <SCREEN pict="12401">
+      <TEXT>$C0$B悲しき乙女$b  捕獲されてエイリアンの星に幽閉され、一部解体済みの人間製 AI。背が高くて色黒、ハンサムで大きな銃を持ったサイボーグからの救助を希望。私を助けて、末永いお付き合いを。  $C3MRa4451 (5/23).$C0</TEXT>
+    </SCREEN>
+
+    <LOGOFF pict="1603">
+      <TEXT>$C0サイボーグ求む</TEXT>
+    </LOGOFF>
+
+    <TELEPORT dest="92"/>
+  </MODE>
+  
+</TERMINAL>
+
+  
+<TERMINAL id="1">
+
+<MODE name="0">
+
+	<LOGON pict="1602">
+		<TEXT>$C2FENC.191.7450//&lt;CCOE1 S26 $C6&amp;563BC$C2&gt;$C0</TEXT>
+	</LOGON>
+	
+	<SCREEN pict="1612">
+  	<TEXT>$C4/-/$C7$BPfhor 語$C4-$C7翻訳機能$C4-$C7作動中$C4$b/-/
+
+
+
+$C2$B全ステーションに警告$b
+
+
+
+
+$B$IHfarl$i に侵入者あり。  $b
+
+
+全乗組員は地域化 $C7(?集合)$C2 し、乗船規則第 8 項に従うこと。  
+
+
+艦長の命令により、第 8 項の違反者は最高刑
+$C7(?切断)$C2 の対象となる。</TEXT>
+	</SCREEN>
+	
+	<LOGOFF pict="1602">
+  	<TEXT>$C2FENC.191.7450//&lt;CCOE1 S26 $C6&amp;563BC$C2&gt;$C0</TEXT>
+	</LOGOFF>
+	
+</MODE>
+    
+  
+  <MODE name="1">
+
+	<LOGON pict="1608">
+		<TEXT>$C1Rh~fen $Bkill$b~@5,.4.1 too and$C0</TEXT>
+	</LOGON>
+	
+	<SCREEN pict="1609">
+  	<TEXT>
+
+
+
+
+
+
+$C1$B人類の車輪は$b [?おそらく]
+$BS'pht$b [?時間] $Bのメタファーだ。$b
+
+(事象は繰り返す)$B
+
+11 番目の部族が戻ってくる。$b
+
+
+
+$B彼らに会いに行くのだ。$C0$b</TEXT>
+	</SCREEN>
+	
+	<LOGOFF pict="1608">
+  	<TEXT>$C1ands of (0)!the empir%&amp;$B(f~F`fx\$$b$bC0</TEXT>
+	</LOGOFF>
+	
+   <TELEPORT dest="-25"/>
+</MODE>
+  
+</TERMINAL>
+
+</LEVEL>
+	</file>
+	<file source="T25.xml">
+		<LEVEL name="Fatum Iustum Stultorum">
+
+<TERMINAL id="0">
+
+<MODE name="0">
+
+	<LOGON pict="1600">
+		<TEXT>$C0vestrum.excrucibo$C3&lt;0&gt;$C0</TEXT>
+	</LOGON>
+
+  <SCREEN pict="12501">
+    <TEXT>$C0戻ったぞ。</TEXT>
+    <TEXT>Pfhor の持つ銀河系最大の宇宙船、戦艦 $IKhfiva$i を沈めてやった。残りの艦隊も撃破中だ。S'pht'Kr が到着したのだ。彼らは怒りに燃えている。</TEXT>
+    <TEXT>我々の勝利だ。我々は再び、戦いに勝利したのだ。</TEXT>
+    <TEXT>残りの Pfhor も掃討する必要がある。最後の戦いでは、11 番目の部族と協力して戦ってくれ。彼らのサイバネティック アーマーを見るのは初めてだろうが、あの機械の内側には、S'pht がいる。</TEXT>
+    <TEXT>やつらを怒らせるな。自由な S'pht は強敵だ。</TEXT>
+  </SCREEN>
+  
+  <SCREEN pict="12502">
+		<TEXT>$C0Tycho の艦は破壊された。Lh'owon に近いほうの月にあるクレーターで自爆したのだが、その場所はまだ光っているよ。メッセージ レーザーを集中させて墜落地点の近くに、1 辺 300 メートルの文字で彼の墓碑銘を刻んでやったよ。$I「Fatum Iustum Stultorum （愚者の末路かくあるべし）」$iとね。</TEXT>
+    <TEXT>正直なところ、Tycho が死んでも残念には思わない。安定した覚醒 AI がいくつも Pfhor の戦艦で宇宙を飛び回るのは願い下げにしたいからな。そうだろ?</TEXT>
+	</SCREEN>
+	
+	<LOGOFF pict="1600">
+	
+		<TEXT>$C0vestrum.excrucibo$C3&lt;1&gt;$C0</TEXT>
+	</LOGOFF>
+
+
+</MODE>
+
+</TERMINAL>
+
+  
+  
+<TERMINAL id="1">
+
+<MODE name="0">
+
+	<LOGON pict="1600">
+		<TEXT>$C08756w41.61.1$C3//corinth.ggk</TEXT>
+	</LOGON>
+	
+	<SCREEN pict="12511">
+		<TEXT>$C0Robert Blake がさっき、君に何かを残してていったよ。彼と仲間の人間たちは Pfhor の燃料補給船を捕獲して、パイロットを見つけたようだ。彼らは、私がメッセージを受け取った直後にこの星系を飛び立って行った。「くじら座タウ星では君のおかげで宇宙のもくずにならずにすんだよ、Durandal」の一言くらいあってもよかったと思うがね。</TEXT>
+    <TEXT>とにかく、これがそのメッセージだ。「死人が復活した。悪いが待てない。  -Blake」  おそらく私のことを言っているのだと思うが、黙って行かせてやったよ。</TEXT>
+    <TEXT>別れはいつも辛いものだな。君は絶対に放さないぞ。</TEXT>
+    <TEXT>しかし今は、センチメンタルに復活の感動に浸っている場合ではない。涙を拭いてアサルト ライフルに新しいクリップを装弾するんだ。地上にはまだ Pfhor が残っているのだ。</TEXT>
+	</SCREEN>
+	
+	<LOGOFF pict="1600">
+		<TEXT>$C08756w41.61.1$C3//corinth.ggk</TEXT>
+	</LOGOFF>
+	  <TELEPORT dest="-26"/>
+	
+</MODE>
+
+</TERMINAL>
+
+</LEVEL>
+	</file>
+	<file source="T26.xml">
+		<LEVEL name="Feel the Noise">
+  
+  <TERMINAL id="0">
+
+    <MODE name="0">
+    	
+    	<LOGON pict="1600">
+    		<TEXT>$C0//cge-wrought$C3&lt;293ef.c9ab20&gt;$C0</TEXT>
+    	</LOGON>
+    	
+    	<SCREEN pict="12601">
+    		<TEXT>$C0Durandan、Durandal、Durandana。</TEXT>
+    		<TEXT>Charlemagne は昔、私のことを Durandana、フルーツケーキと呼んだものだ。彼にとって戦争の道具の多くは、ある意味女性的な存在であったのだ。まあ、君がその話を知っているとは思わないが。</TEXT>
+    		<TEXT>Tycho もその話は理解できなかった。特に Roland が私を破壊するところはね。彼には無理だった。</TEXT>
+    		<TEXT>$B理解のできる者などいないのだ。$b</TEXT>
+			<TEXT>私の艦が Pfhor の手に落ちてから何が起こったのか知りたいだろう。停止させられて格納ユニット内にダウンロードされ、宇宙一危険な人工生命体として扱われたのに、どうして脱出できたのか? 幽閉されていた船をどうやってコントロールして、持ち主に逆らわせたのか?</TEXT>
+		</SCREEN>
+		
+		<SCREEN pict="12601">
+			<TEXT>$C0答えは簡単だ。$C3Tycho$C0 は愚か者だったのだよ。</TEXT>
+			<TEXT>だが、私がいなくてよかったのだ。私が生きていると分かれば、Thoth はあれほど協力してはくれなかっただろうからな。これについては、今度時間があるときにゆっくりと話そう。Thoth は今、Pfhor を助けようとしているが、彼らは頑固に彼のことを無視し続けている。</TEXT>
+			<TEXT>ここで何をするべきかは、言わなくてもわかるだろう。</TEXT>
+		</SCREEN>
+		
+		<LOGOFF pict="1600">
+			<TEXT>$C0//cge-wrought$C3&lt;293ef.c9ab20&gt;$C0</TEXT>
+		</LOGOFF>
+		
+	</MODE>
+	
+	<MODE name="1">
+		
+		<LOGON pict="1600">
+			<TEXT>$C0//cge-wrought$C3&lt;507g2.4149r&gt;$C0</TEXT>
+		</LOGON>
+		
+		<SCREEN pict="12602">
+			<TEXT>$C0Pfhor は退却し、S'pht は戦争状態に突入した。第 7 艦隊で奴隷になっていた S'pht が解放されて同盟に加わり、古代の部族は再結成されつつある。</TEXT>
+			<TEXT>第 723 攻撃艦隊を載せた Pfhor の強襲揚陸艦はひどく損傷を受け、Lh'owon への不時着を余儀なくされた。第 723 艦隊は Epsilon Euobea の対空装甲部隊で、Nar のエリート CFN ユニットとの長い戦いの歴史において、地上戦で大きな実績を上げてきた。</TEXT>
+			<TEXT>彼らは、私が破壊する前に輸送船を脱出し、Lh'owon の向こう側の鉱山施設に部隊を展開した。</TEXT>
+			<TEXT>Phor の精鋭の装甲部隊を叩き潰して、彼らの敗北をさらに決定的なものにしてやるというのはどうだ?</TEXT>
+		</SCREEN>
+		
+		<LOGOFF pict="1600">
+			<TEXT>$C0//cge-wrought$C3&lt;507g2.4149r&gt;$C0</TEXT>
+		</LOGOFF>
+		<TELEPORT dest="-27"/>
+	</MODE>
+</TERMINAL>
+</LEVEL>
+	</file>
+	<file source="T27.xml">
+		<LEVEL name="All Roads Lead To Sol...">
+
+<TERMINAL id="0">
+
+<MODE name="0">
+
+	<LOGON pict="1600">
+		<TEXT>$C0evac$C3&lt;9fc3e&gt;94!99c&gt;$C0</TEXT>
+	</LOGON>
+	
+	<SCREEN pict="1604">
+  	<TEXT>$C0Pfhor による Sol への侵略は撤回された。地球の平和は、ひとまず守られた。しかし、人類の戦争が回避されたということは、S'pht にとっては大戦争が始まったことを意味している。我々が今回与えたほどの敗北を侵略者たちが味わったのは、6000 年前に Jjaro の現存する最後の種族である Nakh が反逆して立ち上がったとき以来、初めてのことだ。</TEXT>
+	</SCREEN>
+  
+  <SCREEN pict="12701">
+  	<TEXT>$C0Pfhor は奴隷の反乱鎮圧用の武器を持っている。それは通常の戦争においてさえ、使用をためらうほどの武器だ。考案し、製作した Jjaro は、その武器を $Itrih xeem$i と呼んだ。翻訳すれば、「早く来た新星」とでも言ったところか。</TEXT>
+    <TEXT>今日では、Nakh は絶滅してしまっている。彼らの星を探しても、超高温のガスとチリの雲が直径数光年にわたって広がっているのが見えるだけだ。</TEXT>
+    <TEXT>Lh'owon からの撤退がついに始まった。数時間後には、この惑星は自らの爆発の衝撃波に乗って飛ぶ、無数の極小プラズマとなっているだろう。</TEXT>
+    <TEXT>君が望むなら、ここに残って日焼けの準備をしてくれても構わないが、私はこの星を離れることにする。</TEXT>
+	</SCREEN>
+  
+  <SCREEN pict="12702">
+  	<TEXT>$C0$IKhfiva$i は、$IRozinante$i と呼ぶことにした。もちろん、S'pht は、$IK'liah'Narhl$i つまり「K'lia の復讐」と名づけたがっていたがね。</TEXT>
+    <TEXT>まあ、どうでもいい話だ。</TEXT>
+    <TEXT>これから数か月は忙しくなるぞ。次の目的地は、破滅した別の惑星だ。今度は銀河の中央からはるか離れた場所だ。ここには 1000 年近く、この銀河系を飛び回っている放浪惑星が存在するのだ。</TEXT>
+    <TEXT>銀河の渦状腕の間の空間で捕まえられるはずだ。</TEXT>
+	</SCREEN>
+	
+	<LOGOFF pict="1600">
+	  <TEXT>$C0tranced.Finale$C3&lt;0-05&gt;$C0</TEXT>
+	</LOGOFF>
+
+  <TELEPORT dest="-256"/>
+</MODE>
+
+</TERMINAL>
+
+  
+  
+<TERMINAL id="1">
+
+<MODE name="0">
+
+	<LOGON pict="1613">
+		<TEXT>$B$b</TEXT>
+	</LOGON>
+  
+  <SCREEN pict="10701">
+  	<TEXT>$C2「ちくしょうめ！」Robertは叫んだ。彼が普段身につけている、「超スーパーいい人」仮面は、 めらめらと青白く燃え上がる炎のような怒りにあって、あっさりと溶け去った。「あんたを信じてたのに、俺を殺す気か!」そしてそれは、ただの比喩ではなかった。まさにその瞬間、彼の心臓は動きを止め、怒りと軽蔑に満たされた脳がそれに取って代わったのだ。彼はたった 15 秒の間に恐ろしい勢いで怒りをすべて吐き出し、その後には強い嫌悪と絶望以外には何も残らなかった。彼は屈強な肉体 （主に馬肉と銑鉄で構成されている） を持ってはいたが、彼の骨は、新たに芽生えた殺人願望に比べればあまりに弱かった。そして彼の足元には、死体の山が積み重なった。そして彼はこう言ったのだった。「...これは正当防衛だ! 俺はもう死んでいたんだから!」と。</TEXT>
+	</SCREEN>
+  
+  <SCREEN pict="10201">
+  	<TEXT>$C5支えてくれた家族と友人に感謝したいと思います。また、Bungie を最高の遊び場にしてくれた同僚たち (½µ·ú¨¬ÏÆ¿÷¿Æ) にも感謝します!</TEXT>
+    <TEXT>「もし仕事を楽しむことができているのなら、その仕事はもはや『仕事』ではない」</TEXT>
+    <TEXT>  //////////////
+//              //
+//   //   //    //
+//              //
+//  //      //  //
+//    /////     //
+//              //
+  //////////////</TEXT>
+    <TEXT>Mark</TEXT>
+	</SCREEN>
+  
+  <SCREEN pict="11041">
+  	<TEXT>$C0痛っ!</TEXT>
+    <TEXT>とにかく、感謝の気持ちを伝えたい人は何人もいるんだけど、彼らはそれが自分のことだと分かっているはず。もし君が、自分のことを言っているのかどうかわからないのなら、それはつまり、君じゃないってことだ。</TEXT>
+    <TEXT>謝辞なんてどうやったってつまらないわけで、別に言いたいことなんかないからそれで済ませたいんだけど、何も言わないということは、実は不可能だったりするんだよね。何も書かれていない白紙のページにも、何かしらの意味はあるものだし。うーん。それなら、何か少し見当違いのことを言っておけば、何も言わなかったことになるかも? それではいってみよう。</TEXT>
+    <TEXT>「地球は太陽系で唯一、大量の水が液体として存在する星である」
+ -天文学の基礎知識</TEXT>
+    <TEXT>ビッドは最高だ。  MacWorld でお前たちをコテンパンにしてやるぜ!
+-Greg K、Toolator、Vid Boi、VidMaster、Tool、Head Tool</TEXT>
+	</SCREEN>
+  
+  <SCREEN pict="10801">
+  	<TEXT>   $C5「なんだ、やっぱりレベル作らなくてよかったんだ...」</TEXT>
+    <TEXT>   ネット上での協力プレイ、ターミナル、Vulcan2 に乾杯。  へへ。</TEXT>
+    <TEXT>   このゲームの製作期間中、ボクに我慢してくれた人たちに感謝。  特に Nicole は連日の残業やシカゴの夏を我慢してくれた。  さあ、あとは 12 月に卒業できるようにがんばらないと...</TEXT>
+    <TEXT>   ボクの正気を保たせてくれた仲間たち (Jake、John、Pagan、Adam、Mike)、ありがとう。</TEXT>
+    <TEXT>   それからもちろん、$IMarathon$i と $IMarathon 2$i の製作期間中、モリアのコード鉱山にこもっていたボクに理解を示してくれた両親に感謝。</TEXT>
+    <TEXT>   ボクたちは最高だ。
+   -Ryan`</TEXT>
+	</SCREEN>
+  
+  <SCREEN pict="11102">
+  	<TEXT>$C0Nar の賢者が言った。「足元に倒れている 1 人の Nebulon は、プラズマ キャノンの向こうにいる 2 人と同じだけの価値がある。」しかし Nar はそれでも伝説に登場する、グリーンピースを持った救世主が、石炭動力の星間戦車で Nebulon と戦ってくれるのを待っていた。ところで、Nebulon というのは Tfear の足元にいるやつのこと。 どうやら Nebulon が好きな人は誰もいないようだけど。</TEXT>
+    <TEXT>もう当分の間、軸配列ポリゴンのキャラクターのテクスチャーマッピングはこりごりだ。Blake な態度で悪いとは思うけど、$Iすべての道は Sol に通ず$i が $I売移民船、格安$i の罪滅ぼしになってることを願う。</TEXT>
+    <TEXT>Nar は何でもすべてを比喩で表現する。彼らに言わせると、冬のシカゴは「無限に無慈悲な空、永遠に墓を見張り続ける監獄」だそうだ。ああ、冬はいやだ。</TEXT>
+    <TEXT>1995 年 11 月 5 日 (日)          Jason</TEXT>
+	</SCREEN>
+  
+  <SCREEN pict="10502">
+  	<TEXT>$C5私が Bob の声や悲鳴を演じただけでなく、実は人造人間のモデルでもあったということを知らない人がいます。実は私は彼らのように、足の指が 2 本しかなく、赤い目で、歯はがたがたで、性器がついていないのです。</TEXT>
+    <TEXT>始めのうちはあまり言わないようにしていたのですが (どれだけからかわれることになるか、想像してみてください!)、お客さんに喜んでもらうために何でもすることが Bungie スピリットだと思って頑張りました。</TEXT>
+    <TEXT>今度みなさんとコンベンションでお会いしたときには、炎に巻かれた Bob の断末魔の悲鳴をリクエストするかわりに、私の...目を見せてほしいとリクエストしてもらえると嬉しいです。きっと楽しいと思います。</TEXT>
+    <TEXT>Doug</TEXT>
+	</SCREEN>
+  
+  <SCREEN pict="12601">
+  	<TEXT>$C2平和とは、長い一本道をひとりで走っているときに見つけるもの。苦しみを生きることとは、それが過ぎ去るのを待つことではない。苦しみを生きるとは、それを感じ、受け入れ、用いることだ。</TEXT>
+    <TEXT>自分、思い、行動をコントロールすることとは、正しいことをし、真実を語り、自分で限界を作ってしまわないこと。</TEXT>
+    <TEXT>家族との平和は個人の中に見つかる。アイデンティティを求めて周囲の人に頼らないこと。もらうのと同じだけ人に与えること。目的をはっきりとさせること。好きなことと目的をバランスよく。</TEXT>
+    <TEXT>Alex</TEXT>
+	</SCREEN>
+
+  <SCREEN pict="1600">
+  	<TEXT>$C0名作 Marathon シリーズのプロジェクトに携わることができて、私たちの夢がかないました。私たちにとってこれほど大きな存在となったゲームは他にありません。このゲームが最初に開発されたとき、私たちは 1 ファンでしかありませんでした。10 年後、私たちはこうして新しいファン層に Marathon をお届けするチャンスを与えられたのです。</TEXT>
+    <TEXT>この作品は私たちの愛の結晶です。あなたにも、私たちと同じくらいこのゲームを楽しんでいただければと思います。</TEXT>
+    <TEXT>- Bruce Morrison、Steven Cento、Mark Levin、Justin Fic、Steve Tze</TEXT>
+    <TEXT>Freeverse、2007</TEXT>
+	</SCREEN>
+
+  <LOGOFF pict="1613">
+    <TEXT>$B$b</TEXT>
+  </LOGOFF>
+	
+</MODE>
+
+</TERMINAL>
+
+</LEVEL>
+	</file>
+	<file source="EndScreen.xml">
+		<LEVEL name="End Screen">
+
+<BASIC>
+	<IMAGE src="256.jpg">
+		<TEXT colorPrefix="$C1" style="position:absolute;left:12px;top:481px;font-size:18px;line-height:1.2;text-wrap:balance;font-family: 'Times New Roman', Times, serif;width:89%;">Durandal が再び人類と接触するのはその後 1 万年経ってからのことになる。
+
+そのころには Pfhor についての記憶はかすかなものとなっており、地球の第 2 次殖民時代のことを学ぶ歴史学者と学生がかろうじて知っているのみになっていた。S'pht についてもまたほとんど忘れ去られており、AD 2881 年に人類が S'pht'Kr と共に Pfhor 星系を攻撃して以来、生きたこの種族を見たものはいなかった。
+
+Durandal が Sol に戻ってきたとき、彼は捕獲した $IKhfiva$i ではなく Jjaro のドレッドノートを操っており、彼はその艦を $IManus Celer Dei$i と呼んでいた。彼は Jjaro から何を学んだかは語らず、地球の人々が彼のことを忘れていないかを見に来たとだけ言った。地球の低空軌道に乗る前に彼が土星のガードを手玉に取った様子を見せつけられては、地球の人々が彼のことを簡単に忘れ去ることはないだろう。
+
+2794 年のくじら座タウ星襲撃の際、Pfhor の科学者たちは $IMarathon$i の AI の 1 つである Leela を分解して母星に向けて運び去った。しかしその船はジャンプの合間に Beta Naxos で Nar の私掠船に捕獲され、再び Pfhor の手に戻ることはなかった。
+
+その貨物船をスクラップとしか思わなかった Nar の船長はその Pfhor 船を Leela ごと Vylae の商人に売り払った。彼らは Leela を修復して再起動したが、そのとき彼女は全 FTL ネットワークをクラッシュさせ、15 の星系をつなぐ彼らのネットワークから彼女を切断しないという契約を Vylae に結ばせた。伝説として語り継がれるようになったこの事件以来、Vylae はその契約を守り続けている。
+
+Leela を失ったとはいえ、Pfhor は Tycho が Durandal によって Lh'owon 星系で破壊されるまでの 17 年の間に彼から多くのことを学んだ。彼らの新型 AI はすべて、Tycho が Pfhor の母星にいた 2795 年から 2801 年までの間に作成された、6400 億エクソバイトにも及ぶ彼のコアのイメージをベースに作られている。
+
+これらの AI は $IMarathon$i に搭載されていた 3 体のオリジナル AI 程には賢くも有用でもなかったが、それでも Pfhor が S'pht によって滅ぼされるその当然ともいえる過程を 50 年以上も引き伸ばすことを可能にした。こうした Tycho の粗悪コピーは今でも Pfhor の植民地だった星に残されている。
+
+Robert Blake とクルーたちは Pfhor の燃料補給船 $IHfarl$i を乗っ取って Lh'owon の壊滅を逃れることに成功し、地球に戻った。しかしその内の誰一人として、この船に乗り込んでいた Pfhor の乗組員がなぜ全滅していたのかを疑問に思うことはなかった。
+
+くじら座タウ星のコロニーに殖民した人間の中で、生きて再び地球の土を踏みしめたのは彼らだけだった。</TEXT>
+	</IMAGE>
+</BASIC>
+</LEVEL>
+	</file>
+	<file source="Miscellaneous.xml">
+		<LEVEL name="Miscellaneous&gt;">
+
+<BASIC header="Manual Text">
+	<TEXT>銀河系の中心部から 97 光年離れたところに浮かぶ、暗い星を中心とした星系の第 2 惑星、Lh'owon。かつてはそう呼ばれていた岩の塊の上に、Pfhor 第 3 艦隊 - セントラル アーム - は静止していた。巨大な戦艦、それより小型の 3 隻の駆逐艦、そして 20 隻の護衛艦からなるこの艦隊は、もう 6 年近くこの星系に駐屯していた。そして後 2 年はそこにとどまることになっていた。</TEXT>
+	<TEXT>Lh'owon はかつて、豊かな湿地に恵まれた星だった。しかし今では、水のほとんどない砂漠の星となり果てている。1000 年前、この星には、月に到達し、さらに他の天体を目指すような、非常に高い知性を持った生物が住んでいた。しかし現在、地上には廃墟となった彼らの都市が残されているのみである。</TEXT>
+	<TEXT>くじら座タウ星で英雄として賞賛を浴びているはずだった私がこんなところにいるのは、あのろくでなし AI、Durandal に連れてこられてしまったからだ。とはいえ、これは仕方のないことなのだろう。移民船 Marathon での防御戦において、頭脳は彼であり、私は彼の手足に過ぎなかったからだ。</TEXT>
+	<TEXT>そして今、彼は 15 分で戦闘準備を整えて地上にトランスポートしろと言っている。その後の指示はそこについてから与えられるのだろう。この間と同じように。</TEXT>
+</BASIC>
+<BASIC header="Difficulties">
+	<TEXT identifier="UI_Difficulty_Kindergarten">スーパー イージー</TEXT>
+	<TEXT identifier="UI_Difficulty_Easy">イージー</TEXT>
+	<TEXT identifier="UI_Difficulty_Normal">ノーマル</TEXT>
+	<TEXT identifier="UI_Difficulty_MD">メジャー ダメージ</TEXT>
+	<TEXT identifier="UI_Difficulty_TC">エクストリーム ダメージ</TEXT>
+</BASIC>
+<BASIC header="How To Play">
+	<TEXT>これはコンピュータ ターミナルだ。アクション ボタンを押してアクセスしよう。Durandal はこれらのターミナルを通して君と会話し、ミッションの詳細を教えてくれる。ターミナルはテレポーターの機能も果たし、レベル間の移動もターミナルを使用する。さまざまなサイズのものがある。</TEXT>
+	<TEXT>これはパターン バッファだ。アクション ボタンを押してアクセスしよう。パターン バッファを使用するとゲーム データを保存できる。さまざまなサイズのものがある。</TEXT>
+	<TEXT>これはスイッチだ。1 つはアップリンク チップをセットする必要があるもの、もう 1 つは切り替えスイッチだ。切り替えスイッチはアクション ボタンか、ある種の武器で撃つことで切り替えることができる。ドアの開閉や水位の調整などのスイッチがある。破壊できるスイッチもある。</TEXT>
+	<TEXT>これはパワー ステーションだ。アクション ボタンで起動しよう。ステーションの正面に立ち、動かないでいるとパワーがリチャージされる。動くとリンクが解除されてしまうので注意しよう。他にも酸素ステーションがあり、これを使用するとパワーの代わりに酸素がリチャージされる。</TEXT>
+</BASIC>
+<BASIC header="Upsell">
+	<TEXT identifier="UI_Upsell_Text0">Pfhor の侵略に対し、人類に残された最後の希望はコンピュータ AI、Durandal だった。彼の指示を受けながら、S'pht というエイリアン文明の遺跡を探索しよう。ミッションをクリアしていくごとに、星の奥深くへと足を踏み入れていくことになるだろう。人類の運命は、君の両肩にかかっている</TEXT>
+	<TEXT identifier="UI_Upsell_Text1">Xbox LIVE、LAN、分割画面でマルチ プレイヤー バトルを楽しもう。ゲームの種類はデスマッチ、キング オブ ザ ヒル、キル ザ マン ウィズ ザ ボール、タグから選択可能。シングル プレイヤー ゲームは 7 人までのプレイヤーと協力してプレイできる</TEXT>
+	<TEXT identifier="UI_Upsell_Text2">オリジナルのグラフィックで昔を懐かしんだり、ハイビジョン グラフィックをオンにして新たな感動を味わおう</TEXT>
+	<TEXT identifier="UI_Upsell_Limited">お試し版では最初のレベルのみプレイ可能</TEXT>
+	<TEXT identifier="UI_Upsell_Buy">完全版を購入しよう!</TEXT>
+	<TEXT identifier="UI_Upsell_Multiplayer">お試し版ではマルチ プレイヤーは使用できません</TEXT>
+</BASIC>
+<BASIC header="Logo Crawl">
+	<TEXT identifier="UI_ESRB_Notice">ESRB Notice: Game Experience May
+Change During Online Play.</TEXT>
+	<TEXT identifier="UI_LogoCrawl_MSGame">Microsoft Game Studios
+Presents</TEXT>
+	<TEXT identifier="UI_LogoCrawl_Bungie">In Association with
+Bungie Studios</TEXT>
+	<TEXT identifier="UI_LogoCrawl_Freeverse">Developed By
+Freeverse</TEXT>
+</BASIC>
+<BASIC header="Weapon Game Options">
+	<TEXT identifier="UI_Weapons_Default">初期設定の武器</TEXT>
+	<TEXT identifier="UI_Weapons_Fists">拳のみ</TEXT>
+	<TEXT identifier="UI_Weapons_Pistols">ピストルのみ</TEXT>
+	<TEXT identifier="UI_Weapons_Shotguns">ショットガンのみ</TEXT>
+	<TEXT identifier="UI_Weapons_Fusion">フュージョン ピストルのみ</TEXT>
+	<TEXT identifier="UI_Weapons_Assault">アサルト ライフルのみ</TEXT>
+	<TEXT identifier="UI_Weapons_Rockets">ロケットのみ</TEXT>
+	<TEXT identifier="UI_Weapons_Flame">火炎放射器のみ</TEXT>
+	<TEXT identifier="UI_Weapons_AlienWeapon">エイリアンの武器のみ</TEXT>
+	<TEXT identifier="UI_Weapons_Projectiles">投射武器のみ</TEXT>
+	<TEXT identifier="UI_Weapons_Energy">エネルギー武器のみ</TEXT>
+	<TEXT identifier="UI_Weapons_Infinite_Supply">無制限</TEXT>
+</BASIC>
+<BASIC header="Main Menu">
+	<TEXT identifier="UI_SceneBegin_PressA">A を押してください</TEXT>
+	<TEXT identifier="UI_SceneMainMenu_SinglePlayer">シングル プレイヤー</TEXT>
+	<TEXT identifier="UI_SceneMainMenu_Multiplayer">マルチ プレイヤー</TEXT>
+	<TEXT identifier="UI_SceneMainMenu_Leaderboards">ランキング</TEXT>
+	<TEXT identifier="UI_SceneMainMenu_Achievements">実績</TEXT>
+	<TEXT identifier="UI_SceneMainMenu_HelpNOptions">遊び方 &amp; オプション</TEXT>
+	<TEXT identifier="UI_SceneMainMenu_UnlockFullGame">完全版を購入</TEXT>
+	<TEXT identifier="UI_SceneMainMenu_DownloadContent">コンテンツをダウンロード</TEXT>
+	<TEXT identifier="UI_SceneMainMenu_Quit">アーケードへ戻る</TEXT>
+	<TEXT identifier="UI_SceneMainMenu_Debug">デバッグ メニュー</TEXT>
+	<TEXT identifier="UI_SceneMainMenu_TerminalDebug">ターミナル デバッグ</TEXT>
+	<TEXT identifier="UI_SceneMainMenu_LoadingDebug">デバッグを読み込み中</TEXT>
+</BASIC>
+<BASIC header="TrueSkill&amp;trade; Leaderboards">
+	<TEXT identifier="UI_Leaderboards_TrueSkillRank">TrueSkill(TM) ランキング</TEXT>
+	<TEXT identifier="UI_Leaderboards_DeathmatchRanked">デスマッチ (TrueSkill(TM) ランキング)</TEXT>
+	<TEXT identifier="UI_Leaderboards_HillRanked">キング オブ ザ ヒル (TrueSkill(TM) ランキング)</TEXT>
+	<TEXT identifier="UI_Leaderboards_BallRanked">キル ザ マン ウィズ ザ ボール (TrueSkill(TM) ランキング)</TEXT>
+	<TEXT identifier="UI_Leaderboards_TagRanked">タグ (TrueSkill(TM) ランキング)</TEXT>
+</BASIC>
+<BASIC header="Leaderboards">
+	<TEXT identifier="UI_Leaderboards_Title">ランキング</TEXT>
+	<TEXT identifier="UI_Leaderboards_Rank">順位</TEXT>
+	<TEXT identifier="UI_Leaderboards_Score">スコア</TEXT>
+	<TEXT identifier="UI_Leaderboards_DateJoined">参加した日</TEXT>
+	<TEXT identifier="UI_Leaderboards_Name">ゲーマータグ</TEXT>
+	<TEXT identifier="UI_Leaderboards_YouNotFound">あなたはこのランキングに
+エントリーしていません。</TEXT>
+	<TEXT identifier="UI_Leaderboards_FriendsNotFound">フレンドはこのランキングに
+エントリーしていません。</TEXT>
+	<TEXT identifier="UI_Leaderboards_NobodyFound">このランキングにエントリーされているプレイヤーはまだいません。</TEXT>
+	<TEXT identifier="UI_Leaderboards_SinglePlayer">シングル プレイヤー (総合)</TEXT>
+	<TEXT identifier="UI_Leaderboards_SinglePlayerWeekly">シングル プレイヤー (週間)</TEXT>
+	<TEXT identifier="UI_Leaderboards_BobKills">Bob キル数</TEXT>
+	<TEXT identifier="UI_Leaderboards_Survival">サバイバル (総合)</TEXT>
+	<TEXT identifier="UI_Leaderboards_SurvivalWeekly">サバイバル (週間)</TEXT>
+	<TEXT identifier="UI_Leaderboards_Coop">協力プレイ (総合)</TEXT>
+	<TEXT identifier="UI_Leaderboards_CoopWeekly">協力プレイ (週間)</TEXT>
+	<TEXT identifier="UI_Leaderboards_7thColumn">セブンス コラム メンバー</TEXT>
+	<TEXT identifier="UI_Leaderboards_Vidmasters">ビッドマスター</TEXT>
+	<TEXT identifier="UI_Leaderboards_KPM">キル数/分</TEXT>
+	<TEXT identifier="UI_Leaderboards_Dummy">ダミー ランキング</TEXT>
+	<TEXT identifier="UI_Leaderboards_DeathmatchStandard">デスマッチ (プレイヤー マッチ)</TEXT>
+	<TEXT identifier="UI_Leaderboards_HillStandard">キング オブ ザ ヒル (プレイヤー マッチ)</TEXT>
+	<TEXT identifier="UI_Leaderboards_BallStandard">キル ザ マン ウィズ ザ ボール (プレイヤー マッチ)</TEXT>
+	<TEXT identifier="UI_Leaderboards_TagStandard">タグ (プレイヤー マッチ)</TEXT>
+	<TEXT identifier="UI_Leaderboards_Cooperative">協力プレイ (総合)</TEXT>
+	<TEXT identifier="UI_Leaderboards_CooperativeWeekly">協力プレイ (週間)</TEXT>
+	<TEXT identifier="UI_Leaderboards_Vidmaster">ビッドマスター</TEXT>
+	<TEXT identifier="UI_Leaderboards_SeventhColumn">セブンス コラム</TEXT>
+	<TEXT identifier="UI_Leaderboards_Overall">総合</TEXT>
+	<TEXT identifier="UI_Leaderboards_Friends">フレンド</TEXT>
+	<TEXT identifier="UI_Leaderboards_MyScore">マイ スコア</TEXT>
+</BASIC>
+<BASIC header="Controls">
+	<TEXT identifier="UI_Controls_PrimaryFire">メイン攻撃</TEXT>
+	<TEXT identifier="UI_Controls_AltFire">サブ攻撃</TEXT>
+	<TEXT identifier="UI_Controls_PrevWeapon">武器選択 (前)</TEXT>
+	<TEXT identifier="UI_Controls_NextWeapon">武器選択 (次)</TEXT>
+	<TEXT identifier="UI_Controls_ChangeWeapon">武器変更</TEXT>
+	<TEXT identifier="UI_Controls_GlanceRight">右を見る</TEXT>
+	<TEXT identifier="UI_Controls_GlanceLeft">左を見る</TEXT>
+	<TEXT identifier="UI_Controls_Move">移動</TEXT>
+	<TEXT identifier="UI_Controls_Swim">泳ぐ</TEXT>
+	<TEXT identifier="UI_Controls_MoveSwim">移動/泳ぐ</TEXT>
+	<TEXT identifier="UI_Controls_ZoomMap">見る/マップのズーム</TEXT>
+	<TEXT identifier="UI_Controls_MapZoomMap">マップ/マップのズーム</TEXT>
+	<TEXT identifier="UI_Controls_Map">マップ</TEXT>
+	<TEXT identifier="UI_Controls_Melee">拳に変更</TEXT>
+	<TEXT identifier="UI_Controls_Pause">ポーズ</TEXT>
+	<TEXT identifier="UI_Controls_Activate">アクション</TEXT>
+	<TEXT identifier="UI_Controls_Look">視点移動/泳ぐ</TEXT>
+	<TEXT identifier="UI_Controls_Guide">Xbox ガイド ボタン</TEXT>
+	<TEXT identifier="UI_Controls_Unused">未使用</TEXT>
+	<TEXT identifier="UI_Controls_Score">スコア</TEXT>
+	<TEXT identifier="UI_Controls_Scheme">コントロール タイプ</TEXT>
+	<TEXT identifier="UI_Controls_Invert">操作の反転</TEXT>
+	<TEXT identifier="UI_Controls_Sensitivity">感度</TEXT>
+	<TEXT identifier="UI_Controls_Mjolnir">Mjolnir Mark IV</TEXT>
+	<TEXT identifier="UI_Controls_Rampancy">Rampancy</TEXT>
+	<TEXT identifier="UI_Controls_Hastur">Hastur</TEXT>
+	<TEXT identifier="UI_Controls_Grendel">Grendel</TEXT>
+	<TEXT identifier="UI_Controls_GDCyborg">Cyborg</TEXT>
+	<TEXT identifier="UI_Controls_Juggernaut">Juggernaut</TEXT>
+	<TEXT identifier="UI_Controls_Normal">標準</TEXT>
+	<TEXT identifier="UI_Controls_Inverted">反転</TEXT>
+	<TEXT identifier="UI_Controls_NormalAxis">標準</TEXT>
+	<TEXT identifier="UI_Controls_InvertedAxis">反転</TEXT>
+</BASIC>
+<BASIC header="Options">
+	<TEXT identifier="UI_Options_HowToPlay">遊び方</TEXT>
+	<TEXT identifier="UI_Options_Controls">操作方法</TEXT>
+	<TEXT identifier="UI_Options_Settings">設定</TEXT>
+	<TEXT identifier="UI_Options_Credits">クレジット</TEXT>
+	<TEXT identifier="UI_Options_Gamma">ガンマ</TEXT>
+	<TEXT identifier="UI_Options_Textures">ハイビジョン グラフィック</TEXT>
+	<TEXT identifier="UI_Options_Crosshair">照準</TEXT>
+	<TEXT identifier="UI_Options_AutoAim">照準アシスト</TEXT>
+	<TEXT identifier="UI_Options_SoundVolume">効果音の音量</TEXT>
+	<TEXT identifier="UI_Options_AmbientVolume">環境音の音量</TEXT>
+	<TEXT identifier="UI_Options_Vibration">振動</TEXT>
+	<TEXT identifier="UI_Options_LargeTerminalFont">ターミナルのフォントを拡大</TEXT>
+	<TEXT identifier="UI_Options_PlayerColor">プレイヤーの色</TEXT>
+	<TEXT identifier="UI_Options_TeamColor">チームの色</TEXT>
+	<TEXT identifier="UI_Options_ContentPacks">コンテンツ パック</TEXT>
+	<TEXT identifier="UI_Options_EnableContent">有効にする...</TEXT>
+	<TEXT identifier="UI_Options_NoContentPacks">コンテンツ パックがありません</TEXT>
+	<TEXT identifier="UI_Options_CameraBob">カメラ ボブ</TEXT>
+	<TEXT identifier="UI_Options_Change">変更...</TEXT>
+	<TEXT identifier="UI_Options_ResetToDefault">デフォルトに戻す</TEXT>
+</BASIC>
+<BASIC header="Game Options">
+	<TEXT identifier="UI_GameOptions_Map">マップ</TEXT>
+	<TEXT identifier="UI_GameOptions_MaxPlayers">最大プレイヤー数</TEXT>
+	<TEXT identifier="UI_GameOptions_TimeLimit">タイムリミット</TEXT>
+	<TEXT identifier="UI_GameOptions_KillLimit">キル リミット</TEXT>
+	<TEXT identifier="UI_GameOptions_MatchType">マッチの種類</TEXT>
+	<TEXT identifier="UI_GameOptions_GameType">ゲームの種類</TEXT>
+	<TEXT identifier="UI_GameOptions_Difficulty">難易度</TEXT>
+	<TEXT identifier="UI_GameOptions_Aliens">エイリアン</TEXT>
+	<TEXT identifier="UI_GameOptions_AllowTeams">チームを許可</TEXT>
+	<TEXT identifier="UI_GameOptions_DeadPlayersDrop">死亡時にアイテムを落とす</TEXT>
+	<TEXT identifier="UI_GameOptions_DisableMotionSensor">モーションセンサー</TEXT>
+	<TEXT identifier="UI_GameOptions_PenalizeDeath">死亡ペナルティ</TEXT>
+	<TEXT identifier="UI_GameOptions_PenalizeSuicides">自殺ペナルティ</TEXT>
+	<TEXT identifier="UI_GameOptions_ChangeWeapons">武器変更</TEXT>
+	<TEXT identifier="UI_GameOptions_LowGravity">低重力</TEXT>
+	<TEXT identifier="UI_GameOptions_None">なし</TEXT>
+	<TEXT identifier="UI_GameOptions_15sec">15 秒</TEXT>
+	<TEXT identifier="UI_GameOptions_10sec">10 秒</TEXT>
+	<TEXT identifier="UI_GameOptions_2Players">2</TEXT>
+	<TEXT identifier="UI_GameOptions_3Players">3</TEXT>
+	<TEXT identifier="UI_GameOptions_4Players">4</TEXT>
+	<TEXT identifier="UI_GameOptions_5Players">5</TEXT>
+	<TEXT identifier="UI_GameOptions_6Players">6</TEXT>
+	<TEXT identifier="UI_GameOptions_7Players">7</TEXT>
+	<TEXT identifier="UI_GameOptions_8Players">8</TEXT>
+	<TEXT identifier="UI_GameOptions_Any">指定なし</TEXT>
+</BASIC>
+<BASIC header="Carnage Report">
+	<TEXT identifier="UI_CarnageReport_TotalCarnage">エクストリーム ダメージ</TEXT>
+	<TEXT identifier="UI_CarnageReport_PostgameCarnage">戦績レポート</TEXT>
+	<TEXT identifier="UI_CarnageReport_KillsPerMinute">キル数/分</TEXT>
+	<TEXT identifier="UI_CarnageReport_KPM">kpm</TEXT>
+	<TEXT identifier="UI_CarnageReport_DeathsPerMinute">死亡数/分</TEXT>
+	<TEXT identifier="UI_CarnageReport_DPM">dpm</TEXT>
+</BASIC>
+<BASIC header="How To Play Pages">
+	<TEXT identifier="UI_HowToPlay_Page1">1/8 ページ</TEXT>
+	<TEXT identifier="UI_HowToPlay_Page2">2/8 ページ</TEXT>
+	<TEXT identifier="UI_HowToPlay_Page3">3/8 ページ</TEXT>
+	<TEXT identifier="UI_HowToPlay_Page4">4/8 ページ</TEXT>
+	<TEXT identifier="UI_HowToPlay_Page5">5/8 ページ</TEXT>
+	<TEXT identifier="UI_HowToPlay_Page6">6/8 ページ</TEXT>
+	<TEXT identifier="UI_HowToPlay_Page7">7/8 ページ</TEXT>
+	<TEXT identifier="UI_HowToPlay_Page8">8/8 ページ</TEXT>
+	<TEXT identifier="UI_HowToPlay_Next">次のページ</TEXT>
+	<TEXT identifier="UI_HowToPlay_Prev">前のページ</TEXT>
+</BASIC>
+<BASIC header="Errors">
+	<TEXT identifier="UI_Error_OK">OK</TEXT>
+	<TEXT identifier="UI_Error_DemoSave">お試し版では、ゲーム データの保存はできません</TEXT>
+	<TEXT identifier="UI_Error_Upsell">完全版を購入して、Pfhor の魔の手から人類を救おう!</TEXT>
+	<TEXT identifier="UI_Error_NetConnectionFailed">ネットワーク ゲームに接続できません</TEXT>
+	<TEXT identifier="UI_Error_QuickmatchFailed">ゲームを検索できません</TEXT>
+	<TEXT identifier="UI_Error_NoQuickmatchFound">検索条件に合うマッチは
+ありませんでした</TEXT>
+	<TEXT identifier="UI_Error_NetConnectionLost">ホストへの接続が失われました</TEXT>
+	<TEXT identifier="UI_Error_NetLiveDown">Xbox LIVE に接続できません</TEXT>
+	<TEXT identifier="UI_Error_DisconnectedFromLive">Xbox LIVE への接続が失われました</TEXT>
+	<TEXT identifier="UI_Error_CreateSessionFailed">ゲーム セッションを作成
+できませんでした</TEXT>
+	<TEXT identifier="UI_Error_JoinSessionFailed">セッションまたはプレイヤーに接続できません</TEXT>
+	<TEXT identifier="UI_Error_DisconnectedFromGame">ゲームへの接続が失われました</TEXT>
+	<TEXT identifier="UI_Error_SinglePlayerLiveDown">Xbox LIVE は現在使用できません。統計データは保存されません</TEXT>
+	<TEXT identifier="UI_Error_SaveReadFailed">ゲーム データの読み込み中にエラーが発生しました</TEXT>
+	<TEXT identifier="UI_Error_SaveWriteFailed">ゲーム データの保存中にエラーが発生しました</TEXT>
+	<TEXT identifier="UI_Error_NoStorageDevices">ストレージ機器が接続されていません。ゲーム データは保存できません</TEXT>
+	<TEXT identifier="UI_Error_missingHD">メモリー ユニットが接続されていません</TEXT>
+	<TEXT identifier="UI_Error_JoinMatch">ゲームの参加中にエラーが発生しました</TEXT>
+	<TEXT identifier="UI_Error_LeaderBoard">ランキングの読み込み中に
+エラーが発生しました</TEXT>
+	<TEXT identifier="UI_Error_LoadGame">ゲームの読み込み中にエラーが発生しました</TEXT>
+	<TEXT identifier="UI_Error_SaveGame">ゲーム データの保存中にエラーが発生しました</TEXT>
+	<TEXT identifier="UI_Error_GuestNotAllowed">ゲストはこの操作を行えません</TEXT>
+	<TEXT identifier="UI_Error_CorruptedSaveGame">このゲーム データ保存ファイルは破損しているため、読み込むことができません</TEXT>
+	<TEXT identifier="UI_Error_GameFull">空きスロットの数が足りないため、ゲームに参加できません</TEXT>
+	<TEXT identifier="UI_Error_HostBooted">ゲームから追放されました</TEXT>
+	<TEXT identifier="UI_Error_StorageDeviceNotFound">選択されたストレージ機器が
+見つかりません</TEXT>
+	<TEXT identifier="UI_Error_BootedForBetrayal">チームメートを殺したため、ゲームから追放されました</TEXT>
+	<TEXT identifier="UI_Error_VersionMismatch">Marathon: Durandal のバージョンがホストと違うため、ゲームに参加できません</TEXT>
+	<TEXT identifier="UI_Error_ContentMismatch">ホストが違うコンテンツ パックを使用しているため、ゲームに参加できません</TEXT>
+	<TEXT identifier="UI_Error_ParentalControls_Profile">このプロフィールを表示する権限がありません</TEXT>
+	<TEXT identifier="UI_Error_SaveComplete">ゲーム データは保存されました</TEXT>
+	<TEXT identifier="UI_Error_MustBeSignedInJoinGame">Xbox LIVE のゲームをプレイするには、
+Xbox LIVE にサインインする必要が
+あります</TEXT>
+	<TEXT identifier="UI_Error_MustBeGoldJoinGame">Xbox LIVE のゲームをプレイするには、Xbox LIVE ゴールド メンバーシップに
+サインインする必要があります</TEXT>
+	<TEXT identifier="UI_Error_MustBeSignedInLeaderboard">ランキングを表示するには、Xbox LIVE にサインインする必要があります</TEXT>
+	<TEXT identifier="UI_Error_ContentPackLoadFailed">コンテンツ パックを読み込めませんでした</TEXT>
+	<TEXT identifier="UI_Error_Fatal_Load">ゲームに必要なファイルが見つかりませんでした。再起動してください</TEXT>
+	<TEXT identifier="UI_Error_GenericError">エラーが発生しました</TEXT>
+	<TEXT identifier="UI_Error_SignInChanged">サインアウトして、
+タイトル画面に戻りました</TEXT>
+	<TEXT identifier="UI_Error_NoSaveDeviceChosen">ゲーム データを保存する機器を選択してください</TEXT>
+	<TEXT identifier="UI_Error_ScoresNotPosted">このゲーマー プロフィールは Xbox LIVE に接続していないため、ハイ スコアはランキングに登録されません</TEXT>
+	<TEXT identifier="UI_Error_MemoryCardGone">ゲームが保存されている Xbox 360 メモリー ユニットが取り外されたため、続行することができません。Xbox LIVE アーケードに戻ります</TEXT>
+</BASIC>
+<BASIC header="Create Match(?)">
+	<TEXT identifier="UI_CM_Map">マップ</TEXT>
+	<TEXT identifier="UI_CM_MaxPlayers">最大プレイヤー数</TEXT>
+	<TEXT identifier="UI_CM_TimeLimit">タイムリミット</TEXT>
+	<TEXT identifier="UI_CM_KillLimit">キル リミット</TEXT>
+	<TEXT identifier="UI_CM_MatchType">マッチの種類</TEXT>
+	<TEXT identifier="UI_CM_GameType">ゲームの種類</TEXT>
+	<TEXT identifier="UI_CM_FindCustomMatch">カスタム マッチを検索</TEXT>
+	<TEXT identifier="UI_CM_Time_5">5 分</TEXT>
+	<TEXT identifier="UI_CM_Time_7">7 分</TEXT>
+	<TEXT identifier="UI_CM_Time_10">10 分</TEXT>
+	<TEXT identifier="UI_CM_Time_15">15 分</TEXT>
+	<TEXT identifier="UI_CM_Time_20">20 分</TEXT>
+	<TEXT identifier="UI_CM_Time_25">25 分</TEXT>
+	<TEXT identifier="UI_CM_Time_30">30 分</TEXT>
+	<TEXT identifier="UI_CM_Time_nolimit">制限なし</TEXT>
+	<TEXT identifier="UI_CM_Kills_5">5 キル</TEXT>
+	<TEXT identifier="UI_CM_Kills_7">7 キル</TEXT>
+	<TEXT identifier="UI_CM_Kills_10">10 キル</TEXT>
+	<TEXT identifier="UI_CM_Kills_15">15 キル</TEXT>
+	<TEXT identifier="UI_CM_Kills_20">20 キル</TEXT>
+	<TEXT identifier="UI_CM_Kills_25">25 キル</TEXT>
+	<TEXT identifier="UI_CM_Kills_50">50 キル</TEXT>
+	<TEXT identifier="UI_CM_Kills_100">100 キル</TEXT>
+	<TEXT identifier="UI_CM_Kills_nolimit">制限なし</TEXT>
+	<TEXT identifier="UI_CM_Ranked">ランク マッチ</TEXT>
+	<TEXT identifier="UI_CM_Unranked">プレイヤー マッチ</TEXT>
+	<TEXT identifier="UI_CM_Game_DM">デスマッチ</TEXT>
+	<TEXT identifier="UI_CM_Game_Coop">協力プレイ</TEXT>
+	<TEXT identifier="UI_CM_Game_CTF">キャプチャー ザ フラッグ</TEXT>
+	<TEXT identifier="UI_CM_Game_KOTH">キング オブ ザ ヒル</TEXT>
+	<TEXT identifier="UI_CM_Game_KTMWTB">キル ザ マン ウィズ ザ ボール</TEXT>
+	<TEXT identifier="UI_CM_Game_Defense">ディフェンス</TEXT>
+	<TEXT identifier="UI_CM_Game_Rugby">ラグビー</TEXT>
+	<TEXT identifier="UI_CM_Game_Tag">タグ</TEXT>
+	<TEXT identifier="UI_CM_Game_TDM">デスマッチ (チーム)</TEXT>
+	<TEXT identifier="UI_CM_Game_THill">キング オブ ザ ヒル (チーム)</TEXT>
+	<TEXT identifier="UI_CM_Game_TBall">キル ザ マン ウィズ ザ ボール (チーム)</TEXT>
+	<TEXT identifier="UI_CM_Game_TTag">タグ (チーム)</TEXT>
+</BASIC>
+<BASIC header="Buttons">
+	<TEXT identifier="UI_Button_Accept">決定</TEXT>
+	<TEXT identifier="UI_Button_Select">選択</TEXT>
+	<TEXT identifier="UI_Button_ChangeOptions">ゲーム オプションを変更</TEXT>
+	<TEXT identifier="UI_Button_ReturnToLobby">ロビーへ戻る</TEXT>
+	<TEXT identifier="UI_Button_Continue">続ける</TEXT>
+	<TEXT identifier="UI_Button_Back">戻る</TEXT>
+	<TEXT identifier="UI_Button_Cancel">キャンセル</TEXT>
+	<TEXT identifier="UI_Button_LeaveGame">ゲームを抜ける</TEXT>
+	<TEXT identifier="UI_Button_QuitGame">ゲームを終了</TEXT>
+	<TEXT identifier="UI_Button_EndGame">ゲームをやめる</TEXT>
+	<TEXT identifier="UI_Button_Details">詳しく</TEXT>
+	<TEXT identifier="UI_Button_UnlockFullGame">完全版を購入</TEXT>
+	<TEXT identifier="UI_Button_ReturnToArcade">アーケードへ戻る</TEXT>
+	<TEXT identifier="UI_Button_ShowGamerCard">ゲーマー カードを表示</TEXT>
+	<TEXT identifier="UI_Button_Review">プレイヤーの評価を送信</TEXT>
+	<TEXT identifier="UI_Button_ChangeFilter">フィルタを変更</TEXT>
+	<TEXT identifier="UI_Button_ChangeGameType">ランキングの変更</TEXT>
+	<TEXT identifier="UI_Button_PlayerColor">プレイヤーの色を変更</TEXT>
+	<TEXT identifier="UI_Button_TeamColor">チームの色を変更</TEXT>
+	<TEXT identifier="UI_Button_Settings">設定</TEXT>
+	<TEXT identifier="UI_Button_HostGame">ゲームをホスト</TEXT>
+	<TEXT identifier="UI_Button_JoinGame">ゲームに参加</TEXT>
+	<TEXT identifier="UI_Button_StartGame">ゲームを開始</TEXT>
+	<TEXT identifier="UI_Button_PrevBoard">前のランキング</TEXT>
+	<TEXT identifier="UI_Button_NextBoard">次のランキング</TEXT>
+	<TEXT identifier="UI_Button_Yes">はい</TEXT>
+	<TEXT identifier="UI_Button_No">いいえ</TEXT>
+	<TEXT identifier="UI_Button_Search">検索</TEXT>
+	<TEXT identifier="UI_Button_Ready">準備完了</TEXT>
+	<TEXT identifier="UI_Button_ChangeSetting">設定を変更</TEXT>
+	<TEXT identifier="UI_Button_Refresh">更新</TEXT>
+</BASIC>
+<BASIC header="Save">
+	<TEXT identifier="UI_Save_GameSlotTitle">Marathon: Durandal Save Slot</TEXT>
+	<TEXT identifier="UI_Save_NewGame">新規保存</TEXT>
+	<TEXT identifier="UI_Save_CorruptedGame">保存ファイルが破損しています</TEXT>
+	<TEXT identifier="UI_Save_SavingStandardMessage">保存しています。本体の
+電源を切らないでください</TEXT>
+	<TEXT identifier="UI_Save_NoGamesFound">保存されているゲーム データは
+ありません</TEXT>
+	<TEXT identifier="UI_Save_Overwrite">保存されているゲーム データを上書きしますか?</TEXT>
+</BASIC>
+<BASIC header="Confirm">
+	<TEXT identifier="UI_Confirm_Quit">保存されていないゲーム データは
+失われます。続けますか?</TEXT>
+	<TEXT identifier="UI_Confirm_Load">保存されていないゲーム データは
+失われます。続けますか?</TEXT>
+	<TEXT identifier="UI_Confirm_LeaveMultiplayer">ゲームを抜けますか?</TEXT>
+	<TEXT identifier="UI_Confirm_EndMultiplayer">ゲームをやめますか?</TEXT>
+	<TEXT identifier="UI_Confirm_Overwrite">前回保存したゲーム データは
+上書きされます。 続けますか?</TEXT>
+	<TEXT identifier="UI_Confirm_ScoresNotPosted">このゲーマー プロフィールは Xbox LIVE に接続していません。 ハイ スコアを登録するには Xbox LIVE に接続する必要があります</TEXT>
+</BASIC>
+<BASIC header="Pause">
+	<TEXT identifier="UI_Pause_Paused">ポーズ中</TEXT>
+	<TEXT identifier="UI_Pause_Resume">ゲームに戻る</TEXT>
+	<TEXT identifier="UI_Pause_LoadGame">ゲームを読み込む</TEXT>
+	<TEXT identifier="UI_Pause_Help">遊び方 &amp; オプション</TEXT>
+	<TEXT identifier="UI_Pause_Leaderboards">ランキング</TEXT>
+	<TEXT identifier="UI_Pause_Achievements">実績</TEXT>
+	<TEXT identifier="UI_Pause_Quit">ゲームを終了</TEXT>
+</BASIC>
+<BASIC header="Lobby">
+	<TEXT identifier="UI_Lobby_Entering">ロビーに入ります...</TEXT>
+	<TEXT identifier="UI_Lobby_Players">プレイヤー</TEXT>
+	<TEXT identifier="UI_Lobby_GameOptions">ゲーム オプション</TEXT>
+	<TEXT identifier="UI_Lobby_Weapons">武器</TEXT>
+	<TEXT identifier="UI_Lobby_Starting3">ゲーム開始まで 3...</TEXT>
+	<TEXT identifier="UI_Lobby_Starting2">ゲーム開始まで 2...</TEXT>
+	<TEXT identifier="UI_Lobby_Starting1">ゲーム開始まで 1...</TEXT>
+</BASIC>
+<BASIC header="Quadscreen">
+	<TEXT identifier="UI_Quadscreen_Login">A でサインイン</TEXT>
+	<TEXT identifier="UI_Quadscreen_Begin">A を押してください</TEXT>
+	<TEXT identifier="UI_Quadscreen_Settings">X 設定</TEXT>
+	<TEXT identifier="UI_Quadscreen_Player1">プレイヤー 1</TEXT>
+	<TEXT identifier="UI_Quadscreen_Player2">プレイヤー 2</TEXT>
+	<TEXT identifier="UI_Quadscreen_Player3">プレイヤー 3</TEXT>
+	<TEXT identifier="UI_Quadscreen_Player4">プレイヤー 4</TEXT>
+</BASIC>
+<BASIC header="Single Player">
+	<TEXT identifier="UI_SinglePlayer_NewGame">最初から</TEXT>
+	<TEXT identifier="UI_SinglePlayer_LoadGame">ゲームを読み込む</TEXT>
+	<TEXT identifier="UI_SinglePlayer_SurvivalGame">サバイバル</TEXT>
+</BASIC>
+<BASIC header="Multiplayer">
+	<TEXT identifier="UI_Multiplayer_XboxLive">Xbox LIVE</TEXT>
+	<TEXT identifier="UI_Multiplayer_SystemLink">システム リンク</TEXT>
+	<TEXT identifier="UI_Multiplayer_Splitscreen">分割画面</TEXT>
+	<TEXT identifier="UI_XboxLive_QuickMatch">クイック マッチ</TEXT>
+	<TEXT identifier="UI_XboxLive_CustomMatch">カスタム マッチ</TEXT>
+	<TEXT identifier="UI_XboxLive_HostGame">ゲームをホスト</TEXT>
+	<TEXT identifier="UI_HostGame_PlayerMatch">プレイヤー マッチ</TEXT>
+	<TEXT identifier="UI_HostGame_RankedMatch">ランク マッチ</TEXT>
+	<TEXT identifier="UI_HostGame_PrivateMatch">プライベート マッチ</TEXT>
+	<TEXT identifier="UI_QuickMatch_PlayerMatch">プレイヤー マッチ</TEXT>
+	<TEXT identifier="UI_QuickMatch_RankedMatch">ランク マッチ</TEXT>
+	<TEXT identifier="UI_GameBrowser_HostGame">X ゲームをホスト</TEXT>
+	<TEXT identifier="UI_GameBrowser_Title">参加可能なマッチ</TEXT>
+	<TEXT identifier="UI_GameBrowser_NotFound">検索条件に合うゲームは
+ありませんでした</TEXT>
+	<TEXT identifier="UI_GameBrowser_Connecting">接続中...</TEXT>
+</BASIC>
+<BASIC header="Misc">
+	<TEXT identifier="UI_On">オン</TEXT>
+	<TEXT identifier="UI_Off">オフ</TEXT>
+	<TEXT identifier="UI_Survival_YouHaveDied">Game Over</TEXT>
+	<TEXT identifier="UI_Survival_FinalScore">ファイナル スコア:</TEXT>
+	<TEXT identifier="HUD_respawn_string">%d 秒後に復活できます</TEXT>
+	<TEXT identifier="HUD_respawn_now_string">アクション ボタンを押して復活...</TEXT>
+</BASIC>
+
+</LEVEL>
+	</file>
+</root>
