@@ -466,6 +466,7 @@ function menuButtonClicked()
         window.scrollTo(0, __saved_main_scroll_position);
     }
 }
+globalThis.menuButtonClicked = menuButtonClicked; //hack to prevent tree-shaking
 
 function switchToLanguage(new_language)
 {
@@ -696,6 +697,7 @@ function resizeEventFired(event)
 {
     recalculateTerminalHeaderHeight();
 }
+globalThis.resizeEventFired = resizeEventFired; //hack to prevent tree-shaking
 
 //One bind per key, at the moment.
 //Changable if we really care.
@@ -715,6 +717,8 @@ function keydownEventFired(event:KeyboardEvent)
     if (__keydown_event_bindings.has(event.key))
         __keydown_event_bindings.get(event.key)(event);
 }
+
+globalThis.keydownEventFired = keydownEventFired; //hack to prevent tree-shaking
 
 function loadLevelByIndexDelta(delta: number)
 {
@@ -754,11 +758,14 @@ function leftArrowKeydown(event)
     //loadLevel(preferred_scenario_name: string, language: string, level_id: number, terminal_id: number, terminal_mode_id: number = 0)
     loadLevelByIndexDelta(-1);
 }
+globalThis.leftArrowKeydown = leftArrowKeydown; //hack to prevent tree-shaking
+
 
 function rightArrowKeydown(event)
 {
     loadLevelByIndexDelta(1);
 }
+globalThis.rightArrowKeydown = rightArrowKeydown; //hack to prevent tree-shaking
 
 function scrollToTerminal(terminal: number, terminal_section: number)
 {
@@ -1123,7 +1130,7 @@ function updateLeftSidebar()
                 element.classList.add("configuration-button-selected");
             }
             languages_element.appendChild(element);*/
-        });
+        }
     }
     //configuration_element?.appendChild(document.createElement("hr"));
     //levels:
@@ -2900,6 +2907,7 @@ function PIDHandleConversation(starting_instruction_position:number, ending_inst
         }
         return p;
     }
+    
     function outputSimpleMessageSingle(holder: HTMLElement, header: string, message: string, container_type: string = "p")
     {
         return outputSimpleMessages(holder, header, [message], container_type);
@@ -5850,7 +5858,6 @@ async function ContentSetup()
     bindFunctionForKeydown("ArrowLeft", leftArrowKeydown);
     bindFunctionForKeydown("ArrowRight", rightArrowKeydown);
 }
-
 
 if (document.readyState === "loading")
 {
