@@ -3512,6 +3512,14 @@ function terminalDisplayLevel(level_id: number, target_terminal_id: number)
             let image_dimensions = updateTerminalImageDimensions(image_element, image_url);
             let min_width = Math.max(640, image_dimensions[0]);
             image_element.src = image_url.pathname;
+            if (image_dimensions[0] > 0)
+            {
+                image_element.width = image_dimensions[0];
+            }
+            if (image_dimensions[1] > 0)
+            {
+                image_element.height = image_dimensions[1];
+            }
             image_element.style.width = String(min_width) + "px";
             image_element.style.height = "auto";
             //image_dimensions[0]
