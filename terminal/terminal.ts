@@ -5389,16 +5389,16 @@ async function loadLevel(scenario:string, version:string, language:string, level
                 }
                 else if (level_filename_lookup.has(filename))
                 {
-                    let level_index = level_filename_lookup.get(filename);
+                    let level_i = level_filename_lookup.get(filename);
 
-                    //let level_name = __viewer_state.terminal_collection.level_names[level_index];
-                    terminals.levels_xml.set(level_index, file_node);
+                    //let level_name = __viewer_state.terminal_collection.level_names[level_i];
+                    terminals.levels_xml.set(level_i, file_node);
 
                     /*let level_name = file_node.querySelector("LEVEL")?.getAttribute("name");
                     terminals.levels_xml.set(level_name, file_node);
                     //__viewer_state.terminal_collection.level_names.push(level_name);
-                    __viewer_state.terminal_collection.level_names[level_index] = level_name;
-                    __viewer_state.terminal_collection.level_index_for_name.set(level_name, level_index);*/
+                    __viewer_state.terminal_collection.level_names[level_i] = level_name;
+                    __viewer_state.terminal_collection.level_index_for_name.set(level_name, level_i);*/
                 }
                 else
                 {
@@ -5502,9 +5502,9 @@ async function loadLevel(scenario:string, version:string, language:string, level
         
 
 
-        for (let [level_index, level_text] of terminals.level_text)
+        for (let [level_i, level_text] of terminals.level_text)
         {
-            __viewer_state.terminal_collection.levels_with_pages.set(level_index, true);
+            __viewer_state.terminal_collection.levels_with_pages.set(level_i, true);
         }
 
         if (!__viewer_state.terminal_collection.levels_with_pages.has(level_index))
@@ -5713,11 +5713,20 @@ async function loadLevel(scenario:string, version:string, language:string, level
 
     if ("chapter names" in __viewer_state.scenario_data)
     {
-        for (let [level_index, name] of Object.entries(__viewer_state.scenario_data["chapter names"]))
+        for (let [level_i, name] of Object.entries(__viewer_state.scenario_data["chapter names"]))
         {
-            __viewer_state.terminal_collection.chapter_names.set(parseInt(level_index), name);
+            __viewer_state.terminal_collection.chapter_names.set(parseInt(level_i), name);
         }
     }
+    
+    //Verify level_index is a level:
+    
+    if (!__viewer_state.terminal_collection.level_names.has(level_index))
+    {
+        level_index = __viewer_state.terminal_collection.level_names.keys().next().value;
+    }
+    
+    
     //console.log("__viewer_state.terminal_collection.level_indices = " + printableForm(__viewer_state.terminal_collection.level_indices));
     //console.log("__viewer_state.terminal_collection.reverse_level_indices = " + printableForm(__viewer_state.terminal_collection.reverse_level_indices));
 
