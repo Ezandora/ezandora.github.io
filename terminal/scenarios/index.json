@@ -40,6 +40,10 @@
                         "English":"Marathon 2/Retail/English/",
                         "Japanese":"Marathon 2/Retail/Japanese/"
                         },
+                    "PC":
+                    {
+                        "English":"Marathon 2/PC/English/"
+                    },
                     "Marathon: Durandal":
                     {
                         "path":"Marathon 2/Marathon Durandal/"
