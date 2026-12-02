@@ -74,6 +74,18 @@
             "default version":"Retail",
             "category":"Bungie",
             "importance":"0"
+        },
+        {
+            "name":"Missed Island",
+            "versions":
+            {
+                "1.0":
+                {
+                    "Nerd":"community/Missed Island/1.0/Nerd/"
+                }
+            },
+            "category":"Community",
+            "importance":"0"
         }
 
     ],
