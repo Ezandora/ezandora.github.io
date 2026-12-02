@@ -19,11 +19,11 @@
                     "Demo v0.0":{"English":"Marathon 1/Demo/v0.0/English/"},
                     "Demo v1.2":{"English":"Marathon 1/Demo/v1.2/English/"},
                     "Retail":
-                        {
-                        "English":"Marathon 1/English/",
-                        "Japanese":"Marathon 1/Japanese/",
-                        "French":"Marathon 1/French/"
-                        }
+                    {
+                        "English":"Marathon 1/Retail 1.2/English/",
+                        "Japanese":"Marathon 1/Retail 1.2/Japanese/",
+                        "French":"Marathon 1/Retail 1.2/French/"
+                    }
                 },
             "default version":"Retail",
             "category":"Bungie",
@@ -76,17 +76,49 @@
             "importance":"0"
         },
         {
-            "name":"Missed Island",
-            "versions":
+            "type":"automatic",
+            "paths":
+            [
+                "community/Devil in a Blue Dress/1.5/English/",
+                "community/Devil in a Blue Dress/2.2/English/",
+                "community/Devil in a Blue Dress/2.3.1J/japanese/",
+                "community/Marathon RED/FULL/English/",
+                "community/Marathon Dissent/1.2/English/",
+                "community/Eternal/1.1.0/English/",
+                "community/Eternal/1.2.1/English/",
+                "community/The Black Series/G12/English/",
+                "community/Tempus Irae/1.1/English/",
+                "community/Tempus Irae/Tempus Irae 2 - The Lost Levels/English/",
+                "community/Rubicon/AO/English/",
+                "community/Rubicon/X/English/",
+                "community/Marathon EVIL/1.5/English/",
+                "community/Excalibur Morgana's Revenge/2.0/English/",
+                "community/Mararthon Yuge/1.2/English...?/",
+                "community/Marathon Istoria/1.1/English/",
+                "community/Marathon Phoenix/1.4.2/English/",
+                "community/Tempus Irae/Redux/English/",
+                "community/Apotheosis X/1.1/English"
+            ],
+            "default paths":
             {
-                "1.0":
-                {
-                    "Nerd":"community/Missed Island/1.0/Nerd/"
-                }
+                "community/Tempus Irae/1.1/English/":true,
+                "community/Devil in a Blue Dress/2.2/English/":true,
+                "community/Rubicon/X/English/":true,
+                "community/Eternal/1.2.1/English/":true
             },
-            "category":"Community",
+            "category":"Community Scenarios",
+            "importance":"0"
+        },
+        {
+            "type":"automatic",
+            "paths":
+            [
+                "community/Missed Island/1.0/Nerd/"
+            ],
+            "category":"Community Maps",
             "importance":"0"
         }
+
 
     ],
     "default":

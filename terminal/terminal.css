@@ -487,7 +487,7 @@ a:hover
 .terminal-screen-content-child-image
 {
     /*width:calc(var(--screen-scaling) * 307px);*/
-    width:calc(var(--screen-scaling) * 324px);
+    min-width:calc(var(--screen-scaling) * 324px);
     display:flex;
     flex-shrink:0;
     justify-content: center;
@@ -565,7 +565,7 @@ a:hover
     }
     .terminal-screen-content-child-image
     {
-        width:calc(var(--screen-scaling) * 307px);
+        min-width:calc(var(--screen-scaling) * 307px);
         /*display:unset;
         justify-content: unset;
         align-items: unset;*/

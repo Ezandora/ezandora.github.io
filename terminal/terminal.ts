@@ -609,10 +609,14 @@ function getTerminalImageDimensions(image_url:URL): number[]
     return [0, 0];
 }
 
-function updateTerminalImageDimensions(image_element: HTMLImageElement, image_url: URL): number[]
+function updateTerminalImageDimensions(image_element: HTMLImageElement, image_url: URL, within_terminal:boolean): number[]
 {
     let image_dimensions = getTerminalImageDimensions(image_url);
 
+    if (image_dimensions[0] > 640 && within_terminal)
+    {
+        image_dimensions[0] = 640;
+    }
     if (image_dimensions[0] > 0)
     {
         image_element.width = image_dimensions[0];
@@ -2092,7 +2096,7 @@ function constructTerminalScreenHTML(screen:TerminalScreen)
         {
             let image_element = document.createElement("img");
             image_element.src = String(screen.image_url);
-            updateTerminalImageDimensions(image_element, screen.image_url);
+            updateTerminalImageDimensions(image_element, screen.image_url, true);
             //image_element.style.scale = "2.0";
             //image_element.style.alignItems = "center";
             image_element.style.zoom = String(__screen_scaling);
@@ -2615,7 +2619,7 @@ function PIDDisplayItems(super_container: HTMLElement)
                 target_url.pathname += leftPad(String(picture_id), 3, "0");
                 target_url.pathname += ".png";
                 image_element.src = target_url.href;
-                updateTerminalImageDimensions(image_element, target_url);
+                updateTerminalImageDimensions(image_element, target_url, false);
             }
             image_element.style.padding = "1em";
             image_element.style.width = "123px";
@@ -5769,10 +5773,64 @@ async function loadContent()
     }
     let scenario_index = await scenario_response.json();
     __default_data = scenario_index["default"];
+
+    let new_scenarios = {}
+    for (let scenario of scenario_index["scenarios"])
+    {
+        //Convert automatic paths into full paths:
+        if (!("type" in scenario && scenario["type"] === "automatic"))
+        {
+            continue;
+        }
+        scenario["paths"] = scenario["paths"].sort();
+        for (let path of scenario["paths"])
+        {
+            let split = path.split("/");
+            let pos = 0;
+            if (split[pos] === "community")
+                pos += 1;
+            let scenario_name = split[pos];
+            pos += 1;
+            let scenario_version = split[pos];
+            pos += 1;
+            let scenario_language = split[pos];
+            pos += 1;
+
+            let new_scenario = {};
+            if (scenario_name in new_scenarios)
+            {
+                new_scenario = new_scenarios[scenario_name];
+            }
+            else
+            {
+                new_scenarios[scenario_name] = new_scenario;
+            }
+            new_scenario["name"] = scenario_name;
+            new_scenario["category"] = scenario["category"];
+            new_scenario["importance"] = scenario["importance"];
+
+            if ("default paths" in scenario && path in scenario["default paths"])
+                new_scenario["default version"] = scenario_version;
+
+            if (!("versions" in new_scenario))
+                new_scenario["versions"] = {}
+            if (!(scenario_version in new_scenario["versions"]))
+                new_scenario["versions"][scenario_version] = {};
+            new_scenario["versions"][scenario_version][scenario_language] = path;
+        }
+    }
+    for (let scenario_name of Object.keys(new_scenarios))
+    {
+        let scenario = new_scenarios[scenario_name];
+        //console.log("adding scenario " + printableForm(scenario));
+        scenario_index["scenarios"].push(scenario);
+    }
     //console.log("source_urls = " + printableForm(source_urls));
     //Parse basic scenario data:
     for (let scenario of scenario_index["scenarios"])
     {
+        if ("type" in scenario && scenario["type"] === "automatic")
+            continue;
         let info: ScenarioInfo = new ScenarioInfo();
         info.name = scenario.name;
         if ("path" in scenario)

@@ -1,0 +1,91 @@
+{
+    "name":"Devil in a Blue Dress v1.5",
+    "type":"M1",
+    "image path":"Pictures/",
+    "terminal path":"terminals.json",
+    "level filenames":
+    {
+        "0":"00.txt",
+        "1":"01.txt",
+        "2":"02.txt",
+        "3":"03.txt",
+        "4":"04.txt",
+        "5":"05.txt",
+        "6":"06.txt",
+        "7":"07.txt",
+        "8":"08.txt",
+        "9":"09.txt",
+        "10":"10.txt",
+        "11":"11.txt",
+        "12":"12.txt",
+        "13":"13.txt",
+        "14":"14.txt",
+        "15":"15.txt",
+        "16":"16.txt",
+        "17":"17.txt",
+        "18":"18.txt",
+        "19":"19.txt",
+        "20":"20.txt"
+    },
+    "STR# 135":
+    [
+        "Information Terminal",
+        "Opening Connection to ß.4.5-23",
+        "CAS.qterm//CyberAcme Systems Inc.",
+        "<931.461.60231.14.vt920>",
+        "UESCTerm 802.11 (remote override)",
+        "PgUp/PgDown/Arrows To Scroll",
+        "Return/Enter To Acknowledge",
+        "Disconnecting...",
+        "Connection Terminated.",
+        "%H%M %m.%d.%Y"
+    ],
+    "Terminal annotations":
+    {
+    },
+    "level names":
+    {
+        "0":"Space Walk",
+        "1":"Hostage",
+        "2":"Who put the crack in the Liberty Bell?",
+        "3":"You, That's Who!",
+        "4":"Click",
+        "5":"Skinner Box",
+        "6":"Let The Lava Lead You",
+        "7":"With a little help",
+        "8":"Bavarians at the Gate...",
+        "9":"Let's get out of here!",
+        "10":"the pit",
+        "11":"Free Falling",
+        "12":"Med Lab",
+        "13":"Engineering",
+        "14":"Jaunt",
+        "15":"Sensori OverLord",
+        "16":"Galactica II",
+        "17":"The Tower of Babel",
+        "18":"Aye Matey!",
+        "19":"Bats in the Belfry",
+        "20":"Ambush!",
+        "256":"End Screen"
+    },
+    "chapter screens":
+    {
+        "1":"10001",
+        "8":"10008",
+        "14":"10014",
+        "18":"10018",
+        "256":["10100", "10101"]
+    },
+
+    "chapter names":
+    {
+        "1":"Discovery",
+        "8":"Treachery",
+        "14":"Showdown",
+        "18":"Retribution"
+    },
+    "image dimensions":
+    {
+        "logo.png":[87,82]
+    }
+}
