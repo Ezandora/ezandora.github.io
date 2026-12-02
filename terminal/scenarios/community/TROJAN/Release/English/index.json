@@ -1,0 +1,115 @@
+{
+    "name":"TROJAN",
+    "type":"M1",
+    "image path":"Pictures/",
+    "terminal path":"terminals.json",
+    "level filenames":
+    {
+        "0":"00.txt",
+        "1":"01.txt",
+        "2":"02.txt",
+        "3":"03.txt",
+        "4":"04.txt",
+        "5":"05.txt",
+        "6":"06.txt",
+        "7":"07.txt",
+        "8":"08.txt",
+        "9":"09.txt",
+        "10":"10.txt",
+        "11":"11.txt",
+        "12":"12.txt",
+        "13":"13.txt",
+        "14":"14.txt",
+        "15":"15.txt",
+        "16":"16.txt",
+        "17":"17.txt",
+        "18":"18.txt",
+        "19":"19.txt",
+        "20":"20.txt",
+        "21":"21.txt",
+        "22":"22.txt",
+        "23":"23.txt",
+        "24":"24.txt",
+        "25":"25.txt",
+        "26":"26.txt",
+        "27":"27.txt"
+    },
+    "STR# 135":
+    [
+        "",
+        "Connecting...",
+        "<Dlog-Trnsl.23578.rsan>",
+        "<34781.6567.435.az546>",
+        "CC <OpSys3.5> Term Access",
+        "PgUp/PgDown/Arrows To Scroll",
+        "Return/Enter To Acknowledge",
+        "Disconnecting...",
+        "Connection Terminated.",
+        "CyberCorp Com Systems "
+    ],
+    "Terminal annotations":
+    {
+    },
+    "level names":
+    {
+        "0":"Archangael Death",
+        "1":"Arrival",
+        "2":"Command And Control",
+        "3":"The Roach Farm",
+        "4":"Citizen Cain",
+        "5":"(deleted)",
+        "6":"Frying Tonight!",
+        "7":"Boy Are My Arms Tired",
+        "8":"Can't Be Too Careful... Nowadays",
+        "9":"No More TV Dinners",
+        "10":"You Were Dead, Now You Are Restored",
+        "11":"Say Bro'...Are You Willing And Abel?",
+        "12":"Big Pig",
+        "13":"Burn Burn Burn!!",
+        "14":"Damage Is Our Middle Name",
+        "15":"Aggressive Marketing",
+        "16":"Death of Drummand",
+        "17":"Doughnuts For Dinner",
+        "18":"Say It With Grenades",
+        "19":"Electric",
+        "20":"Lune Noire",
+        "21":"Savage Streak",
+        "22":"LovePuppy 23",
+        "23":"Eat Your Microwave",
+        "24":"Non Dormit, Qui Custodit",
+        "25":"Have Gun, Will Travel",
+        "26":"From Our Bacon Menu",
+        "27":"Dance The Last Waltz With Me",
+        "256":"End Screen"
+    },
+    "chapter screens":
+    {
+        "0":"10000",
+        "1":"10001",
+        "4":"10004",
+        "7":"10007",
+        "12":"10012",
+        "15":"10015",
+        "20":"10020",
+        "24":"10024",
+        "27":"10027",
+        "256":["10100", "10101"]
+    },
+
+    "chapter names":
+    {
+        "0":"prelude",
+        "1":"arrival",
+        "4":"chain",
+        "7":"mines",
+        "12":"gencorp",
+        "15":"espionage",
+        "20":"alienship",
+        "24":"revelations",
+        "27":"escape"
+    },
+    "image dimensions":
+    {
+        "logo.png":[87,82]
+    }
+}
