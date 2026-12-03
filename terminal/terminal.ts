@@ -1043,7 +1043,13 @@ function updateLeftSidebar()
         //versions_element.style.setProperty("--configuration-background-hue", "0");
         versions_element.style.setProperty("--configuration-color", versions_element.style.color);
         configuration_element_fragment?.appendChild(versions_element);
-        createSubtitleElement("Versions", versions_element);
+
+        let version_name = "Versions";
+        if ("version subtitle override" in __viewer_state.scenario_data)
+        {
+            version_name = __viewer_state.scenario_data["version subtitle override"];
+        }
+        createSubtitleElement(version_name, versions_element);
         for (let [version, json_path] of versions)
         {
             createConfigurationButton(versions_element,
