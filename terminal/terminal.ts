@@ -1013,7 +1013,7 @@ function updateLeftSidebar()
         scenarios_element.appendChild(element);
         for (let scenario_info of scenarios)
         {
-            createConfigurationButton(scenarios_element,
+            let scenario_button = createConfigurationButton(scenarios_element,
                 scenario_info.name,
                 (scenario_info.name !== __viewer_state.terminal_collection.name),
                 scenario_info.name,
@@ -1023,6 +1023,11 @@ function updateLeftSidebar()
                 -1,
                 0
             );
+            if (scenario_info.name === "Divine Twilight")
+            {
+                scenario_button.style.setProperty("--configuration-color", "white");
+                scenario_button.style.color = "white";
+            }
         }
     }
 
