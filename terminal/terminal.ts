@@ -3467,6 +3467,9 @@ function terminalDisplayLevel(level_id: number, target_terminal_id: number)
     midcontainer.style.overflowY = "auto";
     /*midcontainer.style.flexShrink = "1";*/
     midcontainer.style.containerType = "inline-size";
+    midcontainer.tabIndex = "1";
+    midcontainer.style.outline = "none";
+    midcontainer.autofocus = true;
     supercontainer.appendChild(midcontainer);
     let container = document.createElement("div");
     container.classList.add("terminal-display-inner-container")
@@ -5022,6 +5025,7 @@ function terminalDisplayLevel(level_id: number, target_terminal_id: number)
 
     //Clear out previous and finalize:
     terminal_display_element.replaceChildren(terminal_display_element_fragment);
+    midcontainer.focus();
     terminal_display_element.classList.value = "terminal_display"; //clear classes
 
     if (__viewer_state.settings.render_native_xbla)

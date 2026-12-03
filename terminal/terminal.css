@@ -149,7 +149,7 @@ a:hover
 
 .terminal_display
 {
-    outline:none; /* Disable focus outline, which looks ugly and doesn't give useful information: */
+    /*outline:none;*/ /* Disable focus outline, which looks ugly and doesn't give useful information: */
     padding-left:7px;
     padding-right:7px;
     /*overflow-x:hidden;*/
