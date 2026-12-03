@@ -444,6 +444,7 @@ a:hover
     justify-content: space-between;
     align-items: center;
     gap:1ch;
+    color:var(--terminal-clut-color-index-17);
 }
 .terminal_screen_margin_left
 {

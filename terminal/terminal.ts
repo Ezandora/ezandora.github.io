@@ -547,6 +547,15 @@ function lookupMacCLUTColor(color_index)
     if (__viewer_state.terminal_collection.type === TerminalCollectionType.MDXBLA)
         return convertMacCLUTToCSSColor(lookupDefaultSetting("clut 130")[color_index]);
 
+    let clut_sRGB = lookupDefaultSetting("clut 130 sRGB normalized");
+    if (clut_sRGB)
+    {
+        let color = clut_sRGB[color_index];
+        if (color.length === 3)
+        {
+            return "color(srgb " + color.join(" ") + ")";
+        }
+    }
     //I generated the Display P3 CLUT values by using ColorSync Utility's calculator.
     //Tried using transicc, but it had Issues with 16-bit numbers.
     //Convert to 0-1:
@@ -2006,9 +2015,11 @@ function constructTerminalScreenHTML(screen:TerminalScreen)
         //let top_left_text = document.createElement("div");
 
         //console.log("screen.header_right_text = " + screen.header_right_text);
-        let left_element = rasterTextForClassicFormattingSingular(screen.margin_text.header_left_text);
+        let left_element = document.createElement("div");
+        left_element.textContent = screen.margin_text.header_left_text;
         left_element.classList.add("terminal_screen_margin_left");
-        let right_element = rasterTextForClassicFormattingSingular(screen.margin_text.header_right_text);
+        let right_element = document.createElement("div");
+        right_element.textContent = screen.margin_text.header_right_text;
         right_element.classList.add("terminal_screen_margin_right");
         top_element.appendChild(left_element);
         top_element.appendChild(right_element);
@@ -2179,10 +2190,12 @@ function constructTerminalScreenHTML(screen:TerminalScreen)
     screen_element.appendChild(bottom_element);
 
     {
-        let left_element = rasterTextForClassicFormattingSingular(screen.margin_text.footer_left_text);
+        let left_element = document.createElement("div");
+        left_element.textContent = screen.margin_text.footer_left_text;
         bottom_element.appendChild(left_element);
         left_element.classList.add("terminal_screen_margin_left");
-        let right_element = rasterTextForClassicFormattingSingular(screen.margin_text.footer_right_text);
+        let right_element = document.createElement("div");
+        right_element.textContent = screen.margin_text.footer_right_text;
         bottom_element.appendChild(right_element);
         right_element.classList.add("terminal_screen_margin_right");
     }
@@ -4226,41 +4239,41 @@ function terminalDisplayLevel(level_id: number, target_terminal_id: number)
         let str_135 = lookupDefaultSetting("STR# 135");
 
         let logon_margin_text = new MarginText();
-        logon_margin_text.header_left_text = "$C2" + str_135[2 - 1]; //2, \u00DF for ß
-        logon_margin_text.header_right_text = "$C2" + str_135[10 - 1]; //10
-        logon_margin_text.footer_left_text = "$C2" + str_135[3 - 1] //3
-        logon_margin_text.footer_right_text = "$C2" + str_135[4 - 1] //4
+        logon_margin_text.header_left_text = str_135[2 - 1]; //2, \u00DF for ß
+        logon_margin_text.header_right_text = str_135[10 - 1]; //10
+        logon_margin_text.footer_left_text = str_135[3 - 1] //3
+        logon_margin_text.footer_right_text = str_135[4 - 1] //4
 
         let logoff_margin_text = new MarginText();
-        logoff_margin_text.header_left_text = "$C2" + str_135[8 - 1] //8
-        logoff_margin_text.header_right_text = "$C2" + str_135[10 - 1]; //10
-        logoff_margin_text.footer_left_text = "$C2" + str_135[3 - 1] //3
-        logoff_margin_text.footer_right_text = "$C2" + str_135[4 - 1] //4
+        logoff_margin_text.header_left_text = str_135[8 - 1] //8
+        logoff_margin_text.header_right_text = str_135[10 - 1]; //10
+        logoff_margin_text.footer_left_text = str_135[3 - 1] //3
+        logoff_margin_text.footer_right_text = str_135[4 - 1] //4
 
         let active_margin_text = new MarginText();
-        active_margin_text.header_left_text = "$C2" + str_135[5 - 1]; //5
-        active_margin_text.header_right_text = "$C2" + str_135[10 - 1]; //10
-        active_margin_text.footer_left_text = "$C2" + str_135[6 - 1]; //6
-        active_margin_text.footer_right_text = "$C2" + str_135[7 - 1]; //7
+        active_margin_text.header_left_text = str_135[5 - 1]; //5
+        active_margin_text.header_right_text = str_135[10 - 1]; //10
+        active_margin_text.footer_left_text = str_135[6 - 1]; //6
+        active_margin_text.footer_right_text = str_135[7 - 1]; //7
 
 
         //FIXME this should probably be moved to the index.json specifications
         if (__viewer_state.terminal_collection.language === "Japanese" && TerminalCollectionTypeIsBaseGame(__viewer_state.terminal_collection.type))
         {
-            logon_margin_text.header_left_text = "$C2ß.4.5-23 と接続開始中"; //2
-            //logon_margin_text.header_right_text = "$C2" + str_135[10 - 1]; //10
-            //logon_margin_text.footer_left_text = "$C2CAS.qterm//CyberAcme Systems Inc."; //3
-            //logon_margin_text.footer_right_text = "$C2<931.461.60231.14.vt920>"; //4
+            logon_margin_text.header_left_text = "ß.4.5-23 と接続開始中"; //2
+            //logon_margin_text.header_right_text = str_135[10 - 1]; //10
+            //logon_margin_text.footer_left_text = "CAS.qterm//CyberAcme Systems Inc."; //3
+            //logon_margin_text.footer_right_text = "<931.461.60231.14.vt920>"; //4
 
-            logoff_margin_text.header_left_text = "$C2接続切断..."; //8
-            //logoff_margin_text.header_right_text = "$C2" + str_135[10 - 1]; //10
-            //logoff_margin_text.footer_left_text = "$C2CAS.qterm//CyberAcme Systems Inc."; //3
-            //logoff_margin_text.footer_right_text = "$C2<931.461.60231.14.vt920>"; //4
+            logoff_margin_text.header_left_text = "接続切断..."; //8
+            //logoff_margin_text.header_right_text = str_135[10 - 1]; //10
+            //logoff_margin_text.footer_left_text = "CAS.qterm//CyberAcme Systems Inc."; //3
+            //logoff_margin_text.footer_right_text = "<931.461.60231.14.vt920>"; //4
 
-            //active_margin_text.header_left_text = "$C2UESCTerm 802.11 (remote override)"; //5
-            //active_margin_text.header_right_text = "$C2" + str_135[10 - 1]; //10
-            active_margin_text.footer_left_text = "$C2PgUp/PgDown/矢印キーでスクロール"; //6
-            active_margin_text.footer_right_text = "$C2Return/Enterキーで了解"; //7
+            //active_margin_text.header_left_text = "UESCTerm 802.11 (remote override)"; //5
+            //active_margin_text.header_right_text = str_135[10 - 1]; //10
+            active_margin_text.footer_left_text = "PgUp/PgDown/矢印キーでスクロール"; //6
+            active_margin_text.footer_right_text = "Return/Enterキーで了解"; //7
         }
 
 
@@ -5278,6 +5291,12 @@ async function loadLevel(scenario:string, version:string, language:string, level
         let color_specification = lookupTerminalTextColor(color_index);
         document.documentElement.style.setProperty("--terminal-color-index-" + color_index, color_specification);
     }
+    for (let color_index = 0; color_index < 26; color_index += 1)
+    {
+        let color_specification = lookupMacCLUTColor(color_index);
+        document.documentElement.style.setProperty("--terminal-clut-color-index-" + color_index, color_specification);
+    }
+
     document.documentElement.style.setProperty("--terminal-header-background-color", lookupMacCLUTColor(16));
     document.documentElement.style.setProperty("--terminal-header-text-color", lookupMacCLUTColor(17));
 
