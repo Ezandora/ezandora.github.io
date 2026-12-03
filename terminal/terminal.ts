@@ -559,10 +559,17 @@ function lookupMacCLUTColor(color_index)
     //I generated the Display P3 CLUT values by using ColorSync Utility's calculator.
     //Tried using transicc, but it had Issues with 16-bit numbers.
     //Convert to 0-1:
+    let lookup_key = "clut 130 Display P3";
+    let color_space = "display-p3";
+    if ("use sRGB" in __viewer_state.scenario_data)
+    {
+        lookup_key = "clut 130";
+        color_space = "sRGB";
+    }
     let clut_value = [];
-    for (let x of lookupDefaultSetting("clut 130 Display P3")[color_index])
+    for (let x of lookupDefaultSetting(lookup_key)[color_index])
         clut_value.push(x / 65535.0);
-    return "color(display-p3 " + clut_value.join(" ") + ")";
+    return "color(" + color_space + " " + clut_value.join(" ") + ")";
 }
 
 function lookupTerminalTextColor(color_index)
@@ -622,10 +629,13 @@ function updateTerminalImageDimensions(image_element: HTMLImageElement, image_ur
 {
     let image_dimensions = getTerminalImageDimensions(image_url);
 
-    if (image_dimensions[0] > 640 && within_terminal)
+    /*if (within_terminal)
     {
-        image_dimensions[0] = 640;
-    }
+        if (image_dimensions[0] > 640)
+        {
+            image_dimensions[0] = 640;
+        }
+    }*/
     if (image_dimensions[0] > 0)
     {
         image_element.width = image_dimensions[0];
@@ -696,7 +706,7 @@ function updateTerminalScaleFactor()
 }
 
 
-function recalculateTerminalHeaderHeight()
+/*function recalculateTerminalHeaderHeight()
 {
     //or scrollHeight
     let header_height = document.getElementsByClassName("terminal-header")[0].getBoundingClientRect().height;
@@ -704,13 +714,13 @@ function recalculateTerminalHeaderHeight()
     let terminal_header_height = String(Math.floor(header_height)) + "px";
     //console.log("terminal_header_height = " + terminal_header_height);
     document.documentElement.style.setProperty("--terminal-header-height", terminal_header_height);
-}
+}*/
 
-function resizeEventFired(event)
+/*function resizeEventFired(event)
 {
     recalculateTerminalHeaderHeight();
-}
-globalThis.resizeEventFired = resizeEventFired; //hack to prevent tree-shaking
+}*/
+//globalThis.resizeEventFired = resizeEventFired; //hack to prevent tree-shaking
 
 //One bind per key, at the moment.
 //Changable if we really care.
@@ -1652,6 +1662,51 @@ function updatePageURLToSearchParams(scenario: string, version:string, language:
 }
 
 
+function replaceTerminalPercentageFormatting(line: string)
+{
+    if (line.includes("%"))
+    {
+        if (__viewer_state.terminal_collection.type === TerminalCollectionType.M1 && line.includes("%r"))
+        {
+            //checked both the J and F binaries, they don't translate this:
+            line = line.replaceAll("%r", "The colony has been wiped out. Phhht! Just like that.");
+        }
+        //HMmdY
+        if (line.includes("%H"))
+        {
+            let value = Math.floor(__viewer_state.time_simulation / 60) % 60;
+            line = line.replaceAll("%H", leftPad(String(value), 2, "0"));
+        }
+        if (line.includes("%M"))
+        {
+            let value = __viewer_state.time_simulation % 60;
+            line = line.replaceAll("%M", leftPad(String(value), 2, "0"));
+        }
+        let format_m = 5;
+        let format_d = 10;
+        let format_Y = 2337;
+        if (__viewer_state.terminal_collection.type === TerminalCollectionType.M1)
+        {
+            format_m = 8;
+            format_d = 24;
+            format_Y = 2337;
+        }
+        if (line.includes("%m"))
+        {
+            line = line.replaceAll("%m", leftPad(String(format_m), 2, "0"));
+        }
+        if (line.includes("%d"))
+        {
+            line = line.replaceAll("%d", leftPad(String(format_d), 2, "0"));
+        }
+        if (line.includes("%Y"))
+        {
+            line = line.replaceAll("%Y", leftPad(String(format_Y), 4, "0"));
+        }
+    }
+    return line;
+}
+
 function calculateTerminalLineFormatting(lines:string[], parse_state:TerminalParseState = new TerminalParseState())
 {
     //Parse terminal string into colors/bold/italics/etc:
@@ -1673,51 +1728,11 @@ function calculateTerminalLineFormatting(lines:string[], parse_state:TerminalPar
     let line_span_color_indices: number[][] = [];
 
 
-    let format_m = 5;
-    let format_d = 10;
-    let format_Y = 2337;
-    if (__viewer_state.terminal_collection.type === TerminalCollectionType.M1)
-    {
-        format_m = 8;
-        format_d = 24;
-        format_Y = 2337;
-    }
-
     for (let line of lines)
     {
         line = line.replaceAll("\t", " "); //tabs seem to be interpreted as spaces. see: electric sheep one
 
-        if (line.includes("%"))
-        {
-            if (__viewer_state.terminal_collection.type === TerminalCollectionType.M1 && line.includes("%r"))
-            {
-                //checked both the J and F binaries, they don't translate this:
-                line = line.replaceAll("%r", "The colony has been wiped out. Phhht! Just like that.");
-            }
-            //HMmdY
-            if (line.includes("%H"))
-            {
-                let value = Math.floor(__viewer_state.time_simulation / 60) % 60;
-                line = line.replaceAll("%H", leftPad(String(value), 2, "0"));
-            }
-            if (line.includes("%M"))
-            {
-                let value = __viewer_state.time_simulation % 60;
-                line = line.replaceAll("%M", leftPad(String(value), 2, "0"));
-            }
-            if (line.includes("%m"))
-            {
-                line = line.replaceAll("%m", leftPad(String(format_m), 2, "0"));
-            }
-            if (line.includes("%d"))
-            {
-                line = line.replaceAll("%d", leftPad(String(format_d), 2, "0"));
-            }
-            if (line.includes("%Y"))
-            {
-                line = line.replaceAll("%Y", leftPad(String(format_Y), 4, "0"));
-            }
-        }
+        line = replaceTerminalPercentageFormatting(line);
         if (line.includes("{tick}"))
         {
             //let seconds_since_start: number = Math.round(performance.now() / 1000);
@@ -2027,10 +2042,10 @@ function constructTerminalScreenHTML(screen:TerminalScreen)
 
         //console.log("screen.header_right_text = " + screen.header_right_text);
         let left_element = document.createElement("div");
-        left_element.textContent = screen.margin_text.header_left_text;
+        left_element.textContent = replaceTerminalPercentageFormatting(screen.margin_text.header_left_text);
         left_element.classList.add("terminal_screen_margin_left");
         let right_element = document.createElement("div");
-        right_element.textContent = screen.margin_text.header_right_text;
+        right_element.textContent = replaceTerminalPercentageFormatting(screen.margin_text.header_right_text);
         right_element.classList.add("terminal_screen_margin_right");
         top_element.appendChild(left_element);
         top_element.appendChild(right_element);
@@ -2118,7 +2133,21 @@ function constructTerminalScreenHTML(screen:TerminalScreen)
         {
             let image_element = document.createElement("img");
             image_element.src = String(screen.image_url);
-            updateTerminalImageDimensions(image_element, screen.image_url, true);
+            let image_dimensions = updateTerminalImageDimensions(image_element, screen.image_url, true);
+
+            //let max_image_dimensions = [268, 267];
+            //let max_image_dimensions = [308, 267];
+            let max_image_dimensions = [640, 320];
+            if ("max image dimensions for terminals" in __viewer_state.scenario_data)
+            {
+                max_image_dimensions = __viewer_state.scenario_data["max image dimensions for terminals"];
+            }
+            if (image_dimensions[0] > max_image_dimensions[0] || image_dimensions[1] > max_image_dimensions[1])
+            {
+                image_element.style.maxWidth = String(max_image_dimensions[0]) + "px";
+                image_element.style.maxHeight = String(max_image_dimensions[1]) + "px";
+                //image_element.style.height = "auto";
+            }
             //image_element.style.scale = "2.0";
             //image_element.style.alignItems = "center";
             image_element.style.zoom = String(__screen_scaling);
@@ -2202,11 +2231,11 @@ function constructTerminalScreenHTML(screen:TerminalScreen)
 
     {
         let left_element = document.createElement("div");
-        left_element.textContent = screen.margin_text.footer_left_text;
+        left_element.textContent = replaceTerminalPercentageFormatting(screen.margin_text.footer_left_text);
         bottom_element.appendChild(left_element);
         left_element.classList.add("terminal_screen_margin_left");
         let right_element = document.createElement("div");
-        right_element.textContent = screen.margin_text.footer_right_text;
+        right_element.textContent = replaceTerminalPercentageFormatting(screen.margin_text.footer_right_text);
         bottom_element.appendChild(right_element);
         right_element.classList.add("terminal_screen_margin_right");
     }
@@ -3342,7 +3371,7 @@ function PIDDisplayLevel(level_id: number, super_container:HTMLElement)
                 image_element.style.objectFit = "none";
                 image_element.style.objectPosition = "center";
                 image_element.style.paddingBottom = "1em";
-                updateTerminalImageDimensions(image_element, target_url);
+                updateTerminalImageDimensions(image_element, target_url, false);
             }
             if (false)
             {
@@ -3423,82 +3452,23 @@ function terminalDisplayLevel(level_id: number, target_terminal_id: number)
     //In Firefox, if we use 100cqw directly, it doesn't take into account the scrollbar despite scrollbar-gutter:stable being set.
     //So, this sets itself to 100% of the width of the parent - which DOES take that into account.
     //It then becomes the new source of 100 cqw.
+
+    let supercontainer = document.createElement("div");
+    supercontainer.classList.add("terminal-display-supercontainer");
+    terminal_display_element_fragment.appendChild(supercontainer);
+
+    //Midcontainer is exclusively for overflowY. Because CSS life is a nightmare!
+    let midcontainer = document.createElement("div");
+    midcontainer.style.overflowY = "auto";
+    /*midcontainer.style.flexShrink = "1";*/
+    midcontainer.style.containerType = "inline-size";
+    supercontainer.appendChild(midcontainer);
     let container = document.createElement("div");
     container.classList.add("terminal-display-inner-container")
-    terminal_display_element_fragment.appendChild(container);
+    midcontainer.appendChild(container);
 
     //Relayout:
     //let level_display_name = __viewer_state.terminal_collection.level_display_names[__viewer_state.terminal_collection.level_index_for_name.get(level_name)];
-    let title_container = document.createElement("div");
-    title_container.classList.add("terminal-header");
-    container.appendChild(title_container);
-
-    let left_arrow = document.createElement("div");
-    let svg_namespace = "http://www.w3.org/2000/svg";
-
-    {
-        //The arrow we want isn't on phones, so make it ourselves in SVG:
-        let left_arrow_svg = document.createElementNS(svg_namespace, "svg");
-        left_arrow_svg.setAttribute("viewBox", "0 0 1 1");
-        left_arrow_svg.setAttribute("width", String(24));
-        left_arrow_svg.setAttribute("height", String(24));
-        left_arrow.appendChild(left_arrow_svg);
-        let polygon_element = document.createElementNS(svg_namespace, "polygon");
-        polygon_element.setAttribute("fill", "currentColor");
-        polygon_element.setAttribute("points", "1.0,0.0 1.0,1.0 0,0.5");
-        left_arrow_svg.appendChild(polygon_element);
-
-        //left_arrow.innerHTML = "&larr;";
-        //left_arrow.innerHTML = "&#x25C0;"; //not visible on iOS
-        if (level_id > 0)
-        {
-            left_arrow.addEventListener("click", function () { loadLevelByIndexDelta(-1); });
-            left_arrow.classList.add("clickable");
-        }
-        else
-        {
-            left_arrow.style.opacity = 0;
-        }
-        left_arrow.classList.add("header-arrow");
-    }
-    title_container.appendChild(left_arrow);
-
-    let title_element = document.createElement("div");
-    title_element.textContent = level_name;
-    title_element.style.textAlign = "center";
-    title_container.appendChild(title_element);
-
-    let right_arrow = document.createElement("div");
-    let reverse_index_level_id = __viewer_state.terminal_collection.reverse_level_indices.get(level_id);
-    //if (level_id + 1 < __viewer_state.terminal_collection.level_names.size)
-
-    {
-
-        let right_arrow_svg = document.createElementNS(svg_namespace, "svg");
-        right_arrow_svg.setAttribute("viewBox", "0 0 1 1");
-        right_arrow_svg.setAttribute("width", String(24));
-        right_arrow_svg.setAttribute("height", String(24));
-        right_arrow.appendChild(right_arrow_svg);
-        let polygon_element = document.createElementNS(svg_namespace, "polygon");
-        polygon_element.setAttribute("fill", "currentColor");
-        polygon_element.setAttribute("points", "0.0,0.0 0.0,1.0 1.0,0.5");
-        right_arrow_svg.appendChild(polygon_element);
-
-        //right_arrow.innerHTML = "&rarr;";
-        //right_arrow.innerHTML = "&#x25B6;";
-
-        if (reverse_index_level_id + 1 < __viewer_state.terminal_collection.level_indices.length)
-        {
-            right_arrow.classList.add("clickable");
-            right_arrow.addEventListener("click", function () { loadLevelByIndexDelta(1); });
-        }
-        else
-        {
-            right_arrow.style.opacity = 0;
-        }
-        right_arrow.classList.add("header-arrow");
-    }
-    title_container.appendChild(right_arrow);
 
     //let language_data = __viewer_state.scenario_data["languages"][__viewer_state.terminal_collection.language];
     let image_base_url = new URL(getCurrentBaseURL()); //__scenarios_base_urls.get(__viewer_state.terminal_collection.name));
@@ -3537,7 +3507,7 @@ function terminalDisplayLevel(level_id: number, target_terminal_id: number)
 
             let image_url = constructTerminalImageURL(image_base_url, image_id, false);
             //console.log("image_url = " + printableForm(image_url));
-            let image_dimensions = updateTerminalImageDimensions(image_element, image_url);
+            let image_dimensions = updateTerminalImageDimensions(image_element, image_url, false);
             let min_width = Math.max(640, image_dimensions[0]);
             image_element.src = image_url.pathname;
             if (image_dimensions[0] > 0)
@@ -4062,7 +4032,7 @@ function terminalDisplayLevel(level_id: number, target_terminal_id: number)
                     let image_element = document.createElement("img");
                     let image_url = constructTerminalImageURL(image_base_url, image_src, false);
                     //image_element.style.width = "100%";
-                    let image_dimensions = updateTerminalImageDimensions(image_element, image_url);
+                    let image_dimensions = updateTerminalImageDimensions(image_element, image_url, false);
                     image_container.appendChild(image_element);
 
                     //Make sure the maximum size is Big, because we want the same impression it gave on monitors back in 1995:
@@ -4969,6 +4939,82 @@ function terminalDisplayLevel(level_id: number, target_terminal_id: number)
     	//container
     }
 
+
+    {
+        let title_container = document.createElement("div");
+        title_container.classList.add("terminal-header");
+        supercontainer.appendChild(title_container);
+
+        let left_arrow = document.createElement("div");
+        let svg_namespace = "http://www.w3.org/2000/svg";
+
+        {
+            //The arrow we want isn't on phones, so make it ourselves in SVG:
+            let left_arrow_svg = document.createElementNS(svg_namespace, "svg");
+            left_arrow_svg.setAttribute("viewBox", "0 0 1 1");
+            left_arrow_svg.setAttribute("width", String(24));
+            left_arrow_svg.setAttribute("height", String(24));
+            left_arrow.appendChild(left_arrow_svg);
+            let polygon_element = document.createElementNS(svg_namespace, "polygon");
+            polygon_element.setAttribute("fill", "currentColor");
+            polygon_element.setAttribute("points", "1.0,0.0 1.0,1.0 0,0.5");
+            left_arrow_svg.appendChild(polygon_element);
+
+            //left_arrow.innerHTML = "&larr;";
+            //left_arrow.innerHTML = "&#x25C0;"; //not visible on iOS
+            if (level_id > 0)
+            {
+                left_arrow.addEventListener("click", function () { loadLevelByIndexDelta(-1); });
+                left_arrow.classList.add("clickable");
+            }
+            else
+            {
+                left_arrow.style.opacity = 0;
+            }
+            left_arrow.classList.add("header-arrow");
+        }
+        title_container.appendChild(left_arrow);
+
+
+        let title_element = document.createElement("div");
+        title_element.textContent = level_name;
+        title_element.style.textAlign = "center";
+        title_element.style.alignContent = "center"; //vertical
+        title_container.appendChild(title_element);
+
+        let right_arrow = document.createElement("div");
+        let reverse_index_level_id = __viewer_state.terminal_collection.reverse_level_indices.get(level_id);
+        //if (level_id + 1 < __viewer_state.terminal_collection.level_names.size)
+
+        {
+
+            let right_arrow_svg = document.createElementNS(svg_namespace, "svg");
+            right_arrow_svg.setAttribute("viewBox", "0 0 1 1");
+            right_arrow_svg.setAttribute("width", String(24));
+            right_arrow_svg.setAttribute("height", String(24));
+            right_arrow.appendChild(right_arrow_svg);
+            let polygon_element = document.createElementNS(svg_namespace, "polygon");
+            polygon_element.setAttribute("fill", "currentColor");
+            polygon_element.setAttribute("points", "0.0,0.0 0.0,1.0 1.0,0.5");
+            right_arrow_svg.appendChild(polygon_element);
+
+            //right_arrow.innerHTML = "&rarr;";
+            //right_arrow.innerHTML = "&#x25B6;";
+
+            if (reverse_index_level_id + 1 < __viewer_state.terminal_collection.level_indices.length)
+            {
+                right_arrow.classList.add("clickable");
+                right_arrow.addEventListener("click", function () { loadLevelByIndexDelta(1); });
+            }
+            else
+            {
+                right_arrow.style.opacity = 0;
+            }
+            right_arrow.classList.add("header-arrow");
+        }
+        title_container.appendChild(right_arrow);
+    }
+
     //Clear out previous and finalize:
     terminal_display_element.replaceChildren(terminal_display_element_fragment);
     terminal_display_element.classList.value = "terminal_display"; //clear classes
@@ -4981,6 +5027,8 @@ function terminalDisplayLevel(level_id: number, target_terminal_id: number)
         terminal_display_element.classList.add("m1_display_mode");
     if (__viewer_state.terminal_collection.language === "Japanese" && TerminalCollectionTypeIsBaseGame(__viewer_state.terminal_collection.type))
         terminal_display_element.classList.add("base_japanese_display_mode");
+
+
     //Old finalize:
     //terminal_display_element?.appendChild(terminal_display_element_fragment);
 
@@ -5223,7 +5271,7 @@ async function loadLevel(scenario:string, version:string, language:string, level
         //console.log("target_url.pathname = " + target_url.pathname);
 
         // console.log("loading " + printableForm(target_url));
-        let index_response = await fetch(target_url, { cache: "force-cache", priority:"high" });
+        let index_response = await fetch(target_url, { priority:"high" });
 
         __viewer_state.scenario_data = await index_response.json();
         // console.log("loaded");
@@ -5341,13 +5389,13 @@ async function loadLevel(scenario:string, version:string, language:string, level
             let level_url = new URL(language_url);
             level_url.pathname += level_filename;
             //console.log("Requesting level URL " + printableForm(level_url));
-            let level_file_response_promise = fetch(level_url, { cache: "force-cache", priority:"high" });
+            let level_file_response_promise = fetch(level_url, { priority:"high" });
 
 
             let strings_url = new URL(language_url);
             strings_url.pathname += __viewer_state.scenario_data["translated strings filename"];
             //console.log("Requesting strings URL " + printableForm(strings_url));
-            let strings_xml_response_promise = fetch(strings_url, { cache: "force-cache", priority:"high" });
+            let strings_xml_response_promise = fetch(strings_url, { priority:"high" });
 
             let level_file_response = await level_file_response_promise;
             let strings_xml_response = await strings_xml_response_promise;
@@ -5390,7 +5438,7 @@ async function loadLevel(scenario:string, version:string, language:string, level
             let language_data = __viewer_state.scenario_data["languages"][language];
             let language_url = new URL(base_url, window.location.href);
             language_url.pathname += language_data["location path"];
-            let language_xml_response = await fetch(language_url, {cache:"force-cache"});
+            let language_xml_response = await fetch(language_url, {});
             let language_xml_text = await language_xml_response.text();
 
             let dom_parser = new DOMParser();
@@ -5521,7 +5569,7 @@ async function loadLevel(scenario:string, version:string, language:string, level
 
             let target_url = new URL(base_url);
             target_url.pathname += terminal_path;
-            let response = await fetch(target_url, { cache: "force-cache", priority: "high" });
+            let response = await fetch(target_url, { priority: "high" });
 
             let response_json = await response.json();
             if (response_json)
@@ -5550,7 +5598,7 @@ async function loadLevel(scenario:string, version:string, language:string, level
         /*let level_filename = __viewer_state.current_scenario_data["level filenames"][level_index];
         let level_url = new URL(language_url);
         level_url.pathname += level_filename;
-        let level_file_response_promise = fetch(level_url, { cache: "force-cache", priority: "high" });
+        let level_file_response_promise = fetch(level_url, { priority: "high" });
 
         let level_file_response = await level_file_response_promise;
         let level_file_text = await level_file_response.text();*/
@@ -5590,8 +5638,8 @@ async function loadLevel(scenario:string, version:string, language:string, level
         let string_url = new URL(base_url);
         string_url.pathname += str_path;
 
-        let script_promise = fetch(script_url, { cache: "force-cache", priority: "high" });
-        let string_promise = fetch(string_url, { cache: "force-cache", priority: "high" });
+        let script_promise = fetch(script_url, { priority: "high" });
+        let string_promise = fetch(string_url, { priority: "high" });
         let script_response = await script_promise;
         let string_response = await string_promise;
         let script_data = await script_response.json();
@@ -5768,7 +5816,7 @@ async function loadLevel(scenario:string, version:string, language:string, level
     terminalDisplayLevel(level_index, terminal_index);
 
     //Update level name header height, for the sticky header:
-    recalculateTerminalHeaderHeight();
+    //recalculateTerminalHeaderHeight();
 
     //Update search params:
     updatePageURLToSearchParams(scenario, version, language, level_index, terminal_index, terminal_section_index);
@@ -5795,7 +5843,7 @@ async function loadLevel(scenario:string, version:string, language:string, level
 
 async function loadContent()
 {
-    let scenario_response = await fetch("scenarios/index.json", { cache: "force-cache", priority:"high" });
+    let scenario_response = await fetch("scenarios/index.json", { priority:"high" });
 
     if (!scenario_response.ok)
     {
@@ -5958,7 +6006,7 @@ async function ContentSetup()
 
     document.documentElement.style.setProperty("--screen-scaling", String(__screen_scaling));
 
-    window.addEventListener("resize", resizeEventFired);
+    //window.addEventListener("resize", resizeEventFired);
     document.addEventListener("keydown", keydownEventFired);
     bindFunctionForKeydown("ArrowLeft", leftArrowKeydown);
     bindFunctionForKeydown("ArrowRight", rightArrowKeydown);

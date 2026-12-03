@@ -15,19 +15,19 @@ Terminal
 <script async defer src="terminal.min.js" type="text/javascript"></script>
 </head>
 <body>
-    <div id="terminal_configuration_popover" class="terminal_configuration_popover mobile-hide regular-hide" tabindex="0">
-        <div class="hamburger_helper_placeholder"></div>
-        <div id="terminal_configuration_popover_content" class="terminal_configuration" tabindex="0"></div>
-    </div>
-    <button id="hamburger_helper" class="hamburger_helper clickable" onclick="menuButtonClicked();">Menu</button>
-    <div class="hamburger_helper_placeholder"></div>
-    <div id="terminal_main_flex_container" class="terminal_main_flex_container">
-        <div class="terminal_main_container" id="terminal_main_container">
-            <div class="terminal_configuration_container">
-                <div id="terminal_configuration" class="terminal_configuration" tabindex="0">
+    <div style="display:flex;flex-direction: column;height:100dvh;">
+        <button id="hamburger_helper" class="hamburger_helper clickable" onclick="menuButtonClicked();">Menu</button>
+        <div id="terminal_configuration_popover" class="terminal_configuration_popover mobile-hide regular-hide" tabindex="0">
+            <div id="terminal_configuration_popover_content" class="terminal_configuration" tabindex="0"></div>
+        </div>
+        <div id="terminal_main_flex_container" class="terminal_main_flex_container">
+            <div class="terminal_main_container" id="terminal_main_container">
+                <div class="terminal_configuration_container">
+                    <div id="terminal_configuration" class="terminal_configuration" tabindex="0">
+                    </div>
                 </div>
-            </div>
-            <div id="terminal_display" class="terminal_display" tabindex="1" autofocus>
+                <div id="terminal_display" class="terminal_display" tabindex="1" autofocus>
+                </div>
             </div>
         </div>
     </div>

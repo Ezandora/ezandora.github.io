@@ -3,7 +3,7 @@
     /*--terminal-scale-factor:1.0;*/
     --screen-scaling:1.0;
     --hamburger-menu-height:50px;
-    --terminal-header-height:calc(30px + 7px);
+    /*--terminal-header-height:calc(30px + 7px);*/
     --terminal-info-height:24px;
     /* 1.565 */
     --max-terminal-scaling-factor:1.5; /* Macs were 72DPI in 1995 and 110DPI now; so, scale terminals to the physical size they were back then. And the only way to discover screen DPI on the web I've found is a hack, so just assume 110 DPI. Exact value is 110/72 but 1.5 is close enough and might have better scaling? */
@@ -86,8 +86,10 @@
 {
     display:flex;
     flex-direction:column;
-    height:100vh;
+    /*height:100dvh;*/
     align-items: center;
+    /*flex-grow:1;*/
+    overflow-y:auto;
 }
 
 .terminal_main_container
@@ -98,6 +100,7 @@
     overflow:hidden;
     /* Fix for the container being center justified. Take up 100% of the space, but no more than we need. */
     width:100%;
+    height:100%;
     max-width:var(--terminal-main-container-width-override);
     /*max-width:calc(640px * var(--max-terminal-scaling-factor) + var(--configuration-sidebar-width) + 100px);*/
 }
@@ -112,16 +115,16 @@
 .terminal_configuration
 {
     /*padding-left:7px;*/
-    flex-shrink:0;
+    /*flex-shrink:0;
     flex-grow:0;
-    overflow-y:auto;
+    overflow-y:auto;*/
     /*width:25%;*/
-    width:var(--configuration-sidebar-width);
+    /*width:var(--configuration-sidebar-width);*/
     font-size:clamp(12px, 1em, 20px);
     outline:none; /* Disable focus outline, which looks ugly and doesn't give useful information: */
     /* text-align:center; */
     /*text-indent: 1.8em hanging;*/
-    scrollbar-gutter: stable;
+    /*scrollbar-gutter: stable;*/
 }
 
 a
@@ -153,8 +156,12 @@ a:hover
     /*overflow-y:visible;*/
     /*overflow-y:auto;*/
     /*overflow-x:hidden;*/
-    flex-shrink:1;
+    /*flex-shrink:1;
+    flex-grow:1;*/
+    height:100%;
+    /*width:100%;*/
     flex-grow:1;
+    /*container-type: inline-size;*/
     /*padding-left:10px;
     padding-right:10px;*/
 
@@ -165,7 +172,7 @@ a:hover
     /*scrollbar-width:auto;
     scrollbar-color:auto;*/
     /*scrollbar-gutter: stable;*/
-    scrollbar-gutter: stable;
+    /*scrollbar-gutter: stable;*/
     /*container-type: inline-size;*/ /* Now handled by child */
 
     /*width:100%;*/
@@ -185,9 +192,21 @@ a:hover
     width:calc((640 * var(--screen-scaling)) / (100cqw / 3px) * 100%);*/
 }
 
+.terminal-display-supercontainer
+{
+    display:flex;
+    flex-direction:column;
+    height:100%;
+    width:100%;
+    /*height:100dvh;*/
+}
+
 .terminal-display-inner-container
 {
     width:100%;
+    /*height:100cqh;*/
+    overflow-y:auto;
+    overflow-x:auto;
     container-type: inline-size;
 }
 
@@ -227,8 +246,11 @@ a:hover
 }
 .terminal-header
 {
-    position:sticky;
-    top:0;
+    /*position:sticky;
+    top:0;*/
+    /*position:fixed;
+    bottom:0;*/
+    flex-shrink:0;
     background-color:black;
     display:flex;
     width:100%;
@@ -240,7 +262,7 @@ a:hover
     overflow:hidden;
     /*padding-bottom:7px;*/
     margin:0;
-    z-index:1;
+    z-index:2;
     /*max-width:calc(640px * var(--max-terminal-scaling-factor));*/
     color:var(--terminal-color-index-0);
     /*border-bottom:1px solid currentColor;*/
@@ -248,6 +270,10 @@ a:hover
 }
 .header-arrow
 {
+    padding-left:30px;
+    padding-right:30px;
+    padding-top:10px;
+    padding-bottom:10px;
     display:flex;
     justify-content: center;
     flex-direction:column;
@@ -261,7 +287,8 @@ a:hover
 
     display:block;
     position:sticky;
-    top:calc(var(--terminal-header-height));
+    /*top:calc(var(--terminal-header-height));*/
+    top:0;
     background-color:black;
     height:calc(24px + 7px);
     overflow:hidden;
@@ -284,7 +311,8 @@ a:hover
     font-size:18px;
 
     position:sticky;
-    top:calc(var(--terminal-header-height) + var(--terminal-info-height) + 7px);
+    /*top:calc(var(--terminal-header-height) + var(--terminal-info-height) + 7px);*/
+    top:calc(var(--terminal-info-height) + 7px);
     height:calc(18px + 7px);
     overflow:hidden;
     background-color:black;
@@ -336,7 +364,8 @@ a:hover
     .terminal_main_container
     {
         flex-direction:column;
-        overflow:visible;
+        /*overflow:visible;*/
+        overflow:hidden;
     }
     .terminal_screen_content_container
     {
@@ -383,11 +412,11 @@ a:hover
     {
         max-width:45ch; /*FIXME 45 or 44? */
     }
-    .hamburger_helper_placeholder
+    /*.hamburger_helper_placeholder
     {
         display:block;
         height:var(--hamburger-menu-height);
-    }
+    }*/
     .hamburger_helper
     {
         text-align:center;
@@ -398,35 +427,39 @@ a:hover
         justify-content: center;
         height:var(--hamburger-menu-height);
         display:block;
-        position:fixed;
-        top:0;
+        /*position:fixed;
+        top:0;*/
         width:100%;
         font-size:30px;
         font-weight:bold;
-        z-index:1;
+        /*z-index:1;*/
+        flex-shrink:0;
 
         background-color:black;
         color:var(--terminal-color-index-0);
     }
     :root
     {
-        --terminal-header-height:calc(24px + 7px);
+        /*--terminal-header-height:calc(24px + 7px);*/
         --terminal-info-height:16px;
     }
     /* Correct positions for menu being visible: */
     .terminal-header
     {
         font-size:24px;
-        top:var(--hamburger-menu-height);
+        /*top:var(--hamburger-menu-height);*/
     }
     .terminal-info
     {
         font-size:16px;
-        top:calc(var(--hamburger-menu-height) + var(--terminal-header-height));
+        /*top:calc(var(--hamburger-menu-height) + var(--terminal-header-height));*/
+        top:0;/*calc(var(--hamburger-menu-height));*/
     }
     .terminal-info-subtitle
     {
-        top:calc(var(--hamburger-menu-height) + var(--terminal-header-height) + var(--terminal-info-height) + 7px);
+        /*top:calc(var(--hamburger-menu-height) + var(--terminal-header-height) + var(--terminal-info-height) + 7px);*/
+        /*top:calc(var(--hamburger-menu-height) + var(--terminal-info-height) + 7px);*/
+        top:calc(var(--terminal-info-height) + 7px);
     }
 }
 
@@ -652,6 +685,10 @@ a:hover
         grid-row:unset;
         align-self:unset;
     }
+    /*:root
+    {
+        --max-terminal-scaling-factor:3.0;
+    }*/
 }
 
 .base_japanese_display_mode
