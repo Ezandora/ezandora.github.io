@@ -3519,20 +3519,38 @@ function terminalDisplayLevel(level_id: number, target_terminal_id: number)
             if (image_dimensions[0] > 0)
             {
                 image_element.width = image_dimensions[0];
+                image_element.style.width = String(image_dimensions[0]) + "px";
+            }
+            else
+            {
+                image_element.style.width = "640px";
             }
             if (image_dimensions[1] > 0)
             {
                 image_element.height = image_dimensions[1];
             }
-            image_element.style.width = String(min_width) + "px";
+            if (image_dimensions[0] < 640 && image_dimensions[0] > 0)
+            {
+                let half_margin = String((640 - image_dimensions[0]) / 2) + "px";
+                image_element.style.marginLeft = half_margin;
+                image_element.style.marginRight = half_margin;
+            }
+            if (image_dimensions[1] < 480 && image_dimensions[1] > 0)
+            {
+                let half_margin = String((480 - image_dimensions[0]) / 2) + "px";
+                image_element.style.marginTop = half_margin;
+                image_element.style.marginBottom = half_margin;
+            }
             image_element.style.height = "auto";
             //image_dimensions[0]
             let min_chapter_zoom = 0.25;
             let size_relative_to_terminal = image_dimensions[0] / 640.0;
             let size_relative_to_terminal_inverse = 640.0 / image_dimensions[0]; //the time-honored programmer tradition of poorly named variables in complicated math
             image_element.style.zoom = "calc(max(" + String(min_chapter_zoom) + ", min(var(--max-terminal-scaling-factor) * " + String(size_relative_to_terminal_inverse) + " , 100cqw / " + String(min_width) + "px)))";
-            image_element.style.minWidth = String(image_dimensions[0]) + "px";
-            image_element.style.minHeight = String(image_dimensions[1]) + "px";
+            if (image_dimensions[0] > 0)
+                image_element.style.minWidth = String(image_dimensions[0]) + "px";
+            if (image_dimensions[1] > 0)
+                image_element.style.minHeight = String(image_dimensions[1]) + "px";
             image_element.id = "chapter_screen";
             container.appendChild(image_element);
 

@@ -209,13 +209,17 @@ a:hover
     overflow:hidden;
     container-type:inline-size;
     outline:none;
+    display:flex;
+    flex-direction:column;
+    height:100cqh;
 }
 
 .terminal-display-inner-container
 {
+    outline:none;
     overflow:auto;
     width:auto;
-    height:100cqh;
+    /*height:100cqh;*/
     padding-left:14px;
     padding-right:14px;
     /* margin-left:14px;
