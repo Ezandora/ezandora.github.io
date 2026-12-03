@@ -805,6 +805,7 @@ function scrollToTerminal(terminal: number, terminal_section: number)
     let terminal_header = document.getElementsByClassName("terminal-header")[0];
     let terminal_display_element = document.getElementsByClassName("terminal-display-inner-container")[0]; //document.getElementById("terminal-display-supercontainer").children[0];
 
+    //let terminal_display_element = document.getElementsByClassName("terminal-display-midcontainer")[0]
     //console.log("terminal_info_element = " + printableForm(terminal_info_element) + " terminal_header = " + printableForm(terminal_header) + " terminal_display_element = " + printableForm(terminal_display_element));
     let in_mobile_mode: boolean = (window.innerWidth < __mobile_mode_switch_width);
     let scroll_target = 0;
@@ -4635,8 +4636,18 @@ function terminalDisplayLevel(level_id: number, target_terminal_id: number)
                 level.terminals[parse_state.terminal_index].sections[parse_state.section_index].screens.push(screen);
                 parse_state.screen_index = level.terminals[parse_state.terminal_index].sections[parse_state.section_index].screens.length - 1;
             }*/
+            let image_dimensions = getTerminalImageDimensions(screen.image_url);
+            //console.log("image_dimensions = " + printableForm(image_dimensions));
 
             let current_text_limit = text_limits_for_layout[screen.screen_layout_method];
+
+            //let current_text_limit_characters = current_text_limit.characters;
+
+            let character_width = 7;
+            let current_text_limit_width = current_text_limit.characters * character_width;// (640 - 307);
+            if (image_dimensions[0] > 0)
+                current_text_limit_width = Math.min(current_text_limit_width, Math.max(24, 640 - image_dimensions[0]));
+            //console.log("current_text_limit_width = " + String(current_text_limit_width));
 
             let additional_character_limit = 0; //for $ directives
             let building_line = "";
@@ -4690,6 +4701,7 @@ function terminalDisplayLevel(level_id: number, target_terminal_id: number)
                 if (extra_holdoff > 0)
                     extra_holdoff -= 1;
                 if (terminalStringLength(building_line) + terminalStringLength(building_word) - additional_character_limit > current_text_limit.characters && extra_holdoff === 0)
+                //if ((terminalStringLength(building_line) + terminalStringLength(building_word) - additional_character_limit) * character_width > current_text_limit_width && extra_holdoff === 0)
                 {
                     //console.log("wrapping line = \"" + building_line + "\" (" + String(terminalStringLength(building_line)) + "), word = \"" + building_word + "\" (" + String(terminalStringLength(building_word)) + ") additional_character_limit = " + additional_character_limit + " limit = " + current_text_limit.characters);
                     //FIXME do word-wrapping properly
@@ -4697,6 +4709,7 @@ function terminalDisplayLevel(level_id: number, target_terminal_id: number)
                     if (building_line.length === 0 || last_was_carryover || (in_base_game_japanese && terminalStringLength(building_line) < 10)) //not sure about checking against in_base_game_japanese, might be a hack
                     {
                         if (terminalStringLength(building_word) - additional_character_limit > current_text_limit.characters)
+                        //if ((terminalStringLength(building_word) - additional_character_limit) * character_width > current_text_limit_width)
                         {
                             //console.log("forcing hard wrap");
                             let ending_index = building_word.length - 1;//current_text_limit.characters + additional_character_limit;
