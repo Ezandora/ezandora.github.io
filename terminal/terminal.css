@@ -98,7 +98,7 @@
 {
     display:flex;
     flex-direction: row;
-    gap:7px;
+    /*gap:7px;*/
     overflow:hidden;
     /* Fix for the container being center justified. Take up 100% of the space, but no more than we need. */
     width:100%;
@@ -150,8 +150,8 @@ a:hover
 .terminal_display
 {
     /*outline:none;*/ /* Disable focus outline, which looks ugly and doesn't give useful information: */
-    padding-left:7px;
-    padding-right:7px;
+    /*padding-left:7px;
+    padding-right:7px;*/
     /*overflow-x:hidden;*/
     overflow-x:auto;
     overflow-y:auto;
@@ -204,6 +204,15 @@ a:hover
     /*height:100dvh;*/
 }
 
+.terminal-display-midcontainer
+{
+    overflow-y:auto;
+    container-type:inline-size;
+    outline:none;
+    padding-left:14px;
+    padding-right:14px;
+}
+
 .terminal-display-inner-container
 {
     width:100%;
@@ -225,7 +234,7 @@ a:hover
 .terminal_screen
 {
     width:calc(var(--screen-scaling) * 640px);
-    min-height:calc(var(--screen-scaling) * 320px);
+    /*max-width:calc(var(--screen-scaling) * 640px);*/
     background-color:black;
     /*border:2px solid rgb(33,0,0);*/
     color:#00FF00;
@@ -239,13 +248,17 @@ a:hover
     margin-bottom:1em;
     white-space:pre-wrap;
     transform-origin: top left;
+    zoom:calc(min(var(--max-terminal-scaling-factor) / var(--screen-scaling), (100cqw / 1px) / (640 * var(--screen-scaling))));
     /*scale:calc((100cqw / 1px) / (640 * var(--screen-scaling)));*/
+}
 
+.terminal_screen_disabled
+{
+    min-height:calc(var(--screen-scaling) * 320px);
     /*overflow:auto;*/
     overflow:auto;
     overflow-x:clip;
     /*scrollbar-gutter: stable;*/ /*terrible idea */
-    zoom:calc(min(var(--max-terminal-scaling-factor) / var(--screen-scaling), (100cqw / 1px) / (640 * var(--screen-scaling))));
     /*width:calc((640 * var(--screen-scaling)) / (100cqw / 3px) * 100%);*/
 }
 .terminal-header
@@ -410,11 +423,11 @@ a:hover
     {
         overflow-y:visible;
     }
-    .terminal_screen
+    /*.terminal_screen
     {
         overflow:unset;
         scrollbar-gutter:unset;
-    }
+    }*/
     .terminal-screen-content-child-text
     {
         max-width:45ch; /*FIXME 45 or 44? */
@@ -592,10 +605,10 @@ a:hover
         font-size:calc(var(--screen-scaling) * 10px) !important;
         line-height: 1.35;
     }
-    .terminal_screen
+    /*.terminal_screen
     {
         min-height:calc(var(--screen-scaling) * calc(320px + 46px));
-    }
+    }*/
     .terminal_screen_top_bottom
     {
         min-height:unset;
@@ -636,12 +649,12 @@ a:hover
     .terminal_screen
     {
         height:unset;
-        max-height:unset;
+        /*max-height:unset;*/
         min-width:439px;
         width:439px;
         max-width:439px;
         width:unset;
-        min-height:265px;
+        /*min-height:265px;*/
         zoom:calc(min(var(--max-terminal-scaling-factor) / var(--screen-scaling), (100cqw / 1px) / (439 * var(--screen-scaling))));
         align-items:center;
     }
@@ -652,7 +665,8 @@ a:hover
     }
     .terminal_screen_content_container
     {
-        min-height:unset;
+        min-height:calc(var(--screen-scaling) * (237px));
+        /*min-height:unset;*/
         padding-top:unset;
         padding-bottom:unset;
     }

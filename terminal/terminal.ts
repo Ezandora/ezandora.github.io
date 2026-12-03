@@ -3464,11 +3464,9 @@ function terminalDisplayLevel(level_id: number, target_terminal_id: number)
 
     //Midcontainer is exclusively for overflowY. Because CSS life is a nightmare!
     let midcontainer = document.createElement("div");
-    midcontainer.style.overflowY = "auto";
-    /*midcontainer.style.flexShrink = "1";*/
-    midcontainer.style.containerType = "inline-size";
+    /*midcontainer.style.paddingRight = "20px";*/
+    midcontainer.classList.add("terminal-display-midcontainer");
     midcontainer.tabIndex = "1";
-    midcontainer.style.outline = "none";
     midcontainer.autofocus = true;
     supercontainer.appendChild(midcontainer);
     let container = document.createElement("div");
