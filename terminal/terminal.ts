@@ -5882,6 +5882,11 @@ async function loadContent()
             pos += 1;
 
             let new_scenario = {};
+
+            if ("name overrides" in scenario && scenario_name in scenario["name overrides"])
+            {
+                scenario_name = scenario["name overrides"][scenario_name];
+            }
             if (scenario_name in new_scenarios)
             {
                 new_scenario = new_scenarios[scenario_name];

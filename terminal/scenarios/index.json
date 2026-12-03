@@ -104,9 +104,13 @@
                 "community/Pfh'joueur/1.1/English/",
                 "community/Return to Marathon/1.5/English/"
             ],
+            "name overrides":
+            {
+                "Excalibur Morgana's Revenge": "Excalibur: Morgana's Revenge"
+            },
             "default paths":
             {
-                "community/Tempus Irae/1.1/English/":true,
+                "community/Tempus Irae/Redux/English/":true,
                 "community/Devil in a Blue Dress/2.2/English/":true,
                 "community/Rubicon/X/English/":true,
                 "community/Eternal/1.2.1/English/":true
