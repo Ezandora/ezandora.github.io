@@ -3467,13 +3467,12 @@ function terminalDisplayLevel(level_id: number, target_terminal_id: number)
     let midcontainer = document.createElement("div");
     /*midcontainer.style.paddingRight = "20px";*/
     midcontainer.classList.add("terminal-display-midcontainer");
-    midcontainer.tabIndex = "1";
-    midcontainer.autofocus = true;
     supercontainer.appendChild(midcontainer);
     let container = document.createElement("div");
-    container.classList.add("terminal-display-inner-container")
+    container.classList.add("terminal-display-inner-container");
+    container.autofocus = true;
+    container.tabIndex = "1";
     midcontainer.appendChild(container);
-
     //Relayout:
     //let level_display_name = __viewer_state.terminal_collection.level_display_names[__viewer_state.terminal_collection.level_index_for_name.get(level_name)];
 
@@ -4700,16 +4699,16 @@ function terminalDisplayLevel(level_id: number, target_terminal_id: number)
                     console.log("building_line.length = " + String(building_line.length) + ", building_word.length = " + String(building_word.length) + " additional_character_limit = " + String(additional_character_limit) + ", current_text_limit.characters = " + String(current_text_limit.characters));*/
                 if (extra_holdoff > 0)
                     extra_holdoff -= 1;
-                if (terminalStringLength(building_line) + terminalStringLength(building_word) - additional_character_limit > current_text_limit.characters && extra_holdoff === 0)
-                //if ((terminalStringLength(building_line) + terminalStringLength(building_word) - additional_character_limit) * character_width > current_text_limit_width && extra_holdoff === 0)
+                //if (terminalStringLength(building_line) + terminalStringLength(building_word) - additional_character_limit > current_text_limit.characters && extra_holdoff === 0)
+                if ((terminalStringLength(building_line) + terminalStringLength(building_word) - additional_character_limit) * character_width > current_text_limit_width && extra_holdoff === 0)
                 {
                     //console.log("wrapping line = \"" + building_line + "\" (" + String(terminalStringLength(building_line)) + "), word = \"" + building_word + "\" (" + String(terminalStringLength(building_word)) + ") additional_character_limit = " + additional_character_limit + " limit = " + current_text_limit.characters);
                     //FIXME do word-wrapping properly
                     //this is just on the character:
                     if (building_line.length === 0 || last_was_carryover || (in_base_game_japanese && terminalStringLength(building_line) < 10)) //not sure about checking against in_base_game_japanese, might be a hack
                     {
-                        if (terminalStringLength(building_word) - additional_character_limit > current_text_limit.characters)
-                        //if ((terminalStringLength(building_word) - additional_character_limit) * character_width > current_text_limit_width)
+                        //if (terminalStringLength(building_word) - additional_character_limit > current_text_limit.characters)
+                        if ((terminalStringLength(building_word) - additional_character_limit) * character_width > current_text_limit_width)
                         {
                             //console.log("forcing hard wrap");
                             let ending_index = building_word.length - 1;//current_text_limit.characters + additional_character_limit;
@@ -5036,7 +5035,7 @@ function terminalDisplayLevel(level_id: number, target_terminal_id: number)
 
     //Clear out previous and finalize:
     terminal_display_element.replaceChildren(terminal_display_element_fragment);
-    midcontainer.focus();
+    container.focus();
     terminal_display_element.classList.value = "terminal_display"; //clear classes
 
     if (__viewer_state.settings.render_native_xbla)
@@ -5364,20 +5363,7 @@ async function loadLevel(scenario:string, version:string, language:string, level
         __viewer_state.terminal_collection.type = TerminalCollectionType.PID;
 
 
-    //Set colors:
-    for (let color_index = 0; color_index <= 7; color_index += 1)
-    {
-        let color_specification = lookupTerminalTextColor(color_index);
-        document.documentElement.style.setProperty("--terminal-color-index-" + color_index, color_specification);
-    }
-    for (let color_index = 0; color_index < 26; color_index += 1)
-    {
-        let color_specification = lookupMacCLUTColor(color_index);
-        document.documentElement.style.setProperty("--terminal-clut-color-index-" + color_index, color_specification);
-    }
 
-    document.documentElement.style.setProperty("--terminal-header-background-color", lookupMacCLUTColor(16));
-    document.documentElement.style.setProperty("--terminal-header-text-color", lookupMacCLUTColor(17));
 
     if ("levels that aren't really levels" in __viewer_state.scenario_data)
     {
@@ -5835,6 +5821,19 @@ async function loadLevel(scenario:string, version:string, language:string, level
     //console.log("level_id = " + printableForm(level_id) + ", terminal_id = " + terminal_id);
     terminalDisplayLevel(level_index, terminal_index);
 
+    //Set colors:
+    for (let color_index = 0; color_index <= 7; color_index += 1)
+    {
+        let color_specification = lookupTerminalTextColor(color_index);
+        document.documentElement.style.setProperty("--terminal-color-index-" + color_index, color_specification);
+    }
+    for (let color_index = 0; color_index < 26; color_index += 1)
+    {
+        let color_specification = lookupMacCLUTColor(color_index);
+        document.documentElement.style.setProperty("--terminal-clut-color-index-" + color_index, color_specification);
+    }
+    document.documentElement.style.setProperty("--terminal-header-background-color", lookupMacCLUTColor(16));
+    document.documentElement.style.setProperty("--terminal-header-text-color", lookupMacCLUTColor(17));
     //Update level name header height, for the sticky header:
     //recalculateTerminalHeaderHeight();
 
