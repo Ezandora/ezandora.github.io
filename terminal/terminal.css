@@ -6,7 +6,9 @@
     /*--terminal-header-height:calc(30px + 7px);*/
     --terminal-info-height:24px;
     /* 1.565 */
-    --max-terminal-scaling-factor:1.5; /* Macs were 72DPI in 1995 and 110DPI now; so, scale terminals to the physical size they were back then. And the only way to discover screen DPI on the web I've found is a hack, so just assume 110 DPI. Exact value is 110/72 but 1.5 is close enough and might have better scaling? */
+    --max-terminal-scaling-factor:2.0;
+    /* Macs were 72DPI in 1995 and 110DPI now; so, scale terminals to the physical size they were back then. And the only way to discover screen DPI on the web I've found is a hack, so just assume 110 DPI. Exact value is 110/72 but 1.5 is close enough and might have better scaling? */
+    /* Let's go with 2.0.*/
     /*--max-terminal-scaling-factor:1.0;*/
     --configuration-sidebar-width:350px;
     --terminal-header-background-color:rgb(33, 0, 0);
@@ -101,7 +103,7 @@
     /* Fix for the container being center justified. Take up 100% of the space, but no more than we need. */
     width:100%;
     height:100%;
-    max-width:var(--terminal-main-container-width-override);
+    /*max-width:var(--terminal-main-container-width-override);*/
     /*max-width:calc(640px * var(--max-terminal-scaling-factor) + var(--configuration-sidebar-width) + 100px);*/
 }
 
@@ -119,7 +121,7 @@
     flex-grow:0;
     overflow-y:auto;*/
     /*width:25%;*/
-    /*width:var(--configuration-sidebar-width);*/
+    width:var(--configuration-sidebar-width);
     font-size:clamp(12px, 1em, 20px);
     outline:none; /* Disable focus outline, which looks ugly and doesn't give useful information: */
     /* text-align:center; */
@@ -159,6 +161,7 @@ a:hover
     /*flex-shrink:1;
     flex-grow:1;*/
     height:100%;
+    max-width:calc(640px * var(--max-terminal-scaling-factor));
     /*width:100%;*/
     flex-grow:1;
     /*container-type: inline-size;*/
@@ -204,10 +207,11 @@ a:hover
 .terminal-display-inner-container
 {
     width:100%;
-    /*height:100cqh;*/
-    overflow-y:auto;
-    overflow-x:auto;
+    height:100%;
+    /*overflow-y:auto;
+    overflow-x:auto;*/
     container-type: inline-size;
+    scrollbar-gutter:stable;
 }
 
 
@@ -379,8 +383,11 @@ a:hover
         /*width:100%;*/
         overflow-y:visible;
         overflow-x:visible;
+        width:var(--configuration-sidebar-width);
+        flex-grow:0;
+        flex-shrink:0;
         /*zoom:calc(min(var(--max-terminal-scaling-factor), 100cqw / var(--configuration-sidebar-width)));*/
-        zoom:calc(min(1.25, 95cqw / var(--configuration-sidebar-width)));
+        /*zoom:calc(min(1.25, 95cqw / var(--configuration-sidebar-width)));*/
         container-type:inline-size;
     }
     .terminal_configuration_container
@@ -685,10 +692,7 @@ a:hover
         grid-row:unset;
         align-self:unset;
     }
-    /*:root
-    {
-        --max-terminal-scaling-factor:3.0;
-    }*/
+    /*--max-terminal-scaling-factor:2.0;*/ /*calc(1.5 * 640.0 / 439.0);*/
 }
 
 .base_japanese_display_mode

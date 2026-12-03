@@ -803,21 +803,21 @@ function scrollToTerminal(terminal: number, terminal_section: number)
     }
     //console.log("scrolling to element " + terminal_info_targeting_element.id);
     let terminal_header = document.getElementsByClassName("terminal-header")[0];
-    let terminal_display_element = document.getElementById("terminal_display");
+    let terminal_display_element = document.getElementsByClassName("terminal-display-inner-container")[0]; //document.getElementById("terminal-display-supercontainer").children[0];
 
     //console.log("terminal_info_element = " + printableForm(terminal_info_element) + " terminal_header = " + printableForm(terminal_header) + " terminal_display_element = " + printableForm(terminal_display_element));
     let in_mobile_mode: boolean = (window.innerWidth < __mobile_mode_switch_width);
     let scroll_target = 0;
     if (terminal === -1)
     {
-        if (in_mobile_mode && terminal_display_element)
+        /*if (in_mobile_mode && terminal_display_element)
         {
             scroll_target = terminal_display_element.getBoundingClientRect().top;
         }
         else
         {
             scroll_target = 0;
-        }
+        }*/
     }
     else if (!targeting_element_is_section)
     {
@@ -827,13 +827,14 @@ function scrollToTerminal(terminal: number, terminal_section: number)
             scroll_target = terminal_info_targeting_element.getBoundingClientRect().top;
             if (!in_mobile_mode)
             {
-                scroll_target -= terminal_header.getBoundingClientRect().bottom;
+                //scroll_target -= terminal_header.getBoundingClientRect().bottom;
             }
             else
             {
-                scroll_target -= terminal_header.getBoundingClientRect().height;
+                //scroll_target -= terminal_header.getBoundingClientRect().height;
             }
         }
+        //console.log("2 - " + String(scroll_target));
     }
     else
     {
@@ -850,17 +851,20 @@ function scrollToTerminal(terminal: number, terminal_section: number)
             //console.log("step one: " + printableForm(scroll_target));
             if (!in_mobile_mode)
             {
-                scroll_target -= terminal_display_element?.getBoundingClientRect().top;
+                //scroll_target -= terminal_display_element?.getBoundingClientRect().top;
                 //scroll_target -= terminal_header.getBoundingClientRect().bottom;// - target_terminal_info_element.getBoundingClientRect().height;
-                scroll_target -= terminal_header.getBoundingClientRect().height + terminal_info_element.getBoundingClientRect().height;
+                //scroll_target -= terminal_header.getBoundingClientRect().height + terminal_info_element.getBoundingClientRect().height;
+                scroll_target -= terminal_info_element.getBoundingClientRect().height;
             }
         }
+        //console.log("3 - " + String(scroll_target));
     }
     //console.log("scroll_target before correction = " + scroll_target);
     if (!in_mobile_mode || true)
     {
         scroll_target += terminal_display_element?.scrollTop;
     }
+    //console.log("scroll_target before window.scrollY = " + scroll_target);
     scroll_target += window.scrollY;
 
     //console.log("Scrolling to " + String(scroll_target));
@@ -868,7 +872,7 @@ function scrollToTerminal(terminal: number, terminal_section: number)
     if (true)
     {
         //console.log("scroll to: " + String(scroll_target));
-        if (!in_mobile_mode)
+        if (!in_mobile_mode || true)
         {
             terminal_display_element?.scrollTo(
                 {
@@ -3455,6 +3459,7 @@ function terminalDisplayLevel(level_id: number, target_terminal_id: number)
 
     let supercontainer = document.createElement("div");
     supercontainer.classList.add("terminal-display-supercontainer");
+    supercontainer.id = "terminal-display-supercontainer";
     terminal_display_element_fragment.appendChild(supercontainer);
 
     //Midcontainer is exclusively for overflowY. Because CSS life is a nightmare!
@@ -3570,7 +3575,7 @@ function terminalDisplayLevel(level_id: number, target_terminal_id: number)
                 let extra_space_multiplier = max_segment_width / 640.0;
                 if (max_segment_width > 640.0)
                 {
-                    container_width_override = String(max_segment_width * 1.5 + 350.0 + 50.0) + "px"; //FIXME lots of hardcoded values and extra values here
+                    container_width_override = String(max_segment_width * 2.0 + 350.0 + 50.0) + "px"; //FIXME lots of hardcoded values and extra values here
                 }
                 //vertical_container.style.zoom = "calc(min(var(--max-terminal-scaling-factor) / var(--screen-scaling), (100cqw / 1px) / (640 * var(--screen-scaling))))";
                 container.appendChild(vertical_container);
@@ -3621,7 +3626,7 @@ function terminalDisplayLevel(level_id: number, target_terminal_id: number)
                 }*/
             }
 
-            if (container_width_override.length > 0 && image_dimensions[0] >= 1000.0) //infinity end screen-style chapter screens, show them at full size
+            if (false && container_width_override.length > 0 && image_dimensions[0] >= 1000.0) //infinity end screen-style chapter screens, show them at full size
             {
                 //console.log("container_width_override = " + container_width_override);
                 min_chapter_zoom = 1.5;
@@ -3630,9 +3635,9 @@ function terminalDisplayLevel(level_id: number, target_terminal_id: number)
             }
         }
     }
-    if (set_main_container_width_override_to_default)
+    if (false && set_main_container_width_override_to_default)
     {
-        document.documentElement.style.setProperty("--terminal-main-container-width-override", "calc(640px * var(--max-terminal-scaling-factor) + var(--configuration-sidebar-width) + 50px)"); /* FIXME this is WRONG. Added 300px as a safety just for now */
+        document.documentElement.style.setProperty("--terminal-main-container-width-override", "calc(640px * var(--max-terminal-scaling-factor) + var(--configuration-sidebar-width))"); /* FIXME this is WRONG. Added 300px as a safety just for now */
     }
 
     let parse_state: TerminalParseState = new TerminalParseState();
