@@ -745,6 +745,11 @@ a:hover
         /*zoom:calc(min(var(--max-terminal-scaling-factor) / var(--screen-scaling), (100cqw / 1px) / (307 * var(--screen-scaling))));*/
         /*zoom:calc((98cqw / 1px) / (307 * var(--screen-scaling)));*/
     }
+    img
+    {
+        max-width:320px;
+        height:auto;
+    }
     .terminal_screen
     {
         max-width:320px;
