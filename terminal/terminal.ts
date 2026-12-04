@@ -4684,10 +4684,20 @@ function terminalDisplayLevel(level_id: number, target_terminal_id: number)
 
             //let current_text_limit_characters = current_text_limit.characters;
 
+
+            let using_image_width = image_dimensions[0];
+
+            //FIXME change this when we figure out how exactly image sizing works
+            if ("max image dimensions for terminals" in __viewer_state.scenario_data)
+            {
+                let max_image_dimensions = __viewer_state.scenario_data["max image dimensions for terminals"];
+                using_image_width = Math.min(max_image_dimensions[0], using_image_width);
+            }
+
             let character_width = 7;
             let current_text_limit_width = current_text_limit.characters * character_width;// (640 - 307);
-            if (image_dimensions[0] > 0)
-                current_text_limit_width = Math.min(current_text_limit_width, Math.max(24, 640 - image_dimensions[0]));
+            if (using_image_width > 0)
+                current_text_limit_width = Math.min(current_text_limit_width, Math.max(24, 640 - 7 - using_image_width));
             //console.log("current_text_limit_width = " + String(current_text_limit_width));
 
             let additional_character_limit = 0; //for $ directives
