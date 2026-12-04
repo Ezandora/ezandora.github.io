@@ -372,6 +372,8 @@ a:hover
 {
     background-color:black;
     max-height:100vh;
+    overflow:auto;
+    scrollbar-gutter: stable;
 }
 
 .regular-hide
@@ -441,7 +443,7 @@ a:hover
     }*/
     .terminal-screen-content-child-text
     {
-        max-width:45ch; /*FIXME 45 or 44? */
+        min-width:45ch; /*FIXME 45 or 44? */
     }
     /*.hamburger_helper_placeholder
     {
@@ -465,6 +467,9 @@ a:hover
         font-weight:bold;
         /*z-index:1;*/
         flex-shrink:0;
+        /* These two mean it stays centered with the popover: */
+        scrollbar-gutter: stable;
+        overflow:auto;
 
         background-color:black;
         color:var(--terminal-color-index-0);
@@ -522,6 +527,7 @@ a:hover
 .terminal_screen_content_container
 {
     display:flex;
+    gap:7px;
     width:100%;/*calc(100% - 18px);*/
     min-height:calc(var(--screen-scaling) * (320px - 18px - 18px));
     flex-grow:1;
@@ -552,7 +558,8 @@ a:hover
 .terminal-screen-content-child-image
 {
     /*width:calc(var(--screen-scaling) * 307px);*/
-    min-width:calc(var(--screen-scaling) * 324px);
+    min-width:calc(var(--screen-scaling) * 307px);
+    min-height:calc(var(--screen-scaling) * 266px);
     display:flex;
     flex-shrink:0;
     justify-content: center;

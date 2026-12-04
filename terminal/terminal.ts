@@ -447,26 +447,46 @@ function menuButtonClicked()
     let main_flex_container = document.getElementById("terminal_main_flex_container");
     let popover_container = document.getElementById("terminal_configuration_popover");
     let hamburger_helper = document.getElementById("hamburger_helper");
+
+    let display_inner_container = document.getElementById("terminal-display-inner-container");
     if (popover_container?.classList.contains("mobile-hide"))
     {
         //on:
         hamburger_helper.textContent = "Close";
-        __saved_main_scroll_position = window.scrollY;
+        __saved_main_scroll_position = display_inner_container.scrollTop;
         main_flex_container.classList.add("mobile-hide");
         popover_container.classList.remove("mobile-hide");
-        window.scrollTo(0, __saved_menu_scroll_position);
+        terminal_configuration_popover.scrollTo(0, __saved_menu_scroll_position);
     }
     else
     {
         //off
         hamburger_helper.textContent = "Menu";
-        __saved_menu_scroll_position = window.scrollY;
+        __saved_menu_scroll_position = terminal_configuration_popover.scrollTop;
         main_flex_container.classList.remove("mobile-hide");
         popover_container.classList.add("mobile-hide");
-        window.scrollTo(0, __saved_main_scroll_position);
+        display_inner_container.scrollTo(0, __saved_main_scroll_position);
     }
 }
 globalThis.menuButtonClicked = menuButtonClicked; //hack to prevent tree-shaking
+
+function headerClicked()
+{
+    let popover_container = document.getElementById("terminal_configuration_popover");
+    if (window.innerWidth < __mobile_mode_switch_width && popover_container?.classList.contains("mobile-hide"))
+    {
+        menuButtonClicked();
+    }
+
+    let levels_subtitles = document.querySelectorAll("[data-configuration-subtitle=\"levels\"]")
+    console.log("levels_subtitles = " + printableForm(levels_subtitles));
+    //let scroll_target = levels_subtitle.getBoundingClientRect().top;
+    //console.log("scroll_target = " + String(scroll_target));
+    //configuration_element?.scrollTo(0, scroll_target);
+    for (let subtitle of levels_subtitles)
+        subtitle.scrollIntoView({ behavior: "instant", block: "start", inline: "nearest" });
+}
+globalThis.headerClicked = headerClicked; //hack to prevent tree-shaking
 
 function switchToLanguage(new_language)
 {
@@ -941,6 +961,7 @@ function updateLeftSidebar()
         title_element.textContent = text;
         title_element.classList.add("configuration-subtitle");
         title_element.style.fontSize = "1.5em";
+        title_element.dataset.configurationSubtitle = text.toLowerCase();
         parent_element.appendChild(title_element);
     };
 
@@ -2111,10 +2132,12 @@ function constructTerminalScreenHTML(screen:TerminalScreen)
         //screen.image_url
 
     }*/
+
+    let image_element_container = undefined;
     if (screen_has_image)
     {
         //Contain image inside a container, so it doesn't grow and take up the entire space:
-        let image_element_container = document.createElement("div");
+        image_element_container = document.createElement("div");
         image_element_container.classList.add("terminal_screen_content_child");
         if (screen.screen_layout_method === TerminalScreenLayoutMethod.SCREEN_IMAGE_LEFT_TEXT_RIGHT)
         {
@@ -2132,7 +2155,6 @@ function constructTerminalScreenHTML(screen:TerminalScreen)
             //image_element_container.style.alignSelf = "center";
         }
 
-        screen_content_element.appendChild(image_element_container);
 
         if (screen.image_url.hostname.length > 0)
         {
@@ -2159,6 +2181,8 @@ function constructTerminalScreenHTML(screen:TerminalScreen)
             image_element_container.appendChild(image_element);
         }
     }
+    if (image_element_container && screen.screen_layout_method !== TerminalScreenLayoutMethod.SCREEN_IMAGE_RIGHT_TEXT_LEFT)
+        screen_content_element.appendChild(image_element_container);
     let screen_text_element_holder = document.createElement("div");
     if (screen.screen_layout_method === TerminalScreenLayoutMethod.LOG_ON_IMAGE_ABOVE_TEXT_BELOW || screen.screen_layout_method === TerminalScreenLayoutMethod.LOG_OFF_IMAGE_ABOVE_TEXT_BELOW)
        screen_text_element_holder.style.textAlign = "center";
@@ -2189,11 +2213,6 @@ function constructTerminalScreenHTML(screen:TerminalScreen)
         //FIXME support this
         console.log("fix this, support screen image center")
     }
-    else if (screen.screen_layout_method === TerminalScreenLayoutMethod.SCREEN_IMAGE_RIGHT_TEXT_LEFT)
-    {
-        //FIXME support this
-        console.log("fix this, support image right text left")
-    }
     else if (screen.screen_layout_method === TerminalScreenLayoutMethod.INFORMATION_TEXT || screen.screen_layout_method === TerminalScreenLayoutMethod.BRIEFING_TEXT)
     {
         //FIXME we don't know if this is correct:
@@ -2204,6 +2223,10 @@ function constructTerminalScreenHTML(screen:TerminalScreen)
         //screen_content_element
     }
     screen_text_element_holder.appendChild(screen_text_element);
+    if (image_element_container && screen.screen_layout_method === TerminalScreenLayoutMethod.SCREEN_IMAGE_RIGHT_TEXT_LEFT)
+    {
+        screen_content_element.appendChild(image_element_container);
+    }
     //screen_content_element.appendChild(screen_text_element);
 
     /*let screen_text_secondary_container = document.createElement("div");
@@ -3470,6 +3493,7 @@ function terminalDisplayLevel(level_id: number, target_terminal_id: number)
     supercontainer.appendChild(midcontainer);
     let container = document.createElement("div");
     container.classList.add("terminal-display-inner-container");
+    container.id = "terminal-display-inner-container";
     container.autofocus = true;
     container.tabIndex = "1";
     midcontainer.appendChild(container);
@@ -4981,6 +5005,8 @@ function terminalDisplayLevel(level_id: number, target_terminal_id: number)
         title_container.classList.add("terminal-header");
         supercontainer.appendChild(title_container);
 
+
+
         let left_arrow = document.createElement("div");
         let svg_namespace = "http://www.w3.org/2000/svg";
 
@@ -5016,7 +5042,11 @@ function terminalDisplayLevel(level_id: number, target_terminal_id: number)
         title_element.textContent = level_name;
         title_element.style.textAlign = "center";
         title_element.style.alignContent = "center"; //vertical
+        title_element.style.flexGrow = "1"; //lots of clicking
         title_container.appendChild(title_element);
+
+        title_element.addEventListener("click", function () { headerClicked();  })
+        title_element.classList.add("clickable");
 
         let right_arrow = document.createElement("div");
         let reverse_index_level_id = __viewer_state.terminal_collection.reverse_level_indices.get(level_id);
