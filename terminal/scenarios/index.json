@@ -79,6 +79,15 @@
             "type":"automatic",
             "paths":
             [
+                "licensed/ZPC/1.0/English/"
+            ],
+            "category":"Licensed",
+            "importance":"0"
+        },
+        {
+            "type":"automatic",
+            "paths":
+            [
                 "community/Devil in a Blue Dress/1.5/English/",
                 "community/Devil in a Blue Dress/2.2/English/",
                 "community/Devil in a Blue Dress/2.3.1J/japanese/",

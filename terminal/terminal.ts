@@ -949,7 +949,14 @@ function updateLeftSidebar()
     //__sources:
     let scenarios_element = document.createElement("div");
     scenarios_element.classList.add("configuration-type-container");
-    scenarios_element.style.color = lookupTerminalTextColor(2);
+    if ("configuration color overrides" in __viewer_state.scenario_data && "scenarios" in __viewer_state.scenario_data["configuration color overrides"])
+    {
+        scenarios_element.style.color = __viewer_state.scenario_data["configuration color overrides"]["scenarios"];
+    }
+    else
+    {
+        scenarios_element.style.color = lookupTerminalTextColor(2);
+    }
     //scenarios_element.style.backgroundColor = "hsl(0, 100%, 10%)";
     //scenarios_element.style.setProperty("--configuration-background-hue", "0");
     scenarios_element.style.setProperty("--configuration-color", scenarios_element.style.color);
@@ -1074,7 +1081,14 @@ function updateLeftSidebar()
     {
         let versions_element = document.createElement("div");
         versions_element.classList.add("configuration-type-container");
-        versions_element.style.color = lookupTerminalTextColor(5);
+        if ("configuration color overrides" in __viewer_state.scenario_data && "versions" in __viewer_state.scenario_data["configuration color overrides"])
+        {
+            versions_element.style.color = __viewer_state.scenario_data["configuration color overrides"]["versions"];
+        }
+        else
+        {
+            versions_element.style.color = lookupTerminalTextColor(5);
+        }
         //versions_element.style.backgroundColor = "hsl(0, 100%, 10%)";
         //versions_element.style.setProperty("--configuration-background-hue", "0");
         versions_element.style.setProperty("--configuration-color", versions_element.style.color);
@@ -1124,7 +1138,15 @@ function updateLeftSidebar()
         //languages:
         let languages_element = document.createElement("div");
         languages_element.classList.add("configuration-type-container");
-        languages_element.style.color = lookupTerminalTextColor(4);
+
+        if ("configuration color overrides" in __viewer_state.scenario_data && "languages" in __viewer_state.scenario_data["configuration color overrides"])
+        {
+            languages_element.style.color = __viewer_state.scenario_data["configuration color overrides"]["languages"];
+        }
+        else
+        {
+            languages_element.style.color = lookupTerminalTextColor(4);
+        }
         //languages_element.style.backgroundColor = "hsl(186, 100%, 10%)";
         //languages_element.style.setProperty("--configuration-background-hue", "186");
         languages_element.style.setProperty("--configuration-color", languages_element.style.color);
@@ -1198,7 +1220,15 @@ function updateLeftSidebar()
     {
         let levels_element = document.createElement("div");
         levels_element.classList.add("configuration-type-container");
-        levels_element.style.color = lookupTerminalTextColor(0);
+
+        if ("configuration color overrides" in __viewer_state.scenario_data && "levels" in __viewer_state.scenario_data["configuration color overrides"])
+        {
+            levels_element.style.color = __viewer_state.scenario_data["configuration color overrides"]["levels"];
+        }
+        else
+        {
+            levels_element.style.color = lookupTerminalTextColor(0);
+        }
         //levels_element.style.backgroundColor = "hsl(120, 100%, 10%)";
         //levels_element.style.setProperty("--alternate-configuration-button-background-color", "hsl(120, 100%, 6%");
         //levels_element.style.setProperty("--configuration-background-hue", "120");
@@ -1278,7 +1308,7 @@ function updateLeftSidebar()
             //level_number_element.style.display = "inline-block";
             let inverse_level_index = -(__viewer_state.terminal_collection.level_names.size - level_index);
             //console.log("level_index = " + printableForm(level_index) + " inverse_level_index = " + printableForm(inverse_level_index) + " __viewer_state.terminal_collection.level_names.size = " + printableForm(__viewer_state.terminal_collection.level_names.size));
-            if (!__viewer_state.terminal_collection.levels_that_are_not_really_levels.has(level_index) && !__viewer_state.terminal_collection.levels_that_are_not_really_levels.has(inverse_level_index) && level_index < 256)
+            if (!__viewer_state.terminal_collection.levels_that_are_not_really_levels.has(level_index) && !__viewer_state.terminal_collection.levels_that_are_not_really_levels.has(inverse_level_index) && level_index < 256 && level_index >= 0)
             {
                 let level_number_element = document.createElement("div");
                 //level_number_element.innerHTML = leftPad(String(level_index + 1), number_of_digits_for_levels, "&nbsp;") + "&nbsp;";
@@ -2060,6 +2090,7 @@ function constructTerminalScreenHTML(screen:TerminalScreen)
     let screen_element:HTMLElement = document.createElement("div");
     screen_element.classList.add("terminal_screen");
     screen_element.classList.add("terminal_text");
+    if (!("disable terminal headers" in __viewer_state.scenario_data))
     {
         let top_element = document.createElement("div");
         top_element.classList.add("terminal_screen_top_bottom");
@@ -2253,11 +2284,11 @@ function constructTerminalScreenHTML(screen:TerminalScreen)
         __viewer_state.time_simulation += seconds_change;
     }
 
-    let bottom_element = document.createElement("div");
-    bottom_element.classList.add("terminal_screen_top_bottom");
-    screen_element.appendChild(bottom_element);
-
+    if (!("disable terminal headers" in __viewer_state.scenario_data))
     {
+        let bottom_element = document.createElement("div");
+        bottom_element.classList.add("terminal_screen_top_bottom");
+        screen_element.appendChild(bottom_element);
         let left_element = document.createElement("div");
         left_element.textContent = replaceTerminalPercentageFormatting(screen.margin_text.footer_left_text);
         bottom_element.appendChild(left_element);
@@ -3515,68 +3546,104 @@ function terminalDisplayLevel(level_id: number, target_terminal_id: number)
     let set_main_container_width_override_to_default: boolean = true;
     if ("chapter screens" in __viewer_state.scenario_data && String(level_id) in __viewer_state.scenario_data["chapter screens"])
     {
-        let image_id_in = __viewer_state.scenario_data["chapter screens"][String(level_id)];
+        let media_id_in = __viewer_state.scenario_data["chapter screens"][String(level_id)];
 
-        let images_to_evalulate = [];
-        if (typeof image_id_in === "string")
+        let media_to_evalulate = [];
+        if (typeof media_id_in === "string")
         {
-            images_to_evalulate.push(image_id_in);
+            media_to_evalulate.push(media_id_in);
         }
-        else if (Array.isArray(image_id_in))
+        else if (Array.isArray(media_id_in))
         {
-            images_to_evalulate = image_id_in;
+            media_to_evalulate = media_id_in;
         }
         else
         {
             console.log("what is this?");
         }
 
-        for (let image_id of images_to_evalulate)
-        {
-            let image_element = document.createElement("img");
 
-            let image_url = constructTerminalImageURL(image_base_url, image_id, false);
+        let movie_count = 0;
+        for (let media_id of media_to_evalulate)
+        {
+            if ("image mapping" in __viewer_state.scenario_data && media_id in __viewer_state.scenario_data["image mapping"])
+            {
+                let media_extension = __viewer_state.scenario_data["image mapping"][media_id];
+                if (media_extension === "webm")
+                {
+                    movie_count += 1;
+                }
+            }
+
+        }
+
+        for (let media_id of media_to_evalulate)
+        {
+            let element_type = "img";
+
+            let media_extension = "png";
+            if ("image mapping" in __viewer_state.scenario_data && media_id in __viewer_state.scenario_data["image mapping"])
+                media_extension = __viewer_state.scenario_data["image mapping"][media_id];
+
+            let using_video = false;
+            if (media_extension === "webm")
+            {
+                element_type = "video";
+                using_video = true;
+            }
+
+            let media_element = document.createElement(element_type);
+
+            let image_url = constructTerminalImageURL(image_base_url, media_id, false);
             //console.log("image_url = " + printableForm(image_url));
-            let image_dimensions = updateTerminalImageDimensions(image_element, image_url, false);
+            let image_dimensions = updateTerminalImageDimensions(media_element, image_url, false);
             let min_width = Math.max(640, image_dimensions[0]);
-            image_element.src = image_url.pathname;
+            media_element.src = image_url.pathname;
             if (image_dimensions[0] > 0)
             {
-                image_element.width = image_dimensions[0];
-                image_element.style.width = String(image_dimensions[0]) + "px";
+                media_element.width = image_dimensions[0];
+                media_element.style.width = String(image_dimensions[0]) + "px";
             }
             else
             {
-                image_element.style.width = "640px";
+                media_element.style.width = "640px";
+            }
+            if (using_video)
+            {
+                if (movie_count < 2)
+                {
+                    media_element.autoplay = true;
+                }
+                media_element.controls = true;
             }
             if (image_dimensions[1] > 0)
             {
-                image_element.height = image_dimensions[1];
+                media_element.height = image_dimensions[1];
             }
             if (image_dimensions[0] < 640 && image_dimensions[0] > 0)
             {
                 let half_margin = String((640 - image_dimensions[0]) / 2) + "px";
-                image_element.style.marginLeft = half_margin;
-                image_element.style.marginRight = half_margin;
+                media_element.style.marginLeft = half_margin;
+                media_element.style.marginRight = half_margin;
             }
             if (image_dimensions[1] < 480 && image_dimensions[1] > 0)
             {
                 let half_margin = String((480 - image_dimensions[0]) / 2) + "px";
-                image_element.style.marginTop = half_margin;
-                image_element.style.marginBottom = half_margin;
+                media_element.style.marginTop = half_margin;
+                media_element.style.marginBottom = half_margin;
             }
-            image_element.style.height = "auto";
+            media_element.style.height = "auto";
             //image_dimensions[0]
             let min_chapter_zoom = 0.25;
             let size_relative_to_terminal = image_dimensions[0] / 640.0;
             let size_relative_to_terminal_inverse = 640.0 / image_dimensions[0]; //the time-honored programmer tradition of poorly named variables in complicated math
-            image_element.style.zoom = "calc(max(" + String(min_chapter_zoom) + ", min(var(--max-terminal-scaling-factor) * " + String(size_relative_to_terminal_inverse) + " , 100cqw / " + String(min_width) + "px)))";
+            media_element.style.zoom = "calc(max(" + String(min_chapter_zoom) + ", min(var(--max-terminal-scaling-factor) * " + String(size_relative_to_terminal_inverse) + " , 100cqw / " + String(min_width) + "px)))";
             if (image_dimensions[0] > 0)
-                image_element.style.minWidth = String(image_dimensions[0]) + "px";
+                media_element.style.minWidth = String(image_dimensions[0]) + "px";
             if (image_dimensions[1] > 0)
-                image_element.style.minHeight = String(image_dimensions[1]) + "px";
-            image_element.id = "chapter_screen";
-            container.appendChild(image_element);
+                media_element.style.minHeight = String(image_dimensions[1]) + "px";
+            media_element.id = "chapter_screen";
+            container.appendChild(media_element);
 
             //let avoid_wide_main_container: boolean = false;
             let container_width_override: string = "100%";
@@ -3651,7 +3718,7 @@ function terminalDisplayLevel(level_id: number, target_terminal_id: number)
                     //vertical_image.style.zoom = "calc(min(" + max_zoom + " * var(--max-terminal-scaling-factor), (100cqw / 1px) / (" + String(segment_width) + " * var(--screen-scaling))))";
                     vertical_image.style.zoom = "calc(min(" + String(segment_width_relative_to_terminal_inverse * extra_space_multiplier) + " * var(--max-terminal-scaling-factor) / var(--screen-scaling), (100cqw / 1px) / (var(--screen-scaling) * " + String(segment_width) + ")))";
                     vertical_container.appendChild(vertical_image);
-                    image_element.style.display = "none";
+                    media_element.style.display = "none";
                 }
                 /*let x_position = 0;
                 let segment_width = image_dimensions[0] / 3.0;
@@ -5942,7 +6009,7 @@ async function loadContent()
         {
             let split = path.split("/");
             let pos = 0;
-            if (split[pos] === "community")
+            if (split.length > 3)
                 pos += 1;
             let scenario_name = split[pos];
             pos += 1;
