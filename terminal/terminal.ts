@@ -5087,6 +5087,8 @@ function terminalDisplayLevel(level_id: number, target_terminal_id: number)
         let left_arrow = document.createElement("div");
         let svg_namespace = "http://www.w3.org/2000/svg";
 
+        let reverse_index_level_id = __viewer_state.terminal_collection.reverse_level_indices.get(level_id);
+
         {
             //The arrow we want isn't on phones, so make it ourselves in SVG:
             let left_arrow_svg = document.createElementNS(svg_namespace, "svg");
@@ -5101,7 +5103,7 @@ function terminalDisplayLevel(level_id: number, target_terminal_id: number)
 
             //left_arrow.innerHTML = "&larr;";
             //left_arrow.innerHTML = "&#x25C0;"; //not visible on iOS
-            if (level_id > 0)
+            if (reverse_index_level_id > 0)
             {
                 left_arrow.addEventListener("click", function () { loadLevelByIndexDelta(-1); });
                 left_arrow.classList.add("clickable");
@@ -5126,7 +5128,6 @@ function terminalDisplayLevel(level_id: number, target_terminal_id: number)
         title_element.classList.add("clickable");
 
         let right_arrow = document.createElement("div");
-        let reverse_index_level_id = __viewer_state.terminal_collection.reverse_level_indices.get(level_id);
         //if (level_id + 1 < __viewer_state.terminal_collection.level_names.size)
 
         {
