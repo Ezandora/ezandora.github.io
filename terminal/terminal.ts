@@ -1670,10 +1670,10 @@ function makeURLForSearchParams(scenario:string, version:string, language:string
         if (key !== "scenario" && key !== "version" && key !== "language" && key !== "level" && key !== "terminal" && key !== "section")
             page_url.searchParams.delete(key);
     }
-    
+
     page_url.searchParams.set(mapSearchParamater("scenario"), scenario);
 
-    if (version.length > 0)
+    if (version.length > 0 && __scenarios_info.get(__viewer_state.terminal_collection.name).versions.size > 1)
     {
         page_url.searchParams.set(mapSearchParamater("version"), version);
     }
@@ -2176,8 +2176,16 @@ function constructTerminalScreenHTML(screen:TerminalScreen)
         }
         if (screen.screen_layout_method == TerminalScreenLayoutMethod.CHECKPOINT_LEFT_TEXT_RIGHT)
         {
-            image_element_container.style.minWidth = "223px";
-            image_element_container.style.height = "227px";
+            if (__viewer_state.terminal_collection.type === TerminalCollectionType.M1)
+            {
+                image_element_container.style.minWidth = "223px";
+                image_element_container.style.height = "227px";
+            }
+            else
+            {
+                image_element_container.style.minWidth = "307px";
+                image_element_container.style.height = "266px";
+            }
             image_element_container.style.marginRight = "5px";
         }
         if (screen.screen_layout_method === TerminalScreenLayoutMethod.LOG_ON_IMAGE_ABOVE_TEXT_BELOW || screen.screen_layout_method === TerminalScreenLayoutMethod.LOG_OFF_IMAGE_ABOVE_TEXT_BELOW)
@@ -5697,18 +5705,29 @@ async function loadLevel(scenario:string, version:string, language:string, level
         {
             //load terminals:
 
-            let terminal_path = __viewer_state.scenario_data["terminal path"];
-
-            let target_url = new URL(base_url);
-            target_url.pathname += terminal_path;
-            let response = await fetch(target_url, { priority: "high" });
-
-            let response_json = await response.json();
-            if (response_json)
+            if ("terminal path" in __viewer_state.scenario_data)
             {
-                for (let level_i of Object.keys(response_json))
+                let terminal_path = __viewer_state.scenario_data["terminal path"];
+
+                let target_url = new URL(base_url);
+                target_url.pathname += terminal_path;
+                let response = await fetch(target_url, { priority: "high" });
+
+                let response_json = await response.json();
+                if (response_json)
                 {
-                    let level_text = response_json[level_i];
+                    for (let level_i of Object.keys(response_json))
+                    {
+                        let level_text = response_json[level_i];
+                        terminals.level_text.set(parseInt(level_i), level_text);
+                    }
+                }
+            }
+            if ("terminals" in __viewer_state.scenario_data)
+            {
+                for (let level_i of Object.keys(__viewer_state.scenario_data["terminals"]))
+                {
+                    let level_text = __viewer_state.scenario_data["terminals"][level_i];
                     terminals.level_text.set(parseInt(level_i), level_text);
                 }
             }

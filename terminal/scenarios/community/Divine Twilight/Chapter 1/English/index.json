@@ -2,4 +2,4 @@
     "chapter screen splits":
     {
         "0":[650]
-    }}
+    },"configuration color overrides":{"scenarios":"white","chapters":"white","languages":"white","levels":"white"}}
