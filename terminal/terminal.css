@@ -673,7 +673,8 @@ a:hover
         max-width:439px;
         width:unset;
         /*min-height:265px;*/
-        zoom:calc(min(var(--max-terminal-scaling-factor) / var(--screen-scaling), (100cqw / 1px) / (439 * var(--screen-scaling))));
+        /* Disabled. This made M1 terminals fit the width of the screen: */
+        /*zoom:calc(min(var(--max-terminal-scaling-factor) / var(--screen-scaling), (100cqw / 1px) / (439 * var(--screen-scaling))));*/
         align-items:center;
     }
     .terminal_screen_top_bottom

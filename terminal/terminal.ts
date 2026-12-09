@@ -5034,7 +5034,7 @@ function terminalDisplayLevel(level_id: number, target_terminal_id: number)
             for (let terminal of level.terminals)
             {
                 let has_delayed_logon = false;
-                let logon_screen: TerminalScreen = undefined;
+                let logon_screen: TerminalScreen | undefined = undefined;
                 let type_map = new Map<TerminalSectionType, boolean>();
                 for (let section of terminal.sections)
                 {
