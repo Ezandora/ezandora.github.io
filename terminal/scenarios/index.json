@@ -1,0 +1,229 @@
+{
+    "scenarios":
+    [
+        {
+            "name":"Pathways Into Darkness",
+            "versions":
+            {
+                "1.1":{"English":"bungie/Pathways Into Darkness/1.1/English/"},
+                "2.0":{"English":"bungie/Pathways Into Darkness/2.0/English/",
+                       "Japanese":"bungie/Pathways Into Darkness/2.0/Japanese/"}
+            },
+            "default version":"2.0",
+            "category":"Bungie",
+            "importance":"0"
+        },
+        {
+            "name":"Marathon",
+            "versions":
+                {
+                    "Demo v0.0":{"English":"bungie/Marathon 1/Demo/v0.0/English/"},
+                    "Demo v1.2":{"English":"bungie/Marathon 1/Demo/v1.2/English/"},
+                    "Retail":
+                    {
+                        "English":"bungie/Marathon 1/Retail 1.2/English/",
+                        "Japanese":"bungie/Marathon 1/Retail 1.2/Japanese/",
+                        "French":"bungie/Marathon 1/Retail 1.2/French/"
+                    }
+                },
+            "default version":"Retail",
+            "category":"Bungie",
+            "importance":"0"
+        },
+        {
+            "name":"Marathon 2",
+            "versions":
+                {
+                    "Preview":{"English":"bungie/Marathon 2/Preview/English/"},
+                    "Demo":{"English":"bungie/Marathon 2/Demo/English/"},
+                    "Retail":
+                        {
+                        "English":"bungie/Marathon 2/Retail/English/",
+                        "Japanese":"bungie/Marathon 2/Retail/Japanese/"
+                        },
+                    "PC":
+                    {
+                        "English":"bungie/Marathon 2/PC/English/"
+                    },
+                    "Marathon: Durandal":
+                    {
+                        "path":"bungie/Marathon 2/Marathon Durandal/"
+                    }
+                },
+            "default version":"Retail",
+            "category":"Bungie",
+            "importance":"0"
+        },
+        {
+            "name":"Marathon Infinity",
+            "versions":
+            {
+                "Demo":
+                {
+                    "English":"bungie/Marathon Infinity/Demo/English/"
+                },
+                "Retail":
+                {
+                    "English":"bungie/Marathon Infinity/Retail/English/",
+                    "Japanese":"bungie/Marathon Infinity/Retail/Japanese/"
+                },
+                "Hats Off to Eight Nineteen":
+                {
+                    "English":"bungie/Marathon Infinity/Hats Off to Eight Nineteen/English/"
+                }
+            },
+            "default version":"Retail",
+            "category":"Bungie",
+            "importance":"0"
+        },
+        {
+            "type":"automatic",
+            "paths":
+            [
+                "licensed/ZPC/Retail/English/",
+                "licensed/Damage Incorporated/1.2/English/"
+            ],
+            "category":"Licensed",
+            "importance":"0"
+        },
+        {
+            "type":"automatic",
+            "paths":
+            [
+                "community/Devil in a Blue Dress/1.5/English/",
+                "community/Devil in a Blue Dress/2.2/English/",
+                "community/Devil in a Blue Dress/2.3.1J/Japanese/",
+                "community/Marathon RED/1.0/English/",
+                "community/Marathon Dissent/1.2/English/",
+                "community/Eternal/X 1.2.1/English/",
+                "community/The Black Series/G12/English/",
+                "community/Tempus Irae/1.1/English/",
+                "community/Tempus Irae/Tempus Irae 2 - The Lost Levels/English/",
+                "community/Rubicon/AO/English/",
+                "community/Rubicon/X/English/",
+                "community/Marathon EVIL/1.5/English/",
+                "community/Excalibur Morgana's Revenge/2.0/English/",
+                "community/Marathon Istoria/1.1/English/",
+                "community/Marathon Phoenix/1.4.2/English/",
+                "community/Tempus Irae/Redux/English/",
+                "community/Apotheosis X/1.1/English/",
+                "community/TROJAN/Release/English/",
+                "community/Divine Twilight/Chapter 1/English/",
+                "community/Divine Twilight/Chapter 2/English/",
+                "community/Pfh'joueur/1.1/English/"
+            ],
+            "name overrides":
+            {
+                "Excalibur Morgana's Revenge": "Excalibur: Morgana's Revenge"
+            },
+            "default paths":
+            {
+                "community/Tempus Irae/Redux/English/":true,
+                "community/Devil in a Blue Dress/2.2/English/":true,
+                "community/Rubicon/X/English/":true,
+                "community/Eternal/1.2.1/English/":true
+            },
+            "category":"Major Community Scenarios",
+            "importance":"0"
+        },
+        {
+            "type":"automatic",
+            "paths":
+            [
+                "community/Missed Island/1.0/Nerd/",
+                "community/Return to Marathon/1.5/English/",
+                "community/Mararthon Yuge/1.2/English...?/"
+            ],
+            "category":"Minor Community Scenarios",
+            "importance":"0"
+        }
+
+
+    ],
+    "default":
+    {
+        "language native names":
+        {
+            "English":"English",
+            "French":"Français",
+            "German":"Deutsch",
+            "Italian":"Italiano",
+            "Japanese":"日本語",
+            "Korean":"한국어",
+            "Portuguese":"Português",
+            "Spanish":"Español",
+            "Traditional Chinese":"繁體中文"
+        },
+        "STR# 135":
+        [
+            "U.E.S.C. Marathon",
+            "Opening Connection to ß.4.5-23",
+            "CAS.qterm//CyberAcme Systems Inc.",
+            "<931.461.60231.14.vt920>",
+            "UESCTerm 802.11 (remote override)",
+            "PgUp/PgDown/Arrows To Scroll",
+            "Return/Enter To Acknowledge",
+            "Disconnecting...",
+            "Connection Terminated.",
+            "%H%M %m.%d.%Y"
+        ],
+        "clut 130":
+        [
+            [0, 65535,0],
+            [0,5140,0],
+            [0,0,0],
+            [0,65535,0],
+            [0,12596,0],
+            [0,5100,0],
+            [9216,24320,41728],
+            [65535,0,0],
+            [45056,0,24064],
+            [65535,65535,0],
+            [60000,60000,60000],
+            [62976,22528,0],
+            [3072,0,65535],
+            [0,65535,0],
+            [65535,65535,65535],
+            [0,5140,0],
+            [10000,0,0],
+            [65535,0,0],
+            [0,65535,0],
+            [65535,65535,65535],
+            [65535,0,0],
+            [0,40000,0],
+            [0,45232,51657],
+            [65535,59367,0],
+            [45000,0,0],
+            [3084,0,65535]
+        ],
+        "clut 130 Display P3":
+        [
+            [23514,63343,22351],
+            [917,6318,825],
+            [0,0,0],
+            [23514,63343,22351],
+            [4268,15829,3930],
+            [904,6260,814],
+            [15986,28953,44009],
+            [62050,17623,10377],
+            [46048,12983,28318],
+            [65219,65083,24656],
+            [61107,61107,61107],
+            [60614,31016,13297],
+            [8253,8694,62050],
+            [23514,63343,22351],
+            [65535,65535,65535],
+            [917,6318,825],
+            [12425,1688,619],
+            [62050,17623,10377],
+            [23514,63343,22351],
+            [65535,65535,65535],
+            [62050,17623,10377],
+            [15122,42626,14319],
+            [18015,47541,53214],
+            [64716,60483,23026],
+            [45920,12408,6942],
+            [8261,8694,62050]
+        ]
+    }
+}
