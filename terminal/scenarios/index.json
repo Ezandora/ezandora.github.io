@@ -81,7 +81,8 @@
             "paths":
             [
                 "licensed/ZPC/Retail/English/",
-                "licensed/Damage Incorporated/1.2/English/"
+                "licensed/Damage Incorporated/1.2/English/",
+                "licensed/Prime Target/1.2/English/"
             ],
             "category":"Licensed",
             "importance":"0"

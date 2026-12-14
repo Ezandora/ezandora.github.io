@@ -1067,7 +1067,7 @@ function updateLeftSidebar()
                 scenario_info.name,
                 "",
                 __viewer_state.terminal_collection.language,
-                0,
+                "",
                 -1,
                 0
             );
@@ -1663,7 +1663,7 @@ function mapSearchParamater(full_name: string)
     return full_name; //disable this, I think human-readable is better
 }
 
-function makeURLForSearchParams(scenario:string, version:string, language:string, level_index:number, terminal_index:number, section:number)
+function makeURLForSearchParams(scenario:string, version:string, language:string, level_index:string, terminal_index:number, section:number)
 {
     let page_url = new URL(window.location.href);
     function deleteIf(parameter: string)
@@ -1699,7 +1699,14 @@ function makeURLForSearchParams(scenario:string, version:string, language:string
     {
         deleteIf(mapSearchParamater("language"));
     }
-    page_url.searchParams.set(mapSearchParamater("level"), String(level_index));
+    if (level_index !== "")
+    {
+        page_url.searchParams.set(mapSearchParamater("level"), String(level_index));
+    }
+    else
+    {
+        deleteIf(mapSearchParamater("level"));
+    }
     if (terminal_index !== -1)
     {
         page_url.searchParams.set(mapSearchParamater("terminal"), String(terminal_index));
@@ -1720,7 +1727,7 @@ function makeURLForSearchParams(scenario:string, version:string, language:string
     return page_url;
 }
 
-function updatePageURLToSearchParams(scenario: string, version:string, language: string, level_index: number, terminal_index: number, section: number)
+function updatePageURLToSearchParams(scenario: string, version:string, language: string, level_index: string, terminal_index: number, section: number)
 {
     let page_url = makeURLForSearchParams(scenario, version, language, level_index, terminal_index, section);
     window.history.replaceState({}, "", page_url);
@@ -3645,6 +3652,7 @@ function terminalDisplayLevel(level_id: number, target_terminal_id: number)
 
         }
 
+        let already_autoplayed = false;
         for (let media_id of media_to_evalulate)
         {
             let element_type = "img";
@@ -3683,9 +3691,10 @@ function terminalDisplayLevel(level_id: number, target_terminal_id: number)
             }
             if (using_video_or_audio)
             {
-                if (movie_count < 2)
+                if (movie_count < 3 && !already_autoplayed)
                 {
                     media_element.autoplay = true;
+                    already_autoplayed = true;
                 }
                 media_element.controls = true;
             }
@@ -3693,24 +3702,48 @@ function terminalDisplayLevel(level_id: number, target_terminal_id: number)
             {
                 media_element.height = image_dimensions[1];
             }
-            if (image_dimensions[0] < 640 && image_dimensions[0] > 0)
+            if (!("scale level media to fullscreen" in __viewer_state.scenario_data))
             {
-                let half_margin = String((640 - image_dimensions[0]) / 2) + "px";
-                media_element.style.marginLeft = half_margin;
-                media_element.style.marginRight = half_margin;
+                if (image_dimensions[0] < 640 && image_dimensions[0] > 0)
+                {
+                    let half_margin = String((640 - image_dimensions[0]) / 2) + "px";
+                    media_element.style.marginLeft = half_margin;
+                    media_element.style.marginRight = half_margin;
+                }
+                if (image_dimensions[1] < 480 && image_dimensions[1] > 0)
+                {
+                    let half_margin = String((480 - image_dimensions[1]) / 2) + "px";
+                    media_element.style.marginTop = half_margin;
+                    media_element.style.marginBottom = half_margin;
+                }
             }
-            if (image_dimensions[1] < 480 && image_dimensions[1] > 0)
+            else
             {
-                let half_margin = String((480 - image_dimensions[1]) / 2) + "px";
-                media_element.style.marginTop = half_margin;
-                media_element.style.marginBottom = half_margin;
+                media_element.style.marginInline = "auto";
+                media_element.style.width = "640px";
+                media_element.style.height = "auto";
             }
+
+            media_element.style.marginTop = "20px";
+            media_element.style.marginBottom = "20px";
             media_element.style.height = "auto";
             //image_dimensions[0]
+            let max_media_scale = 10.0;
+            if ("max level media scale" in __viewer_state.scenario_data)
+            {
+                max_media_scale = parseFloat(__viewer_state.scenario_data["max level media scale"]);
+            }
             let min_chapter_zoom = 0.25;
             let size_relative_to_terminal = image_dimensions[0] / 640.0;
             let size_relative_to_terminal_inverse = 640.0 / image_dimensions[0]; //the time-honored programmer tradition of poorly named variables in complicated math
-            media_element.style.zoom = "calc(max(" + String(min_chapter_zoom) + ", min(var(--max-terminal-scaling-factor) * " + String(size_relative_to_terminal_inverse) + " , 100cqw / " + String(min_width) + "px)))";
+            /*if ("scale level media to fullscreen" in __viewer_state.scenario_data)
+            {
+                media_element.style.zoom = "calc(min(" + String(max_media_scale) + ", max(" + String(min_chapter_zoom) + ", min(var(--max-terminal-scaling-factor) * " + String(size_relative_to_terminal_inverse) + " , 100cqw / " + String(image_dimensions[0]) + "px))))";
+            }
+            else*/
+            {
+                media_element.style.zoom = "calc(min(" + String(max_media_scale) + ", max(" + String(min_chapter_zoom) + ", min(var(--max-terminal-scaling-factor) * " + String(size_relative_to_terminal_inverse) + " , 100cqw / " + String(min_width) + "px))))";
+            }
             if (image_dimensions[0] > 0)
                 media_element.style.minWidth = String(image_dimensions[0]) + "px";
             if (image_dimensions[1] > 0)
@@ -4805,7 +4838,8 @@ function terminalDisplayLevel(level_id: number, target_terminal_id: number)
                     else if (line_uppercase.startsWith("#SOUND"))
                     {
                         //probably should support this
-                        console.log("FIXME support sound")
+                        let sound_id = parseInt(line_array[1]);
+                        console.log("FIXME support sound (id " + printableForm(sound_id) + ")");
                     }
                     else if (line_uppercase.startsWith("#STATIC"))
                     {
@@ -5600,6 +5634,13 @@ async function loadLevel(scenario:string, version:string, language:string, level
             __viewer_state.terminal_collection.levels_with_pages.set(parseInt(level_i), true);
         }
     }
+    if ("level sounds" in __viewer_state.scenario_data)
+    {
+        for (let [level_i, picture] of Object.entries(__viewer_state.scenario_data["level sounds"]))
+        {
+            __viewer_state.terminal_collection.levels_with_pages.set(parseInt(level_i), true);
+        }
+    }
 
 
     let string_type = __viewer_state.scenario_data["type"];
@@ -5858,7 +5899,14 @@ async function loadLevel(scenario:string, version:string, language:string, level
 
         if (!__viewer_state.terminal_collection.levels_with_pages.has(level_index))
         {
-            level_index = __viewer_state.terminal_collection.levels_with_pages.keys().next().value;
+            if ("default level" in __viewer_state.scenario_data)
+            {
+                level_index = parseInt(__viewer_state.scenario_data["default level"]);
+            }
+            else
+            {
+                level_index = __viewer_state.terminal_collection.levels_with_pages.keys().next().value;
+            }
         }
         //Load data:
         //warning: duplicated from above. possibly unify?
@@ -6271,7 +6319,7 @@ async function loadContent()
     let param_scenario = url_parameters.get(mapSearchParamater("scenario")) ?? preferred_scenario_name;
     let param_version = url_parameters.get(mapSearchParamater("version")) ?? "";
     let param_language = url_parameters.get(mapSearchParamater("language")) ?? "English";
-    let param_level = url_parameters.get(mapSearchParamater("level")) ?? "0";
+    let param_level = url_parameters.get(mapSearchParamater("level")) ?? "";
     let param_terminal = url_parameters.get(mapSearchParamater("terminal")) ?? "-1";
     let param_mode = url_parameters.get(mapSearchParamater("section")) ?? "0";
 
