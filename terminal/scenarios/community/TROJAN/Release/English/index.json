@@ -34,19 +34,22 @@
         "26":"26.txt",
         "27":"27.txt"
     },
-    "STR# 135":
-    [
-        "",
-        "Connecting...",
-        "<Dlog-Trnsl.23578.rsan>",
-        "<34781.6567.435.az546>",
-        "CC <OpSys3.5> Term Access",
-        "PgUp/PgDown/Arrows To Scroll",
-        "Return/Enter To Acknowledge",
-        "Disconnecting...",
-        "Connection Terminated.",
-        "CyberCorp Com Systems "
-    ],
+    "STR#":
+    {
+        "135":
+        {
+            "0":"",
+            "1":"Connecting...",
+            "2":"<Dlog-Trnsl.23578.rsan>",
+            "3":"<34781.6567.435.az546>",
+            "4":"CC <OpSys3.5> Term Access",
+            "5":"PgUp/PgDown/Arrows To Scroll",
+            "6":"Return/Enter To Acknowledge",
+            "7":"Disconnecting...",
+            "8":"Connection Terminated.",
+            "9":"CyberCorp Com Systems "
+        }
+    },
     "Terminal annotations":
     {
     },

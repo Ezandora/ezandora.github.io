@@ -84,6 +84,7 @@ class ScenarioInfo
     path = "";
     category = "";
     importance = "";
+    allow_version_sorting = false;
     versions = new Map<string, ScenarioLanguages>(); //version, language info
     default_version = "";
 }
@@ -427,17 +428,66 @@ function languageSelectChanged(event)
     loadLevel(__viewer_state.terminal_collection.name, new_language, __viewer_state.level);
 }*/
 
-function lookupDefaultSetting(setting_name: string): any
+function lookupDefaultSettingPyramid(setting_name: string): any
 {
+    let results = [];
+    if ("level override" in __viewer_state.scenario_data)
+    {
+        if (String(__viewer_state.level) in __viewer_state.scenario_data["level override"])
+        {
+            let per_level_overrides = __viewer_state.scenario_data["level override"][String(__viewer_state.level)];
+            if (setting_name in per_level_overrides)
+            {
+                // console.log("lookupDefaultSetting(" + setting_name + ") found: " + printableForm(per_level_overrides[setting_name]));
+                results.push(per_level_overrides[setting_name]);
+            }
+        }
+    }
+
     if (setting_name in __viewer_state.scenario_data)
     {
-        return __viewer_state.scenario_data[setting_name]
+        results.push(__viewer_state.scenario_data[setting_name])
     }
-    else if (setting_name in __default_data)
+    if (setting_name in __default_data)
     {
-        return __default_data[setting_name];
+        results.push(__default_data[setting_name]);
     }
-    return undefined;
+    return results;
+}
+
+// let's say you have something like this:
+// setting["STR#"][135][0]
+// and you want different levels to be able to independently set that last index
+// and combine the results
+// so that default gives you an array, then it gets more and more fine-grained
+// this is what that function creates.
+function lookupDefaultSettingCombinePyramid(setting_name: string, key: string): any
+{
+    // console.log("lookupDefaultSettingCombinePyramid(" + setting_name + ", " + key + ")");
+    let pyramid = lookupDefaultSettingPyramid(setting_name);
+    let result = {};
+    for (let i = pyramid.length - 1; i >= 0; i -= 1)
+    {
+        let pyramid_level = pyramid[i];
+        if (!(key in pyramid_level))
+            continue;
+        let level_value = pyramid_level[key];
+        for (let [k, v] of Object.entries(level_value))
+        {
+            result[k] = v;
+        }
+    }
+    // console.log("result = " + printableForm(result));
+    return result;
+}
+
+function lookupDefaultSetting(setting_name: string): any
+{
+    let results = lookupDefaultSettingPyramid(setting_name);
+    if (results.length > 0)
+        return lookupDefaultSettingPyramid(setting_name)[0];
+    else
+        return undefined;
 }
 
 let __saved_main_scroll_position = -1;
@@ -567,11 +617,11 @@ function lookupMacCLUTColor(color_index)
     if (__viewer_state.terminal_collection.type === TerminalCollectionType.MDXBLA)
         return convertMacCLUTToCSSColor(lookupDefaultSetting("clut 130")[color_index]);
 
-    let clut_sRGB = lookupDefaultSetting("clut 130 sRGB normalized");
+    let clut_sRGB = lookupDefaultSettingCombinePyramid("clut sRGB", "130");
     if (clut_sRGB)
     {
         let color = clut_sRGB[color_index];
-        if (color.length === 3)
+        if (color && color.length === 3)
         {
             return "color(srgb " + color.join(" ") + ")";
         }
@@ -1080,8 +1130,8 @@ function updateLeftSidebar()
     }
 
 
-
-    let versions = __scenarios_info.get(__viewer_state.terminal_collection.name)?.versions;
+    let scenario_info = __scenarios_info.get(__viewer_state.terminal_collection.name);
+    let versions = scenario_info?.versions;
     if (versions.size > 1)
     {
         let versions_element = document.createElement("div");
@@ -1105,8 +1155,12 @@ function updateLeftSidebar()
             version_name = __viewer_state.scenario_data["version subtitle override"];
         }
         createSubtitleElement(version_name, versions_element);
-        for (let [version, json_path] of versions)
+        let iterating_array = Array.from(versions?.keys());
+        if (scenario_info.allow_version_sorting)
+            iterating_array = iterating_array.sort();
+        for (let version of iterating_array)
         {
+            let json_path = versions[version];
             createConfigurationButton(versions_element,
                 version,
                 (__viewer_state.terminal_collection.version !== version),
@@ -2300,7 +2354,7 @@ function constructTerminalScreenHTML(screen:TerminalScreen)
     let screen_text_element = document.createElement("div");
     if ((screen.screen_layout_method === TerminalScreenLayoutMethod.LOG_ON_IMAGE_ABOVE_TEXT_BELOW || screen.screen_layout_method === TerminalScreenLayoutMethod.LOG_OFF_IMAGE_ABOVE_TEXT_BELOW) && __viewer_state.terminal_collection.type == TerminalCollectionType.M1)
     {
-        let logon_text_element = rasterTextForClassicFormattingSingular("$B" + lookupDefaultSetting("STR# 135")[1 - 1]); //STR# 135, index 1
+        let logon_text_element = rasterTextForClassicFormattingSingular("$B" + lookupDefaultSettingCombinePyramid("STR#", "135")[1 - 1]); //STR# 135, index 1
         logon_text_element.style.marginTop = "19px";
         logon_text_element.style.fontSize = "15px"; //approximation
         screen_text_element_holder.appendChild(logon_text_element);
@@ -4483,7 +4537,7 @@ function terminalDisplayLevel(level_id: number, target_terminal_id: number)
         }
 
         //From STR# 135:
-        let str_135 = lookupDefaultSetting("STR# 135");
+        let str_135 = lookupDefaultSettingCombinePyramid("STR#", "135");
 
         let logon_margin_text = new MarginText();
         logon_margin_text.header_left_text = str_135[2 - 1]; //2, \u00DF for ß
@@ -5905,7 +5959,14 @@ async function loadLevel(scenario:string, version:string, language:string, level
             }
             else
             {
-                level_index = __viewer_state.terminal_collection.levels_with_pages.keys().next().value;
+                if (__viewer_state.terminal_collection.levels_with_pages.has(0))
+                {
+                    level_index = 0;
+                }
+                else
+                {
+                    level_index = __viewer_state.terminal_collection.levels_with_pages.keys().next().value;
+                }
             }
         }
         //Load data:
@@ -6219,6 +6280,7 @@ async function loadContent()
             new_scenario["name"] = scenario_name;
             new_scenario["category"] = scenario["category"];
             new_scenario["importance"] = scenario["importance"];
+            new_scenario["allow sorting of versions"] = true;
 
             if ("default paths" in scenario && path in scenario["default paths"])
                 new_scenario["default version"] = scenario_version;
@@ -6252,6 +6314,8 @@ async function loadContent()
         {
             info.default_version = scenario["default version"];
         }
+        if ("allow sorting of versions" in scenario)
+            info.allow_version_sorting = true;
         if ("versions" in scenario)
         {
             for (let [version, json_languages] of Object.entries(scenario["versions"]))
@@ -6319,7 +6383,7 @@ async function loadContent()
     let param_scenario = url_parameters.get(mapSearchParamater("scenario")) ?? preferred_scenario_name;
     let param_version = url_parameters.get(mapSearchParamater("version")) ?? "";
     let param_language = url_parameters.get(mapSearchParamater("language")) ?? "English";
-    let param_level = url_parameters.get(mapSearchParamater("level")) ?? "";
+    let param_level = url_parameters.get(mapSearchParamater("level")) ?? "-10000";
     let param_terminal = url_parameters.get(mapSearchParamater("terminal")) ?? "-1";
     let param_mode = url_parameters.get(mapSearchParamater("section")) ?? "0";
 

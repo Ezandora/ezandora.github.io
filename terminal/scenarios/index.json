@@ -98,7 +98,7 @@
                 "community/Marathon Dissent/1.2/English/",
                 "community/Eternal/X 1.2.1/English/",
                 "community/The Black Series/G12/English/",
-                "community/Tempus Irae/1.1/English/",
+                "community/Tempus Irae/Tempus Irae/English/",
                 "community/Tempus Irae/Tempus Irae 2 - The Lost Levels/English/",
                 "community/Rubicon/AO/English/",
                 "community/Rubicon/X/English/",
@@ -106,7 +106,6 @@
                 "community/Excalibur Morgana's Revenge/2.0/English/",
                 "community/Marathon Istoria/1.1/English/",
                 "community/Marathon Phoenix/1.4.2/English/",
-                "community/Tempus Irae/Redux/English/",
                 "community/Apotheosis X/1.1/English/",
                 "community/TROJAN/Release/English/",
                 "community/Divine Twilight/Chapter 1/English/",
@@ -119,7 +118,7 @@
             },
             "default paths":
             {
-                "community/Tempus Irae/Redux/English/":true,
+                "community/Tempus Irae/Tempus Irae/English/":true,
                 "community/Devil in a Blue Dress/2.2/English/":true,
                 "community/Rubicon/X/English/":true,
                 "community/Eternal/1.2.1/English/":true
@@ -155,19 +154,22 @@
             "Spanish":"Español",
             "Traditional Chinese":"繁體中文"
         },
-        "STR# 135":
-        [
-            "U.E.S.C. Marathon",
-            "Opening Connection to ß.4.5-23",
-            "CAS.qterm//CyberAcme Systems Inc.",
-            "<931.461.60231.14.vt920>",
-            "UESCTerm 802.11 (remote override)",
-            "PgUp/PgDown/Arrows To Scroll",
-            "Return/Enter To Acknowledge",
-            "Disconnecting...",
-            "Connection Terminated.",
-            "%H%M %m.%d.%Y"
-        ],
+        "STR#":
+        {
+            "135":
+            [
+                "U.E.S.C. Marathon",
+                "Opening Connection to ß.4.5-23",
+                "CAS.qterm//CyberAcme Systems Inc.",
+                "<931.461.60231.14.vt920>",
+                "UESCTerm 802.11 (remote override)",
+                "PgUp/PgDown/Arrows To Scroll",
+                "Return/Enter To Acknowledge",
+                "Disconnecting...",
+                "Connection Terminated.",
+                "%H%M %m.%d.%Y"
+            ]
+        },
         "clut 130":
         [
             [0, 65535,0],

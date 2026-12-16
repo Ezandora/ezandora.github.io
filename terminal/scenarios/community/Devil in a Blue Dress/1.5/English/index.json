@@ -27,19 +27,22 @@
         "19":"19.txt",
         "20":"20.txt"
     },
-    "STR# 135":
-    [
-        "Information Terminal",
-        "Opening Connection to ß.4.5-23",
-        "CAS.qterm//CyberAcme Systems Inc.",
-        "<931.461.60231.14.vt920>",
-        "UESCTerm 802.11 (remote override)",
-        "PgUp/PgDown/Arrows To Scroll",
-        "Return/Enter To Acknowledge",
-        "Disconnecting...",
-        "Connection Terminated.",
-        "%H%M %m.%d.%Y"
-    ],
+    "STR#":
+    {
+        "135":
+        {
+            "0":"Information Terminal",
+            "1":"Opening Connection to ß.4.5-23",
+            "2":"CAS.qterm//CyberAcme Systems Inc.",
+            "3":"<931.461.60231.14.vt920>",
+            "4":"UESCTerm 802.11 (remote override)",
+            "5":"PgUp/PgDown/Arrows To Scroll",
+            "6":"Return/Enter To Acknowledge",
+            "7":"Disconnecting...",
+            "8":"Connection Terminated.",
+            "9":"%H%M %m.%d.%Y"
+        }
+    },
     "Terminal annotations":
     {
     },
