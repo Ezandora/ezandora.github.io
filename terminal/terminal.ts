@@ -2237,7 +2237,7 @@ function constructTerminalScreenHTML(screen:TerminalScreen)
         screen_content_element.classList.add("terminal-screen-image-text-left-right"); //for info purpsoses
     }
 
-    let screen_has_image = screen.image_url.pathname.length > 2; //screen.screen_layout_method === TerminalScreenLayoutMethod.LOG_OFF_IMAGE_ABOVE_TEXT_BELOW || screen.screen_layout_method === TerminalScreenLayoutMethod.LOG_ON_IMAGE_ABOVE_TEXT_BELOW || screen.screen_layout_method === TerminalScreenLayoutMethod.SCREEN_IMAGE_CENTER || screen.screen_layout_method === TerminalScreenLayoutMethod.SCREEN_IMAGE_LEFT_TEXT_RIGHT || screen.screen_layout_method === TerminalScreenLayoutMethod.SCREEN_IMAGE_RIGHT_TEXT_LEFT;
+    let screen_has_image = screen.image_url.pathname.length > 2 && screen.image_url.pathname !== "blank"; //screen.screen_layout_method === TerminalScreenLayoutMethod.LOG_OFF_IMAGE_ABOVE_TEXT_BELOW || screen.screen_layout_method === TerminalScreenLayoutMethod.LOG_ON_IMAGE_ABOVE_TEXT_BELOW || screen.screen_layout_method === TerminalScreenLayoutMethod.SCREEN_IMAGE_CENTER || screen.screen_layout_method === TerminalScreenLayoutMethod.SCREEN_IMAGE_LEFT_TEXT_RIGHT || screen.screen_layout_method === TerminalScreenLayoutMethod.SCREEN_IMAGE_RIGHT_TEXT_LEFT;
 
     if (screen.screen_layout_method == TerminalScreenLayoutMethod.CHECKPOINT_LEFT_TEXT_RIGHT)
     {
@@ -2556,6 +2556,10 @@ function constructLevelHTML(level: Level, base_element:HTMLElement)
                 let make_teleport_clickable = false;
                 if (section.teleport_type === TerminalSectionTeleportType.LEVEL)
                 {
+                    if (section.teleport_destination === 100 && __viewer_state.terminal_collection.type === TerminalCollectionType.M1)
+                    {
+                        section.teleport_destination = 256; //hack
+                    }
                     if (section.teleport_destination === 256)
                     {
                         teleport_destination_description = "End Screen";
