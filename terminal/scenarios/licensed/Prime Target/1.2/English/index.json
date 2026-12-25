@@ -1,17 +1,22 @@
 {
-  "media mapping": {
-    "Introduction": "webm",
-    "Prelude": "webm",
-    "Movie000": "webm",
-    "Movie001-rotated": "webm",
-    "Finale": "webm"
+  "STR#": {
+    "135": [
+      "Access Cards",
+      "---------------------"
+    ]
   },
-  "sound resource filename": {
-    "title": "title.webm",
-    "snd 19900": "snd 19900.webm",
-    "snd 19910": "snd 19910.webm"
+  "level names": {
+    "257": "Credits",
+    "-6": "Introduction/Prelude",
+    "-5": "Title",
+    "-4": "Memos",
+    "-3": "Radio Chatter",
+    "-2": "In-game movies",
+    "-1": "Finale",
+    "256": "End"
   },
   "level media": {
+    "257": "1400",
     "-6": [
       "Introduction",
       "Prelude"
@@ -47,8 +52,21 @@
       "Movie001-rotated"
     ],
     "-1": "Finale",
-    "257": 1400,
     "256": "01599"
+  },
+  "name": "Prime Target",
+  "type": "M2",
+  "media mapping": {
+    "Introduction": "webm",
+    "Prelude": "webm",
+    "Movie000": "webm",
+    "Movie001-rotated": "webm",
+    "Finale": "webm"
+  },
+  "sound resource filename": {
+    "title": "title.webm",
+    "snd 19900": "snd 19900.webm",
+    "snd 19910": "snd 19910.webm"
   },
   "level sounds": {
     "-5": "title",
@@ -57,29 +75,11 @@
       "snd 19910"
     ]
   },
-  "level names": {
-    "-6": "Introduction/Prelude",
-    "-5": "Title",
-    "-4": "Memos",
-    "-3": "Radio Chatter",
-    "-2": "In-game movies",
-    "-1": "Finale",
-    "256": "End",
-    "257": "Credits"
-  },
   "chapter names": {},
   "disable terminal headers": "true",
   "scale level media to fullscreen": "true",
   "max level media scale": "1.0",
   "default level": "-4",
-  "STR#": {
-    "135": [
-      "Access Cards",
-      "---------------------"
-    ]
-  },
-  "name": "Prime Target",
-  "type": "M2",
   "media path": "media/",
   "media dimensions": {
     "01599.jxl": [

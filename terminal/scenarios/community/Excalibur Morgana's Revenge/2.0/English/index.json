@@ -1,16 +1,4 @@
 {
-  "chapter names": {
-    "1": "Mission",
-    "3": "Expedition",
-    "7": "Deliverance",
-    "11": "Knighthood",
-    "18": "Morgana's Lair",
-    "22": "Nightmare",
-    "27": "Droids",
-    "30": "Infiltration",
-    "34": "Showdown"
-  },
-  "scale images without regard to aspect ratio": "true",
   "STR#": {
     "135": [
       "Kronos Explorer",
@@ -156,6 +144,18 @@
     "35": ";\n#TERMINAL 0\n#UNFINISHED\n#LOGON 130\n$C1<Access Channel 248>\n#PICT 13500\n$C1** TRANSMISSION FROM MARCEL **$C0\n\n$C5Initializing Greeting...\n\n$C4   I am the artificial intelligence\n   recently installed into Kronos. I am\n   known as Marcel 29.2A.  \n\n   The database served by the AI before\n   me is quite extensive and will take \n   some time to incorporate into my\n   configuration.  \n\n   Preliminary archive scans indicate \n   that you have had yourself quite an\n   adventure.  Welcome back to Kronos.\n#PICT 13500\n$C1\n$C0\n$C5Status\n$C0 $C4  The ship is currently undergoing \n   cleanup from the preceding battle \n   which took place here.  All systems \n   are secure, but many areas are in \n   need of repairs. Lockdown protocol\n   is in effect in several areas.\n$C0\n$C5Instructions\n$C4   The Holodeck suite on Deck 11 has \n   been pre-programmed for you. Merlin, \n   the previous AI on Kronos, has routed\n   instructions to Engineering.  Due to\n   security protocol, access to this data\n   can only be retrieved from Engineering.\n\n$C0\n\n$C1*** END OF TRANSMISSION ***\n#LOGOFF 132\n#END\n#ENDTERMINAL 0\n;\n#TERMINAL 1\n#UNFINISHED\n#LOGON 133\n$C5$BStation 10\n$b\n#INFORMATION\n$C1$B\n\nKronos Security System \n\nDecks 1-7 Level 1 Security Check$C0\n\n$bKronos Bridge: SECURE\nDecks 1-3    : SECURE\n$C2Decks 4-7    : LOCKED DOWN (UNDER REPAIR)\n$C5Holodeck 1   : LOCKED DOWN\n$C2Holodeck 2   : LOCKED DOWN (UNDER REPAIR)\n$C0Holodeck 3   : SECURE\nShuttle Bay  : SECURE\n$C5Pod Bay 1-2  : LOCKED DOWN\nTransporter A: LOCKED DOWN\n$C2Transporter B: LOCKED DOWN (UNDER REPAIR)\n$C5Weapons Room : LOCKED DOWN\n$C0Sickbay      : SECURE\nEngineering  : SECURE\n#INFORMATION\n\n\n\nLife Support   : 100%\nShield Strength: 100%\n$C5Shield Status  : Offline\nWeapons Status : Offline\n$C0Teleportation  : Online\nMain Engines   : Online\n\n\n\n\n\n\n\n\n\n\n$C1** END OF STATUS **\n#LOGOFF 132\n#END\n#ENDTERMINAL 1\n;\n#TERMINAL 2\n#UNFINISHED\n#LOGON 130\n$C1<Access Channel 248>\n#PICT 13500\n$C1** TRANSMISSION FROM MARCEL **\n$C0\n$C5Status Report$C0\n$C4   Engineering is now back online \n   and Kronos should be ready for \n   warp speed very soon. \n$C0\n$C5Location$C0\n$C4   Kronos is currently located 2.8 \n   light years from your final\n   destination, Earth.\n$C0\n$C5Instructions$C0\n$C4   The instructions left by Merlin \n   state that engines should not be \n   engaged until you have explored\n   Holodecks 8-10.  Visit the holodecks,\n   then go to the bridge to engage \n   engines.\n$C0\n$C1*** END OF TRANSMISSION ***\n#LOGOFF 132\n#END\n#FINISHED\n#LOGON 130\n$C1<Access Channel 248>\n#PICT 13500\n$C1** TRANSMISSION FROM MARCEL **\n$C0\n$C5Status Report$C0\n$C4   Kronos is ready for departure. \n    \n$C0\n$C5Location$C0\n$C4   Kronos is currently located 2.8 \n   light years from your final\n   destination, Earth.\n$C0\n$C5Instructions$C0\n$C4   Proceed to the bridge to engage \n   engines.\n$C0\n\n\n\n\n$C1*** END OF TRANSMISSION ***\n#LOGOFF 132\n#END\n#ENDTERMINAL 2\n;\n#TERMINAL 3\n#UNFINISHED\n#LOGON 130\n$C1<Access Channel 148>\n#PICT 13500\n$C1** TRANSMISSION FROM MARCEL **$C0\n\n$C2$UHOLODECK 08$C0$u\n$C5Program      $C3SHOOTING GALLERY$C5\nAuthor       $C3Merlin$C5\nAccess Code  $C32C93-9802$C5\nStatus       $C3In Progress$C5\n\nSpecial Instructions$C0\n   $C4Test your Snyper skills at the\n   raptor shooting arcade.  Score \n   yourself on kills per minute, or  \n   see how often you can take out \n   a female raptor, the fastest \n   beast to have ever roamed the \n   Earth.\n$C0\n\n$C5Enter holodeck when ready...\n$C1\n*** END OF TRANSMISSION ***$C0\n#LOGOFF 132\n#END\n#ENDTERMINAL 3\n;\n#TERMINAL 4\n#UNFINISHED\n#LOGON 130\n$C1<Access Channel 149>\n#PICT 13500\n$C1** TRANSMISSION FROM MARCEL **\n$C0\n$C2$UHOLODECK 09\n$C5$uProgram      $C3THE ARENA$C5\nAuthor       $C3Merlin$C5\nAccess Code  $C34R31-6510$C5\nStatus       $C3In Progress$C5\n\nSpecial Instructions\n$C4   Pass through the throne into\n   the Arena of Chivalry and enjoy\n   the sword fights.\n\n\n\n\n   \n$C0\n$C5Enter holodeck when ready...\n$C0\n$C1*** END OF TRANSMISSION ***\n#LOGOFF 132\n#END\n#ENDTERMINAL 4\n;\n#TERMINAL 5\n#UNFINISHED\n#LOGON 130\n$C1<Access Channel 150>\n#PICT 13500\n$C1** TRANSMISSION FROM MARCEL **\n$C0\n$C2$UHOLODECK 10$C0$u\n$C5Program      $C3SPEWIE GOES SPLAT$C5\nAuthor       $C3Merlin$C5\nAccess Code  $C31F23-2100$C5\nStatus       $C3In Progress$C5\n\nSpecial Instructions\n$C4   Watch your cyborg comrades take \n   on the Sniper Outlaws, or practice\n   your crossbow talents at the \n   Spewie shooting arcade.\n$C0\n\n\n\n\n$C5Enter holodeck when ready...\n$C0\n$C1*** END OF TRANSMISSION ***\n#LOGOFF 132\n#END\n#ENDTERMINAL 5\n;\n#TERMINAL 6\n#UNFINISHED\n#LOGON 130\n$C1<Access Channel 002>\n#PICT 13500\n$C1** TRANSMISSION FROM MARCEL **\n$C0\n$C5Status Report$C0\n$C4   Warp engines are back online. \n$C0\n$C5Location$C0\n$C4   Kronos is currently located 2.8 \n   light years from your final\n   destination, Earth.\n$C0\n$C5Instructions$C0\n$C4   You have not yet explored all of\n   Holodecks 8 thru 10.  Visit the\n   holodecks, then return here to \n   engage engines.\n$C0\n\n\n\n\n$C1*** END OF TRANSMISSION ***\n#LOGOFF 132\n#END\n#FINISHED\n#LOGON 130\n$C1<Access Channel 002>\n#PICT 13500\n$C1** TRANSMISSION FROM MARCEL **\n$C0\n$C5Status Report$C0\n$C4   Warp engines are back online.\n   All systems are go. \n$C0\n$C5Location$C0\n$C4   Kronos is currently located 2.8 \n   light years from your final\n   destination, Earth.\n$C0\n$C5Instructions$C0\n$C4   Engage warp engines.  Final\n   destination set for planet\n   Earth.\n$C0\n\n\n\n\n$C1*** END OF TRANSMISSION ***\n#INTERLEVEL TELEPORT 36\n#END\n#ENDTERMINAL 6\n",
     "36": ";\n#TERMINAL 0\n#UNFINISHED\n#LOGON 131\n#PICT 13600\n#PICT 13601\n#LOGOFF 128\n#INTERLEVEL TELEPORT 256\n#END\n#ENDTERMINAL 0\n"
   },
+  "chapter names": {
+    "1": "Mission",
+    "3": "Expedition",
+    "7": "Deliverance",
+    "11": "Knighthood",
+    "18": "Morgana's Lair",
+    "22": "Nightmare",
+    "27": "Droids",
+    "30": "Infiltration",
+    "34": "Showdown"
+  },
+  "scale images without regard to aspect ratio": "true",
   "media path": "media/",
   "media dimensions": {
     "00128.jxl": [

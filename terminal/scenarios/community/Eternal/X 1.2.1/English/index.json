@@ -1,13 +1,4 @@
 {
-  "chapter names": {
-    "0": "Prologue - Destiny",
-    "1": "Chapter 1 - Memory",
-    "11": "Chapter 2 - Enemy",
-    "21": "Chapter 3 - Prophecy",
-    "31": "Chapter 4 - Legacy",
-    "41": "Chapter 5 - Antiquity",
-    "51": "Epilogue - Eternity"
-  },
   "level names": {
     "-1": "Title",
     "257": "Credits",
@@ -520,6 +511,15 @@
         }
       }
     }
+  },
+  "chapter names": {
+    "0": "Prologue - Destiny",
+    "1": "Chapter 1 - Memory",
+    "11": "Chapter 2 - Enemy",
+    "21": "Chapter 3 - Prophecy",
+    "31": "Chapter 4 - Legacy",
+    "41": "Chapter 5 - Antiquity",
+    "51": "Epilogue - Eternity"
   },
   "media path": "media/",
   "media dimensions": {
