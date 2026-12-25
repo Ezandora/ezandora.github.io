@@ -1854,8 +1854,10 @@ function calculateTerminalLineFormatting(lines:string[], parse_state:TerminalPar
     let line_span_color_indices: number[][] = [];
 
 
-    for (let line of lines)
+    // for (let line of lines)
+    for (let line_i = 0; line_i < lines.length; line_i += 1)
     {
+        let line = lines[line_i];
         line = line.replaceAll("\t", " "); //tabs seem to be interpreted as spaces. see: electric sheep one
 
         line = replaceTerminalPercentageFormatting(line);
@@ -1979,6 +1981,7 @@ function calculateTerminalLineFormatting(lines:string[], parse_state:TerminalPar
             {
                 last_span_text += c;
             }
+            lines[line_i] = line;
         }
         finalizeSpan();
         line_spans.push(spans);
@@ -2275,6 +2278,7 @@ function constructTerminalScreenHTML(screen:TerminalScreen)
         }
         if (screen.screen_layout_method == TerminalScreenLayoutMethod.CHECKPOINT_LEFT_TEXT_RIGHT)
         {
+            image_element_container.classList.add("terminal-checkpoint");
             if (__viewer_state.terminal_collection.type === TerminalCollectionType.M1)
             {
                 image_element_container.style.minWidth = "223px";
@@ -4990,7 +4994,8 @@ function terminalDisplayLevel(level_id: number, target_terminal_id: number)
             let have_added_at_least_one_line: boolean = false;
             let extra_holdoff = 0;
             let last_was_carryover: boolean = false;
-            //console.log("line = " + line);)
+            line = replaceTerminalPercentageFormatting(line); //we have to do this twice, kind of bad
+            // console.log("line = " + line);
             for (let i = 0; i < line.length; i += 1)
             {
                 let c = line[i];
@@ -5034,8 +5039,14 @@ function terminalDisplayLevel(level_id: number, target_terminal_id: number)
                 /*if (parse_state.terminal_index === 1)
                     console.log("building_line.length = " + String(building_line.length) + ", building_word.length = " + String(building_word.length) + " additional_character_limit = " + String(additional_character_limit) + ", current_text_limit.characters = " + String(current_text_limit.characters));*/
                 if (extra_holdoff > 0)
+                {
                     extra_holdoff -= 1;
+                }
                 //if (terminalStringLength(building_line) + terminalStringLength(building_word) - additional_character_limit > current_text_limit.characters && extra_holdoff === 0)
+                /* if (false && building_line.includes("~~~~~&>"))
+                {
+                    console.log("tsl(building_line) = " + terminalStringLength(building_line) + " tsl(building_word = " + terminalStringLength(building_word) + " additional_character_limit = " + additional_character_limit + " character_width = " + character_width + " current_text_limit_width = " + current_text_limit_width + " extra_holdoff = " + extra_holdoff);
+                }*/
                 if ((terminalStringLength(building_line) + terminalStringLength(building_word) - additional_character_limit) * character_width > current_text_limit_width && extra_holdoff === 0)
                 {
                     //console.log("wrapping line = \"" + building_line + "\" (" + String(terminalStringLength(building_line)) + "), word = \"" + building_word + "\" (" + String(terminalStringLength(building_word)) + ") additional_character_limit = " + additional_character_limit + " limit = " + current_text_limit.characters);

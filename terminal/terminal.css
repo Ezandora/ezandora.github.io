@@ -724,10 +724,15 @@ a:hover
         width:100%;
         min-height:calc(var(--screen-scaling) * 14px);
     }
+    .terminal-checkpoint
+    {
+        margin-top:5px;
+    }
     .terminal_screen_content_container
     {
         min-height:calc(var(--screen-scaling) * (237px));
         /*min-height:unset;*/
+        gap:0px;
         padding-top:unset;
         padding-bottom:unset;
     }
