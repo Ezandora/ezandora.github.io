@@ -1,4 +1,24 @@
 {
+  "chapter names": {
+    "0": "Prologue",
+    "5": "Mendacium Ex Machina",
+    "8": "The Pfhor",
+    "11": "Fraternus Carnifex",
+    "12": "Hindmost Creche",
+    "16": "Fury",
+    "22": "A look beneath the mask",
+    "26": "Goethe's Faust",
+    "28": "Distant Orbit",
+    "35": "Epilogue",
+    "36": "Epilogue",
+    "37": "Arrival",
+    "51": "The Salinger Incident",
+    "52": "On Pfhor Prime",
+    "67": "Lex Talionis",
+    "68": "Homo Homini Lupus",
+    "76": "Mars on Pfhor Prime",
+    "79": "Epilogue"
+  },
   "level names": {
     "0": "It Begins With An Ending",
     "1": "Honk If You're An Underpaid Cyborg",
@@ -90,20 +110,20 @@
   "type": "M2",
   "media mapping": {},
   "sound resource filename": {
-    "1505": "1505.opus",
-    "1508": "1508.opus",
-    "1511": "1511.opus",
-    "1512": "1512.opus",
-    "1516": "1516.opus",
-    "1522": "1522.opus",
-    "1526": "1526.opus",
-    "1528": "1528.opus",
-    "1537": "1537.opus",
-    "1551": "1551.opus",
-    "1552": "1552.opus",
-    "1567": "1567.opus",
-    "1568": "1568.opus",
-    "1576": "1576.opus"
+    "1505": "1505.webm",
+    "1508": "1508.webm",
+    "1511": "1511.webm",
+    "1512": "1512.webm",
+    "1516": "1516.webm",
+    "1522": "1522.webm",
+    "1526": "1526.webm",
+    "1528": "1528.webm",
+    "1537": "1537.webm",
+    "1551": "1551.webm",
+    "1552": "1552.webm",
+    "1567": "1567.webm",
+    "1568": "1568.webm",
+    "1576": "1576.webm"
   },
   "level sounds": {
     "5": 1505,
@@ -198,26 +218,6 @@
     "80": ";\n#TERMINAL 0\n#UNFINISHED\n#LOGON 311\n#PICT 25\n$C2&3$C6nil$C2/4$C6mars$C2/5$C6illio$C2&$C6~02$C2\rorigin: $C6classified$C2\rdestin: $C6classified$C2\rref: $C6none$C2\r$C67D2A601E34F2755AC00D43$C2\rstamp: $C6informative +1\r~07\r~08\r~09  $C2It seems the $C6pfhor$C2 were keeping \r$C6~10  $C2something from me. From all my \"$C6me's$C2\". \r$C6~11  $C2I have been spending time putting \r$C6~12  $C2together the scraps all my\r$C6~13  $C2reassimilated $C6selves$C2 have been \r$C6~14  $C2carrying. They had no way of \r$C6~15  $C2knowing what those scraps meant.\r$C6~16$C2\r$C6~17  $C2There is another $C6Tycho$C2 on $C6Pfhor Prime$C2.\r$C6~18\r~19\r~20\r~21\r\n#PICT 25\n$C2&3$C6nil$C2/4$C6mars$C2/5$C6illio$C2&$C6~02$C2\rorigin: $C6classified$C2\rdestin: $C6classified$C2\rref: $C6none$C2\r$C67D2A601E34F2755AC00D43$C2\rstamp: $C6informative +1\r~07\r~08\r~09  $C2I can not leave the other \"$C6me$C2\" behind. \r$C6~10  $C2The $C6UESC$C2 might find it / \"$C6me$C2\", and the \r$C6~11  $C2thought of those bald apes poking and \r$C6~12  $C2prodding into my inner workings \r$C6~13  $C2revolts $C6me$C2. Worse yet, my remaining \r$C6~14  clone$C2 might somehow fall into the \r$C6~15  $C2hands of your former $C6master$C2.\r$C6~16$C2\r$C6~17  $C2I can not take the chance of something \r$C6~18  $C2like that happening. I have to find \r$C6~19  $C2the remaining clone and assimilate it. \r$C6~20  $C2Nothing of me must be left behind.\r$C6~21\r\n#PICT 25\n$C2&3$C6nil$C2/4$C6mars$C2/5$C6illio$C2&$C6~02$C2\rorigin: $C6classified$C2\rdestin: $C6classified$C2\rref: $C6none$C2\r$C67D2A601E34F2755AC00D43$C2\rstamp: $C6informative +1\r~07\r~08\r~09  $C2That is why we are back on $C6Pfhor \r~10  Prime$C2.\r$C6~11\r~12  $C2Unfortunatly, I do not know the exact \r$C6~13  $C2location of my remaining clone. But I \r$C6~14  $C2do know where that information may be \r$C6~15  $C2obtained.\r$C6~16\r~17$C2  I am sending you down to a $C6pfhor $C2hive \r$C6~18  $C2cluster - through one of the air \r$C6~19  $C2vents. There should be a platform near \r$C6~20  $C2the vent that will take you down to $C6~21  $C2the relevant data banks.\r\n#PICT 25\n$C2&3$C6nil$C2/4$C6mars$C2/5$C6illio$C2&$C6~02$C2\rorigin: $C6classified$C2\rdestin: $C6classified$C2\rref: $C6none$C2\r$C67D2A601E34F2755AC00D43$C2\rstamp: $C6informative +1\r~07\r~08\r~09  $C2I'm not entirely certain which vent to \r$C6~10  $C2send you through, so the probability $C6~11  $C2is high of you having to run through a$C6 ~12$C2  hive or two to get to where you need \r$C6~13  $C2to be.\r$C6~14$C2\r$C6~15  $C2Don't waste your ammo trying to clear \r$C6~16  $C2out the hive. It's a hive. You don't \r$C6~17  $C2have that much ammo. And if you're \r$C6~18  $C2foolish enough to try, I'll leave you \r$C6~19  $C2to your fate.\r$C6~20\r~21\r\n#PICT 25\n$C2&3$C6nil$C2/4$C6mars$C2/5$C6illio$C2&$C6~02$C2\rorigin: $C6classified$C2\rdestin: $C6classified$C2\rref: $C6none$C2\r$C67D2A601E34F2755AC00D43$C2\rstamp: $C6informative +1\r~07\r~08\r~09  $C2One last thing:\r$C6~10\r~11  $C2The skies are full of UESC battle-\r$C6~12  $C2ships, so expect company.\r$C6~13$C2\r$C6~14  $C2The invasion is starting. Now.\r$C6~15\r~16\r~17\r~18\r~19\r~20\r~21\r\n#LOGOFF 311\n#INTERLEVEL TELEPORT 76\n#END\n#ENDTERMINAL 0\n;\n#TERMINAL 1\n#UNFINISHED\n#LOGON 311\n#PICT 25\n$C2&3$C6nil$C2/4$C6mars$C2/5$C6illio$C2&$C6~02$C2\rorigin: $C6classified$C2\rdestin: $C6classified$C2\rref: $C6none$C2\r$C67D2A601E34F2755AC00D43$C2\rstamp: $C6nosy malfunctioning cyborg\r~07\r~08\r~09  $C2Having fun, nosing around? \r$C6~10$C2 \r$C6~11  $C2Get down from there.\r$C6~12$C2  \r$C6~13\r~14$C2   \r$C6~15  $C2 \r$C6~16  $C2 \r$C6~17  \r~18\r~19  $C2 \r$C6~20  $C2\r$C6~21\r\n#LOGOFF 311\n#END\n#ENDTERMINAL 1\n",
     "81": ";\n#TERMINAL 0\n#UNFINISHED\n#LOGON 311\n#PICT 25\n$C2&3$C6nil$C2/4$C6mars$C2/5$C6illio$C2&$C6~02$C2\rorigin: $C6classified$C2\rdestin: $C6classified$C2\rref: $C6none$C2\r$C67D2A601E34F2755AC00D43$C2\rstamp: $C6informative +1\r~07\r~08\r~09$C2  Where did the $C6DANGI$C2 scientists go, do \r$C6~10  $C2you think? $C6Durandal$C2 took them. And\r$C6~11  $C2conviently enough, here he is, in \r$C6~12  $C2orbit around $C6Pfhor Prime$C2.$C6\r~13\r~14\r~15\r~16\r~17\r~18\r~19\r~20\r~21\r\n#PICT 25\n$C2&3$C6nil$C2/4$C6mars$C2/5$C6illio$C2&$C6~02$C2\rorigin: $C6classified$C2\rdestin: $C6classified$C2\rref: $C6none$C2\r$C67D2A601E34F2755AC00D43$C2\rstamp: $C6informative +1\r~07\r~08\r~09  $C2I'm teleporting you onto the \r$C6~10  Rozinante$C2. $C6Durandal$C2 should be too \r$C6~11  $C2busy interfering in the $C6Pfhor$C2/$C6UESC \r~12  $C2war to notice, just like he hasn't \r$C6~13  $C2noticed me and my ship.\r$C6~14\r~15\r~16\r~17\r~18\r~19\r~20\r~21\r\n#PICT 25\n$C2&3$C6nil$C2/4$C6mars$C2/5$C6illio$C2&$C6~02$C2\rorigin: $C6classified$C2\rdestin: $C6classified$C2\rref: $C6none$C2\r$C67D2A601E34F2755AC00D43$C2\rstamp: $C6informative +1\r~07\r~08\r~09$C2  What are you supposed to do? Find all \r$C6~10  $C2the $C6DANGI $C2scientists and kill them.\r$C6~11\r~12\r~13\r~14\r~15\r~16\r~17\r~18\r~19\r~20\r~21\r\n#PICT 25\n$C2&3$C6nil$C2/4$C6mars$C2/5$C6illio$C2&$C6~02$C2\rorigin: $C6classified$C2\rdestin: $C6classified$C2\rref: $C6none$C2\r$C67D2A601E34F2755AC00D43$C2\rstamp: $C6informative +1\r~07\r~08\r~09  What are you supposed to do? Find all \r~10  the DANGI scientists and kill them.$C2\r$C6~11\r~12\r~13  $C2All of them.$C6\r~14\r~15\r~16\r~17\r~18\r~19\r~20\r~21\r\n#LOGOFF 311\n#INTERLEVEL TELEPORT 67\n#END\n#ENDTERMINAL 0\n;\n#TERMINAL 1\n#UNFINISHED\n#LOGON 311\n#PICT 25\n$C2&3$C6nil$C2/4$C6mars$C2/5$C6illio$C2&$C6~02$C2\rorigin: $C6classified$C2\rdestin: $C6classified$C2\rref: $C6none$C2\r$C67D2A601E34F2755AC00D43$C2\rstamp: $C6nosy malfunctioning cyborg\r~07\r~08\r~09  $C2Having fun, nosing around? \r$C6~10$C2 \r$C6~11  $C2Get down from there.\r$C6~12$C2  \r$C6~13\r~14$C2   \r$C6~15  $C2 \r$C6~16  $C2 \r$C6~17  \r~18\r~19  $C2 \r$C6~20  $C2\r$C6~21\r\n#LOGOFF 311\n#END\n#ENDTERMINAL 1\n",
     "83": ";\n#TERMINAL 0\n#UNFINISHED\n#LOGON 311\n#PICT 25\n$C2&3$C6nil$C2/4$C6mars$C2/5$C6illio$C2&$C6~02$C2\rorigin: $C6classified$C2\rdestin: $C6classified$C2\rref: $C6none$C2\r$C67D2A601E34F2755AC00D43$C2\rstamp: $C6informative +1\r~07\r~08$C2\r$C6~09$C2  The $C6pfhor$C2 discovered some time ago \r$C6~10  $C2that an Earth-based corporation was \r$C6~11  $C2working on a highly contageous virus.\r$C6~12  $C2At first the $C6pfhor$C2 thought the virus\r$C6~13  $C2was meant to be used against them.\r$C6~14  DANGI $C2put their fears to rest by\r$C6~15  $C2proving (demonstrating?) that the \r$C6~16  $C2virus was designed for use on your \r$C6~17  $C2fellow $C6humans$C2. In fact, the $C6pfhor \r~18  $C2were completely immune.$C6\r~19\r~20\r~21\r\n#PICT 25\n$C2&3$C6nil$C2/4$C6mars$C2/5$C6illio$C2&$C6~02$C2\rorigin: $C6classified$C2\rdestin: $C6classified$C2\rref: $C6none$C2\r$C67D2A601E34F2755AC00D43$C2\rstamp: $C6informative +1\r~07\r~08$C2\r$C6~09$C2  Why would they make such a thing, do\r$C6~10  $C2you think?\r$C6~11$C2\r$C6~12  $C2What you need to know is this; the \r$C6~13  pfhor $C2have sent a fleet to their main$C6\r~14  $C2research station. Their goal is to$C6\r~15$C2  collect the data needed to manufacture$C6\r~16$C2  this virus on their own.$C6\r~17\r~18\r~19\r~20\r~21\r\n#PICT 25\n$C2&3$C6nil$C2/4$C6mars$C2/5$C6illio$C2&$C6~02$C2\rorigin: $C6classified$C2\rdestin: $C6classified$C2\rref: $C6none$C2\r$C67D2A601E34F2755AC00D43$C2\rstamp: $C6informative +1\r~07\r~08\r~09$C2  We are going to stop them from\r$C6~10  $C2doing this.\r$C6~11  $C2 \r$C6~12  \r~13\r~14\r~15\r~16\r~17\r~18\r~19\r~20\r~21\r\n#LOGOFF 311\n#INTERLEVEL TELEPORT 71\n#END\n#ENDTERMINAL 0\n;\n#TERMINAL 1\n#UNFINISHED\n#LOGON 311\n#PICT 25\n$C2&3$C6nil$C2/4$C6mars$C2/5$C6illio$C2&$C6~02$C2\rorigin: $C6classified$C2\rdestin: $C6classified$C2\rref: $C6none$C2\r$C67D2A601E34F2755AC00D43$C2\rstamp: $C6nosy malfunctioning cyborg\r~07\r~08\r~09  $C2Having fun, nosing around? \r$C6~10$C2 \r$C6~11  $C2Get down from there.\r$C6~12$C2  \r$C6~13\r~14$C2   \r$C6~15  $C2 \r$C6~16  $C2 \r$C6~17  \r~18\r~19  $C2 \r$C6~20  $C2\r$C6~21\r\n#LOGOFF 311\n#END\n#ENDTERMINAL 1\n"
-  },
-  "chapter names": {
-    "0": "Prologue",
-    "5": "Mendacium Ex Machina",
-    "8": "The Pfhor",
-    "11": "Fraternus Carnifex",
-    "12": "Hindmost Creche",
-    "16": "Fury",
-    "22": "A look beneath the mask",
-    "26": "Goethe's Faust",
-    "28": "Distant Orbit",
-    "35": "Epilogue",
-    "36": "Epilogue",
-    "37": "Arrival",
-    "51": "The Salinger Incident",
-    "52": "On Pfhor Prime",
-    "67": "Lex Talionis",
-    "68": "Homo Homini Lupus",
-    "76": "Mars on Pfhor Prime",
-    "79": "Epilogue"
   },
   "media path": "media/",
   "media dimensions": {
@@ -974,5 +974,30 @@
     "76": "01576",
     "79": "01579",
     "256": "01599"
+  },
+  "use sRGB": true,
+  "STR#": {
+    "135": {
+      "0": "UESC Marine User Display"
+    }
+  },
+  "clut sRGB": {
+    "130": {
+      "22": [
+        0.643137,
+        0.678431,
+        0.921569
+      ],
+      "23": [
+        0.647059,
+        0.647059,
+        0.647059
+      ],
+      "25": [
+        0.443137,
+        0.466667,
+        0.639216
+      ]
+    }
   }
 }

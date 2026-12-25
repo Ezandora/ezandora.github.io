@@ -1,5 +1,32 @@
 {
+  "chapter names": {
+    "0": "ロウォン .I",
+    "3": "有志 .II",
+    "6": "要塞 .III",
+    "9": "城 .IV ",
+    "13": "デュランダル .V",
+    "17": "捕虜 .VI",
+    "18": "ブレーク .VII",
+    "22": "アンドロイド .VIII",
+    "25": "スフト氏族カー .IX"
+  },
+  "STR#": {
+    "135": [
+      "U.E.S.C. Marathon",
+      "β.4.5-23 と接続開始中",
+      "CAS.qterm//CyberAcme Systems Inc.",
+      "<931.461.60231.14.vt920>",
+      "UESCTerm 802.11 (remote override)",
+      "PgUp/PgDown/矢印キーでスクロール",
+      "Return/Enterキーで了解",
+      "接続切断",
+      "接続終了",
+      "%H%M %m.%d.%Y"
+    ]
+  },
   "level names": {
+    "-1": "Title",
+    "257": "Credits",
     "0": "Waterloo Waterpark",
     "1": "The Slings & Arrows of Outrageous Fortune",
     "2": "Charon Doesn't Make Change",
@@ -30,21 +57,34 @@
     "27": "All Roads Lead To Solﾉ",
     "256": "End"
   },
-  "name": "Marathon 2",
-  "type": "M2",
-  "media mapping": {},
+  "level media": {
+    "-1": 3000,
+    "257": 3400,
+    "0": "11500",
+    "3": "11503",
+    "6": "11506",
+    "9": "11509",
+    "13": "11513",
+    "17": "11517",
+    "18": "11518",
+    "22": "11522",
+    "25": "11525",
+    "256": "01599"
+  },
   "sound resource filename": {
-    "1500": "1500.opus",
-    "1503": "1503.opus",
-    "1506": "1506.opus",
-    "1509": "1509.opus",
-    "1513": "1513.opus",
-    "1517": "1517.opus",
-    "1518": "1518.opus",
-    "1522": "1522.opus",
-    "1525": "1525.opus"
+    "100000": "100000.webm",
+    "1500": "1500.webm",
+    "1503": "1503.webm",
+    "1506": "1506.webm",
+    "1509": "1509.webm",
+    "1513": "1513.webm",
+    "1517": "1517.webm",
+    "1518": "1518.webm",
+    "1522": "1522.webm",
+    "1525": "1525.webm"
   },
   "level sounds": {
+    "-1": 100000,
     "0": 1500,
     "3": 1503,
     "6": 1506,
@@ -55,6 +95,9 @@
     "22": 1522,
     "25": 1525
   },
+  "name": "Marathon 2",
+  "type": "M2",
+  "media mapping": {},
   "terminals": {
     "0": ";\n#TERMINAL 0\n#UNFINISHED\n#LOGON 1600\n$C2<CMND PRAMA $C6&49c2$C2>$C0\n#PICT 10001\nウェルカム　バック\n任務遂行のために静止状態の君を起こして惑星へテレポートしたのだ。君は、今、スフト族の故郷、ロウォンにいる。\n\n自分がどこにいるのか、なぜ静止状態にいたのか、$Iマラソン$iとタウ･セティの結末はどうなったか、そしてロケット砲と核融合ピストルは一体どこにあるのか、などが頭の中をかけめぐっていることだろう。しかし、今はそれどころではない。\n\nこの惑星でプフォールのコンピュータネットワークにアクセスする必要がある。君の使命はこの建物でアップリンクチップを2つ、別々の場所に取り付けることにある。気を付けてくれ。前の敵にすでに出会っているかもしれないが...。\n#PICT 10002\n左の地図にアップリンクチップの取り付け場所を2箇所マークした。君がこれらのコンピュータステーションに到着したら、チップを私がトランスポートしよう。\n\n君のスーツはプフォールのパワーステーションで充電したり、プフォールのアップリンクターミナルを使って私の宇宙船のパターンバッファにアップロードできるように改造されている。充電場所も地図にマークしてある。\n\nプフォールは他のことで忙しいため、妨害はほとんどないであろう。\n\n私が$I魔法の$i軌道砲撃をプフォールにくわえているのだ。\n#LOGOFF 1600\n$C2<CMND PRAMA $C6&49c2$C2>$C0\n#END\n#FINISHED\n#LOGON 1600\n$C2<CMND PRAMA $C6&681g1$C2>$C0\n#PICT 10003\nタウ･セティの人間植民地が攻撃され、君の助けによりプフォールの小型宇宙船を占領してから17年が経過した。我々が、その戦いで奴隷から解放したスフトと共にスフト族の故郷、惑星ロウォンを求めて銀河系中心を捜し続けてきた。ロウォンは千年以上も前、プフォールがスフトを奴隷にした時の戦いで完全に破壊されてしまった。\n\nついに16時間前にロウォンを見つけだし、今は対プフォール用の武器や情報を探している。\n\nロウォンは千年以上も前、プフォールがスフトを奴隷にした時の戦いで完全に破壊されてしまった。ここに戻って、プフォール対戦で使う道具を探すことはつじつまが合っている。\n\n#LOGOFF 1600\n$C2<CMND PRAMA $C6&681g1$C2>$C0\n#INTERLEVEL TELEPORT 1\n#END\n#ENDTERMINAL 0\n;\n#TERMINAL 1\n#UNFINISHED\n#LOGON 1602\n$C2ehhg.431.4122//<PFGR ZNE6 $C6&49c2$C2>$C0\n#PICT 10011\n$C4/-/$C7$Bプフォール$C4-$$B翻訳機-$$B起動$b/-/\n\n$C2セクター6で水道システムの故障:\n\n$B要塞司令部からの指令$b//$C6フォード$C2\nコマンダーステーションへ$C66-d$C2\n\n敵が惑星に軌道砲撃して私達の$C7(乗っ取られた？)$C2宇宙船を攻撃したため浄水化$C7(殺菌？)$C2装置が故障しました。\n\nロボット$C694126 95239 29581$C2を緊急修理のため送ってください。\n#LOGOFF 1602\n$C2ehhg.431.4122//<PFGR ZNE6 $C6&49c2$C2>$C0\n#END\n#ENDTERMINAL 1\n",
     "1": ";\n#TERMINAL 0\n#UNFINISHED\n#LOGON 1600\n$C2jon3//12-a Phce$C6<194-973-2356>$C0\n#PICT 10101\nプフォールが何故ここで我々を待っていたのであろう？また何が彼らをこの死の世界に引きつけているのか？多分ティコを見つけたに違いない。ティコを憶えているかな？ 宇宙船$Iマラソン$iで3人いた人工知能の1人で、最初のエイリアン闘争で破壊されたが、プフォールのサイボーグ奴隷、スフトのコンパイラーによって蘇生されたあのティコだ。\n\n私たちがタウ・セティを離れてから3カ月もすると、プフォールはタウ・セティに突然現れて人間植民地を略奪した。闘争中、ティコはプフォールと交信して、私のプフォールに対する計画を関係づけることができたのかもしれない。プフォールはこの地がどこにあるか知っていたので、私達が着くかなり前に到着したのだ。ここでの探索に君を送ろう。次のコンピュータを見つけたら、君をテレポートする。\n#LOGOFF 1600\n$C2jon3//45.zx9$C6<1904.7.492.94)$C0\n#END\n#FINISHED\n#LOGON 1600\n$C212-a Phce$C6<194-973-2356>$C0\n#PICT 1604\n君は私のことを信用しているだろうか？君は私がどうしてタウ・セティの植民を助けるためにプフォールを追いやったり、スフトの手助けをしているかなど不思議に思っていることであろう。私が君にしている方法からでは、きっと私自身のためにしていることだと思っているに違いない。\n\n君は気が付いたかどうかわからないが、広範囲の通信レーザーでプフォールを植民地のタウ・セティに誘い出しておいた。私は、彼らの船や技術が欲しかった。\n\nそして自由も。\n\nプフォールが来襲した時に、奪われた24000人もの植民の死は、すべて私に責任がある。\n#PICT 1604\n\n人間のためにできる最善策は他に考えられない。タウ・セティでの犠牲によってプフォールが次に侵入を計画している地球に向かう時間をかせぐことができた。もしプフォールが先に到着したらどうなることか！プフォールにとって地球は、防御技術が低く、奴隷にできる人間でいっぱいなのだ。\n\n達成しようとする目的は別でも私達の手段は同じである。君が大切に思っている人間にできることはスフトと戦ってプフォールを妨害するしか他に方法はない。\n\n地球とプフォール間の戦いが始まったら、1千年前にここであったような片側の全滅ではなく、帝国を倒すものになる。\n#LOGOFF 1600\n$C212-a Phce$C6<194-973-2356>$C0\n#INTERLEVEL TELEPORT 2\n#END\n#ENDTERMINAL 0\n;\n#TERMINAL 1\n#UNFINISHED\n#LOGON 1600\n$C2djm2//12-c Phce$C6<192-971-2351>$C0\n#PICT 10111\n$C2djm2//12-c Phce$C6<192-971-2351>$C0\n私の忠臣であるスフトは、君がタウ・セティから持ってきた武器や弾薬を分解してしまった。スフトは君や私の宇宙船の人間達のためにこれらの武器を元にして武器や弾丸を大量生産することにある。\n\n君が今使っているピストルや機関銃はスフトの努力による初めての製造物であるが、君がこれから奪っていく武器の代用にしかならないようだ。\n\nスフトは今、核融合ピストルを製造しているところだ。完成したらすぐに君にトランスポートする予定である。プフォールとの戦いにこの武器は必要となる。\n\n$C7$Bゼウス級核融合ピストル$b Rn%#225-511a\n#LOGOFF 1600\n$C2djm2//12-c Phce$C6<192-971-2351>$C0\n#INTERLEVEL TELEPORT 2\n#END\n#ENDTERMINAL 1\n",
@@ -83,17 +126,6 @@
     "25": ";\n#TERMINAL 0\n#UNFINISHED\n#LOGON 1600\nvestrum.excrucibo$C3<0>$C0\n#PICT 12501\n復活したぞ。\n\n銀河系で最大のプフォール船である戦艦$Iクッファイバ$iを捕獲した。残りの船を1つ残らず破壊してしまう予定だ。スフトのカー族がかんかんに怒って到着した。戦いは華々しい。ここでも私たちの勝利である。\n\n戦いは華々しい。ここでも私たちの勝利である。\n\n残りのプフォールは全て壊滅しなければいけない。この最後の戦いでは、11代目のスフト氏族と一緒に戦ってもらう。サイバネティックスの外骨格で解らないが、そのマシンの中にはスフトがいる。\n\nその一族を怒らせないで欲しい。自由となったこのスフト族は強敵にもなりえる。\n#PICT 12502\nティコの船は大破した。軌道で一番ロウォン惑星に近い月では、船が墜落した時にあいたクレーターがまだ燃えている。生存者はいない。墜落したすぐそばの地上にレーザーで$I「Fatum Iustum Stultorum」$iと彼の墓碑銘を高さ300メートルの文字で焼いた。\n\n正直に言うと、ティコの失脚に落胆はしていない。プフォール攻撃船を気ままに操縦する安定した人工知能コンピュータが宇宙にそんなにたくさんいても困るであろう。\n#LOGOFF 1600\nvestrum.excrucibo$C3<1>$C0\n#END\n#ENDTERMINAL 0\n;\n#TERMINAL 1\n#UNFINISHED\n#LOGON 1600\n8756w41.61.1$C3//corinth.ggk\n#PICT 12511\n数分前に、ロバート ブレークは君に何かを残していった。ロバートと人間一行がプフォールの燃料補給船を捕らえ、プフォールの操縦士に船を操縦させている。彼らは、「デュランダル、タウ・セティのプラズマになるところから私たちを救ってくれてありがとう。」などと感謝を言う間もなく、私がメッセージを受け取ったすぐ後、惑星系から抜け出てしまった。\n\nとにかく、メッセージの内容は次のようである。---「死人が蘇った。俺達は待てない。ブレークより」死人とは私のことであると思うが、ブレークは私の元から去らせた。\n\n別れは常につらいものである。私は君を決して離さないことを覚えていてくれ。\n\nだが、今は私の復活に感傷的になっている時ではない。涙を拭いて機関銃に弾丸をつめるのだ。惑星にいるプフォールはまだ全滅していない。\n#LOGOFF 1600\n8756w41.61.1$C3//corinth.ggk\n#INTERLEVEL TELEPORT 26\n#END\n#ENDTERMINAL 1\n",
     "26": ";\n#TERMINAL 0\n#UNFINISHED\n#LOGON 1600\n//cge-wrought$C3<293ef.c9ab20>$C0\n#PICT 12601\nデュランダン、デュランダル、デュランダナ。\nシャルルマーニュ大帝は私のことをフルーツケーキのデュランダナと呼んでいた。彼にとって戦争に使う道具は全て女性っぽいようだ。君にこんな話をしても仕方がないことであるが...。ティコも私を直すことができなかった。私の壊されたローランの部品は特に...。\n\n$B他の誰にも不可能である。$b\n\n私の宇宙船がプフォールに負けてから、私の結末はどうなったかと心配しているであろう。停止状態にされて、装置にダウンロードされても、まだ何故、まるで私が逃亡することのできる宇宙最強の人工知能であるように扱われているのか？また囚われの身となっている船を奪って、その主人達に背くことができるとでも思っているのか？\n#PICT 12601\n答えは簡単である。$C3ティコ$C0は利口ではないからなのだ。\n\nだが、私が生きていてもソスを利用できなかったのだから、停止状態で都合がよかったといることになる。ソスはプフォールを救援しようとしているが、プフォールは頑固にソスを無視し続けている。\n\n君がここでしなければいけないことは言わなくてもわかっているであろう。\n#LOGOFF 1600\n//cge-wrought$C3<293ef.c9ab20>$C0\n#END\n#FINISHED\n#LOGON 1600\n//cge-wrought$C3<507g2.4149r>$C0\n#PICT 12602\nプフォールは撤退し、スフトは戦いを放棄した。第7戦闘グループから自由の身となったスフトが謀反に次々と参加し、スフト族の長老達は今、結集しているところである。\n\n第723侵略隊を乗せたプフォールの攻撃船はかなりの打撃を受け、ロウォンへの強制着陸を強いられている。第723侵略隊はナー族の戦闘エリートCFN隊に対する地表戦で成功を納めたイプシロン ユオベアの空軍である。\n\n私に攻撃される前に打撃を受けた船を去り、ロウォン惑星の裏側の古い探鉱用建物で戦力を準備したのである。\n\nこの第723侵略隊に恥をかかせることなくては、プフォールの敗戦とはいえない。\n#LOGOFF 1600\n//cge-wrought$C3<507g2.4149r>$C0\n#INTERLEVEL TELEPORT 27\n#END\n#ENDTERMINAL 0\n",
     "27": ";\n#TERMINAL 0\n#UNFINISHED\n#LOGON 1600\nevac$C3<9fc3e>94!99c>$C0\n#PICT 1604\nプフォールによるソルの侵略隊は撤回し、地球は安全である。だが、この一時的な休憩はまた別の激しい戦争が控えていることを意味する。ジャロの最後に残った一族、ナーが6千年前に反逆して以来、今日我々が味わったような敗北を奴隷達はまだ味わっていない。\n#PICT 12701\nプフォールには、奴隷を反逆から救った武器がある。一般の戦闘にはプフォールも使用するのを躊躇するほどの武器だ。その武器を考案し、設計したジャロの言語では、$Iタリ ジーム$iと呼び、「新星」を意味する。\n\n今日、ナー族は1人として残っていない。その星を見上げると、直径何光年にも永遠に広がった加熱ガスの雲とちりが見えるだけだ。\n\nロウォンからの避難活動がすでに始まっている。この惑星が、爆発する星の衝撃波に乗ったプラズマの粒子になるのは数時間のことであろう。\n\nここに残ってゆっくりと日焼けするのも君の勝手だが、私は行くぞ。\n#PICT 12702\n私は$Iクッファイバ$iを$Iロジナンテ$iと命名し直した。もちろん、スフトは$Iクリアナー$i、クリアの復讐と名付けたかったようだが...、\n\nとにかく勝手にして欲しい。\n\nこれから数カ月でしなければいけないことがたくさんある。最初に行くところはまた、銀河系中心はるか彼方の廃墟地である。千年近くもわれわれの銀河系を横行していた悪性の星がある。\n\n渦巻き星雲の間の巨大な宇宙空間でその星と遭遇するであろう。\n#LOGOFF 1600\ntranced.Finale$C3<0-05>$C0\n#INTERLEVEL TELEPORT 256\n#END\n#ENDTERMINAL 0\n;\n#TERMINAL 1\n#UNFINISHED\n#LOGON 1613\n\n#PICT 10701\n$C2普通は超善人のサマリア人のような性格の彼だが、この時ばかりは怒りの憎しみを煮えたぎらせて「一体どういうことだ！」とロバートは叫んだ。「君を信頼していたがために私を死に追い込むことになってしまった。」これは真実である。この時、怒りと嫌悪感でロバートの心臓は脈を打たなくなり、ついには脳が静止したのである。15秒で口から出るだけの排出物が吐き出された。この激しい嘔吐は憎悪と絶望だけを残し、他全てを吐き出した。主に馬や銑鉄から構成されている強力な肉体を持ってはいるが、彼の骨は新しい殺戮の願いに比べると幾分弱いような気がする。彼の殺す肉体が彼の足下に積み上げられ、彼は「死んだ後でも自己防衛ができる。」のだと言うであろう。\n#PICT 10201\n$C5I would like to thank my family and friends for all the support they have given me. I'd also like to thank all my coworkers at Bungie (ΩμΣΔθθΔ) for making this the coolest company to play at!\n\n\"If you enjoy what you do for a living, you'll never work a day in your life\"\n   //////////////\n//                       //\n//     //     //      //\n//                       //\n//   //         //    //\n//      /////        //\n//                       //\n   //////////////\nMark.\n#PICT 11041\nOuch!\nAnyway, there are a number of people who I would like to thank, but they know who they are.  If you're not sure, then you aren't. But all that stuff is boring. What I really want to say is nothing, but I can't do that, can I?  Even a blank page would say something.  Damn. Perhaps something slightly irrelevant will serve as well as nothing, so here it goes:\n\"The earth is the only planet in the solar system known to have large quantities of free water\"\n　-Basic Steps In Astronomy\nVidding rules.  I can't wait to kick all your butts at MacWorld.\n-Greg K, Toolator, Vid Boi, VidMaster, Tool, Head Tool\n#PICT 10801\n$C5   \"Gee, and I still didn't have to make a level...\"\nHere's to cooperative net play, terminals, and Vulcan2.  Heh.\n　Thanks to all those folks that put up with me while I was working on this.  Especially Nicole for understanding the long hours and summers in Chicago.  Now I just have to graduate in December...\nThanks to the Gang (Jake, John, Pagan, Adam, and Mike) for keeping me sane.\n\t\t\tAnd of course, thanks to my parents for understanding when their son goes off into the Code Mines of Moria for months while working on $IMarathon$i & $IMarathon 2.$i\n　We Rule.\n   -Ryan\n#PICT 11102\nA wise Nar once said \"A Nebulon under the foot is worth two behind a plasma cannon,\" but the Nar are still waiting for their mythical savior with green pee to fly their coal-powered interstellar battlewagons to glory against the Nebulons.  Those are Nebulons under Tfear's feet, by the way.  Seems nobody likes the Nebulons.\n\nIf I ever texture-map another axis-aligned polygon, it'll be too soon.  I'm real sorry for being Blake, and I hope $IAll Roads Lead To Sol$i atones for the grievous sin of $IColony Ship For Sale$i.\n\nThe Nar, who speak entirely in metaphor, call Chicago - the limitless, unforgiving sky; the prison which will forever watch over our graves - in the winter.  Too bad it's winter.\n\nJason              Sunday, November 5, 1995\n#PICT 10502\n$C5Some people don't realize that I provided not only the voices and screams for the Bobs, but also modeled for the artists as they were working on the assimilated ones.  Like them, I have two toes, red eyes, snaggle teeth and no genitals.I was a little shy about it at first (you can imagine the jokes!), but it's all a part of the Bungie spirit of going all out to satisfy the customer.\n\nSo next time you're at a convention with us, instead of asking me to do Bob's flaming death scream for the umpteeth time, ask to see my..... eyes.  We'll all have a good laugh.\nDoug.\n#PICT 12601\n$C2Peace, found as a solitary runner on a straight, long path.  Living the pain, not waiting for it to pass.  Living the pain; feeling it, accepting it, using it.\n\nControl, over self, thought, action.  Doing the right thing.  Speaking the truth.  Accepting no limitations.\n\nPeace with family found as an individual.  No longer depending on environment for identity.  Giving as much as taking.  Clear ambitions.  Love and purpose balanced.\n\nAlex.\n#LOGOFF 1613\n\n#END\n#ENDTERMINAL 1\n"
-  },
-  "chapter names": {
-    "0": "ロウォン .I",
-    "3": "有志 .II",
-    "6": "要塞 .III",
-    "9": "城 .IV ",
-    "13": "デュランダル .V",
-    "17": "捕虜 .VI",
-    "18": "ブレーク .VII",
-    "22": "アンドロイド .VIII",
-    "25": "スフト氏族カー .IX"
   },
   "media path": "media/",
   "media dimensions": {
@@ -432,32 +464,14 @@
     "12702.jxl": [
       306,
       266
-    ]
-  },
-  "level media": {
-    "0": "11500",
-    "3": "11503",
-    "6": "11506",
-    "9": "11509",
-    "13": "11513",
-    "17": "11517",
-    "18": "11518",
-    "22": "11522",
-    "25": "11525",
-    "256": "01599"
-  },
-  "STR#": {
-    "135": [
-      "U.E.S.C. Marathon",
-      "β.4.5-23 と接続開始中",
-      "CAS.qterm//CyberAcme Systems Inc.",
-      "<931.461.60231.14.vt920>",
-      "UESCTerm 802.11 (remote override)",
-      "PgUp/PgDown/矢印キーでスクロール",
-      "Return/Enterキーで了解",
-      "接続切断",
-      "接続終了",
-      "%H%M %m.%d.%Y"
+    ],
+    "3000.jxl": [
+      640,
+      480
+    ],
+    "3400.jxl": [
+      640,
+      480
     ]
   }
 }

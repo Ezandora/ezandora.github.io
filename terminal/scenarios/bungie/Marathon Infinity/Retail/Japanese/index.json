@@ -1,5 +1,33 @@
 {
+  "level image splits": {
+    "256": [
+      640,
+      1344
+    ]
+  },
+  "chapter names": {
+    "0": "プロローグ",
+    "1": "絶望",
+    "6": "激戦",
+    "17": "羨望"
+  },
+  "STR#": {
+    "135": [
+      "U.E.S.C. Marathon",
+      "β.4.5-23 と接続開始中",
+      "CAS.qterm//CyberAcme Systems Inc.",
+      "<931.461.60231.14.vt920>",
+      "UESCTerm 802.11 (remote override)",
+      "PgUp/PgDown/矢印キーでスクロール",
+      "Return/Enterキーで了解",
+      "接続切断",
+      "接続終了",
+      "%H%M %m.%d.%Y"
+    ]
+  },
   "level names": {
+    "-1": "Title",
+    "257": "Credits",
     "0": "Ne Cede Malis",
     "1": "Rise Robot Rise",
     "2": "Poor Yorick",
@@ -34,6 +62,24 @@
     "31": "If I Had a Rocket Launcher, I'd Make Somebody Pay",
     "32": "You Think You're Big Time? You're...",
     "256": "End"
+  },
+  "level media": {
+    "-1": 3000,
+    "257": [
+      3400,
+      3401
+    ],
+    "0": "11500",
+    "1": "11501",
+    "6": "11506",
+    "17": "11517",
+    "256": "11599"
+  },
+  "sound resource filename": {
+    "100000": "100000.webm"
+  },
+  "level sounds": {
+    "-1": 100000
   },
   "name": "Marathon Infinity",
   "type": "M2",
@@ -72,18 +118,6 @@
     "30": ";\n#TERMINAL 0\n#UNFINISHED\n#LOGON 1000\n#PICT 10701\n$C1>>---メッセージ受信---<<\n\n$C2君が真のヴィドマスターであることを証明する時が来たようだ。ヴィドマスターの挑戦を受ける準備はいいかな。\n\n出くわすものをすべて殺せ。$C5なにもかもだ。$C2君の必殺術が虐殺や壊滅にものを言うことになる。 \n     \n全滅させたら、別のターミナルから君をトランスポートしよう。ここには、もう戻ってくる必要はない。\n\n$C5プフォール退治に花を咲かせてくれ。\n\n$C6PS: パターンバッファが起動不全である。一回でも失敗すると、なにもかもおじゃんだ。\n#LOGOFF 1001\n#END\n#FINISHED\n#LOGON 1000\n#PICT 1000\n$C2よくやった。だが、このターミナルにはもう戻ってくるなといっただろう？ \n\n何、私の指示がわからない？\nヴィドボーイになりたかったら、\nさっさと私の前からうせろ！\n\n#LOGOFF 1001\n#INTRALEVEL TELEPORT 27\n#END\n#ENDTERMINAL 0\n;\n#TERMINAL 1\n#UNFINISHED\n#LOGON 1000\n#PICT 1000\n$C1>>---メッセージ受信---<<\n\n$C2このターミナルでよいのだが、まだ生きているものがいる。\n\n皆殺しにするまで戻ってくるな。\n\n#LOGOFF 1001\n#INTRALEVEL TELEPORT 4\n#END\n#FINISHED\n#LOGON 1000\n#PICT 1003\n$C1>>---メッセージ受信---<<\n\n$C2よし、最初のテストはパスしたようだ。\n\n今度こそ死ぬ覚悟はできたかな。\n\n$C0\n     ---<>>-ジャンプパッド--起動-<<>---\n   ---<>>行き先: 集中攻撃場<<>---\n#LOGOFF 1001\n#INTERLEVEL TELEPORT 31\n#END\n#ENDTERMINAL 1\n;\n#TERMINAL 2\n#UNFINISHED\n#LOGON 1002\n#PICT 1613\n$C1>>---Bungieよりメッセージ受信---<<\n\n$C2溶岩の中に入って、この場所を見つけるとはなかなか関心だ。2年前の技を覚えていたのかな。\n\n真のヴィドマスターならではだ。この調子で頑張れ！\n#LOGOFF 1002\n#END\n#ENDTERMINAL 2\n",
     "31": ";\n#TERMINAL 0\n#UNFINISHED\n#LOGON 1000\n#PICT 1000\n$C1>>---メッセージ受信---<<\n\n$C2最初のテストをパスして自分を相当の強者と思っていることだろうが、そうはいかないぞ。今度こそ死んでもらおう。\n\n今回のテストは、そう難しくない。ただ、集中攻撃場を抜けて向こう側に出るだけでいいのだ。簡単だろう。 \n     \nただ同じところに立っているだけでは、駄目だ。\n\n$C5走れ！走って命乞いをするのだ。ハハハ...\n\n$C0---<>> ジャンプパッド起動<<>---\n#LOGOFF 1001\n#INTRALEVEL TELEPORT 25\n#END\n#ENDTERMINAL 0\n;\n#TERMINAL 1\n#UNFINISHED\n#LOGON 1000\n#PICT 1000\n$C1>>---メッセージ受信---<<\n\n$C2もう少しだ。頑張れ。ところでボブ市民達はどうだったかな。爆発的な関係が持てたことだと思う。\n\n\n#LOGOFF 1001\n#END\n#ENDTERMINAL 1\n;\n#TERMINAL 2\n#UNFINISHED\n#LOGON 1000\n#PICT 1000\n$C1>>---メッセージ受信---<<\n\n$C2誰か安堵の息を漏らしていたのが聞こえたようだが。\n\nここで気を緩ませてはならない。君は人類が未だかつて見たことのないシーンを目撃しようとしているのだ。\n\n\n$C0    ---<>>-ジャンプパッド起動-<<>---\n   ---<>>行き先: アリーナ<<>---\n#LOGOFF 1001\n#INTERLEVEL TELEPORT 32\n#END\n#ENDTERMINAL 2\n",
     "32": ";\n#TERMINAL 0\n#UNFINISHED\n#LOGON 1000\n#PICT 1000\n$C1>>---メッセージ受信---<<\n\n$C2どうも、プフォールはステロイドがどんなものであるかようやくわかったようだ。\n\nアリーナにようこそ。君の力では、最初の部屋で死ぬことは間違いない。また、これから起こることに君は全くの無防備である。\n\n万が一、2番目のドアに行き着くことができても、君は製塩工場で精製される塩の上に立っているようなものだ。\n\n\n\n\nものすごいスピードでさびた巨大な刃がまさに今、君をめがけて飛んで来ようとしているのだ。その刃が通り過ぎたら、足下にある塩が君の傷を癒してくれるであろう。\n\n$C5断末魔の苦しみが、君に与えられるというわけだ。\n\n#LOGOFF 1001\n#END\n#ENDTERMINAL 0\n;\n#TERMINAL 1\n#UNFINISHED\n#LOGON 1000\n#PICT 1000\n$C1>>---メッセージ受信---<<\n\n$C2君はまだ塩の山から逃れられたわけではないぞ。\n\n$C5君に襲いかかってくる大きな気味の悪い奴には、せいぜい気を付けるんだな。\n\n#LOGOFF 1001\n#END\n#ENDTERMINAL 1\n;\n#TERMINAL 2\n#UNFINISHED\n#LOGON 1000\n#PICT 1003\n$C1>>---メッセージ受信---<<\n\n$C2朝飯前だっただろう。\n\nこれでテストが終わったと思っているかもしれないが、それは大間違いだ。\n\n$C5回路は我々の強い味方であることを覚えておくように。\n\n$C0\n    ---<>>-ジャンプパッド起動-<<>---\n  ---<>>行き先: 地獄<<>---\n#LOGOFF 1001\n#INTRALEVEL TELEPORT 112\n#END\n#ENDTERMINAL 2\n;\n#TERMINAL 3\n#UNFINISHED\n#LOGON 1000\n#PICT 1004\n$C1>>---メッセージ受信---<<\n\n$C2最高の出来だ。ヴィドボーイ！\n\nこのような難関を乗り越えるとは。君はもうマラソンのヴィドマスターを自称してもいいな。ブーツに血をしたたらせ、歯の間にプフォールの肉をぶら下げながら、君はこれからの人生どう生きていくつもりだ。\n\n$C5「東京ディズニーランドに行きます！」 $C2\n\n（ブルブル…）違う！ ネットワークのヴィドマスターとなるのだ。だが、ネットワークは、まるで勝手が違うぞ。仲間を集めて、胃がひっくり返りそうなアリーナで誰が「虐殺マスター」になることができるかやってみるのだ。\nネットワークを制覇したら、本当の意味でのマラソンヴィドマスターになることができる。\n\n\n$C6君の冒険はまだ終わっていない。\n\n$C0\n    ---<>>-ジャンプパッド-起動-<<>---\n    ---<>>行き先: スターサイド<<>---\n#LOGOFF 1002\n#INTERLEVEL TELEPORT 256\n#END\n#ENDTERMINAL 3\n;\n#TERMINAL 4\n#UNFINISHED\n#LOGON 1000\n#PICT 1004\n$C1>>---メッセージ受信---<<\n\n$C2最高の出来だ。ヴィドボーイ！\n\nアッハッハッハ…\n\n向こう側のターミナルに行って、この地獄から抜け出るのだ。\n\n$C6::フフフ::\n\n\n#LOGOFF 1001\n#END\n#ENDTERMINAL 4\n"
-  },
-  "level image splits": {
-    "256": [
-      640,
-      1344
-    ]
-  },
-  "chapter names": {
-    "0": "プロローグ",
-    "1": "絶望",
-    "6": "激戦",
-    "17": "羨望"
   },
   "media path": "media/",
   "media dimensions": {
@@ -634,27 +668,18 @@
     "22412.jxl": [
       306,
       266
-    ]
-  },
-  "level media": {
-    "0": "11500",
-    "1": "11501",
-    "6": "11506",
-    "17": "11517",
-    "256": "11599"
-  },
-  "STR#": {
-    "135": [
-      "U.E.S.C. Marathon",
-      "β.4.5-23 と接続開始中",
-      "CAS.qterm//CyberAcme Systems Inc.",
-      "<931.461.60231.14.vt920>",
-      "UESCTerm 802.11 (remote override)",
-      "PgUp/PgDown/矢印キーでスクロール",
-      "Return/Enterキーで了解",
-      "接続切断",
-      "接続終了",
-      "%H%M %m.%d.%Y"
+    ],
+    "3000.jxl": [
+      640,
+      480
+    ],
+    "3400.jxl": [
+      640,
+      386
+    ],
+    "3401.jxl": [
+      640,
+      386
     ]
   }
 }

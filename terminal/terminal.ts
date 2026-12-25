@@ -529,7 +529,7 @@ function headerClicked()
     }
 
     let levels_subtitles = document.querySelectorAll("[data-configuration-subtitle=\"levels\"]")
-    console.log("levels_subtitles = " + printableForm(levels_subtitles));
+    //console.log("levels_subtitles = " + printableForm(levels_subtitles));
     //let scroll_target = levels_subtitle.getBoundingClientRect().top;
     //console.log("scroll_target = " + String(scroll_target));
     //configuration_element?.scrollTo(0, scroll_target);
@@ -3682,7 +3682,7 @@ function terminalDisplayLevel(level_id: number, target_terminal_id: number)
         let media_id_in = __viewer_state.scenario_data["level media"][String(level_id)];
 
         let media_to_evalulate = [];
-        if (typeof media_id_in === "string")
+        if (typeof media_id_in === "string" || typeof media_id_in === "number")
         {
             media_to_evalulate.push(media_id_in);
         }
@@ -3760,6 +3760,7 @@ function terminalDisplayLevel(level_id: number, target_terminal_id: number)
             {
                 media_element.height = image_dimensions[1];
             }
+            let do_not_set_zoom = false;
             if (!("scale level media to fullscreen" in __viewer_state.scenario_data))
             {
                 if (image_dimensions[0] < 640 && image_dimensions[0] > 0)
@@ -3775,6 +3776,11 @@ function terminalDisplayLevel(level_id: number, target_terminal_id: number)
                     media_element.style.marginBottom = half_margin;
                 }
             }
+            /*else if (__viewer_state.terminal_collection.name === "Prime Target")
+            {
+                media_element.style.zoom = "3";
+                do_not_set_zoom = true;
+            }*/
             else
             {
                 media_element.style.marginInline = "auto";
@@ -3799,6 +3805,7 @@ function terminalDisplayLevel(level_id: number, target_terminal_id: number)
                 media_element.style.zoom = "calc(min(" + String(max_media_scale) + ", max(" + String(min_chapter_zoom) + ", min(var(--max-terminal-scaling-factor) * " + String(size_relative_to_terminal_inverse) + " , 100cqw / " + String(image_dimensions[0]) + "px))))";
             }
             else*/
+            if (!do_not_set_zoom)
             {
                 media_element.style.zoom = "calc(min(" + String(max_media_scale) + ", max(" + String(min_chapter_zoom) + ", min(var(--max-terminal-scaling-factor) * " + String(size_relative_to_terminal_inverse) + " , 100cqw / " + String(min_width) + "px))))";
             }
@@ -3940,7 +3947,7 @@ function terminalDisplayLevel(level_id: number, target_terminal_id: number)
     {
         document.documentElement.style.setProperty("--terminal-main-container-width-override", "calc(640px * var(--max-terminal-scaling-factor) + var(--configuration-sidebar-width))"); /* FIXME this is WRONG. Added 300px as a safety just for now */
     }
-    if ("level transcripts" in __viewer_state.scenario_data && String(level_id in __viewer_state.scenario_data["level transcripts"]))
+    if ("level transcripts" in __viewer_state.scenario_data && String(level_id) in __viewer_state.scenario_data["level transcripts"])
     {
         let transcript = __viewer_state.scenario_data["level transcripts"][String(level_id)];
         let header = document.createElement("H2");

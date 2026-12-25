@@ -1,9 +1,39 @@
 {
+  "STR#": {
+    "135": [
+      "U.E.S.C. Marathon",
+      "Opening Connection to ß.4.5-23",
+      "CAS.qterm//CyberAcme Systems Inc.",
+      "<931.461.60231.14.vt920>",
+      "UESCTerm 802.11 (remote override)",
+      "PgUp/PgDown/Arrows To Scroll",
+      "Return/Enter To Acknowledge",
+      "Disconnecting...",
+      "Connection Terminated.",
+      "%H%M %m.%d.%Y"
+    ]
+  },
   "level names": {
+    "-1": "Title",
+    "257": "Credits",
     "0": "Waterloo Waterpark",
     "1": "What! About! Bob!",
     "2": "BaseDestruction",
     "256": "End"
+  },
+  "level media": {
+    "-1": [
+      1000,
+      3001
+    ],
+    "257": 3400,
+    "256": "01599"
+  },
+  "sound resource filename": {
+    "100000": "100000.webm"
+  },
+  "level sounds": {
+    "-1": 100000
   },
   "name": "Marathon 2",
   "type": "M2",
@@ -142,24 +172,19 @@
     "08005.jxl": [
       513,
       34
+    ],
+    "1000.jxl": [
+      640,
+      480
+    ],
+    "3001.jxl": [
+      640,
+      480
+    ],
+    "3400.jxl": [
+      640,
+      480
     ]
   },
-  "level media": {
-    "256": "01599"
-  },
-  "chapter names": {},
-  "STR#": {
-    "135": [
-      "U.E.S.C. Marathon",
-      "Opening Connection to ß.4.5-23",
-      "CAS.qterm//CyberAcme Systems Inc.",
-      "<931.461.60231.14.vt920>",
-      "UESCTerm 802.11 (remote override)",
-      "PgUp/PgDown/Arrows To Scroll",
-      "Return/Enter To Acknowledge",
-      "Disconnecting...",
-      "Connection Terminated.",
-      "%H%M %m.%d.%Y"
-    ]
-  }
+  "chapter names": {}
 }

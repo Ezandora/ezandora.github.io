@@ -1,9 +1,42 @@
 {
+  "STR#": {
+    "135": [
+      "U.E.S.C. Marathon",
+      "Opening Connection to ß.4.5-23",
+      "CAS.qterm//CyberAcme Systems Inc.",
+      "<931.461.60231.14.vt920>",
+      "UESCTerm 802.11 (remote override)",
+      "PgUp/PgDown/Arrows To Scroll",
+      "Return/Enter To Acknowledge",
+      "Disconnecting...",
+      "Connection Terminated.",
+      "%H%M %m.%d.%Y"
+    ]
+  },
   "level names": {
+    "-1": "Title",
+    "257": "Credits",
     "0": "Waterloo Waterpark",
     "1": "What About Bob?",
     "2": "Eat It, Vid Boi!",
     "256": "End"
+  },
+  "level media": {
+    "-1": [
+      2000,
+      2001
+    ],
+    "257": 2400,
+    "0": "01500",
+    "1": "01501",
+    "2": "01502",
+    "256": "01599"
+  },
+  "sound resource filename": {
+    "100000": "100000.webm"
+  },
+  "level sounds": {
+    "-1": 100000
   },
   "name": "Marathon 2",
   "type": "M2",
@@ -99,34 +132,26 @@
       307,
       266
     ],
+    "2000.jxl": [
+      640,
+      480
+    ],
     "20000.jxl": [
       307,
       266
+    ],
+    "2001.jxl": [
+      640,
+      480
+    ],
+    "2400.jxl": [
+      640,
+      480
     ]
-  },
-  "level media": {
-    "0": "01500",
-    "1": "01501",
-    "2": "01502",
-    "256": "01599"
   },
   "chapter names": {
     "0": "Chapter 1",
     "1": "Chapter 2",
     "2": "Chapter 3"
-  },
-  "STR#": {
-    "135": [
-      "U.E.S.C. Marathon",
-      "Opening Connection to ß.4.5-23",
-      "CAS.qterm//CyberAcme Systems Inc.",
-      "<931.461.60231.14.vt920>",
-      "UESCTerm 802.11 (remote override)",
-      "PgUp/PgDown/Arrows To Scroll",
-      "Return/Enter To Acknowledge",
-      "Disconnecting...",
-      "Connection Terminated.",
-      "%H%M %m.%d.%Y"
-    ]
   }
 }

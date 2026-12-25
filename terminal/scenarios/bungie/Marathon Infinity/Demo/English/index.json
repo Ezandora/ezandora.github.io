@@ -1,9 +1,36 @@
 {
+  "STR#": {
+    "135": [
+      "U.E.S.C. Marathon",
+      "Opening Connection to ß.4.5-23",
+      "CAS.qterm//CyberAcme Systems Inc.",
+      "<931.461.60231.14.vt920>",
+      "UESCTerm 802.11 (remote override)",
+      "PgUp/PgDown/Arrows To Scroll",
+      "Return/Enter To Acknowledge",
+      "Disconnecting...",
+      "Connection Terminated.",
+      "%H%M %m.%d.%Y"
+    ]
+  },
   "level names": {
+    "-1": "Title",
+    "257": "Credits",
     "0": "Ne Cede Malis",
     "1": "Poor Yorick",
     "2": "Acme Station",
     "256": "End"
+  },
+  "level media": {
+    "-1": 2000,
+    "257": 2400,
+    "256": "01599"
+  },
+  "sound resource filename": {
+    "100000": "100000.webm"
+  },
+  "level sounds": {
+    "-1": 100000
   },
   "name": "Marathon Infinity",
   "type": "M2",
@@ -151,6 +178,10 @@
       307,
       266
     ],
+    "2000.jxl": [
+      640,
+      480
+    ],
     "20009.jxl": [
       306,
       266
@@ -158,24 +189,11 @@
     "20011.jxl": [
       306,
       266
+    ],
+    "2400.jxl": [
+      640,
+      386
     ]
   },
-  "level media": {
-    "256": "01599"
-  },
-  "chapter names": {},
-  "STR#": {
-    "135": [
-      "U.E.S.C. Marathon",
-      "Opening Connection to ß.4.5-23",
-      "CAS.qterm//CyberAcme Systems Inc.",
-      "<931.461.60231.14.vt920>",
-      "UESCTerm 802.11 (remote override)",
-      "PgUp/PgDown/Arrows To Scroll",
-      "Return/Enter To Acknowledge",
-      "Disconnecting...",
-      "Connection Terminated.",
-      "%H%M %m.%d.%Y"
-    ]
-  }
+  "chapter names": {}
 }

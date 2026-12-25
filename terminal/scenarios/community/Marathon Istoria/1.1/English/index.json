@@ -1,5 +1,7 @@
 {
   "level names": {
+    "-1": "Title",
+    "257": "Credits",
     "0": "Escape from the Sky",
     "1": "Upstream",
     "2": "Lockdown",
@@ -12,6 +14,19 @@
     "9": "Armageddon Games",
     "10": "Score Screen",
     "11": "Score Screen"
+  },
+  "level media": {
+    "-1": 2000,
+    "257": [
+      2400,
+      2401
+    ]
+  },
+  "sound resource filename": {
+    "100000": "100000.webm"
+  },
+  "level sounds": {
+    "-1": 100000
   },
   "name": "Marathon Istoria",
   "type": "M2",
@@ -345,9 +360,20 @@
     "10907.jxl": [
       307,
       266
+    ],
+    "2000.jxl": [
+      640,
+      480
+    ],
+    "2400.jxl": [
+      640,
+      386
+    ],
+    "2401.jxl": [
+      640,
+      386
     ]
   },
-  "level media": {},
   "chapter names": {},
   "use sRGB": true
 }

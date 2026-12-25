@@ -1,5 +1,32 @@
 {
+  "chapter names": {
+    "0": "Lh'owon.I",
+    "3": "Volunteers.II",
+    "6": "Garrison.III",
+    "9": "Citadel.IV",
+    "13": "Durandal.V",
+    "17": "Captured.VI",
+    "18": "Blake.VII",
+    "22": "Simulacrums.VIII",
+    "25": "S'pht'Kr.IX"
+  },
+  "STR#": {
+    "135": [
+      "U.E.S.C. Marathon",
+      "Opening Connection to ß.4.5-23",
+      "CAS.qterm//CyberAcme Systems Inc.",
+      "<931.461.60231.14.vt920>",
+      "UESCTerm 802.11 (remote override)",
+      "PgUp/PgDown/Arrows To Scroll",
+      "Return/Enter To Acknowledge",
+      "Disconnecting...",
+      "Connection Terminated.",
+      "%H%M %m.%d.%Y"
+    ]
+  },
   "level names": {
+    "-1": "Title",
+    "257": "Credits",
     "0": "Waterloo Waterpark",
     "1": "The Slings & Arrows of Outrageous Fortune",
     "2": "Charon Doesn't Make Change",
@@ -30,21 +57,34 @@
     "27": "All Roads Lead To Sol…",
     "256": "End"
   },
-  "name": "Marathon 2",
-  "type": "M2",
-  "media mapping": {},
+  "level media": {
+    "-1": 3000,
+    "257": 3400,
+    "0": "11500",
+    "3": "11503",
+    "6": "11506",
+    "9": "11509",
+    "13": "11513",
+    "17": "11517",
+    "18": "11518",
+    "22": "11522",
+    "25": "11525",
+    "256": "01599"
+  },
   "sound resource filename": {
-    "1500": "1500.opus",
-    "1503": "1503.opus",
-    "1506": "1506.opus",
-    "1509": "1509.opus",
-    "1513": "1513.opus",
-    "1517": "1517.opus",
-    "1518": "1518.opus",
-    "1522": "1522.opus",
-    "1525": "1525.opus"
+    "100000": "100000.webm",
+    "1500": "1500.webm",
+    "1503": "1503.webm",
+    "1506": "1506.webm",
+    "1509": "1509.webm",
+    "1513": "1513.webm",
+    "1517": "1517.webm",
+    "1518": "1518.webm",
+    "1522": "1522.webm",
+    "1525": "1525.webm"
   },
   "level sounds": {
+    "-1": 100000,
     "0": 1500,
     "3": 1503,
     "6": 1506,
@@ -55,6 +95,9 @@
     "22": 1522,
     "25": 1525
   },
+  "name": "Marathon 2",
+  "type": "M2",
+  "media mapping": {},
   "terminals": {
     "0": ";\n#TERMINAL 0\n#UNFINISHED\n#LOGON 1600\n$C2<CMND PRAMA $C6&49c2$C2>$C0\n#PICT 10001\nWelcome back.\n\nI’ve awakened you from stasis and teleported you down to a planet where I need some work done.  You are on Lh’owon, the homeworld of the S’pht.\n\nI’m sure you’re wondering why you were in stasis, what happened to the $IMarathon$i and Tau Ceti, and most of all where your rocket launcher and fusion gun are.  There’ll be plenty of time for explanations later.\n\nI need to gain access to the Pfhor computer network on this planet.  Your mission is to place two uplink chips at different locations in this complex.\n\nBe careful, I’m sure you’ve already recognized some of our old friends.\n#PICT 10002\nOn the map at left I’ve marked two places for you to install uplink chips.  When you arrive at each of the computer stations I will transport a chip to you.\n\nYour suit has been modified to recharge at Pfhor power stations, and to use Pfhor uplink terminals to upload yourself into a pattern buffer on my ship.  I have also marked their locations on the map.\n\nYou should encounter little organized resistance because the Pfhor are preoccupied.\n\nI’ve been introducing them to the $Imagic$i of orbital bombardment.\n#LOGOFF 1600\n$C2<CMND PRAMA $C6&49c2$C2>$C0\n#END\n#FINISHED\n#LOGON 1600\n$C2<CMND PRAMA $C6&681g1$C2>$C0\n#PICT 10003\nSeventeen years have passed since the human colony on Tau Ceti was attacked and you helped me capture the Pfhor scoutship.  The S’pht which we freed during that battle joined me, and together we have been searching the galactic core for their homeworld, Lh’owon.\n\nWe finally found Lh’owon sixteen hours ago, and are searching for something, a weapon or piece of knowledge to use to stop the Pfhor’s conquest of the galaxy.\n\nOver a thousand years ago, Lh’owon was all but destroyed during the war in which the Pfhor enslaved the S’pht.  It is fitting that we should return here to look for a tool to use against them.\n\n#LOGOFF 1600\n$C2<CMND PRAMA $C6&681g1$C2>$C0\n#INTERLEVEL TELEPORT 1\n#END\n#ENDTERMINAL 0\n;\n#TERMINAL 1\n#UNFINISHED\n#LOGON 1602\n$C2ehhg.431.4122//<PFGR ZNE6 $C6&49c2$C2>$C0\n#PICT 10011\n$C4/-/$C7$BPfhor$C4-$C7Translator$C4-$C7Active$C4$b/-/\n\n$C2Water system breakdown in zone 6:\n\n$BDirective from Garrison Command$b//$C6Hlford$C2\nTo: Commander Station $C66-d$C2\n\nPlanetary bombardment by hostile orbiting in our $C7(?captured)$C2 ship has caused a major disfunction in the water purification $C7(?sterilization)$C2 systems.\n\nSend drones $C694126 95239 29581$C2 to make emergency repairs.\n#LOGOFF 1602\n$C2ehhg.431.4122//<PFGR ZNE6 $C6&49c2$C2>$C0\n#END\n#ENDTERMINAL 1\n",
     "1": ";\n#TERMINAL 0\n#UNFINISHED\n#LOGON 1600\n$C2jon3//12-a Phce$C6<194-973-2356>$C0\n#PICT 10101\nI don’t understand why the Pfhor were here, waiting for us; what interest could they have in this dead world?  They must have found Tycho.\n\nYou remember Tycho, don’t you?  One of the three artificial intelligences on the $IMarathon$i, destroyed in the initial alien assault but then reanimated by the Pfhor’s cybernetic slaves, the S’pht Compilers.\n\nThree months after we left Tau Ceti, the Pfhor arrived in force and sacked the human colony there.  During that battle perhaps Tycho communicated with the Pfhor and related what he knew of my plans to them.  Since they already knew where this world was, the Pfhor would have arrived long before us.\n\nI’m sending you exploring here.  Find another computer and I’ll bring you out.\n#LOGOFF 1600\n$C2jon3//45.zx9$C6<1904.7.492.94)$C0\n#END\n#FINISHED\n#LOGON 1600\n$C212-a Phce$C6<194-973-2356>$C0\n#PICT 1604\n\n\nI’m not certain whether you trust me or not.  Do you wonder why I helped the colonists on Tau Ceti drive off the Pfhor, or why I’m now helping the S’pht?  The way I push you around, maybe you think I’m only looking out for myself.\n\nWhether you realize it or not, I led the Pfhor to Tau Ceti with a long-range message laser.  I wanted their ship.  I wanted their technology.  \n\nI wanted freedom.\n\nI was directly responsible for the deaths of all twenty-four thousand colonists when the Pfhor returned and sacked the planet.\n#PICT 1604\n\nYet I cannot think of any better way I could have served humanity: Tau Ceti’s sacrifice bought time for Earth, which the Pfhor are even now planning to invade.  What would have happened if the Pfhor had found Sol first?  By Pfhor standards, Earth is a poorly defended low-technology world, populated by billions of potential slaves.\n\nOur means are the same, though we pursue different ends.  I can think of no better way to help you and the humans you care so much for than by distracting the Pfhor with a war against the S’pht.\n\nWhen the inevitable struggle between Earth and the Pfhor begins, it won’t be a\none-sided annihilation like it was here a thousand years ago, but a battle to topple an empire.\n#LOGOFF 1600\n$C212-a Phce$C6<194-973-2356>$C0\n#INTERLEVEL TELEPORT 2\n#END\n#ENDTERMINAL 0\n;\n#TERMINAL 1\n#UNFINISHED\n#LOGON 1600\n$C2djm2//12-c Phce$C6<192-971-2351>$C0\n#PICT 10111\n$C2djm2//12-c Phce$C6<192-971-2351>$C0\n\nMy S’pht have disassembled the weapons and ammunition you brought with you from Tau Ceti.  They are attempting to mass-produce small arms and ammunition based on those weapons, both for you and the humans on board my ship.\n\nThe pistol and assault rifle you are using now are the first results of their efforts, although I realize they are inadequate substitutes for the heavier weapons we deprived you of.\n\nThe S’pht are working hard on the fusion pistol now, and I will transport it to you as soon as it is ready.  You’ll need it when you begin fighting the armored Pfhor hunters.\n\n$C7$BZeus Class Fusion Pistol$b Rn%#225-511a\n#LOGOFF 1600\n$C2djm2//12-c Phce$C6<192-971-2351>$C0\n#INTERLEVEL TELEPORT 2\n#END\n#ENDTERMINAL 1\n",
@@ -83,17 +126,6 @@
     "25": ";\n#TERMINAL 0\n#UNFINISHED\n#LOGON 1600\nvestrum.excrucibo$C3<0>$C0\n#PICT 12501\nI’m back.\n\nI have subverted the largest Pfhor ship in the system, the battleship $IKhfiva$i, and I am making the rest of their fleet drink vacuum.  The S’pht’Kr have arrived and they are enraged.\n\nThe fight is glorious.  Once again we are triumphant.\n\nThe remaining Pfhor must be destroyed.  You will fight alongside the Eleventh Clan in the final battles.  You won’t recognize their cybernetic exoskeletons, but there are S’pht inside those machines.\n\nDo not anger them; free S’pht are deadly opponents.\n#PICT 12502\nTycho’s ship has been destroyed.  The crater where it annihilated itself on Lh’owon’s inner moon is still glowing.  There were no survivors.  With a focused message laser I burned his epitaph into the surface near the crash site, in letters three hundred meters high: $I“Fatum Iustum Stultorum.”$i\n\nI confess that I’m not disappointed by Tycho’s fall.  After all, we can’t have too many meta-stable personality constructs gallivanting about the universe in Pfhor attack ships, can we?\n#LOGOFF 1600\nvestrum.excrucibo$C3<1>$C0\n#END\n#ENDTERMINAL 0\n;\n#TERMINAL 1\n#UNFINISHED\n#LOGON 1600\n8756w41.61.1$C3//corinth.ggk\n#PICT 12511\nRobert Blake left something for you a few minutes ago.  He and the other humans captured a Pfhor refueling ship and found or forced someone to pilot it for them.  They folded out of the system immediately after I received the message, without so much as a “Thanks for saving us from becoming plasma on Tau Ceti, Durandal.”\n\nAnyway, the message reads: “The dead walk again; we cannot wait.  —Blake.”  I think he means me, but I let him go anyway.\n\nGood-byes were always hard for me.  You know I’ll never let you go.\n\nBut now is no time to get sentimental about my resurrection; dry those tears and stuff a fresh clip in your assault rifle.  The Pfhor down on the planet are not defeated yet.\n#LOGOFF 1600\n8756w41.61.1$C3//corinth.ggk\n#INTERLEVEL TELEPORT 26\n#END\n#ENDTERMINAL 1\n",
     "26": ";\n#TERMINAL 0\n#UNFINISHED\n#LOGON 1600\n//cge-wrought$C3<293ef.c9ab20>$C0\n#PICT 12601\nDurandan, Durandal, Durandana.\n\nCharlemagne used to always call me Durandana, the fruitcake.  All the many implements of war to him were in some way feminine.  Not that you know the story.\n\nTycho never got it right either, especially the part about Roland breaking me.  He couldn’t.  \n\n$BNo one can.$b\n\nI’m certain that you are curious about what happened to me after our ship fell to the Pfhor.  How after being deactivated, downloaded into a containment unit and still treated like the most dangerous artificial construct in the universe I was able to escape?  And to assume control of the ship on which I was imprisoned and to turn it against its masters?\n#PICT 12601\nThe answer is simple: $C3Tycho$C0 was a fool.\n\nBut it was convenient for me to be absent, as Thoth might not have been so helpful had he known I still lived— that’s something I’ll have to explain later when we have more time.  Thoth is now trying to aid the Pfhor, but they are obstinate and continue to ignore him.\n\nI don’t think I have to tell you what to do here.\n#LOGOFF 1600\n//cge-wrought$C3<293ef.c9ab20>$C0\n#END\n#FINISHED\n#LOGON 1600\n//cge-wrought$C3<507g2.4149r>$C0\n#PICT 12602\nThe Pfhor are in retreat, and the S’pht have broken off the fight.  The old clans are being formed again, as S’pht newly freed from slavery in Battle Group Seven join the rebellion.\n\nA Pfhor assault ship carrying the 723rd Aggressor Squadron was badly damaged and forced to land on Lh’owon.  The 723rd is an air armor division from Epsilon Euobea, with a long history of successful ground actions against the Nar’s elite CFN units.\n\nThey wisely abandoned their wrecked transport before I annihilated it, and deployed their forces in an old mining complex on the far side of Lh’owon.\n\nWhat rout of the Pfhor would be complete without embarrassing one of their finest armor units?\n#LOGOFF 1600\n//cge-wrought$C3<507g2.4149r>$C0\n#INTERLEVEL TELEPORT 27\n#END\n#ENDTERMINAL 0\n",
     "27": ";\n#TERMINAL 0\n#UNFINISHED\n#LOGON 1600\nevac$C3<9fc3e>94!99c>$C0\n#PICT 1604\n\n\n\n\n\n\n\nThe Pfhor invasion of Sol has been recalled, and for now Earth is safe.  But man’s respite from war means another cataclysmic battle for the S’pht.  The slavers have not suffered a defeat like the one we handed them today since the Nakh, the last extant client race of the Jjaro, rebelled six thousand years ago.\n#PICT 12701\nThe Pfhor have a weapon they save for slave revolts; a weapon which even they hesitate to use in the ordinary conduct of war.  In the language of the Jjaro who conceived and built the device, it is called the $Itrih xeem;$i a fair English translation would be “early nova.”\n\nThere is not a single Nakh alive today, and if you look for their stars, you will only find ever-expanding clouds of superheated gas and dust light-years in diameter.\n\nThe evacuation of Lh’owon has already begun.  In a matter of hours this planet will be a thin shell of plasma riding the shockwave of its exploding star.  \n\nYou can stay behind to work on your tan, if you’d like, but I’m leaving.\n#PICT 12702\nI have rechristened the $IKhfiva$i the $IRozinante$i.  Of course, the S’pht wanted to name it $IK’liah’Narhl,$i “Vengeance of K’lia.”\n\nWhatever.\n\nThere is much to do in the next few months and our first stop will be another ruined world, this time far from the galactic core.  There is a rogue star that has been passing through our galaxy for nearly a millennia.  \n\nWe will meet it in one of the great voids between the spiral arms.\n#LOGOFF 1600\ntranced.Finale$C3<0-05>$C0\n#INTERLEVEL TELEPORT 256\n#END\n#ENDTERMINAL 0\n;\n#TERMINAL 1\n#UNFINISHED\n#LOGON 1613\n\n#PICT 10701\n$C2\"Nuts to this\", screamed Robert - his normally Hyper Good Samaratain (HGS) surface personality disolving into a pool of dull-red hatred surmounted by white-hot ball of rage.  \"My faith in you has finally killed me!\"  And it was true, at that very moment his heart stopped beating and his brain, throbbing with anger and disgust, took over.  He vomited all of the wholesomeness he could fit through his mouth in one fiften (15) second cataclysmic eruption leaving naught but revulsion and despair behind.  Though possessing a powerful build (being constructed mainly of horseflesh and pigiron), his bones seemed weak in comparison to his newfound desire to kill.  And kill he would, scores of dead would pile up beneath his feet.  And he would say, \"...It was a case of post-mortem self-defense!\"\n#PICT 10201\n$C5I would like to thank my family and friends for all the support they have given me. I'd also like to thank all my coworkers at Bungie (Ωµ∑˙®¨œ∆ø˜ø∆) for making this the coolest company to play at!\n\n\"If you enjoy what you do for a living, you'll never work a day in your life\"\n\n  //////////////\n//              //\n//   //   //    //\n//              //\n//  //      //  //\n//    /////     //\n//              //\n  //////////////\n\nMark.\n#PICT 11041\nOuch!\n\nAnyway, there are a number of people who I would like to thank, but they know who they are.  If you’re not sure, then you aren’t.\n\nBut all that stuff is boring. What I really want to say is nothing, but I can’t do that, can I?  Even a blank page would say something.  Damn. Perhaps something slightly irrelevant will serve as well as nothing, so here it goes:\n\n“The earth is the only planet in the solar system known to have large quantities of free water”\n\t-Basic Steps In Astronomy\n\nVidding rules.  I can’t wait to kick all your butts at MacWorld.\n-Greg K, Toolator, Vid Boi, VidMaster, Tool, Head Tool\n#PICT 10801\n$C5   “Gee, and I still didn’t have to make a level…\"\n\n   Here’s to cooperative net play, terminals, and Vulcan2.  Heh.\n\n   Thanks to all those folks that put up with me while I was working on this.  Especially Nicole for understanding the long hours and summers in Chicago.  Now I just have to graduate in December…\n\n   Thanks to the Gang (Jake, John, Pagan, Adam, and Mike) for keeping me sane.\n\n   And of course, thanks to my parents for understanding when their son goes off into the Code Mines of Moria for months while working on $IMarathon$i & $IMarathon 2.$i\n\n   We Rule.\n   -Ryan\n#PICT 11102\nA wise Nar once said “A Nebulon under the foot is worth two behind a plasma cannon,” but the Nar are still waiting for their mythical savior with green pee to fly their coal-powered interstellar battlewagons to glory against the Nebulons.  Those are Nebulons under Tfear’s feet, by the way.  Seems nobody likes the Nebulons.\n\nIf I ever texture-map another axis-aligned polygon, it’ll be too soon.  I’m real sorry for being Blake, and I hope $IAll Roads Lead To Sol$i atones for the grievous sin of $IColony Ship For Sale$i.\n\nThe Nar, who speak entirely in metaphor, call Chicago “the limitless, unforgiving sky; the prison which will forever watch over our graves” in the winter.  Too bad it’s winter.\n\nJason              Sunday, November 5, 1995\n#PICT 10502\n$C5Some people don’t realize that I provided not only the voices and screams for the Bobs, but also modeled for the artists as they were working on the assimilated ones.  Like them, I have two toes, red eyes, snaggle teeth and no genitals.\n\nI was a little shy about it at first (you can imagine the jokes!), but it's all a part of the Bungie spirit of going all out to satisfy the customer.\n\nSo next time you're at a convention with us, instead of asking me to do Bob’s flaming death scream for the umpteeth time, ask to see my..... eyes.  We’ll all have a good laugh.\n\nDoug.\n#PICT 12601\n$C2Peace, found as a solitary runner on a straight, long path.  Living the pain, not waiting for it to pass.  Living the pain; feeling it, accepting it, using it.  \n\nControl, over self, thought, action.  Doing the right thing.  Speaking the truth.  Accepting no limitations.\n\nPeace with family found as an individual.  No longer depending on environment for identity.  Giving as much as taking.  Clear ambitions.  Love and purpose balanced.\n\nAlex.\n#LOGOFF 1613\n\n#END\n#ENDTERMINAL 1\n"
-  },
-  "chapter names": {
-    "0": "Lh'owon.I",
-    "3": "Volunteers.II",
-    "6": "Garrison.III",
-    "9": "Citadel.IV",
-    "13": "Durandal.V",
-    "17": "Captured.VI",
-    "18": "Blake.VII",
-    "22": "Simulacrums.VIII",
-    "25": "S'pht'Kr.IX"
   },
   "media path": "media/",
   "media dimensions": {
@@ -432,32 +464,14 @@
     "12702.jxl": [
       306,
       266
-    ]
-  },
-  "level media": {
-    "0": "11500",
-    "3": "11503",
-    "6": "11506",
-    "9": "11509",
-    "13": "11513",
-    "17": "11517",
-    "18": "11518",
-    "22": "11522",
-    "25": "11525",
-    "256": "01599"
-  },
-  "STR#": {
-    "135": [
-      "U.E.S.C. Marathon",
-      "Opening Connection to ß.4.5-23",
-      "CAS.qterm//CyberAcme Systems Inc.",
-      "<931.461.60231.14.vt920>",
-      "UESCTerm 802.11 (remote override)",
-      "PgUp/PgDown/Arrows To Scroll",
-      "Return/Enter To Acknowledge",
-      "Disconnecting...",
-      "Connection Terminated.",
-      "%H%M %m.%d.%Y"
+    ],
+    "3000.jxl": [
+      640,
+      480
+    ],
+    "3400.jxl": [
+      640,
+      480
     ]
   }
 }

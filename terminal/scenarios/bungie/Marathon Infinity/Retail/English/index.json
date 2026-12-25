@@ -1,5 +1,33 @@
 {
+  "level image splits": {
+    "256": [
+      640,
+      1344
+    ]
+  },
+  "chapter names": {
+    "0": "Prologue",
+    "1": "Despair",
+    "6": "Rage",
+    "17": "Envy"
+  },
+  "STR#": {
+    "135": [
+      "U.E.S.C. Marathon",
+      "Opening Connection to ß.4.5-23",
+      "CAS.qterm//CyberAcme Systems Inc.",
+      "<931.461.60231.14.vt920>",
+      "UESCTerm 802.11 (remote override)",
+      "PgUp/PgDown/Arrows To Scroll",
+      "Return/Enter To Acknowledge",
+      "Disconnecting...",
+      "Connection Terminated.",
+      "%H%M %m.%d.%Y"
+    ]
+  },
   "level names": {
+    "-1": "Title",
+    "257": "Credits",
     "0": "Ne Cede Malis",
     "1": "Rise Robot Rise",
     "2": "Poor Yorick",
@@ -34,6 +62,24 @@
     "31": "If I Had a Rocket Launcher, I'd Make Somebody Pay",
     "32": "You Think You’re Big Time? You’re Gonna Die Big Time!",
     "256": "End"
+  },
+  "level media": {
+    "-1": 3000,
+    "257": [
+      3400,
+      3401
+    ],
+    "0": "11500",
+    "1": "11501",
+    "6": "11506",
+    "17": "11517",
+    "256": "11599"
+  },
+  "sound resource filename": {
+    "100000": "100000.webm"
+  },
+  "level sounds": {
+    "-1": 100000
   },
   "name": "Marathon Infinity",
   "type": "M2",
@@ -72,18 +118,6 @@
     "30": ";\n#TERMINAL 0\n#UNFINISHED\n#LOGON 1000\n#PICT 10701\n$C1>>---Incoming message---<<\n\n$C2Time for you to prove to yourself that you are in fact a true VID-Master. Prepare to embark into the Vidmaster's Challenge!\n\nGo and kill everything you find, and $C5I mean EVERYTHING$C2. You will need to use your skill in killing and destruction to get your butt safely out of this place. \n     \nOnce you kill everything, I will send you out from another terminal, so don't be coming back here for escape.\n\n$C5Go kick some Pfhor Butt!\n\n$C6PS: No Pattern Buffers are working, so you will have to be really good and not slip up or it's all over for you.\n#LOGOFF 1001\n#END\n#FINISHED\n#LOGON 1000\n#PICT 1000\n$C2Good job. But your at the WRONG terminal. \n\nCan't follow directions?!?!?!\nYou wannabe VidBoy!?! \nGet outta my sight!!!\n\n#LOGOFF 1001\n#INTRALEVEL TELEPORT 27\n#END\n#ENDTERMINAL 0\n;\n#TERMINAL 1\n#UNFINISHED\n#LOGON 1000\n#PICT 1000\n$C1>>---Incoming message---<<\n\n$C2Well you found the right terminal, finally, but you haven't killed everything in this place!\n\nGet back out there and kill those nasties!\n\n#LOGOFF 1001\n#INTRALEVEL TELEPORT 4\n#END\n#FINISHED\n#LOGON 1000\n#PICT 1003\n$C1>>---Incoming message---<<\n\n$C2Great job, and you have passed the first test.\n\nPrepare for your demise.\n\n$C0\n     ---<>>-Jump Pad--Activated-<<>---\n   ---<>>DESTINATION: THE GAUNTLET<<>---\n#LOGOFF 1001\n#INTERLEVEL TELEPORT 31\n#END\n#ENDTERMINAL 1\n;\n#TERMINAL 2\n#UNFINISHED\n#LOGON 1002\n#PICT 1613\n$C1>>---Incoming message from Bungie---<<\n\n$C2What possessed you to go way out there in the lava and then find this spot? Did you remember it from two years ago or something?\n\nThe mark of a true Vidmaster... keep it up!\n#LOGOFF 1002\n#END\n#ENDTERMINAL 2\n",
     "31": ";\n#TERMINAL 0\n#UNFINISHED\n#LOGON 1000\n#PICT 1000\n$C1>>---Incoming message---<<\n\n$C2Ah, so you think your a bad-ass for getting past the first test huh? Well you will most certainly DIE NOW!\n\nThis test is easy, get to the end of the Gauntlet, it's that simple. \n     \nDon't think to stand your ground, because it won't help you any.\n\n$C5RUN, RUN FOR YOUR LIFE! HAHAha...\n\n$C0---<>> Jump Pad Activated <<>---\n#LOGOFF 1001\n#INTRALEVEL TELEPORT 25\n#END\n#ENDTERMINAL 0\n;\n#TERMINAL 1\n#UNFINISHED\n#LOGON 1000\n#PICT 1000\n$C1>>---Incoming message---<<\n\n$C2Half way through Wuss-Boy. Did you like those A-Bobs? I know you probably had an explosive relationship.\n\n\n#LOGOFF 1001\n#END\n#ENDTERMINAL 1\n;\n#TERMINAL 2\n#UNFINISHED\n#LOGON 1000\n#PICT 1000\n$C1>>---Incoming message---<<\n\n$C2What's that I hear? Is someone sighing relief?\n\nDon't go and get yourself all relaxed or anything like that, you are about to witness something that no mortal has ever seen!\n\n\n$C0    ---<>>-Jump Pad Activated-<<>---\n   ---<>>DESTINATION: THE ARENA<<>---\n#LOGOFF 1001\n#INTERLEVEL TELEPORT 32\n#END\n#ENDTERMINAL 2\n",
     "32": ";\n#TERMINAL 0\n#UNFINISHED\n#LOGON 1000\n#PICT 1000\n$C1>>---Incoming message---<<\n\n$C2Gee, seems like the pfhor found out what steroids are!\n\nWelcome to the Arena, you will die before you even get to the second door. You are weak, and unprepared for what is about to happen to you.\n\nImagine if you will, you're standing on a grade of finely processed salt in a salt factory. Now, there is a very large rusty blade flying towards you at a very high speed. Imagine now, the feeling you will have as you fall into that salt after you are run through with that blade.\n\n$C5That is going to be your pain in a few minutes, Mortal.\n\n#LOGOFF 1001\n#END\n#ENDTERMINAL 0\n;\n#TERMINAL 1\n#UNFINISHED\n#LOGON 1000\n#PICT 1000\n$C1>>---Incoming message---<<\n\n$C2Your not out of the salt pile yet, boy.\n\n$C5Watch out for that big nasty thing that kicks your ass.\n\n#LOGOFF 1001\n#END\n#ENDTERMINAL 1\n;\n#TERMINAL 2\n#UNFINISHED\n#LOGON 1000\n#PICT 1003\n$C1>>---Incoming message---<<\n\n$C2Life is easy isn't it? NO!\n\nYou only think you have completed this test... well you're wrong.\n\n$C5The circuits are our friends.\n\n$C0\n    ---<>>-Jump Pad--Activated-<<>---\n  ---<>>DESTINATION: DOWN TO HELL<<>---\n#LOGOFF 1001\n#INTRALEVEL TELEPORT 112\n#END\n#ENDTERMINAL 2\n;\n#TERMINAL 3\n#UNFINISHED\n#LOGON 1000\n#PICT 1004\n$C1>>---Incoming message---<<\n\n$C2Most excellent work VidBoy!\n\nAfter getting through all of that alive, you can now call yourself a Vidmaster of the Marathon. With blood dripping from your boots, and that piece of Pfhor stuck between your teeth, what are you going to do now?\n\n$C5\"I'M GOING TO DIZZY-LAND!!!\"$C2\n\nNo... now you must face the wrath of the NET-Vidmaster Challenge! It's a whole different ball game there pilgram. Go grab all your peers and beat each other senseless in the vast gut wrenching arenas, and see who's King of Carn. It will then be the only way you can truly call yourself a True VID-Master of Marathon!!!\n\n\n$C6Your venture isn't over yet, Mortal.\n\n$C0\n    ---<>>-Jump Pad--Activated-<<>---\n    ---<>>DESTINATION: STARSIDE<<>---\n#LOGOFF 1002\n#INTERLEVEL TELEPORT 256\n#END\n#ENDTERMINAL 3\n;\n#TERMINAL 4\n#UNFINISHED\n#LOGON 1000\n#PICT 1004\n$C1>>---Incoming message---<<\n\n$C2Most excellent work VID-Boy!\n\nHAHAHAHAhahaha...\n\nGo over to that terminal across the way there to get out of this hell hole.\n\n$C6::snicker::\n\n\n#LOGOFF 1001\n#END\n#ENDTERMINAL 4\n"
-  },
-  "level image splits": {
-    "256": [
-      640,
-      1344
-    ]
-  },
-  "chapter names": {
-    "0": "Prologue",
-    "1": "Despair",
-    "6": "Rage",
-    "17": "Envy"
   },
   "media path": "media/",
   "media dimensions": {
@@ -634,27 +668,18 @@
     "22412.jxl": [
       306,
       266
-    ]
-  },
-  "level media": {
-    "0": "11500",
-    "1": "11501",
-    "6": "11506",
-    "17": "11517",
-    "256": "11599"
-  },
-  "STR#": {
-    "135": [
-      "U.E.S.C. Marathon",
-      "Opening Connection to ß.4.5-23",
-      "CAS.qterm//CyberAcme Systems Inc.",
-      "<931.461.60231.14.vt920>",
-      "UESCTerm 802.11 (remote override)",
-      "PgUp/PgDown/Arrows To Scroll",
-      "Return/Enter To Acknowledge",
-      "Disconnecting...",
-      "Connection Terminated.",
-      "%H%M %m.%d.%Y"
+    ],
+    "3000.jxl": [
+      640,
+      480
+    ],
+    "3400.jxl": [
+      640,
+      386
+    ],
+    "3401.jxl": [
+      640,
+      386
     ]
   }
 }

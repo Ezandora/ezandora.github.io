@@ -1,5 +1,16 @@
 {
+  "chapter names": {
+    "0": "Prologue - Destiny",
+    "1": "Chapter 1 - Memory",
+    "11": "Chapter 2 - Enemy",
+    "21": "Chapter 3 - Prophecy",
+    "31": "Chapter 4 - Legacy",
+    "41": "Chapter 5 - Antiquity",
+    "51": "Epilogue - Eternity"
+  },
   "level names": {
+    "-1": "Title",
+    "257": "Credits",
     "0": "The Far Side of Nowhere",
     "1": "Deja Vu All Over Again",
     "2": "Septococcal Pfhoryngitis",
@@ -54,23 +65,44 @@
     "51": "The Near Side of Everywhere",
     "256": "End"
   },
-  "name": "Eternal",
-  "type": "M2",
-  "media mapping": {},
+  "level media": {
+    "-1": [
+      2000,
+      2001,
+      2002
+    ],
+    "257": [
+      2400,
+      2401
+    ],
+    "0": "11500",
+    "1": "11501",
+    "11": "11511",
+    "21": "11521",
+    "31": "11531",
+    "41": "11541",
+    "51": "11551",
+    "256": "11599"
+  },
   "sound resource filename": {
-    "1501": "1501.opus",
-    "1511": "1511.opus",
-    "1521": "1521.opus",
-    "1531": "1531.opus",
-    "1541": "1541.opus"
+    "100000": "100000.webm",
+    "1501": "1501.webm",
+    "1511": "1511.webm",
+    "1521": "1521.webm",
+    "1531": "1531.webm",
+    "1541": "1541.webm"
   },
   "level sounds": {
+    "-1": 100000,
     "1": 1501,
     "11": 1511,
     "21": 1521,
     "31": 1531,
     "41": 1541
   },
+  "name": "Eternal",
+  "type": "M2",
+  "media mapping": {},
   "terminals": {
     "0": ";\n#TERMINAL 0\n#UNFINISHED\n#LOGON 430\n#LOGON 320\n#PICT 300\n$C1\n\n\n\n\n\n\n\nPERSONAL LOG: Marcus Jones\nChief Security Officer, U.E.S.C. Marathon\n\nENTRY DATE: 25 July C.E. 2905\nTemporary Quarters, K'lia\n#INFORMATION\n\n\"You are destiny.\"\n$C1\nI saw these words in a vision, or they were spoken to me in a dream. I've always been a daydreamer. Always reflecting on the past, or musing on things that may never be. But lately these visions have been so much more vivid. Whole nightmares of doomed worlds, and alien gods and demons... flashing behind my eyes in an instant like another life I might have lived. And here I am now, daydreaming about dreaming.\n\n\nMetadreaming. Heh.\n\n\nEven the deja vu is worse than usual as of late. It seems like everything I do I have already done before, but somehow differently. At least this place is new. Never in a hundred years would I expect to find myself on the last world of the now-extinct S'pht, and least of all in orbit over a ruined and desolate Earth. In a hundred years... I vanish for almost a century and look at what becomes of history....\n#PICT 1001\n$C1\n\n\nTwenty-nine oh five. Damn. Five hundred years ago seems like just yesterday... the last time I saw the cities of Mars. The last time I'll ever see them again, since by now they're nothing but twisted slag, lying amidst the dusty red sands. They say that nobody won the war. The Pfhor empire is shattered, their civilization decimated by the S'pht rebellion. The S'pht themselves are also gone; the 'Kr put down to end S'bhuth's madness, and the rest of them exterminated by the Pfhor. And here we are now, one ruined world left, and clinging to this unnatural second moon as our only hope for salvation. \n#INFORMATION\n$C1\nBut neither we nor the Pfhor are gone; they are merely set back, and we even more so. And when our kinds once again collide, I doubt that mankind should come out the victor. Apparently enough people share that fear that it was worth spending nearly all of our resources finding some way to make it right. And right here on K'lia, they found the key. The means to our restitution. The greatest technology ever dreamed of, 'magic' left behind by the Jjaro, which could unravel the very fabric of space and alter the course of history...\n\n\nAnd to think, if it weren't for the message that I helped send, 92 years earlier, all of that effort would have been for nought.\n\n\nLeela. The poor girl deserved better than the fate that befell her. But her last legacy, the message from Marathon, streaking at light-speed through the stars, warning of a threat now passed, rekindled new hope, for she spoke also of ten Battleroids at Tau Ceti IV - cyborg warriors the likes of which had not been seen since I left Mars.\n#PICT 1002\n$C1\n\n\n\n\nSo once again it is my kind that is called upon in time of need. Battleroids have been used as a last resort ever since our invention, but this is certainly a novel use. It seems that this 'Cybernetic Junction' was the pinnacle of Jjaro technology, and one of them lies at the heart of every Mk IV Battleroid ever built - a \"surrogate soul\", as one of the techs put it. And just what was needed by K'lia.\n#INFORMATION\n$C1\n\n\n\nThe K'lia Junction was destroyed to end S'bhuth's rampage. In order to make the technology here operational again, another Junction was required. Thank goodness they found Hathor. Another Mark IV like myself, my sister you might say - one of the nine I left to die when Durandal took me from Tau Ceti. The only one whose Junction survived enough for any recovery. The core of her mind is now the core of all of K'lia's systems. She is the one who deciphered how the Jjaro technology functions, and exactly what it is capable of.\n\nThe Jjaro Cybernetic Junction grants the ability to transfer subspace datastreams, or what the techs here have dubbed the Junction's 'perceived host', to any point across space, any moment in time, or any discernable parallel timeline. The power, in effect, to shape reality as the user sees fit, roaming the spacetime continuum at will.\n#PICT 1003\n$C1\nIt was Hathor who coordinated our first efforts to change history. We tried sending tactical data to ourselves in the past, in the recent timeframes where we could receive subspace datastreams. But it always proved futile, and Hathor determined that no such thing could save us from S'bhuth's madness. No tactical advantage we could offer our past selves could offset the loss of our S'pht allies, and the damage that their rampage caused. Why S'bhuth went mad is still a mystery, as were his objectives. What could drive such an ancient and purportedly enlightened mind into such complete and utter violence? Without Leela's aid, we wouldn't even have had the power to stop him.\n\n\nAt least then, perhaps she might have survived.\n#INFORMATION\n$C1\nMan's only apparent option was to send K'lia itself across time, but that was considered too great of a risk. While it would allow us to aid our past selves in earlier eras of time, before the invention of subspace transceivers, the chance of losing everything should K'lia be destroyed was considered too great a cost to outweigh even the potential benefits. What man needed was another Cybernetic Junction.\n\n\nIt was then that Hathor remembered me. One out of ten missing from Tau Ceti when the Pfhor nuked it down to bedrock. She tracked me to Lh'owon through the accounts of Robert Blake. She scanned S'bhuth's old databanks, now adjacent to her mind, and found sensor logs from a S'pht'Kr ship at the Last Battle of Lh'owon. She found me there aboard a Jjaro spacestation, reading the last words from Durandal I suspect I'll ever see. \"Go,\" he said, and so I went - picked up by Hathor's ansible call and dragged through somewhere outside time, to this alien moon over a ruined Earth almost ninety-five years in the future.\n\n\nIf I keep this up, I imagine that I might live to see the end of time.\n#PICT 1004\n$C1\n\nIt has been strange to be amongst human civilization again, after so long travelling the stars in stasis and battling on alien worlds. Though it seems to me not even a year since Durandal called the Pfhor to Tau Ceti, to the rest of the galaxy well over a century has passed. Not to mention the three hundred years since $IMarathon$i departed Mars. The people here at Sol have changed so much in all these ages, both in accent and in attitude... but once again, it seems like I'm their only hope. Maybe those visions were right, that stuff about Destiny and all; but I can't let my idle thoughts and imagination go to my head. I have always been a soldier. Always done as I was told. Never put my own needs first. No matter the price I might pay in the end.\n\n#INFORMATION\n$C1\n\n\nThe plan now is simple, or so it would seem. Hathor and I are to return to Marathon, back to the year 2794 - to the start of the Pfhor invasion. There, we will find the other eight Battleroids, and bring them forward to this time. After the same upgrades and rest that I have been given here, we will all return to the past again, to key junctures in history, surgically altering the timeline to create a future free from the Pfhor. K'lia and what's left of mankind here can then transport to that timeline, using ourselves as a beacon.\n\nI can hear them calling for me now. I guess Hathor is ready for departure. She's been delaying the start of the mission for nearly a month now, much to the chagrin of the leaders around here, and she refuses to tell anyone why. But she's in control of K'lia's systems and there's little that they can do, so they begrudgingly tolerate her insistence on departing at this exact time. It seems that nobody else has noticed she just has a flair for dramatic timing.\n\n#PICT 300\n$C1\n\n\n\n\n\n\n\nWe are leaving at 8:20 AM, on the 25th of July, 2905. One hundred eleven years ago, 92 light-years away from here, the first Pfhor assault against the Marathon began.\n\nAnd history has never been the same...\n#LOGOFF 320\n#LOGOFF 430\n#END\n#ENDTERMINAL 0\n;\n#TERMINAL 1\n#UNFINISHED\n#LOGON 430\n#LOGON 310\n#INFORMATION\n$C1\n\n// Decoding message from host \"Hathor\" @ klia.ai.core \\\\\n\n\n$C3Hello Marcus. \n\nI see that you're all ready to leave. You shouldn't need more than your standard sidearm and a few extra batteries. We won't be gone long on this first trip. I can tell the upper brass is anxious to see us get moving, and while it's been fun to frustrate those who think they can tell us what to do and when, it's getting close to departure time. I want to make history at just the right moment, though I'm sure that no one but you actually gets the significance of it.\n\nJust give me a second to sort my program into your internal network...\n\n\n$C1\\\\ Message ends //\n#LOGOFF 310\n#STATIC 15\n#LOGON 430\n#LOGON 310\n#INFORMATION\n\n\n\n$C1// Decoding message from host \"Hathor\" [internal process] \\\\\n\n\n$C3There we are. All transferred and ready to go.\n\nI don't have accurate enough data to attempt a precise transport $Iinto$i the Marathon. We'd be fortunate not to end up halfway embedded in a wall. Therefore, we will transport first into the empty space outside the Marathon, and from there make a scan and re-transport inside.\n\nSeven seconds until 8:20. Time is up...\n\n\n$C1\\\\ Message ends //\n#LOGOFF 310\n#INTERLEVEL TELEPORT 1\n#END\n#ENDTERMINAL 1\n",
     "1": ";\n#TERMINAL 0\n#UNFINISHED\n#LOGON 320\n#STATIC 5\n#LOGON 310\n#INFORMATION\n$C1\n// Decoding message from host \"Hathor\" [internal process] \\\\\n$C3\n\nWelcome back to Marathon.\n\nI've taken us back to the exact moment the assault on the Marathon begins. Your former self is on his way up from the colony as we speak, and my body is currently somewhere planetside. We are under orders to leave our past selves undisturbed, and to retrieve only the other eight Battleroids. The colony here will be destroyed whether they are around or not, but our past selves' presence is essential to ensure another chance at this should we fail. Orders are orders, as they say.\n\nI am currently accessing the Marathon's network via a proxy program I've downloaded into the engineering network's public-access directory, but the bulk of my program is still in your own internal network, relaying to my proxy through both K'lia and your Cybernetic Junction. In order to ascertain the locations of the other Battleroids colony-side, I will need full access to engineering's observational instruments. To that end, I need you to make some room for my arrival.\n#PICT 1011\n$C3There is a circuit breaker in this sector that limits power to engineering's auxiliary AI databanks. The Marathon's engineering AI Tycho is not currently using these, so power to them has been routed elsewhere. The first step to getting me into the network is therefore closing this circuit and powering up those databanks.\n\nThe warning message our masters received from Leela reported that the Pfhor assault took significant time to reach the Engineering sector. I cannot verify the accuracy of that data, so be alert - the Pfhor may soon be present here. I'm sure you'll know what to do.\n\nReport to this terminal when you are done.\n\n\n$C1\\\\ Message ends //\n#LOGOFF 310\n#STATIC 5\n#LOGOFF 320\n#END\n#FINISHED\n#LOGON 320\n#STATIC 15\n#LOGON 310\n#INFORMATION\n$C1// Decoding message from host \"Hathor\" @ mara.eng.public \\\\\n\n\n$C3Good work. Next up, we need to give me actual access to those auxiliary databanks. I will transport you and an uplink chip with the proper commands to a nearby area with an engineering-access uplink.\n\nWe'll need to hurry a bit for now. It seems that we've interrupted a sadly doomed attempt at some sort of civilian coup here, and my proxy program has been implicated in the crime. Blind idiots probably think the EMP had something to do with them too. A security force has been called in to investigate - whatever good that will do them now.\n\nIt's not like they could crack into $Ime$i or anything, but if they finally realize they can't trace where (or when) my signal is coming from, they could still delete my proxy from the public directory.\n\nAh, so there are those jump pad inputs. Prepare for transport.\n\n\n$C1\\\\ Message ends //\n#LOGOFF 310\n#INTERLEVEL TELEPORT 2\n#END\n#ENDTERMINAL 0\n;\n#TERMINAL 1\n#UNFINISHED\n#LOGON 320\n#INFORMATION\n\n<<< Unauthorized access - alarm 2401 >>>\n<<< Security Breached at 49-g[34.124.70.61] >>>\n\n<<< Communications intercepted in transmission >>\n\n[...]blems gaining entry into your section, the bulkhead is jammed or something. I checked with Durandal and he claims there's no security overrides or anything; he physically cannot open the door. I asked him to check with visual sensors but he got evasive and now he's not even responding at all. I'm starting to worry that the fault might be with him. Please respond, I'd rather not be waiting out here with flashbacks to '2001'...\n\n08:19:22 RMcCollum-  Ok, now we're all getting worried out here. I asked Tycho to check with his sensors to see what's going on in there and he claims that the sensor feed has been cut. Not just jammed, but cut. If we don't get a response from you within the next five minutes I'm calling a security demolitions crew to break their way in. You've been warned... please respond.\n#PICT 321\n\n08:21:45 RMcCollum-  What the $Ihell$i was that!? That's it! The demolitions crew are on their way. Whoever's in there, Tycho is still monitoring your access. I know someone is watching this channel other than the public access terminals. And we've found your proxy program - that's some fancy encryption you've got there. What is this, some sort of colony-side hack?\n\nWhatever's going on in there, I gotta warn you, one of security's big guns is coming up from the colony right now. He's here on other business but I'm sure he wouldn't mind taking a moment or two to smack some sense into whatever kind of whack job would pull a stunt like this.\n\n\n<<< Communications channel closed >>>\n#LOGOFF 320\n#END\n#ENDTERMINAL 1\n;\n#TERMINAL 2\n#UNFINISHED\n#LOGON 320\n#INFORMATION\n\n<<< Public Access Terminals, Engineering Sector 7G >>\n<<< Secure Encryption Session in process >>\n$C1\n$C0From:  Engineering Operator Bernhard Strauss\nTo:    Public Access Terminals, Engineering Sector 7G (secure).\nSubj:  Security and Munitions (Stage 1 complete)\n\nAlpha team, I've ordered Durandal to lock out access to your sector while you prep. He's started acting up a bit so some systems may not be functioning as planned. Watch yourselves on the elevators, and I'll see if I can tighten security on the patch daemon's I've installed.\n\nIt's graveyard shift on the ops deck and I've given my crew the night off, so we're all clear on this end of things. Delta team has a shuttle of munitions and other equipment on it's way over from the Quarantine Lab. They should arrive at your loading bay in less then half an hour. Once you have your supplies I want the rest of your squad assembled and ready to move ASAP. The first of the Battleroids is already on its way up from the colony. We'll need to move quickly.\n#LOGOFF 320\n#END\n#ENDTERMINAL 2\n;\n#TERMINAL 3\n#UNFINISHED\n#LOGON 320\n#INFORMATION\n<<< Spurious interrupt at 2401.49.343.7 >>>\n\n$C3Begin encrypted outbound transmission from mara.auto.ai.core:\n$C0006000520060004A005C004A0074001E00540042005C004A005C00420054004200540\n04A005C004A005C00420074002A0050003A006000420058003A0050003A0050004200\n540042005C0042006000420060003A0058003A0074001E005000320058003A0058003\n2005000320050003A0058003A005800320074002A0050002A00600032005C002A0054\n002A0050002A0050003200580032006000320060002A005C002A0074001E005400220\n05C002A005C0022005400220054002A005C002A005C00220074002E0050001A006000\n22005C001A0054001A0050001A0050002200540022005C0022006000220060001A005\nC001A0074001E00540012005C001A005C0012005400120054001A005C001A005C0012\n0074002E0050000A00600012005C000A0054000A0050000A0050001200540012005C0\n012006000120060000A005C000A0074001E002000420038005A003800420020004200\n20005A0038005A003800420074001E0020003A003800420038003A0020003A0020004\n2003800420038003A0074002E001800120040003A0040001200180012001800320018\n003A0020003A0038003A0040003A00400032004000120074001E0010000A001800320\n01800120010000A0010003200180032001800120074001E0010000A00480012004800\n0A0010000A00180012004000120048000A0074001E0040000A004800320048000A004\n0001200400032004800320048000A0074002200400032004E003A0048003200400032\n0040003A004E003A004E00320048003200740022000A00320018003A0018003200100\n$C3Continues...\n#INFORMATION\n$C3Continued from previous page...\n$C02004E003A0050003A0050003200740026001C005E003C009A003C005E001C005E001C\n009A0027009A0031009A003C009A003C005E001A7530000000000074001E001000420\n01C005E001C0042001000420010005E001C005E001C00420074001E003C0042004800\n5E00480042003C0042003C005E0048005E00480042001A00002EE000000074002E001\nC003E002C00420021003E001D003E001C003E001C0042002C0042002C003E002B003E\n0023003E0021003E0074002E002C003E003C0042002C003E002C0042003C0042003C0\n03E003B003E0037003E0035003E002D003E002C003E0074001E001D003C0021003E00\n21003C001D003C001D003E0021003E0021003C0074001E0023003C002B003E002B003\nC0023003C0023003E002B003E002B003C0074001E002D003C0035003E0035003C002D\n003C002D003E0035003E0035003C0074001E0037003C003B003E003B003C0037003C0\n037003E003B003E003B003C00740022001C0042003C005E003C0042002C0042001C00\n42001C005E003C005E003C0042007400260048FFEE0050005E004EFFEE0048FFF2004\n800420048005E0050005E0050FFF2004EFFEE007400260008FFEE0010005E0010FFF2\n000AFFEE0008FFF20008005E0010005E001000420010FFF20074002E0010005A00480\n07A0020005A0010007A0018007A0028007A0030007A0040007A0048007A0038005A00\n20005A001A00009C40000000220010007A000800220030007A00F8001A0000FFFF000\n000220048007AE0F0001A00009C40000000220040007A00F0001A0000FFFF00000022\n$C3Continues...\n$C0\n<<< Error - transfer terminated on user end >>>\n#LOGOFF 320\n#END\n#ENDTERMINAL 3\n",
@@ -489,15 +521,6 @@
       }
     }
   },
-  "chapter names": {
-    "0": "Prologue - Destiny",
-    "1": "Chapter 1 - Memory",
-    "11": "Chapter 2 - Enemy",
-    "21": "Chapter 3 - Prophecy",
-    "31": "Chapter 4 - Legacy",
-    "41": "Chapter 5 - Antiquity",
-    "51": "Epilogue - Eternity"
-  },
   "media path": "media/",
   "media dimensions": {
     "00200.jxl": [
@@ -891,17 +914,27 @@
     "11599.jxl": [
       640,
       1720
+    ],
+    "2000.jxl": [
+      640,
+      480
+    ],
+    "2001.jxl": [
+      640,
+      480
+    ],
+    "2002.jxl": [
+      640,
+      480
+    ],
+    "2400.jxl": [
+      640,
+      480
+    ],
+    "2401.jxl": [
+      640,
+      480
     ]
-  },
-  "level media": {
-    "0": "11500",
-    "1": "11501",
-    "11": "11511",
-    "21": "11521",
-    "31": "11531",
-    "41": "11541",
-    "51": "11551",
-    "256": "11599"
   },
   "use sRGB": true,
   "STR#": {
