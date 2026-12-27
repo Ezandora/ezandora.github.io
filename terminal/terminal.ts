@@ -17,6 +17,12 @@ function leftPad(base_string:string, total_desired_length:number, padding_string
     }
 }
 
+function usingFirefoxWebEngine(): boolean
+{
+    if (typeof navigator === "undefined") return false;
+    return navigator.userAgent.includes("Gecko/");
+}
+
 function capitalizeFirstLetter(string: string)
 {
     if (string.length === 0) return "";
@@ -3823,7 +3829,13 @@ function terminalDisplayLevel(level_id: number, target_terminal_id: number)
             else*/
             if (!do_not_set_zoom)
             {
-                media_element.style.zoom = "calc(min(" + String(max_media_scale) + ", max(" + String(min_chapter_zoom) + ", min(var(--max-terminal-scaling-factor) * " + String(size_relative_to_terminal_inverse) + " , 100cqw / " + String(min_width) + "px))))";
+                let cqw = "100cqw";
+                if (usingFirefoxWebEngine())
+                {
+                    //Firefox using scrollbar gutters and zoom and whatever else seem to work differently than Safari and Chrome, so just nudge things down, to prevent a horizontal scroll bar:
+                    cqw = "98cqw";
+                }
+                media_element.style.zoom = "calc(min(" + String(max_media_scale) + ", max(" + String(min_chapter_zoom) + ", min(var(--max-terminal-scaling-factor) * " + String(size_relative_to_terminal_inverse) + " , " + cqw + " / " + String(min_width) + "px))))";
             }
             if (image_dimensions[0] > 0)
                 media_element.style.minWidth = String(image_dimensions[0]) + "px";
