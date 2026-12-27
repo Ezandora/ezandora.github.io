@@ -121,7 +121,8 @@
     flex-grow:0;
     overflow-y:auto;*/
     /*width:25%;*/
-    width:var(--configuration-sidebar-width);
+    /* width:var(--configuration-sidebar-width); */
+    /* width:100%; */
     font-size:clamp(12px, 1em, 20px);
     outline:none; /* Disable focus outline, which looks ugly and doesn't give useful information: */
     /* text-align:center; */
@@ -381,6 +382,22 @@ a:hover
     display:none;
 }
 
+/* 700 - 350 * 2, the configured sidebar width */
+@media screen and (max-width:720px)
+{
+    .terminal-configuration-lists-container
+    {
+        display:flex !important;
+        grid-template-columns: unset !important;
+        flex-direction: column;
+        align-items:center;
+    }
+
+    /* .terminal_configuration
+    {
+        width:100% !important;
+    } */
+}
 @media screen and (max-width:1180px)
 {
     .regular-hide
@@ -409,12 +426,21 @@ a:hover
         /*width:100%;*/
         overflow-y:visible;
         overflow-x:visible;
-        width:var(--configuration-sidebar-width);
+        /* width:calc(2.0 * var(--configuration-sidebar-width)); */
+        /* width:var(--configuration-sidebar-width); */
+        /* width:100%; */
         flex-grow:0;
         flex-shrink:0;
         /*zoom:calc(min(var(--max-terminal-scaling-factor), 100cqw / var(--configuration-sidebar-width)));*/
         /*zoom:calc(min(1.25, 95cqw / var(--configuration-sidebar-width)));*/
         container-type:inline-size;
+    }
+    .terminal-configuration-lists-container
+    {
+        display:grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap:7px;
+        justify-self:center;
     }
     .terminal_configuration_container
     {
@@ -676,7 +702,7 @@ a:hover
     {
         gap:9px;
     }
-    .terminal-screen-image-text-left-right
+    .terminal-screen-image-text-side-by-side
     {
         .terminal-screen-content-child-image
         {
@@ -693,7 +719,7 @@ a:hover
         {
             margin-top:unset;
         }
-        .terminal-screen-image-text-left-right
+        .terminal-screen-image-text-side-by-side
         {
             .terminal-screen-content-child-image
             {
@@ -749,6 +775,7 @@ a:hover
     .terminal-screen-content-child-text
     {
         padding-top:calc(var(--screen-scaling) * 6px);
+        padding-bottom:calc(var(--screen-scaling) * 6px);
     }
     .terminal-display-inner-container
     {
@@ -801,6 +828,14 @@ a:hover
         {
             /*zoom:calc(min(var(--max-terminal-scaling-factor) / var(--screen-scaling), (100cqw / 1px) / (307 * var(--screen-scaling))));*/
             /*zoom:calc((98cqw / 1px) / (307 * var(--screen-scaling)));*/
+        }
+        .terminal-screen-image-text-side-by-side, .terminal-screen-checkpoint-text-side-by-side
+        {
+            .terminal-screen-content-child-image, .terminal-screen-content-child-text, .terminal-checkpoint
+            {
+                zoom:2;
+                min-width:unset !important;
+            }
         }
         img
         {
@@ -1036,7 +1071,7 @@ hr
 
 .configuration-type-container
 {
-
+    width:var(--configuration-sidebar-width);
 }
 
 .configuration-level-button

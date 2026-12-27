@@ -991,6 +991,12 @@ function updateLeftSidebar()
     link_container.style.justifyContent = "center";
     configuration_element_fragment?.appendChild(link_container);
 
+    let lists_container = document.createElement("div");
+    configuration_element_fragment?.appendChild(lists_container);
+    lists_container.classList.add("terminal-configuration-lists-container");
+    // lists_container.style.justifySelf = "center";
+
+
     let home_link = document.createElement("a");
     home_link.style.color = "var(--color-background)";
     home_link.style.textDecoration = "none";
@@ -1003,6 +1009,7 @@ function updateLeftSidebar()
 
     //__sources:
     let scenarios_element = document.createElement("div");
+    lists_container.appendChild(scenarios_element);
     scenarios_element.classList.add("configuration-type-container");
     if ("configuration color overrides" in __viewer_state.scenario_data && "scenarios" in __viewer_state.scenario_data["configuration color overrides"])
     {
@@ -1015,7 +1022,6 @@ function updateLeftSidebar()
     //scenarios_element.style.backgroundColor = "hsl(0, 100%, 10%)";
     //scenarios_element.style.setProperty("--configuration-background-hue", "0");
     scenarios_element.style.setProperty("--configuration-color", scenarios_element.style.color);
-    configuration_element_fragment?.appendChild(scenarios_element);
 
     let createSubtitleElement = function(text, parent_element)
     {
@@ -1129,12 +1135,15 @@ function updateLeftSidebar()
         }
     }
 
+    let midpoint_container = document.createElement("div");
+    lists_container.appendChild(midpoint_container);
 
     let scenario_info = __scenarios_info.get(__viewer_state.terminal_collection.name);
     let versions = scenario_info?.versions;
     if (versions.size > 1)
     {
         let versions_element = document.createElement("div");
+        midpoint_container.appendChild(versions_element);
         versions_element.classList.add("configuration-type-container");
         if ("configuration color overrides" in __viewer_state.scenario_data && "versions" in __viewer_state.scenario_data["configuration color overrides"])
         {
@@ -1147,7 +1156,6 @@ function updateLeftSidebar()
         //versions_element.style.backgroundColor = "hsl(0, 100%, 10%)";
         //versions_element.style.setProperty("--configuration-background-hue", "0");
         versions_element.style.setProperty("--configuration-color", versions_element.style.color);
-        configuration_element_fragment?.appendChild(versions_element);
 
         let version_name = "Versions";
         if ("version subtitle override" in __viewer_state.scenario_data)
@@ -1196,6 +1204,7 @@ function updateLeftSidebar()
         //configuration_element?.appendChild(document.createElement("hr"));
         //languages:
         let languages_element = document.createElement("div");
+        midpoint_container.appendChild(languages_element);
         languages_element.classList.add("configuration-type-container");
 
         if ("configuration color overrides" in __viewer_state.scenario_data && "languages" in __viewer_state.scenario_data["configuration color overrides"])
@@ -1209,7 +1218,6 @@ function updateLeftSidebar()
         //languages_element.style.backgroundColor = "hsl(186, 100%, 10%)";
         //languages_element.style.setProperty("--configuration-background-hue", "186");
         languages_element.style.setProperty("--configuration-color", languages_element.style.color);
-        configuration_element_fragment?.appendChild(languages_element);
 
         createSubtitleElement("Languages", languages_element);
         //console.log("__viewer_state.current_scenario_data = " + printableForm(__viewer_state.current_scenario_data));
@@ -1278,6 +1286,7 @@ function updateLeftSidebar()
     if (__viewer_state.terminal_collection.level_indices.length > 0)
     {
         let levels_element = document.createElement("div");
+        midpoint_container.appendChild(levels_element);
         levels_element.classList.add("configuration-type-container");
 
         if ("configuration color overrides" in __viewer_state.scenario_data && "levels" in __viewer_state.scenario_data["configuration color overrides"])
@@ -1295,7 +1304,6 @@ function updateLeftSidebar()
         let number_of_digits_for_levels = __viewer_state.terminal_collection.level_names.size > 0 ? Math.floor(Math.log10(__viewer_state.terminal_collection.level_names.size) + 1) : 0;
         levels_element.style.setProperty("--level-number-width", String(number_of_digits_for_levels) + "ch");
         /*levels_element.style.textAlign = "left";*/
-        configuration_element_fragment?.appendChild(levels_element);
         createSubtitleElement("Levels", levels_element);
         //for (let level_index = 0; level_index < __viewer_state.terminal_collection.level_names.size; level_index += 1)
         //for (let [level_index, level_name] of __viewer_state.terminal_collection.level_names)
@@ -2237,7 +2245,11 @@ function constructTerminalScreenHTML(screen:TerminalScreen)
     }
     if (screen.screen_layout_method === TerminalScreenLayoutMethod.SCREEN_IMAGE_LEFT_TEXT_RIGHT || screen.screen_layout_method === TerminalScreenLayoutMethod.SCREEN_IMAGE_RIGHT_TEXT_LEFT)
     {
-        screen_content_element.classList.add("terminal-screen-image-text-left-right"); //for info purpsoses
+        screen_content_element.classList.add("terminal-screen-image-text-side-by-side"); //for info purpsoses
+    }
+    if (screen.screen_layout_method === TerminalScreenLayoutMethod.CHECKPOINT_LEFT_TEXT_RIGHT)
+    {
+        screen_content_element.classList.add("terminal-screen-checkpoint-text-side-by-side"); //for info purpsoses
     }
 
     let screen_has_image = screen.image_url.pathname.length > 2 && screen.image_url.pathname !== "blank"; //screen.screen_layout_method === TerminalScreenLayoutMethod.LOG_OFF_IMAGE_ABOVE_TEXT_BELOW || screen.screen_layout_method === TerminalScreenLayoutMethod.LOG_ON_IMAGE_ABOVE_TEXT_BELOW || screen.screen_layout_method === TerminalScreenLayoutMethod.SCREEN_IMAGE_CENTER || screen.screen_layout_method === TerminalScreenLayoutMethod.SCREEN_IMAGE_LEFT_TEXT_RIGHT || screen.screen_layout_method === TerminalScreenLayoutMethod.SCREEN_IMAGE_RIGHT_TEXT_LEFT;
