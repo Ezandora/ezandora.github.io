@@ -17,10 +17,42 @@ function leftPad(base_string:string, total_desired_length:number, padding_string
     }
 }
 
-function usingFirefoxWebEngine(): boolean
+class BrowserCachedQueries
+{
+    jxl_tested = false;
+    jxl_supported = false;
+}
+
+let __browser_cached_queries = new BrowserCachedQueries();
+
+function browserUsingFirefoxWebEngine(): boolean
 {
     if (typeof navigator === "undefined") return false;
     return navigator.userAgent.includes("Gecko/");
+}
+
+async function browserCanDecodeJPEGXL(): boolean
+{
+    if (__browser_cached_queries.jxl_tested)
+        return __browser_cached_queries.jxl_supported;
+
+    let result = false;
+
+    try
+    {
+        //I tried using jon sneyers's minimum possible JPEG-XL file (12 bytes) but chromium cannot decode it. it can decode this:
+        let jxl_data = new Blob([new Uint8Array([0xFF,0x0A,0x41,0x40,0x24,0x08,0x00,0x01,0x00,0x18,0x00,0x4B,0x18,0x8B,0x15,0x82,0x01])], { type: "image/jxl" }); //17-byte JPEG-XL
+        (await createImageBitmap(jxl_data)).close();
+        result = true;
+    }
+    catch (e)
+    {
+        console.log("Unable to decode JPEG-XL: " + e);
+    }
+
+    __browser_cached_queries.jxl_tested = true;
+    __browser_cached_queries.jxl_supported = result;
+    return __browser_cached_queries.jxl_supported;
 }
 
 function capitalizeFirstLetter(string: string)
@@ -3830,7 +3862,7 @@ function terminalDisplayLevel(level_id: number, target_terminal_id: number)
             if (!do_not_set_zoom)
             {
                 let cqw = "100cqw";
-                if (usingFirefoxWebEngine())
+                if (browserUsingFirefoxWebEngine())
                 {
                     //Firefox using scrollbar gutters and zoom and whatever else seem to work differently than Safari and Chrome, so just nudge things down, to prevent a horizontal scroll bar:
                     cqw = "98cqw";
@@ -6443,9 +6475,44 @@ async function loadContent()
     loadLevel(preferred_scenario_name, param_version, preferred_language, target_level_id, target_terminal, target_terminal_mode);
 }
 
+async function testJPEGXL()
+{
+    if (await browserCanDecodeJPEGXL()) return;
+
+    let local_storage_key = "saw jpeg-xl warning message";
+    let last_time = localStorage.getItem(local_storage_key);
+    if (last_time)
+    {
+        let delta = Date.now() - last_time;
+
+        //bug them after a month
+        if (delta < 30 * 24 * 60 * 60 * 1000)
+        {
+            return;
+        }
+    }
+    let main_container = document.getElementById("terminal_main_container");
+
+
+    let warning_message = document.createElement("div");
+    warning_message.classList.add("t_c0");
+    warning_message.classList.add("clickable");
+    warning_message.classList.add("top-warning-message");
+    warning_message.id = "warning_message_jpeg_xl";
+    warning_message.addEventListener("click", function (e) { localStorage.setItem(local_storage_key, Date.now()); e.target.remove(); });
+
+    let text = document.createElement("div");
+    warning_message.append(text);
+    text.classList.add("top-warning-message-inner");
+    text.textContent = "Warning: Images will not load. Upgrade your browser. (Safari, Firefox, or Chromium)"; //this page best viewed in Netscape Navigator
+    main_container?.parentElement.prepend(warning_message);
+}
+
 async function ContentSetup()
 {
     loadContent();
+
+    testJPEGXL();
 
     document.documentElement.style.setProperty("--screen-scaling", String(__screen_scaling));
 

@@ -1108,3 +1108,18 @@ hr
 	width:var(--level-number-width);
     flex-shrink:0;
 }
+
+.top-warning-message
+{
+    width:100%;
+    font-size:1.0em;
+    display:flex;
+    text-align:center;
+    justify-content:center;
+    word-break:auto-phrase;
+}
+
+.top-warning-message-inner
+{
+    max-width:45ch;
+}
