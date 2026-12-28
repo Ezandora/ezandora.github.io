@@ -41,6 +41,7 @@ async function browserCanDecodeJPEGXL(): boolean
     try
     {
         //I tried using jon sneyers's minimum possible JPEG-XL file (12 bytes) but chromium cannot decode it. it can decode this:
+        //correction! older chromium (152 when I tested it) couldn't decode it. 159 can! still using the seventeen-byte version test for now
         let jxl_data = new Blob([new Uint8Array([0xFF,0x0A,0x41,0x40,0x24,0x08,0x00,0x01,0x00,0x18,0x00,0x4B,0x18,0x8B,0x15,0x82,0x01])], { type: "image/jxl" }); //17-byte JPEG-XL
         (await createImageBitmap(jxl_data)).close();
         result = true;
