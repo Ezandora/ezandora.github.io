@@ -1,0 +1,72 @@
+{
+  "level names": {
+    "-1": "Title",
+    "257": "Credits",
+    "0": "Perchance",
+    "256": "End"
+  },
+  "level media": {
+    "-1": 3000,
+    "257": 3400,
+    "0": "01500",
+    "256": "01599"
+  },
+  "name": "Divine Twilight",
+  "type": "M2",
+  "media mapping": {},
+  "terminals": {
+    "0": ";\n#TERMINAL 0\n#UNFINISHED\n#LOGON 1600\n$C2<CMND PRAMA $C6&49c2$C2>$C0\n#PICT 10001\nHello, thank you for trying out the Divine Twilight Demo and poking around enough to find this terminal! Sorry about the repetive texture work, Kiwi had hoped to do more but has sort of hurt his hand in the process of making this and is a bit too foolish to just stop and take a break before releasing. \n\nThis terminal was mostly just here so Kiwi could practice implementing one as this whole thing is Kiwi's first map and so he put some art he had previously made in as a test too.\n#PICT 10002\nThis project was originally just done on a lark to replace the original animations for the original Marathon's weapons. Then it became a little mod for Marathon 2 before its steam release. The more Kiwi did, and the more he learned what he can and can't do, eventually mutated the project into what he hopes to turn into a proper single player journey.\nThe map itself isn't particularly challenging, but don't worry! Kiwi will do his best to get nastier enemies implemented and make some difficulty tweaks that will satisfy aspiring vidmasters. And a map you can actually get lost in. This is just the first step. Don't be afraid to let Kiwi know what you thought of it all on X or the steam workshop or whatever, he loves to hear what people make of his nonsense!\n#LOGOFF 1600\n$C2<Thank you again for playing $C6&49c2$C2>$C0\n#END\n#ENDTERMINAL 0\n"
+  },
+  "level image splits": {
+    "0": [
+      640
+    ],
+    "256": [
+      560,
+      1280,
+      1922
+    ]
+  },
+  "configuration color overrides": {
+    "scenarios": "white",
+    "chapters": "white",
+    "versions": "white",
+    "languages": "white",
+    "levels": "white"
+  },
+  "media path": "media/",
+  "media dimensions": {
+    "01500.jxl": [
+      1125,
+      480
+    ],
+    "01599.jxl": [
+      2325,
+      480
+    ],
+    "01600.jxl": [
+      100,
+      100
+    ],
+    "10001.jxl": [
+      320,
+      240
+    ],
+    "10002.jxl": [
+      287,
+      327
+    ],
+    "3000.jxl": [
+      640,
+      480
+    ],
+    "3400.jxl": [
+      640,
+      480
+    ]
+  },
+  "chapter names": {
+    "0": "Chapter 1"
+  },
+  "use sRGB": true
+}

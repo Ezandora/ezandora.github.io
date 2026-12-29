@@ -123,6 +123,7 @@ class ScenarioInfo
     path = "";
     category = "";
     importance = "";
+    version_subtitle_override = "";
     allow_version_sorting = false;
     versions = new Map<string, ScenarioLanguages>(); //version, language info
     default_version = "";
@@ -1197,14 +1198,17 @@ function updateLeftSidebar()
         versions_element.style.setProperty("--configuration-color", versions_element.style.color);
 
         let version_name = "Versions";
-        if ("version subtitle override" in __viewer_state.scenario_data)
+        console.log("scenario_info = " + printableForm(scenario_info));
+        if (scenario_info.version_subtitle_override.length > 0)
         {
-            version_name = __viewer_state.scenario_data["version subtitle override"];
+            version_name = scenario_info.version_subtitle_override;
         }
         createSubtitleElement(version_name, versions_element);
         let iterating_array = Array.from(versions?.keys());
-        if (scenario_info.allow_version_sorting)
+        if (scenario_info.allow_version_sorting === true)
+        {
             iterating_array = iterating_array.sort();
+        }
         for (let version of iterating_array)
         {
             let json_path = versions[version];
@@ -3937,11 +3941,14 @@ function terminalDisplayLevel(level_id: number, target_terminal_id: number)
                     vertical_image.style.backgroundImage = "url(\"" + image_url.pathname + "\")";
                     vertical_image.style.backgroundRepeat = "no-repeat";
                     vertical_image.style.backgroundPosition = String(-starting_x) + "px 0px";
-                    if (i === splits.length - 1)
+                    if (i === splits.length - 1 || true)
                     {
                         //vertical_image.style.alignSelf = "flex-end";
                         //vertical_image.style.marginLeft = String(max_segment_width - segment_width) + "px";
-                        vertical_image.style.marginLeft = "calc(min(100% - " + String(segment_width) + "px, " + String(max_segment_width - segment_width) + "px))";
+                        //vertical_image.style.marginLeft = "calc(min(100% - " + String(segment_width) + "px, " + String(max_segment_width - segment_width) + "px))";
+                        // vertical_image.style.marginLeft = "calc(min(100% - " + String(segment_width) + "px, " + String(max_segment_width - segment_width) + "px))";
+                        vertical_image.style.marginLeft = "auto";
+                        vertical_image.style.marginRight = "auto";
                     }
                     vertical_image.id = "chapter_screen_vertical";
                     //let max_zoom = 640.0 / segment_width;
@@ -6328,7 +6335,18 @@ async function loadContent()
         {
             continue;
         }
-        scenario["paths"] = scenario["paths"].sort();
+        if (!("allow sorting of scenarios" in scenario) || scenario["allow sorting of scenarios"] === "true")
+        {
+            //Sort by scenario name, but not scenario version.
+            //That way we can have things like "Prologue" before "Chapter 1".
+            let number_paths_to_take_into_account_for_sorting = 2;
+            if ("prefix path count" in scenario)
+            {
+                let prefix_path_count = parseInt(scenario["prefix path count"]);
+                number_paths_to_take_into_account_for_sorting = prefix_path_count + 1;
+            }
+            scenario["paths"] = scenario["paths"].sort((a, b) => { let aa = a.split("/").slice(0, number_paths_to_take_into_account_for_sorting).join("/"); let bb = b.split("/").slice(0, number_paths_to_take_into_account_for_sorting).join("/"); return aa.localeCompare(bb);  });
+        }
         for (let path of scenario["paths"])
         {
             let split = path.split("/");
@@ -6348,6 +6366,10 @@ async function loadContent()
             {
                 scenario_name = scenario["name overrides"][scenario_name];
             }
+            if ("version subtitle override" in scenario && scenario_name in scenario["version subtitle override"])
+            {
+                new_scenario["version subtitle override"] = scenario["version subtitle override"][scenario_name];
+            }
             if (scenario_name in new_scenarios)
             {
                 new_scenario = new_scenarios[scenario_name];
@@ -6359,7 +6381,11 @@ async function loadContent()
             new_scenario["name"] = scenario_name;
             new_scenario["category"] = scenario["category"];
             new_scenario["importance"] = scenario["importance"];
-            new_scenario["allow sorting of versions"] = true;
+
+            if (!("allow sorting of versions" in scenario && scenario["allow sorting of versions"] === "false"))
+            {
+                new_scenario["allow sorting of versions"] = true;
+            }
 
             if ("default paths" in scenario && path in scenario["default paths"])
                 new_scenario["default version"] = scenario_version;
@@ -6389,12 +6415,18 @@ async function loadContent()
             info.path = scenario.path;
         info.category = scenario.category;
         info.importance = scenario.importance;
+        if (scenario["version subtitle override"])
+        {
+            info.version_subtitle_override = scenario["version subtitle override"];
+        }
         if ("default version" in scenario)
         {
             info.default_version = scenario["default version"];
         }
-        if ("allow sorting of versions" in scenario)
+        if ("allow sorting of versions" in scenario && scenario["allow sorting of versions"] === "true")
+        {
             info.allow_version_sorting = true;
+        }
         if ("versions" in scenario)
         {
             for (let [version, json_languages] of Object.entries(scenario["versions"]))

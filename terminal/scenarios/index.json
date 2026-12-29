@@ -108,6 +108,7 @@
                 "community/Marathon Phoenix/1.4.2/English/",
                 "community/Apotheosis X/1.1/English/",
                 "community/TROJAN/Release/English/",
+                "community/Divine Twilight/Prologue/English/",
                 "community/Divine Twilight/Chapter 1/English/",
                 "community/Divine Twilight/Chapter 2/English/",
                 "community/Pfh'joueur/1.1/English/"
@@ -119,10 +120,19 @@
             "default paths":
             {
                 "community/Tempus Irae/Tempus Irae/English/":true,
-                "community/Devil in a Blue Dress/2.2/English/":true,
+                "community/Devil in a Blue Dress/2.2/English/"  :true,
+                "community/Divine Twilight/Chapter 1/English/":true,
                 "community/Rubicon/X/English/":true,
                 "community/Eternal/1.2.1/English/":true
             },
+            "version subtitle override":
+            {
+                "Divine Twilight":"Chapters",
+                "Tempus Irae":"Anthology"
+            },
+            "prefix path count":"1",
+            "allow sorting of scenarios":"true",
+            "allow sorting of versions":"false",
             "category":"Major Community Scenarios",
             "importance":"0"
         },
